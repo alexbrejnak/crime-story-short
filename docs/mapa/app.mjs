@@ -57,7 +57,7 @@ function link(label, url, className) {
 }
 
 function newTabLink(label, url, className) {
-  const element = link(label, url, className);
+  const element = link(`${label} ↗`, url, className);
   element.target = '_blank';
   element.rel = 'noopener';
   return element;
@@ -113,7 +113,7 @@ function cardFor(entry) {
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
   if (entry.episode) {
-    actions.append(newTabLink('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+    actions.append(newTabLink('Otwórz odcinek na YouTube', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
   }
   if (map) {
     const button = node('button', 'Pokaż na mapie');
