@@ -65,11 +65,23 @@ function selectCase(entry) {
   card.scrollIntoView({ block: 'nearest' });
 }
 
-function groupIcon(cluster) {
-  const caseCount = cluster.getAllChildMarkers()
-    .reduce((total, marker) => total + marker.options.caseCount, 0);
+function markerBadge(caseCount, hasEpisode) {
   const badge = node('span', String(caseCount));
-  badge.append(node('span', ' · liczba spraw w grupie · przybliż mapę', 'group-label'));
+  if (hasEpisode) {
+    const play = node('span', '▶ ', 'pin-play');
+    play.setAttribute('aria-hidden', 'true');
+    badge.prepend(play);
+  }
+  return badge;
+}
+
+function groupIcon(cluster) {
+  const children = cluster.getAllChildMarkers();
+  const caseCount = children.reduce((total, marker) => total + marker.options.caseCount, 0);
+  const hasEpisode = children.some(marker => marker.options.hasEpisode);
+  const badge = markerBadge(caseCount, hasEpisode);
+  const label = hasEpisode ? ' · grupa spraw z odcinkiem CSS' : ' · grupa spraw';
+  badge.append(node('span', label + ' · przybliż mapę', 'group-label'));
   return leaflet.divIcon({
     className: 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
   });
@@ -136,18 +148,15 @@ function renderMarkers(results) {
       popup.append(row);
     }
     const hasEpisode = entries.some(entry => entry.episode);
-    const badge = node('span', String(entries.length));
-    if (hasEpisode) {
-      const play = node('span', '▶', 'pin-play');
-      play.setAttribute('aria-hidden', 'true');
-      badge.prepend(play);
-    }
+    const badge = markerBadge(entries.length, hasEpisode);
     const size = hasEpisode ? 34 : 29;
     const icon = leaflet.divIcon({
       className: hasEpisode ? 'pin has-episode' : 'pin', html: badge,
       iconSize: [size, size], iconAnchor: [size / 2, size / 2],
     });
-    const marker = leaflet.marker(location.center, { icon, title: name, place, caseCount: entries.length })
+    const marker = leaflet.marker(location.center, {
+      icon, title: name, place, caseCount: entries.length, hasEpisode,
+    })
       .bindPopup(popup, { maxHeight: 250 });
     marker.on('add', () => {
       marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
