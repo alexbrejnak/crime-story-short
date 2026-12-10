@@ -39,6 +39,7 @@ const tiles = {
   url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   options: {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    bounds: worldBounds,
     noWrap: true,
     maxZoom: 19,
     referrerPolicy: 'strict-origin-when-cross-origin',
