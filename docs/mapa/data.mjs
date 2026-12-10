@@ -1,10 +1,24 @@
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=youtube-only-1';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=world-catalog-1';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    AT: { pl: "Austria" },
+    BE: { pl: "Belgia" },
+    CH: { pl: "Szwajcaria" },
+    CO: { pl: "Kolumbia" },
+    FI: { pl: "Finlandia" },
+    GB: { pl: "Wielka Brytania" },
+    HU: { pl: "Węgry" },
+    MX: { pl: "Meksyk" },
+    PH: { pl: "Filipiny" },
+    PK: { pl: "Pakistan" },
+    PT: { pl: "Portugalia" },
+    RU: { pl: "Rosja" },
+    SE: { pl: "Szwecja" },
+    TH: { pl: "Tajlandia" },
     PL: { pl: 'Polska' },
     AU: { pl: 'Australia' },
     CA: { pl: 'Kanada' },

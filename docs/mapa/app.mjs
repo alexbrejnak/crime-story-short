@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs?v=youtube-only-1';
+import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
