@@ -66,8 +66,10 @@ function selectCase(entry) {
 }
 
 function groupIcon(cluster) {
-  const badge = node('span', String(cluster.getChildCount()));
-  badge.append(node('span', ' · grupa miejscowości · przybliż mapę', 'group-label'));
+  const caseCount = cluster.getAllChildMarkers()
+    .reduce((total, marker) => total + marker.options.caseCount, 0);
+  const badge = node('span', String(caseCount));
+  badge.append(node('span', ' · liczba spraw w grupie · przybliż mapę', 'group-label'));
   return leaflet.divIcon({
     className: 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
   });
@@ -145,7 +147,7 @@ function renderMarkers(results) {
       className: hasEpisode ? 'pin has-episode' : 'pin', html: badge,
       iconSize: [size, size], iconAnchor: [size / 2, size / 2],
     });
-    const marker = leaflet.marker(location.center, { icon, title: name, place })
+    const marker = leaflet.marker(location.center, { icon, title: name, place, caseCount: entries.length })
       .bindPopup(popup, { maxHeight: 250 });
     marker.on('add', () => {
       marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
