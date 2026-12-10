@@ -9,10 +9,10 @@
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=status-1">
+  <link rel="stylesheet" href="./style.css?v=countries-1">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
-  <script type="module" src="./app.mjs?v=source-arrows-1"></script>
+  <script type="module" src="./app.mjs?v=countries-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -22,11 +22,12 @@
   <main>
     <div class="intro">
       <h1>Kryminalna<br>Mapa <em>Polski</em></h1>
-      <p>Odkrywaj głośne sprawy z całej Polski i odcinki Crime Story Short. Pinezki wskazują miejscowości związane ze sprawami.</p>
+      <p>Odkrywaj polskie sprawy kryminalne i zagraniczne historie z odcinków Crime Story Short. Pinezki wskazują miejscowości związane ze sprawami.</p>
     </div>
     <form id="filters" aria-label="Filtry spraw">
-      <label>Szukaj sprawy<input id="query" type="search" placeholder="Sprawa, miejscowość, województwo"></label>
-      <label>Województwo<select id="region"><option value="">Wszystkie</option></select></label>
+      <label>Szukaj sprawy<input id="query" type="search" placeholder="Sprawa, miejscowość, region"></label>
+      <label>Kraj<select id="country"><option value="PL" selected>Polska</option><option value="">Wszystkie kraje</option></select></label>
+      <label id="region-filter"><span id="region-label">Województwo</span><select id="region"><option value="">Wszystkie</option></select></label>
       <label>Kategoria<select id="category"><option value="">Wszystkie</option></select></label>
       <label>Rok<select id="year"><option value="">Wszystkie</option></select></label>
       <label>Status<select id="status"><option value="">Wszystkie</option></select></label>
@@ -35,7 +36,7 @@
     </form>
     <div class="explorer">
       <section class="map-column" aria-label="Mapa miejscowości">
-        <div id="map" aria-label="Interaktywna mapa Polski"></div>
+        <div id="map" aria-label="Interaktywna mapa spraw"></div>
         <ul class="map-legend" aria-label="Legenda">
           <li><span class="legend-pin has-episode" aria-hidden="true">▶</span> Z odcinkiem CSS</li>
           <li><span class="legend-pin" aria-hidden="true">●</span> Opis sprawy</li>
@@ -43,7 +44,7 @@
           <li>Liczby oznaczają sprawy pasujące do filtrów.</li>
         </ul>
         <p id="map-status" role="status" hidden></p>
-        <div class="map-footer"><button id="overview" type="button" disabled>Widok Polski</button><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>
+        <div class="map-footer"><button id="overview" type="button" disabled>Widok kraju</button><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>
       </section>
       <section class="results" aria-labelledby="results-title">
         <div class="results-heading"><h2 id="results-title">Sprawy</h2><p id="count" role="status">Ładowanie katalogu…</p></div>

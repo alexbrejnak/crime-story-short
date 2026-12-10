@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs?v=status-4';
+import { catalog } from './data.mjs?v=countries-1';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -16,13 +16,15 @@ const cases = catalog.cases.map(entry => ({
   status: entry.status ?? "unconfirmed",
   location: catalog.places[entry.place],
   copy: local(entry.text),
-})).filter(entry => entry.location.country === 'PL')
+}))
   .sort((a, b) => Math.max(...b.years) - Math.max(...a.years));
-const regionName = id => local(catalog.regions[id]);
+const regionName = id => id ? local(catalog.regions[id]) : '';
+const countryName = id => local(catalog.countries[id]);
 const categoryName = id => local(catalog.categories[id]);
 const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
 const byId = id => document.getElementById(id);
 const query = byId('query');
+const country = byId('country');
 const region = byId('region');
 const category = byId('category');
 const year = byId('year');
@@ -31,7 +33,7 @@ const episodeOnly = byId('episode-only');
 const cards = byId('cards');
 const mapStatus = byId('map-status');
 const leaflet = window.L;
-const bounds = [[49.0, 14.1], [54.85, 24.15]];
+const polandBounds = [[49.0, 14.1], [54.85, 24.15]];
 const tiles = {
   url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   options: {
@@ -68,11 +70,41 @@ function fillOptions(select, values, label) {
 }
 
 fillOptions(status, Object.keys(statusLabels), statusName);
-fillOptions(region, cases.map(entry => entry.location.region)
-  .sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
-fillOptions(category, cases.map(entry => entry.category)
-  .sort((a, b) => categoryName(a).localeCompare(categoryName(b), locale)), categoryName);
-fillOptions(year, cases.flatMap(entry => entry.years).sort((a, b) => b - a), String);
+fillOptions(country, Object.keys(catalog.countries)
+  .filter(id => id !== 'PL').sort((a, b) => countryName(a).localeCompare(countryName(b), locale)), countryName);
+
+function countryCases() {
+  return cases.filter(entry => !country.value || entry.location.country === country.value);
+}
+
+function refreshCountryOptions() {
+  const available = countryCases();
+  const regionIds = available.map(entry => entry.location.region).filter(Boolean);
+  region.replaceChildren(new Option('Wszystkie', ''));
+  fillOptions(region, regionIds.sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
+  byId('overview').textContent = country.value ? 'Widok kraju' : 'Widok wszystkich krajów';
+  region.disabled = regionIds.length === 0;
+  byId('region-filter').hidden = region.disabled;
+  byId('region-label').textContent = country.value === 'PL' ? 'Województwo' : 'Region';
+  const options = [
+    [category, available.map(entry => entry.category)
+      .sort((a, b) => categoryName(a).localeCompare(categoryName(b), locale)), categoryName],
+    [year, available.flatMap(entry => entry.years).sort((a, b) => b - a), String],
+  ];
+  for (const [select, values, label] of options) {
+    const previous = select.value;
+    select.replaceChildren(new Option('Wszystkie', ''));
+    fillOptions(select, values, label);
+    if (values.includes(select === year ? Number(previous) : previous)) select.value = previous;
+  }
+}
+
+function showCountryView() {
+  if (!map) return;
+  const centers = countryCases().map(entry => entry.location.center);
+  const bounds = country.value === 'PL' ? polandBounds : centers;
+  if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8 });
+}
 
 function selectCase(entry) {
   const card = byId(entry.id);
@@ -109,11 +141,15 @@ function cardFor(entry) {
   card.id = entry.id;
   card.tabIndex = -1;
   const title = node('h3', entry.copy.title);
-  const metadata = node('p', `${local(entry.location.name)} · ${regionName(entry.location.region)} · ${yearLabel(entry.years)} · ${categoryName(entry.category)}`, 'metadata');
+  const locationDetails = [local(entry.location.name), regionName(entry.location.region), countryName(entry.location.country)];
+  const metadata = node('p', [...locationDetails, yearLabel(entry.years), categoryName(entry.category)].filter(Boolean).join(' · '), 'metadata');
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
   if (entry.episode) {
-    actions.append(newTabLink('Otwórz odcinek na YouTube', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+    const episode = typeof entry.episode === 'string'
+      ? { platform: 'YouTube', url: `https://www.youtube.com/watch?v=${entry.episode}` }
+      : entry.episode;
+    actions.append(newTabLink(`Otwórz odcinek na ${episode.platform}`, episode.url, 'episode'));
   }
   if (map) {
     const button = node('button', 'Pokaż na mapie');
@@ -141,7 +177,7 @@ function cardFor(entry) {
     statusReference.append(newTabLink(...entry.statusSource));
     sources.append(statusReference);
   }
-  if (entry.episode) {
+  if (typeof entry.episode === 'string') {
     sources.append(newTabLink('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
   }
   card.append(metadata, title, caseStatus, node('p', entry.copy.summary), actions, sources);
@@ -191,10 +227,11 @@ function renderMarkers(results) {
 
 function render() {
   const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
-  const results = cases.filter(entry => {
+  const available = countryCases();
+  const results = available.filter(entry => {
     const searchable = normalize([
       entry.copy.title, entry.copy.summary, local(entry.location.name),
-      regionName(entry.location.region), categoryName(entry.category), ...entry.years,
+      regionName(entry.location.region), countryName(entry.location.country), categoryName(entry.category), ...entry.years,
     ].join(' '));
     return words.every(word => searchable.includes(word))
       && (!region.value || entry.location.region === region.value)
@@ -203,7 +240,7 @@ function render() {
       && (!status.value || entry.status === status.value)
       && (!episodeOnly.checked || entry.episode);
   });
-  byId('count').textContent = `${results.length} / ${cases.length}`;
+  byId('count').textContent = `${results.length} / ${available.length}`;
   cards.replaceChildren(...results.map(cardFor));
   if (!results.length) cards.append(node('p', 'Brak spraw pasujących do filtrów.', 'empty'));
   renderMarkers(results);
@@ -212,7 +249,7 @@ function render() {
 if (leaflet) {
   map = leaflet.map('map', { scrollWheelZoom: false });
   map.attributionControl.setPrefix(false);
-  map.fitBounds(bounds, { padding: [12, 12] });
+  showCountryView();
   const tileLayer = leaflet.tileLayer(tiles.url, tiles.options).addTo(map);
   tileLayer.on('tileerror', () => {
     mapStatus.hidden = false;
@@ -226,7 +263,7 @@ if (leaflet) {
   }) ?? leaflet.layerGroup()).addTo(map);
   byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').disabled = false;
-  byId('overview').addEventListener('click', () => map.fitBounds(bounds, { padding: [12, 12] }));
+  byId('overview').addEventListener('click', showCountryView);
 } else {
   byId('map').hidden = true;
   mapStatus.hidden = false;
@@ -234,6 +271,15 @@ if (leaflet) {
 }
 const form = byId('filters');
 form.addEventListener('submit', event => event.preventDefault());
-form.addEventListener('input', render);
-form.addEventListener('reset', () => setTimeout(render, 0));
+form.addEventListener('input', event => {
+  if (event.target === country) refreshCountryOptions();
+  render();
+  if (event.target === country) showCountryView();
+});
+form.addEventListener('reset', () => setTimeout(() => {
+  refreshCountryOptions();
+  render();
+  showCountryView();
+}, 0));
+refreshCountryOptions();
 render();

@@ -1,8 +1,17 @@
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=countries-1';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
+  countries: {
+    PL: { pl: 'Polska' },
+    AU: { pl: 'Australia' },
+    FR: { pl: 'Francja' },
+    IT: { pl: 'Włochy' },
+    JP: { pl: 'Japonia' },
+    US: { pl: 'Stany Zjednoczone' },
+  },
   regions: {
     'PL-32': { pl: 'zachodniopomorskie' },
     'PL-08': { pl: 'lubuskie' },
@@ -32,6 +41,7 @@ export const catalog = {
   },
   places: {
     ...polishPlaces,
+    ...internationalPlaces,
     'pl-bilgoraj': { country: 'PL', region: 'PL-06', name: { pl: 'Biłgoraj' }, center: [50.54, 22.72] },
     'pl-czestochowa': { country: 'PL', region: 'PL-24', name: { pl: 'Częstochowa' }, center: [50.81, 19.12] },
     'pl-chorzow': { country: 'PL', region: 'PL-24', name: { pl: 'Chorzów' }, center: [50.30, 18.95] },
@@ -43,6 +53,7 @@ export const catalog = {
   },
   cases: [
     ...polishCases,
+    ...internationalCases,
     {
       id: 'cyklop', place: 'pl-katowice', category: 'series', years: [2023],
       status: "resolved",
