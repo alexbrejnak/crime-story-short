@@ -25,10 +25,7 @@ export const internationalCases = [
   {
     id: 'sprawa-estelle-mouzin', place: 'fr-guermantes', category: 'kidnapping', years: [2003],
     status: 'resolved',
-    episode: {
-      platform: 'Amazon Music',
-      url: 'https://music.amazon.com/es-co/podcasts/ef638b75-7969-4e12-a94a-31fa79f9bdc1/episodes/8978ea83-c5d5-4adb-896f-5261b4ad2780/podcast-kryminalny-a-wydawali-si%C4%99-sympatyczni---michel-fourniret-i-monique-olivier-%F0%9F%8E%A7-podcast-kryminalny',
-    },
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=SCDRiTrfEKY' },
     text: { pl: {
       title: 'Uprowadzenie Estelle Mouzin',
       summary: 'Estelle Mouzin zaginęła w Guermantes w drodze ze szkoły. W 2023 r. sąd uznał Monique Olivier za winną współudziału w jej uprowadzeniu i przetrzymywaniu. Odcinek opowiada o sprawach Michela Fournireta i Monique Olivier.',
@@ -38,10 +35,7 @@ export const internationalCases = [
   {
     id: 'zabojstwo-virginii-cacioppo', place: 'it-correggio', category: 'homicide', years: [1940],
     status: 'resolved',
-    episode: {
-      platform: 'Amazon Music',
-      url: 'https://music.amazon.in/podcasts/ef638b75-7969-4e12-a94a-31fa79f9bdc1/episodes/0a73a5de-9c08-4489-8aa8-51264af346e7/podcast-kryminalny-mydlarka-z-correggio---leonarda-cianciulli-%F0%9F%8E%A7-podcast-kryminalny',
-    },
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=yzmc4-rahs4' },
     text: { pl: {
       title: 'Leonarda Cianciulli – zabójstwo Virginii Cacioppo',
       summary: 'Była śpiewaczka Virginia Cacioppo zginęła w Correggio. Jej zabójstwo było jedną ze spraw rozpatrywanych w procesie Leonardy Cianciulli.',
@@ -61,10 +55,7 @@ export const internationalCases = [
   {
     id: 'zabojstwa-dzieci-w-kobe', place: 'jp-kobe', category: 'series', years: [1997],
     status: 'resolved',
-    episode: {
-      platform: 'Apple Podcasts',
-      url: 'https://podcasts.apple.com/es/podcast/14letni-morderca-seito-sakakibara-podcast-kryminalny/id1787070464?i=1000749813350',
-    },
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=AMSOILn63l4' },
     text: { pl: {
       title: 'Zabójstwa dzieci w Kobe',
       summary: 'W 1997 r. w Kobe zginęło dwoje dzieci. W sprawie ustalono nastoletniego sprawcę, znanego pod pseudonimem Seito Sakakibara.',
@@ -74,10 +65,7 @@ export const internationalCases = [
   {
     id: 'zabojstwa-w-covina', place: 'us-covina', category: 'homicide', years: [2008],
     status: 'resolved',
-    episode: {
-      platform: 'Amazon Music',
-      url: 'https://music.amazon.com/es-co/podcasts/ef638b75-7969-4e12-a94a-31fa79f9bdc1/episodes/a14eb30f-ff25-4df5-b71d-614c858155b6/podcast-kryminalny-przebrany-za-miko%C5%82aja-zabi%C5%82-9-os%C3%B3b-i-podpali%C5%82-dom-%F0%9F%8E%A7-podcast-kryminalny',
-    },
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=39l7HIAo9Io' },
     text: { pl: {
       title: 'Zabójstwa podczas Wigilii w Covina',
       summary: 'W Wigilię 2008 r. w Covina w Kalifornii Bruce Pardo zabił dziewięć osób podczas rodzinnego spotkania. Policja ustaliła jego tożsamość. Zmarł przed postawieniem zarzutów.',
@@ -116,7 +104,7 @@ export const internationalCases = [
   },
   {
     id: 'sprawa-dorancela-vargasa', place: 've-tariba', category: 'series', years: [1999],
-    episode: { platform: 'Apple Podcasts', url: 'https://podcasts.apple.com/fr/podcast/zjad%C5%82-ponad-10-os%C3%B3b-el-comegente-dor%C3%A1ngel-vargas/id1787070464?i=1000735988687' },
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=cYcz637CfKQ' },
     text: { pl: {
       title: 'Sprawa Dorancela Vargasa',
       summary: 'W 1999 r. po odnalezieniu ludzkich szczątków w okolicach Táriby zatrzymano Dorancela Vargasa, nazywanego w mediach Dorángelem. Wynik postępowania pozostaje niepotwierdzony.',

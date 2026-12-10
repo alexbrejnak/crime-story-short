@@ -1,4 +1,4 @@
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=countries-2';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=youtube-only-1';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
