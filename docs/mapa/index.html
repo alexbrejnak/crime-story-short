@@ -1,3 +1,47 @@
 <!doctype html>
-<meta charset="utf-8">
-<title>Kryminalna Mapa Polski</title>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Kryminalna Mapa Polski | Crime Story Short</title>
+  <link rel="icon" href="./favicon-css.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIINfQ3ynHTa41DgAcRtUEG4cJ+BJgmOJwCA=" crossorigin="">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="https://alexbrejnak.github.io/crime-story-short/"><span aria-hidden="true"></span> Crime Story Short</a>
+    <a href="https://alexbrejnak.github.io/crime-story-short/odcinki/">Katalog odcinków ↗</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Kryminalna<br>Mapa <em>Polski</em></h1>
+      <p>Odkrywaj sprawy z podcastu Crime Story Short. Punkty na mapie wskazują miejscowości związane ze sprawami.</p>
+    </div>
+    <form id="filters" aria-label="Filtry spraw">
+      <label>Szukaj sprawy<input id="query" type="search" placeholder="Sprawa, miejscowość, województwo"></label>
+      <label>Województwo<select id="region"><option value="">Wszystkie</option></select></label>
+      <label>Kategoria<select id="category"><option value="">Wszystkie</option></select></label>
+      <label>Rok<select id="year"><option value="">Wszystkie</option></select></label>
+      <button type="reset">Wyczyść</button>
+    </form>
+    <div class="explorer">
+      <section class="map-column" aria-label="Mapa miejscowości">
+        <div id="map" aria-label="Interaktywna mapa Polski"></div>
+        <p id="map-status" role="status" hidden></p>
+        <div class="map-footer"><button id="overview" type="button" disabled>Widok Polski</button><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>
+      </section>
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-heading"><h2 id="results-title">Sprawy</h2><p id="count" role="status">Ładowanie katalogu…</p></div>
+        <div id="cards"></div>
+        <noscript>Włącz JavaScript, aby zobaczyć mapę i listę spraw.</noscript>
+      </section>
+    </div>
+  </main>
+  <footer><span>Crime Story Short</span><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></footer>
+</body>
+</html>
