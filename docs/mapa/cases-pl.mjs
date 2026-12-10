@@ -128,6 +128,9 @@ export const polishCases = [
   },
   {
     id: "masakra-w-domu-w-borowcach", place: "pl-borowce", category: "homicide", years: [2021],
+    status: "resolved",
+    statusNote: { pl: "Śledztwo w sprawie zabójstw umorzono po śmierci podejrzanego. Prokuratura podała, że badania powiązały zabezpieczoną broń z zabójstwami." },
+    statusSource: ["Gazeta.pl – ustalenia prokuratury", "https://wiadomosci.gazeta.pl/wiadomosci/7%2C190451%2C31933342%2Ckoniec-sledztwa-w-sprawie-zbrodni-jacka-jaworka-prokuratura.html"],
     text: { pl: {
       title: "Potrójne zabójstwo w Borowcach",
       summary: "W Borowcach pod Częstochową zginęło troje członków rodziny. Sprawa doprowadziła do wieloletnich poszukiwań podejrzanego.",
@@ -145,6 +148,9 @@ export const polishCases = [
   },
   {
     id: "strzelanina-w-motelu-george", place: "pl-nadarzyn", category: "homicide", years: [1990],
+    status: "unresolved",
+    statusNote: { pl: "Relacje o przebiegu strzelaniny są sprzeczne. W materiale z 2024 r. opisano sprawę jako nadal niewyjaśnioną." },
+    statusSource: ["Onet – rozbieżności w relacjach o strzelaninie", "https://wiadomosci.onet.pl/kraj/strzelanina-w-motelu-george-do-dzis-nie-wiadomo-co-sie-tam-stalo/6zs57d4"],
     text: { pl: {
       title: "Strzelanina w motelu George",
       summary: "W motelu pod Nadarzynem doszło do strzelaniny w czasie policyjnej zasadzki na członków gangu.",
@@ -153,6 +159,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-malzenstwa-jaroszewiczow", place: "pl-warszawa", category: "homicide", years: [1992],
+    status: "unresolved",
+    statusNote: { pl: "Sąd pierwszej instancji uniewinnił oskarżonych. Prokuratura złożyła apelację." },
+    statusSource: ["TVN Warszawa – apelacja od wyroku uniewinniającego", "https://tvn24.pl/tvnwarszawa/wawer/zabojstwo-malzenstwa-jaroszewiczow-jest-ruch-prokuratury-st8626121"],
     text: { pl: {
       title: "Zabójstwo małżeństwa Jaroszewiczów",
       summary: "Były premier Piotr Jaroszewicz i Alicja Solska-Jaroszewicz zostali zamordowani w warszawskim Aninie.",
@@ -161,6 +170,9 @@ export const polishCases = [
   },
   {
     id: "sprawa-tomasza-komendy", place: "pl-wroclaw", category: "justice", years: [2000],
+    status: "resolved",
+    statusNote: { pl: "Tomasza Komendę uniewinniono. Dwóch innych mężczyzn prawomocnie skazano za zbrodnię w Miłoszycach." },
+    statusSource: ["PAP – prawomocny wyrok", "https://www.pap.pl/aktualnosci/news%2C1016107%2Cwyrok-w-sprawie-zbrodni-miloszyckiej-oskarzeni-skazani-na-25-i-15-lat"],
     text: { pl: {
       title: "Sprawa Tomasza Komendy",
       summary: "Tomasz Komenda został aresztowany w sprawie zbrodni w Miłoszycach, a po latach spędzonych w więzieniu uniewinniony. Sprawa toczyła się przed sądem we Wrocławiu.",
@@ -169,6 +181,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-lomiarza", place: "pl-warszawa", category: "series", years: [1992, 1993],
+    statusNote: { pl: "Wyrok dotyczył udowodnionej części napaści przypisywanych „Łomiarzowi”." },
+    statusSource: ["TVN Warszawa – zakres skazania", "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-lomiarz-wyszedl-na-wolnosc-napadl-na-wiele-kobiet-st9020636"],
     text: { pl: {
       title: "Sprawa Łomiarza",
       summary: "Seria napaści na kobiety na początku lat 90. wywołała w Warszawie szeroko zakrojone śledztwo.",
@@ -213,6 +227,9 @@ export const polishCases = [
   },
   {
     id: "strzelanina-w-magdalence", place: "pl-magdalenka", category: "homicide", years: [2003],
+    status: "resolved",
+    statusNote: { pl: "Policja ustaliła tożsamość obu poszukiwanych mężczyzn. Osobny proces dotyczył przygotowania i przebiegu akcji policyjnej." },
+    statusSource: ["Policja Śląska – ustalenia dotyczące strzelaniny", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/255265%2C16-rocznica-quotMagdalenkiquot.html"],
     text: { pl: {
       title: "Strzelanina w Magdalence",
       summary: "Podczas policyjnej akcji zatrzymania w Magdalence zginęło dwóch funkcjonariuszy i dwóch poszukiwanych mężczyzn.",
@@ -330,6 +347,9 @@ export const polishCases = [
   },
   {
     id: "napad-na-bank-przy-ul-jasnej-w-warszawie", place: "pl-warszawa", category: "robbery", years: [1964],
+    status: "unresolved",
+    statusNote: { pl: "Sprawców napadu nie ustalono." },
+    statusSource: ["IPN – opracowanie o napadzie", "https://ipn.gov.pl/pl/historia-z-ipn/archiwum/235451%2CKatarzyna-Adamow-Jak-z-filmu-Napad-na-VIII-Oddzial-Narodowego-Banku-Polskiego.html"],
     text: { pl: {
       title: "Napad na bank przy Jasnej",
       summary: "W napadzie na warszawski bank zginął jeden ze strażników.",
@@ -374,6 +394,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-barbary-ubryk", place: "pl-krakow", category: "justice", years: [1869],
+    statusNote: { pl: "Postępowanie wobec zakonnic umorzono bez rozprawy." },
+    statusSource: ["Weekend Gazeta.pl – akta postępowania", "https://weekend.gazeta.pl/weekend/7%2C177333%2C25597903%2Cstawala-nago-w-oknie-wiec-je-zamurowano-siostra-barbara-ubryk.html"],
     text: { pl: {
       title: "Sprawa Barbary Ubryk",
       summary: "Ujawnienie wieloletniej izolacji zakonnicy w krakowskim klasztorze wywołało śledztwo i publiczne protesty.",
@@ -400,6 +422,8 @@ export const polishCases = [
   },
   {
     id: "bezpieczna-kasa-oszczednosci", place: "pl-warszawa", category: "fraud", years: [1990],
+    statusNote: { pl: "Założyciela kasy nie skazano za zagarnięcie pieniędzy jej klientów." },
+    statusSource: ["Rzeczpospolita – wynik postępowania dotyczącego BKO", "https://archiwum.rp.pl/artykul/786643-Tajemnica-smierci-Grobelnego.html"],
     text: { pl: {
       title: "Bezpieczna Kasa Oszczędności",
       summary: "Sprawa instytucji stworzonej przez Lecha Grobelnego dotyczyła pieniędzy klientów zachęcanych wysokim oprocentowaniem.",
@@ -424,6 +448,8 @@ export const polishCases = [
   },
   {
     id: "zamek-w-stobnicy", place: "pl-stobnica", category: "justice", years: [2018],
+    statusNote: { pl: "Sąd rozstrzygnął sprawę pozwolenia na budowę. Inne postępowania związane z inwestycją miały odrębny zakres." },
+    statusSource: ["Money.pl – rozstrzygnięcie dotyczące pozwolenia na budowę", "https://www.money.pl/gospodarka/sad-zdecydowal-zamek-w-stobnicy-powstal-legalnie-7275254876326240a.html"],
     text: { pl: {
       title: "Zamek w Stobnicy",
       summary: "Budowa dużego obiektu w Stobnicy wywołała spór o pozwolenia i doprowadziła do postępowań administracyjnych i karnych.",
@@ -432,6 +458,9 @@ export const polishCases = [
   },
   {
     id: "afera-korupcyjna-w-tarnobrzegu-2018", place: "pl-tarnobrzeg", category: "justice", years: [2018],
+    status: "resolved",
+    statusNote: { pl: "Sąd odwoławczy utrzymał wyrok za przyjęcie łapówki." },
+    statusSource: ["PAP – prawomocny wyrok", "https://samorzad.pap.pl/kategoria/archiwum/wyrok-za-lapowke-b-prezydent-tarnobrzega-prawomocnie-skazany-za-przyjecie"],
     text: { pl: {
       title: "Afera korupcyjna w Tarnobrzegu (2018)",
       summary: "Sprawa dotyczyła zarzutów korupcyjnych wobec prezydenta Tarnobrzega.",
@@ -440,6 +469,9 @@ export const polishCases = [
   },
   {
     id: "afera-rywina", place: "pl-warszawa", category: "justice", years: [2002],
+    status: "resolved",
+    statusNote: { pl: "Status dotyczy prawomocnego skazania Lwa Rywina za pomocnictwo w płatnej protekcji." },
+    statusSource: ["Trybunał Konstytucyjny – opis wyroku apelacyjnego", "https://www.saos.org.pl/judgments/108656"],
     text: { pl: {
       title: "Afera Rywina",
       summary: "Ujawniona w 2002 r. propozycja korupcyjna dotycząca ustawy medialnej doprowadziła do procesu i sejmowego śledztwa.",
@@ -448,6 +480,8 @@ export const polishCases = [
   },
   {
     id: "afera-miesna", place: "pl-warszawa", category: "justice", years: [1964],
+    statusNote: { pl: "Sąd Najwyższy uchylił wyroki wydane w procesie w PRL." },
+    statusSource: ["Wirtualna Polska – uchylenie wyroków", "https://wiadomosci.wp.pl/sad-uchylil-wyroki-dot-afery-miesnej-6037513940378753a"],
     text: { pl: {
       title: "Afera mięsna",
       summary: "Śledztwo dotyczące nieprawidłowości w obrocie mięsem w Warszawie doprowadziło do głośnego procesu w PRL.",
@@ -565,6 +599,9 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-moniki-kobylki", place: "pl-wola-galecka", category: "missing", years: [2012],
+    status: "unresolved",
+    statusNote: { pl: "W lipcu 2026 r. nadal trwały poszukiwania." },
+    statusSource: ["TVN Warszawa – stan poszukiwań", "https://tvn24.pl/tvnwarszawa/okolice/monika-kobylka-zaginela-w-2012-roku-poszukiwania-trwaja-st9129878"],
     text: { pl: {
       title: "Zaginięcie Moniki Kobyłki",
       summary: "Monikę Kobyłkę po raz ostatni widziano w jej rodzinnej miejscowości na Mazowszu.",
@@ -573,6 +610,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-jolanty-brzeskiej", place: "pl-warszawa", category: "homicide", years: [2011],
+    status: "unresolved",
+    statusNote: { pl: "Śledztwo umorzono. Prokuratura nie ustaliła, w jakich okolicznościach doszło do śmierci." },
+    statusSource: ["Rzeczpospolita – decyzja prokuratury o umorzeniu", "https://www.rp.pl/prawo-karne/art41395411-sledztwo-ws-smierci-jolanty-brzeskiej-prokuratura-oglosila-decyzje"],
     text: { pl: {
       title: "Sprawa śmierci Jolanty Brzeskiej",
       summary: "Ciało warszawskiej działaczki lokatorskiej Jolanty Brzeskiej odnaleziono w Lesie Kabackim.",
@@ -590,6 +630,8 @@ export const polishCases = [
   },
   {
     id: "grzegorz-przemyk", place: "pl-warszawa", category: "justice", years: [1983],
+    statusNote: { pl: "ETPC stwierdził, że postępowanie nie było skuteczne. Sprawa obejmowała różne rozstrzygnięcia i przedawnienie części zarzutów." },
+    statusSource: ["ETPC – wyrok w sprawie Przemyk przeciwko Polsce", "https://trybunal.gov.pl/uploads/media/Sprawa_Przemyk_przeciwko_Polsce__skarga_nr_22426_11___wyrok_z_dnia_17_wrzesnia_2013_r..pdf"],
     text: { pl: {
       title: "Grzegorz Przemyk",
       summary: "Warszawski maturzysta zmarł po pobiciu w komisariacie milicji. Sprawa stała się symbolem nadużyć aparatu PRL.",
@@ -607,6 +649,8 @@ export const polishCases = [
   },
   {
     id: "pogrom-kielecki", place: "pl-kielce", category: "homicide", years: [1946],
+    statusNote: { pl: "Po pogromie zapadły wyroki, a późniejsze śledztwo IPN umorzono. Część okoliczności pozostaje przedmiotem badań." },
+    statusSource: ["Dzieje.pl (PAP) – wyroki i śledztwo IPN", "https://dzieje.pl/aktualnosci/rocznica-pogromu-kieleckiego"],
     text: { pl: {
       title: "Pogrom kielecki",
       summary: "Antyżydowska przemoc w Kielcach w lipcu 1946 r. doprowadziła do śmierci dziesiątek osób.",
@@ -668,6 +712,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-jacka-debskiego", place: "pl-warszawa", category: "homicide", years: [2001],
+    status: "resolved",
+    statusNote: { pl: "Prawomocny wyrok dotyczył pomocnictwa w zabójstwie." },
+    statusSource: ["Interia – prawomocny wyrok za pomocnictwo", "https://wydarzenia.interia.pl/kraj/news-prawomocny-wyrok-dla-inki%2CnId%2C818487"],
     text: { pl: {
       title: "Zabójstwo Jacka Dębskiego",
       summary: "Były minister sportu został śmiertelnie postrzelony po wyjściu z warszawskiej restauracji. Śledztwo objęło także osoby, które miały zorganizować zamach.",
@@ -712,6 +759,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-krzysztofa-leskiego", place: "pl-warszawa", category: "homicide", years: [2020],
+    status: "resolved",
+    statusNote: { pl: "Zapadł prawomocny wyrok skazujący. Kasacja dotyczyła wymiaru kary." },
+    statusSource: ["Prokuratura Krajowa – prawomocny wyrok i zakres kasacji", "https://www.gov.pl/web/prokuratura-krajowa/kasacja-prokuratora-generalnego-od-razaco-niskiej-kary-25-lat-pozbawienia-wolnosci-za-zabojstwo-dziennikarza"],
     text: { pl: {
       title: "Zabójstwo Krzysztofa Leskiego",
       summary: "Dziennikarz zginął na przełomie 2019 i 2020 r. w Warszawie. Jego współlokator zgłosił się na policję i przyznał się do czynu.",
@@ -774,6 +824,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-eugeniusza-wrobla", place: "pl-rybnik", category: "homicide", years: [2010],
+    status: "resolved",
+    statusNote: { pl: "Sąd umorzył sprawę z powodu niepoczytalności sprawcy i orzekł środek zabezpieczający." },
+    statusSource: ["Polskie Radio – decyzja sądu", "https://polskieradio24.pl/artykul/413751%2Csad-umorzyl-sprawe-zabojstwa-eugeniusza-wrobla"],
     text: { pl: {
       title: "Zabójstwo Eugeniusza Wróbla",
       summary: "Po zaginięciu byłego wiceministra z Rybnika śledztwo doprowadziło do ustalenia, że mężczyzna został zabity.",
@@ -782,6 +835,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-krzysztofa-zalewskiego", place: "pl-warszawa", category: "homicide", years: [2012],
+    statusNote: { pl: "Zapadł wyrok skazujący w pierwszej instancji." },
+    statusSource: ["PAP / Polskie Radio PiK – wyrok pierwszej instancji", "https://www.radiopik.pl/3%2C29607%2C25-lat-wiezienia-za-glosne-zabojstwo-w-wydawnict"],
     text: { pl: {
       title: "Zabójstwo Krzysztofa Zalewskiego",
       summary: "W warszawskim wydawnictwie zginął redaktor czasopism historycznych. Sprawa doprowadziła do procesu prezesa wydawnictwa.",
@@ -853,6 +908,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-jana-targosza", place: "pl-krakow", category: "homicide", years: [2022],
+    status: "resolved",
+    statusNote: { pl: "Sąd Najwyższy utrzymał rozstrzygnięcie dotyczące sprawcy." },
+    statusSource: ["Gazeta.pl – decyzja Sądu Najwyższego", "https://wiadomosci.gazeta.pl/wiadomosci/7%2C114883%2C31155227%2Czabojstwo-profesora-jana-targosza-sad-najwyzszy-podjal-decyzje.html"],
     text: { pl: {
       title: "Zabójstwo Jana Targosza",
       summary: "W Krakowie zamordowano Jana Targosza, profesora Akademii Górniczo-Hutniczej.",
@@ -941,6 +999,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-prezydenta-lodzi-mariana-cynarskiego", place: "pl-lodz", category: "homicide", years: [1927],
+    status: "resolved",
+    statusNote: { pl: "Ustalono bezpośredniego sprawcę, a sprawa trafiła do sądu." },
+    statusSource: ["Policja – opracowanie historyczne", "https://hit.policja.gov.pl/hit/aktualnosci/189217%2CZamach-na-prezydenta.html"],
     text: { pl: {
       title: "Zabójstwo prezydenta Łodzi Mariana Cynarskiego",
       summary: "Urzędującego prezydenta Łodzi zamordowano w mieście, którym kierował. Sprawa doprowadziła do procesu napastnika.",
@@ -1028,6 +1089,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-wlamania-do-panstwowych-zakladow-graficznych", place: "pl-warszawa", category: "robbery", years: [1927],
+    statusNote: { pl: "Opracowanie Policji potwierdza udaremnienie włamania i aresztowanie. Status dotyczy tej konkretnej próby włamania." },
+    statusSource: ["Policja – opis sprawy warszawskich zakładów graficznych", "https://hit.policja.gov.pl/hit/aktualnosci/187590%2CStanislaw-Antoni-Cichocki-Szpicbrodka-krol-polskich-kasiarzy-dwudziestolecia-mie.html"],
     text: { pl: {
       title: "Sprawa włamania do Państwowych Zakładów Graficznych",
       summary: "Głośna próba dostania się do skarbca warszawskich zakładów drukarskich była wiązana ze „Szpicbródką”. Jego udział w tym zdarzeniu stanowił przedmiot postępowania.",
@@ -1099,6 +1162,9 @@ export const polishCases = [
   },
   {
     id: "seria-zabojstw-kobiet-w-rejonie-lowicza", place: "pl-lowicz", category: "series", years: [1933],
+    status: "resolved",
+    statusNote: { pl: "W procesie sąd uznał oskarżonego za winnego trzech zabójstw." },
+    statusSource: ["Problemy Współczesnej Kryminalistyki – opis procesu", "https://kryminalistyka.pl/wp-content/uploads/2021/01/PWK-nr-XXIII.pdf#page=117"],
     text: { pl: {
       title: "Seria zabójstw kobiet w rejonie Łowicza",
       summary: "W 1933 r. seria zabójstw kobiet w Łowiczu i okolicach doprowadziła do procesu Tadeusza Ensztajna.",
@@ -1187,6 +1253,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-skok-wolomin", place: "pl-wolomin", category: "fraud", years: [2014],
+    statusNote: { pl: "Sprawa obejmuje odrębne postępowania. Cytowany wyrok dotyczył wątku prania pieniędzy." },
+    statusSource: ["PAP – wyrok w wątku prania pieniędzy", "https://www.pap.pl/aktualnosci/afera-skok-wolomin-jest-wyrok-ws-wyprania-ok-350-mln-zl"],
     text: { pl: {
       title: "Sprawa SKOK Wołomin",
       summary: "Po upadku kasy z siedzibą w Wołominie prokuratura badała m.in. wyłudzanie pożyczek i sposób nadzoru nad instytucją.",
@@ -1204,6 +1272,9 @@ export const polishCases = [
   },
   {
     id: "sprawa-karna-po-publikacjach-o-olsztynskim-magistracie", place: "pl-olsztyn", category: "justice", years: [2008],
+    status: "resolved",
+    statusNote: { pl: "Status dotyczy procesu o gwałt. Sąd Najwyższy oddalił kasacje od prawomocnego uniewinnienia." },
+    statusSource: ["TVN24 – decyzja Sądu Najwyższego", "https://tvn24.pl/polska/olsztyn-czeslaw-malkowski-byly-prezydent-olsztyna-ostatecznie-uniewinniony-sad-najwyzszy-oddalil-kasacje-st5577356"],
     text: { pl: {
       title: "Sprawa karna po publikacjach o olsztyńskim magistracie",
       summary: "Publikacja o skargach pracownic olsztyńskiego urzędu doprowadziła do postępowania i wieloletniego procesu byłego prezydenta miasta.",
@@ -1212,6 +1283,9 @@ export const polishCases = [
   },
   {
     id: "sledztwo-w-sprawie-ustawiania-meczow", place: "pl-wroclaw", category: "justice", years: [2005],
+    status: "resolved",
+    statusNote: { pl: "W głównym procesie dotyczącym ustawiania meczów zapadł prawomocny wyrok." },
+    statusSource: ["PAP – prawomocny wyrok w głównym procesie", "https://www.pap.pl/aktualnosci/news%2C989303%2Cprawomocny-wyrok-dla-ryszarda-f-ps-fryzjer-trafi-za-kratki-na-45-roku.html"],
     text: { pl: {
       title: "Śledztwo w sprawie ustawiania meczów",
       summary: "Sprawa dotycząca ustawiania meczów rozrosła się od wątków związanych z wrocławskim Polarem do wieloletnich postępowań w całym kraju.",
@@ -1220,6 +1294,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-w-mikuszewie", place: "pl-mikuszewo", category: "homicide", years: [1994],
+    status: "resolved",
+    statusNote: { pl: "Sąd apelacyjny utrzymał wyrok 25 lat więzienia za zabójstwo." },
+    statusSource: ["PAP – prawomocny wyrok", "https://www.pap.pl/aktualnosci/news%2C1058216%2Cwaldemar-b-prawomocnie-skazany-na-25-lat-wiezienia-za-zabojstwo-zyty"],
     text: { pl: {
       title: "Zabójstwo w Mikuszewie",
       summary: "Po latach śledczy wrócili do sprawy kobiety zabitej w Mikuszewie. Porównanie śladów biologicznych przyczyniło się do postawienia zarzutu w 2020 r.",
@@ -1324,6 +1401,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-zabojstw-w-pustostanie-na-woli", place: "pl-warszawa", category: "homicide", years: [2024],
+    statusNote: { pl: "W listopadzie 2026 r. zapadł nieprawomocny wyrok." },
+    statusSource: ["Polskie Radio – wyrok pierwszej instancji", "https://polskieradio24.pl/polska/morderstwa-na-woli-wstrzasnely-polska-sad-skazal-andrija-s-i-iona-b"],
     text: { pl: {
       title: "Sprawa zabójstw w pustostanie na Woli",
       summary: "Po odkryciu ciał w opuszczonym budynku na Woli prokuratura skierowała do sądu pierwszy akt oskarżenia dotyczący dwóch zabójstw.",
@@ -1332,6 +1411,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-seniora-w-gdansku-brzeznie", place: "pl-gdansk", category: "homicide", years: [2025],
+    statusNote: { pl: "Sąd okręgowy skazał trzy osoby. Według komunikatu prokuratury wyrok był nieprawomocny." },
+    statusSource: ["Prokuratura Okręgowa w Gdańsku – wyrok pierwszej instancji", "https://www.gov.pl/web/po-gdansk/zapadl-wyrok-w-sprawie-o-zabojstwo-78-letniego-mezczyzny-w-gdansku-brzeznie"],
     text: { pl: {
       title: "Zabójstwo seniora w Gdańsku Brzeźnie",
       summary: "Po śmierci 78-letniego mężczyzny w Brzeźnie prokuratura oskarżyła trzy osoby. Sąd okręgowy ogłosił wyrok skazujący.",
@@ -1349,6 +1430,8 @@ export const polishCases = [
   },
   {
     id: "smierc-nastolatki-z-mlawy", place: "pl-mlawa", category: "homicide", years: [2025],
+    statusNote: { pl: "Proces rozpoczął się w 2026 r." },
+    statusSource: ["TVN – przebieg procesu", "https://dziendobry.tvn.pl/gorace-tematy/uwaga-tvn-co-w-sadzie-mowil-oskarzony-o-zamordowanie-16-letniej-mai-z-mlawy-st9372913"],
     text: { pl: {
       title: "Śmierć nastolatki z Mławy",
       summary: "Po kilku dniach poszukiwań 16-latki odnaleziono jej ciało. W sprawie wydano list gończy i europejski nakaz aresztowania.",
@@ -1365,6 +1448,9 @@ export const polishCases = [
   },
   {
     id: "sprawa-zawalenia-budynku-w-szczyrku", place: "pl-szczyrk", category: "justice", years: [2019],
+    status: "resolved",
+    statusNote: { pl: "Sąd apelacyjny wydał prawomocny wyrok w sprawie katastrofy." },
+    statusSource: ["Fakt – prawomocny wyrok", "https://www.fakt.pl/wydarzenia/polska/slask/katastrofa-w-szczyrku-jest-prawomocny-wyrok-bliscy-czekali-prawie-7-lat/67vz2z1"],
     text: { pl: {
       title: "Sprawa zawalenia budynku w Szczyrku",
       summary: "W następstwie pożaru i zawalenia się domu w Szczyrku zginęło osiem osób. Prokuratura prowadziła postępowanie w sprawie sprowadzenia katastrofy.",
@@ -1373,6 +1459,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-izabeli-strzalkowskiej", place: "pl-gdynia", category: "homicide", years: [2011],
+    statusNote: { pl: "Prokuratura poinformowała o aresztowaniu podejrzanego i dalszych czynnościach w śledztwie." },
+    statusSource: ["Prokuratura Regionalna w Gdańsku – stan śledztwa", "https://www.gov.pl/web/pr-gdansk/komunikat-o-przebiegu-sledztwa-w-sprawie-o-zabojstwo-izy-strzalkowskiej"],
     text: { pl: {
       title: "Zabójstwo Izabeli Strzałkowskiej",
       summary: "W Gdyni zginęła trzynastoletnia dziewczynka. Badania genetyczne po latach doprowadziły do zatrzymania podejrzanego.",
@@ -1426,6 +1514,8 @@ export const polishCases = [
   },
   {
     id: "kradziez-portretu-jozefa-chelmonskiego", place: "pl-skierniewice", category: "robbery", years: [1991],
+    statusNote: { pl: "Obraz odzyskano. Komunikat o odzyskaniu dzieła nie rozstrzyga, kto dokonał kradzieży." },
+    statusSource: ["Policja – komunikat o odzyskaniu obrazu", "https://www.policja.pl/pol/aktualnosci/88155%2CZabytkowy-quotPortret-Jozefa-Chelmonskiegoquot-wrocil-do-muzeum.html"],
     text: { pl: {
       title: "Kradzież „Portretu Józefa Chełmońskiego”",
       summary: "Obraz Teodora Alchimowicza skradziono w Skierniewicach. Po dwudziestu dwóch latach dzieło odzyskało Muzeum Sztuki w Łodzi.",
@@ -1434,6 +1524,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-dwoch-policjantow-we-wroclawiu", place: "pl-wroclaw", category: "homicide", years: [2023],
+    statusNote: { pl: "Sąd pierwszej instancji orzekł umorzenie z powodu niepoczytalności i zastosował środek zabezpieczający." },
+    statusSource: ["Radio Wrocław – decyzja sądu", "https://www.radiowroclaw.pl/articles/view/156134/Sad-orzekl-Maksymilian-F-byl-niepoczytalny-Mezczyzna-zastrzelil-dwoch-policjantow-we-Wroclawiu"],
     text: { pl: {
       title: "Zabójstwo dwóch policjantów we Wrocławiu",
       summary: "Dwaj policjanci zostali śmiertelnie postrzeleni w trakcie transportu zatrzymanego. Prokuratura badała osobno również przebieg czynności służbowych.",

@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs?v=status-1';
+import { catalog } from './data.mjs?v=status-2';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -127,6 +127,7 @@ function cardFor(entry) {
   const reference = node('p');
   reference.append(link(...entry.source));
   sources.append(node('summary', 'Źródła'), reference);
+  if (entry.statusNote) sources.append(node('p', local(entry.statusNote)));
   if (entry.statusSource) {
     const statusReference = node('p');
     statusReference.append(link(...entry.statusSource));

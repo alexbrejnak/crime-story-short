@@ -1,4 +1,4 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-1';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-2';
 
 export const catalog = {
   schemaVersion: 1,
@@ -79,6 +79,8 @@ export const catalog = {
     },
     {
       id: 'karl-denke', place: 'pl-ziebice', category: 'series', years: [1924],
+      statusNote: { pl: "Zachowane materiały pozwalają opisać ustalenia śledczych, ale liczba ofiar pozostaje niepewna." },
+      statusSource: ["Wroclaw.pl – ustalenia i plany badań", "https://www.wroclaw.pl/dla-mieszkanca/wroclawscy-naukowcy-chca-zbadac-dom-karla-denke-kanibala-z-ziebic"],
       episode: 'TPBz3Gm80ZU',
       text: { pl: { title: 'Sprawa Karla Denkego', summary: 'Sprawa ujawniona w 1924 r. w dzisiejszych Ziębicach. Miasto nosiło wówczas nazwę Münsterberg i leżało w Niemczech.' } },
       source: ['Lucyna Biały, „Z ciemnych kart historii Ziębic”', 'https://bibliotekacyfrowa.pl/Content/29894/Lucyna_Bialy_Z_ciemnych_kart_historii_Ziebic.pdf#page=2'],
