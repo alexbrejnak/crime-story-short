@@ -34,10 +34,12 @@ const cards = byId('cards');
 const mapStatus = byId('map-status');
 const leaflet = window.L;
 const polandBounds = [[49.0, 14.1], [54.85, 24.15]];
+const worldBounds = [[-85.05112878, -180], [85.05112878, 180]];
 const tiles = {
   url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   options: {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    noWrap: true,
     maxZoom: 19,
     referrerPolicy: 'strict-origin-when-cross-origin',
   },
@@ -247,7 +249,11 @@ function render() {
 }
 
 if (leaflet) {
-  map = leaflet.map('map', { scrollWheelZoom: false });
+  map = leaflet.map('map', {
+    scrollWheelZoom: false,
+    maxBounds: worldBounds,
+    maxBoundsViscosity: 1,
+  });
   map.attributionControl.setPrefix(false);
   showCountryView();
   const tileLayer = leaflet.tileLayer(tiles.url, tiles.options).addTo(map);
