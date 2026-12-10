@@ -103,7 +103,7 @@ function showCountryView() {
   if (!map) return;
   const centers = countryCases().map(entry => entry.location.center);
   const bounds = country.value === 'PL' ? polandBounds : centers;
-  if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8 });
+  if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8, animate: false });
 }
 
 function selectCase(entry) {
@@ -272,14 +272,16 @@ if (leaflet) {
 const form = byId('filters');
 form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('input', event => {
-  if (event.target === country) refreshCountryOptions();
+  if (event.target === country) {
+    refreshCountryOptions();
+    showCountryView();
+  }
   render();
-  if (event.target === country) showCountryView();
 });
 form.addEventListener('reset', () => setTimeout(() => {
   refreshCountryOptions();
-  render();
   showCountryView();
+  render();
 }, 0));
 refreshCountryOptions();
 render();
