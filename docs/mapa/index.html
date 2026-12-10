@@ -8,8 +8,10 @@
   <title>Kryminalna Mapa Polski | Crime Story Short</title>
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
   <link rel="stylesheet" href="./style.css">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <script type="module" src="./app.mjs"></script>
 </head>
 <body>
@@ -36,7 +38,8 @@
         <ul class="map-legend" aria-label="Legenda">
           <li><span class="legend-pin has-episode" aria-hidden="true">▶</span> Z odcinkiem CSS</li>
           <li><span class="legend-pin" aria-hidden="true">●</span> Opis sprawy</li>
-          <li>Liczba oznacza sprawy pasujące do filtrów.</li>
+          <li id="group-legend" hidden><span class="legend-pin place-group" aria-hidden="true">2</span> Grupa miejscowości · kliknij, aby przybliżyć</li>
+          <li>Liczba na pojedynczej pinezce oznacza sprawy pasujące do filtrów.</li>
         </ul>
         <p id="map-status" role="status" hidden></p>
         <div class="map-footer"><button id="overview" type="button" disabled>Widok Polski</button><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>

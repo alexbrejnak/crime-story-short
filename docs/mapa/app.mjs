@@ -65,6 +65,14 @@ function selectCase(entry) {
   card.scrollIntoView({ block: 'nearest' });
 }
 
+function groupIcon(cluster) {
+  const badge = node('span', String(cluster.getChildCount()));
+  badge.append(node('span', ' · grupa miejscowości · przybliż mapę', 'group-label'));
+  return leaflet.divIcon({
+    className: 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
+  });
+}
+
 function cardFor(entry) {
   const card = node('article', null, 'card');
   card.id = entry.id;
@@ -81,7 +89,13 @@ function cardFor(entry) {
     button.addEventListener('click', () => {
       map.setView(entry.location.center, 9);
       byId('map').scrollIntoView({ block: 'nearest' });
-      markers.getLayers().find(marker => marker.options.place === entry.place)?.openPopup();
+      const marker = markers.getLayers().find(layer => layer.options.place === entry.place);
+      if (!marker) return;
+      if (markers.zoomToShowLayer) {
+        markers.zoomToShowLayer(marker, () => marker.openPopup());
+      } else {
+        marker.openPopup();
+      }
     });
     actions.append(button);
   }
@@ -133,8 +147,10 @@ function renderMarkers(results) {
     });
     const marker = leaflet.marker(location.center, { icon, title: name, place })
       .bindPopup(popup, { maxHeight: 250 });
+    marker.on('add', () => {
+      marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
+    });
     markers.addLayer(marker);
-    marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
   }
 }
 
@@ -167,7 +183,12 @@ if (leaflet) {
     mapStatus.textContent = 'Część podkładu mapy może być niedostępna. Lista spraw jest dostępna.';
   });
   tileLayer.on('tileload', () => { mapStatus.hidden = true; });
-  markers = leaflet.layerGroup().addTo(map);
+  markers = (leaflet.markerClusterGroup?.({
+    iconCreateFunction: groupIcon,
+    maxClusterRadius: 45,
+    showCoverageOnHover: false,
+  }) ?? leaflet.layerGroup()).addTo(map);
+  byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').disabled = false;
   byId('overview').addEventListener('click', () => map.fitBounds(bounds, { padding: [12, 12] }));
 } else {
