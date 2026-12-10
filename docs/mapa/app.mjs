@@ -284,12 +284,14 @@ if (leaflet) {
   }) ?? leaflet.layerGroup()).addTo(map);
   byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').addEventListener('click', showCountryView);
-  const worldView = byId('world-view');
-  worldView.disabled = false;
-  worldView.addEventListener('click', () => {
-    country.value = '';
-    updateCountryView();
-  });
+  for (const [buttonId, countryId] of [['world-view', ''], ['poland-view', 'PL']]) {
+    const button = byId(buttonId);
+    button.disabled = false;
+    button.addEventListener('click', () => {
+      country.value = countryId;
+      updateCountryView();
+    });
+  }
 } else {
   byId('map').hidden = true;
   mapStatus.hidden = false;
