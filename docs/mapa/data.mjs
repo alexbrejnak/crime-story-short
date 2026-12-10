@@ -1,13 +1,23 @@
+import { polishCases, polishPlaces } from './cases-pl.mjs';
+
 export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   regions: {
     'PL-02': { pl: 'dolnośląskie' },
+    'PL-04': { pl: 'kujawsko-pomorskie' },
     'PL-06': { pl: 'lubelskie' },
+    'PL-10': { pl: 'łódzkie' },
     'PL-12': { pl: 'małopolskie' },
     'PL-14': { pl: 'mazowieckie' },
+    'PL-16': { pl: 'opolskie' },
+    'PL-18': { pl: 'podkarpackie' },
+    'PL-20': { pl: 'podlaskie' },
+    'PL-22': { pl: 'pomorskie' },
     'PL-24': { pl: 'śląskie' },
     'PL-26': { pl: 'świętokrzyskie' },
+    'PL-28': { pl: 'warmińsko-mazurskie' },
+    'PL-30': { pl: 'wielkopolskie' },
   },
   categories: {
     homicide: { pl: 'Zabójstwo' },
@@ -15,8 +25,12 @@ export const catalog = {
     fraud: { pl: 'Oszustwo' },
     justice: { pl: 'Wymiar sprawiedliwości' },
     history: { pl: 'Zbrodnie historyczne' },
+    robbery: { pl: 'Napad lub kradzież' },
+    kidnapping: { pl: 'Uprowadzenie' },
+    missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...polishPlaces,
     'pl-bilgoraj': { country: 'PL', region: 'PL-06', name: { pl: 'Biłgoraj' }, center: [50.54, 22.72] },
     'pl-czestochowa': { country: 'PL', region: 'PL-24', name: { pl: 'Częstochowa' }, center: [50.81, 19.12] },
     'pl-chorzow': { country: 'PL', region: 'PL-24', name: { pl: 'Chorzów' }, center: [50.30, 18.95] },
@@ -30,6 +44,7 @@ export const catalog = {
     'pl-treblinka': { country: 'PL', region: 'PL-14', name: { pl: 'Treblinka' }, center: [52.66, 22.02] },
   },
   cases: [
+    ...polishCases,
     {
       id: 'franz-stangl', place: 'pl-treblinka', category: 'history', years: [1942, 1943],
       episode: 's-KDukopjUQ',

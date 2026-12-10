@@ -18,6 +18,7 @@ const query = byId('query');
 const region = byId('region');
 const category = byId('category');
 const year = byId('year');
+const episodeOnly = byId('episode-only');
 const cards = byId('cards');
 const mapStatus = byId('map-status');
 const leaflet = window.L;
@@ -71,7 +72,9 @@ function cardFor(entry) {
   const title = node('h3', entry.copy.title);
   const metadata = node('p', `${local(entry.location.name)} · ${regionName(entry.location.region)} · ${yearLabel(entry.years)} · ${categoryName(entry.category)}`, 'metadata');
   const actions = node('div', null, 'actions');
-  actions.append(link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+  if (entry.episode) {
+    actions.append(link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+  }
   if (map) {
     const button = node('button', 'Pokaż na mapie');
     button.type = 'button';
@@ -85,9 +88,10 @@ function cardFor(entry) {
   const sources = node('details');
   const reference = node('p');
   reference.append(link(...entry.source));
-  sources.append(node('summary', 'Źródła'),
-    reference,
-    link('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
+  sources.append(node('summary', 'Źródła'), reference);
+  if (entry.episode) {
+    sources.append(link('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
+  }
   card.append(metadata, title, node('p', entry.copy.summary), actions, sources);
   return card;
 }
@@ -107,7 +111,7 @@ function renderMarkers(results) {
     popup.append(node('strong', name));
     for (const entry of entries) {
       const row = node('p');
-      const anchor = link(entry.copy.title, `#${entry.id}`);
+      const anchor = link(entry.episode ? '▶ ' + entry.copy.title : entry.copy.title, `#${entry.id}`);
       anchor.addEventListener('click', event => {
         event.preventDefault();
         selectCase(entry);
@@ -115,12 +119,22 @@ function renderMarkers(results) {
       row.append(anchor);
       popup.append(row);
     }
+    const hasEpisode = entries.some(entry => entry.episode);
+    const badge = node('span', String(entries.length));
+    if (hasEpisode) {
+      const play = node('span', '▶', 'pin-play');
+      play.setAttribute('aria-hidden', 'true');
+      badge.prepend(play);
+    }
+    const size = hasEpisode ? 34 : 29;
     const icon = leaflet.divIcon({
-      className: 'pin', html: String(entries.length), iconSize: [27, 27], iconAnchor: [13, 13],
+      className: hasEpisode ? 'pin has-episode' : 'pin', html: badge,
+      iconSize: [size, size], iconAnchor: [size / 2, size / 2],
     });
-    const marker = leaflet.marker(location.center, { icon, title: name, place }).bindPopup(popup);
+    const marker = leaflet.marker(location.center, { icon, title: name, place })
+      .bindPopup(popup, { maxHeight: 250 });
     markers.addLayer(marker);
-    marker.getElement()?.setAttribute('aria-label', name);
+    marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
   }
 }
 
@@ -134,7 +148,8 @@ function render() {
     return words.every(word => searchable.includes(word))
       && (!region.value || entry.location.region === region.value)
       && (!category.value || entry.category === category.value)
-      && (!year.value || entry.years.includes(Number(year.value)));
+      && (!year.value || entry.years.includes(Number(year.value)))
+      && (!episodeOnly.checked || entry.episode);
   });
   byId('count').textContent = `${results.length} / ${cases.length}`;
   cards.replaceChildren(...results.map(cardFor));
