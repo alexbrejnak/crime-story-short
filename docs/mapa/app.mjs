@@ -249,13 +249,23 @@ function render() {
   renderMarkers(results);
 }
 
+function fitMinimumZoom() {
+  const size = map.getSize();
+  const worldSize = map.getPixelWorldBounds(0).getSize().x;
+  // Keep the entire world width available, including on narrow screens.
+  map.setMinZoom(Math.max(0, Math.log2(size.x / worldSize)));
+}
+
 if (leaflet) {
   map = leaflet.map('map', {
     scrollWheelZoom: false,
+    zoomSnap: 0,
     maxBounds: worldBounds,
     maxBoundsViscosity: 1,
   });
   map.attributionControl.setPrefix(false);
+  fitMinimumZoom();
+  map.on('resize', fitMinimumZoom);
   showCountryView();
   const tileLayer = leaflet.tileLayer(tiles.url, tiles.options).addTo(map);
   tileLayer.on('tileerror', () => {
