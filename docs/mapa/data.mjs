@@ -27,8 +27,15 @@ export const catalog = {
     'pl-polaniec': { country: 'PL', region: 'PL-26', name: { pl: 'Połaniec' }, center: [50.43, 21.28] },
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
     'pl-brzezinka': { country: 'PL', region: 'PL-12', name: { pl: 'Brzezinka' }, center: [50.04, 19.17] },
+    'pl-treblinka': { country: 'PL', region: 'PL-14', name: { pl: 'Treblinka' }, center: [52.66, 22.02] },
   },
   cases: [
+    {
+      id: 'franz-stangl', place: 'pl-treblinka', category: 'history', years: [1942, 1943],
+      episode: 's-KDukopjUQ',
+      text: { pl: { title: 'Franz Stangl w Treblince', summary: 'Franz Stangl był komendantem niemieckiego nazistowskiego ośrodka zagłady w Treblince w latach 1942–1943. Wcześniej dowodził ośrodkiem w Sobiborze. Materiał o Stanglu jest piątą częścią odcinka zbiorczego „Crime Story Short X 5” (cz. 5).' } },
+      source: ['United States Holocaust Memorial Museum, Encyklopedia Holocaustu', 'https://encyclopedia.ushmm.org/content/pl/article/treblinka'],
+    },
     {
       id: 'cyklop', place: 'pl-katowice', category: 'series', years: [2023],
       episode: 'pSYDCCFOn7E',
