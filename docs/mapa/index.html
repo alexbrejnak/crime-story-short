@@ -20,7 +20,7 @@
   <main>
     <div class="intro">
       <h1>Kryminalna<br>Mapa <em>Polski</em></h1>
-      <p>Odkrywaj sprawy z podcastu Crime Story Short. Punkty na mapie wskazują miejscowości związane ze sprawami.</p>
+      <p>Odkrywaj głośne sprawy z całej Polski i odcinki Crime Story Short. Pinezki wskazują miejscowości związane ze sprawami.</p>
     </div>
     <form id="filters" aria-label="Filtry spraw">
       <label>Szukaj sprawy<input id="query" type="search" placeholder="Sprawa, miejscowość, województwo"></label>
@@ -28,10 +28,16 @@
       <label>Kategoria<select id="category"><option value="">Wszystkie</option></select></label>
       <label>Rok<select id="year"><option value="">Wszystkie</option></select></label>
       <button type="reset">Wyczyść</button>
+      <label class="episode-filter"><input id="episode-only" type="checkbox"> Tylko z odcinkiem CSS</label>
     </form>
     <div class="explorer">
       <section class="map-column" aria-label="Mapa miejscowości">
         <div id="map" aria-label="Interaktywna mapa Polski"></div>
+        <ul class="map-legend" aria-label="Legenda">
+          <li><span class="legend-pin has-episode" aria-hidden="true">▶</span> Z odcinkiem CSS</li>
+          <li><span class="legend-pin" aria-hidden="true">●</span> Opis sprawy</li>
+          <li>Liczba oznacza sprawy pasujące do filtrów.</li>
+        </ul>
         <p id="map-status" role="status" hidden></p>
         <div class="map-footer"><button id="overview" type="button" disabled>Widok Polski</button><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>
       </section>

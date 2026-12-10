@@ -35,7 +35,14 @@ button:disabled { opacity: .5; cursor: default; }
 #map .leaflet-tile-pane { filter: grayscale(1) invert(.9) hue-rotate(180deg) brightness(.83) contrast(1.1); }
 .map-footer { display: flex; align-items: center; justify-content: space-between; gap: .6rem; padding: .55rem .8rem; font-size: .8rem; }
 #map-status { margin: .5rem .8rem; }
-.pin { display: grid; place-items: center; border: 2px solid white; border-radius: 50%; background: #bd1934; color: white; font: bold 13px system-ui; box-shadow: 0 2px 6px #000b; }
+.pin { display: flex; align-items: center; justify-content: center; gap: .16rem; border: 2px solid white; border-radius: 50%; background: #444752; color: white; font: bold 12px system-ui; box-shadow: 0 2px 6px #000b; }
+.pin.has-episode, .legend-pin.has-episode { background: #bd1934; }
+.pin-play { font-size: .64rem; }
+.map-legend { display: flex; flex-wrap: wrap; gap: .5rem 1rem; padding: .55rem .8rem 0; margin: 0; list-style: none; font-size: .8rem; }
+.map-legend li { display: flex; align-items: center; gap: .4rem; }
+.legend-pin { display: grid; place-items: center; width: 1.25rem; height: 1.25rem; border: 1px solid white; border-radius: 50%; background: #444752; font-size: .64rem; }
+.episode-filter { display: flex; align-items: center; gap: .5rem; grid-column: 1 / -1; width: fit-content; cursor: pointer; }
+.episode-filter input { width: 1rem; height: 1rem; min-height: 0; margin: 0; accent-color: var(--red); }
 .results-heading { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; padding: .65rem 1rem; }
 .results-heading h2, .results-heading p { margin: 0; }
 #count, .metadata { color: var(--muted); font-size: .82rem; }
