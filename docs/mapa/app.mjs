@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs';
+import { catalog } from './data.mjs?v=true-crime-1';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];

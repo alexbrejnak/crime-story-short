@@ -1,4 +1,4 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=true-crime-1';
 
 export const catalog = {
   schemaVersion: 1,
@@ -24,7 +24,6 @@ export const catalog = {
     series: { pl: 'Seria przestępstw' },
     fraud: { pl: 'Oszustwo' },
     justice: { pl: 'Wymiar sprawiedliwości' },
-    history: { pl: 'Zbrodnie historyczne' },
     robbery: { pl: 'Napad lub kradzież' },
     kidnapping: { pl: 'Uprowadzenie' },
     missing: { pl: 'Zaginięcie' },
@@ -35,33 +34,18 @@ export const catalog = {
     'pl-czestochowa': { country: 'PL', region: 'PL-24', name: { pl: 'Częstochowa' }, center: [50.81, 19.12] },
     'pl-chorzow': { country: 'PL', region: 'PL-24', name: { pl: 'Chorzów' }, center: [50.30, 18.95] },
     'pl-gostynin': { country: 'PL', region: 'PL-14', name: { pl: 'Gostynin' }, center: [52.43, 19.46] },
-    'pl-oswiecim': { country: 'PL', region: 'PL-12', name: { pl: 'Oświęcim' }, center: [50.04, 19.22] },
     'pl-ziebice': { country: 'PL', region: 'PL-02', name: { pl: 'Ziębice' }, center: [50.60, 17.04] },
     'pl-wroclaw': { country: 'PL', region: 'PL-02', name: { pl: 'Wrocław' }, center: [51.11, 17.03] },
     'pl-polaniec': { country: 'PL', region: 'PL-26', name: { pl: 'Połaniec' }, center: [50.43, 21.28] },
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
-    'pl-brzezinka': { country: 'PL', region: 'PL-12', name: { pl: 'Brzezinka' }, center: [50.04, 19.17] },
-    'pl-treblinka': { country: 'PL', region: 'PL-14', name: { pl: 'Treblinka' }, center: [52.66, 22.02] },
   },
   cases: [
     ...polishCases,
-    {
-      id: 'franz-stangl', place: 'pl-treblinka', category: 'history', years: [1942, 1943],
-      episode: 's-KDukopjUQ',
-      text: { pl: { title: 'Franz Stangl w Treblince', summary: 'Franz Stangl był komendantem niemieckiego nazistowskiego ośrodka zagłady w Treblince w latach 1942–1943. Wcześniej dowodził ośrodkiem w Sobiborze. Materiał o Stanglu jest piątą częścią odcinka zbiorczego „Crime Story Short X 5” (cz. 5).' } },
-      source: ['United States Holocaust Memorial Museum, Encyklopedia Holocaustu', 'https://encyclopedia.ushmm.org/content/pl/article/treblinka'],
-    },
     {
       id: 'cyklop', place: 'pl-katowice', category: 'series', years: [2023],
       episode: 'pSYDCCFOn7E',
       text: { pl: { title: 'Sprawa „Cyklopa”', summary: 'Katowice były jedną z miejscowości związanych z serią przestępstw Marcina J. W 2023 r. skazany wyszedł z więzienia.' } },
       source: ['Onet, z odpowiedzią Ministerstwa Sprawiedliwości', 'https://wiadomosci.onet.pl/slask/pedofil-cyklop-wyszedl-z-wiezienia-przed-czasem-na-mieszkancow-padl-blady-strach/t2kmwbz'],
-    },
-    {
-      id: 'irma-grese', place: 'pl-brzezinka', category: 'history', years: [1943],
-      episode: 'GjswwbLP18c',
-      text: { pl: { title: 'Irma Grese w Auschwitz-Birkenau', summary: 'W marcu 1943 r. nadzorczyni SS Irma Grese została przeniesiona z Ravensbrück do Auschwitz II-Birkenau w Brzezince, na terenie okupowanej Polski.' } },
-      source: ['Państwowe Muzeum Auschwitz-Birkenau, skład załogi', 'https://lekcja.auschwitz.org/2021-zaloga-pl/sco_6.html'],
     },
     {
       id: 'piotr-o', place: 'pl-bilgoraj', category: 'fraud', years: [2003],
@@ -86,12 +70,6 @@ export const catalog = {
       episode: 'BKglJiIHUn8',
       text: { pl: { title: 'Ośrodek w Gostyninie', summary: 'Odcinek o Krajowym Ośrodku Zapobiegania Zachowaniom Dyssocjalnym w Gostyninie, w którym w 2014 r. przebywały pierwsze osoby.' } },
       source: ['Archiwum Kryminologii, materiały RPO', 'https://bip.brpo.gov.pl/sites/default/files/prof.%20Monika%20P%C5%82atek%20Archiwum%20Kryminologii%202019.pdf#page=16'],
-    },
-    {
-      id: 'auschwitz', place: 'pl-oswiecim', category: 'history', years: [1940, 1941, 1942, 1943, 1944, 1945],
-      episode: 'o4-3DTBeOZY',
-      text: { pl: { title: 'Niemiecki nazistowski obóz Auschwitz', summary: 'Odcinek o Auschwitz. Niemcy utworzyli obóz w 1940 r. na obrzeżach Oświęcimia, który podczas okupacji włączyli do III Rzeszy.' } },
-      source: ['Państwowe Muzeum Auschwitz-Birkenau', 'https://www.auschwitz.org/media/podstawowe-informacje-o-auschwitz/'],
     },
     {
       id: 'karl-denke', place: 'pl-ziebice', category: 'series', years: [1924],

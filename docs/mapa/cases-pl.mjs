@@ -1,66 +1,29 @@
 export const polishPlaces = {
-  "pl-augustow": { country: "PL", region: "PL-20", name: { pl: "Augustów" }, center: [53.84, 22.98] },
-  "pl-baligrod": { country: "PL", region: "PL-18", name: { pl: "Baligród" }, center: [49.34, 22.29] },
-  "pl-bedzin": { country: "PL", region: "PL-24", name: { pl: "Będzin" }, center: [50.32, 19.14] },
-  "pl-belzec": { country: "PL", region: "PL-06", name: { pl: "Bełżec" }, center: [50.38, 23.44] },
-  "pl-blonie": { country: "PL", region: "PL-14", name: { pl: "Błonie" }, center: [52.2, 20.62] },
-  "pl-bochnia": { country: "PL", region: "PL-12", name: { pl: "Bochnia" }, center: [49.97, 20.43] },
   "pl-borowce": { country: "PL", region: "PL-24", name: { pl: "Borowce" }, center: [50.83, 19.62] },
   "pl-bytom": { country: "PL", region: "PL-24", name: { pl: "Bytom" }, center: [50.35, 18.92] },
-  "pl-chelmno": { country: "PL", region: "PL-30", name: { pl: "Chełmno" }, center: [52.11, 18.75] },
   "pl-cieszyn": { country: "PL", region: "PL-24", name: { pl: "Cieszyn" }, center: [49.75, 18.63] },
-  "pl-dynow": { country: "PL", region: "PL-18", name: { pl: "Dynów" }, center: [49.82, 22.23] },
   "pl-fabianow": { country: "PL", region: "PL-30", name: { pl: "Fabianów" }, center: [51.87, 17.67] },
   "pl-gdansk": { country: "PL", region: "PL-22", name: { pl: "Gdańsk" }, center: [54.35, 18.65] },
-  "pl-gdynia": { country: "PL", region: "PL-22", name: { pl: "Gdynia" }, center: [54.52, 18.54] },
-  "pl-gielczyn": { country: "PL", region: "PL-20", name: { pl: "Giełczyn" }, center: [53.12, 22.07] },
-  "pl-gogolin": { country: "PL", region: "PL-16", name: { pl: "Gogolin" }, center: [50.49, 18.02] },
   "pl-gorsk": { country: "PL", region: "PL-04", name: { pl: "Górsk" }, center: [53.06, 18.42] },
-  "pl-inowroclaw": { country: "PL", region: "PL-04", name: { pl: "Inowrocław" }, center: [52.8, 18.26] },
-  "pl-jasionowka": { country: "PL", region: "PL-20", name: { pl: "Jasionówka" }, center: [53.4, 23.04] },
-  "pl-jedwabne": { country: "PL", region: "PL-20", name: { pl: "Jedwabne" }, center: [53.29, 22.3] },
   "pl-kielce": { country: "PL", region: "PL-26", name: { pl: "Kielce" }, center: [50.87, 20.63] },
-  "pl-kolno": { country: "PL", region: "PL-20", name: { pl: "Kolno" }, center: [53.41, 21.93] },
-  "pl-konskie": { country: "PL", region: "PL-26", name: { pl: "Końskie" }, center: [51.19, 20.41] },
   "pl-krakow": { country: "PL", region: "PL-12", name: { pl: "Kraków" }, center: [50.06, 19.94] },
-  "pl-krasnosielc": { country: "PL", region: "PL-14", name: { pl: "Krasnosielc" }, center: [53.03, 21.16] },
   "pl-lodz": { country: "PL", region: "PL-10", name: { pl: "Łódź" }, center: [51.76, 19.46] },
-  "pl-lubin": { country: "PL", region: "PL-02", name: { pl: "Lubin" }, center: [51.4, 16.2] },
-  "pl-lublin": { country: "PL", region: "PL-06", name: { pl: "Lublin" }, center: [51.25, 22.57] },
   "pl-magdalenka": { country: "PL", region: "PL-14", name: { pl: "Magdalenka" }, center: [52.1, 20.91] },
-  "pl-markowa": { country: "PL", region: "PL-18", name: { pl: "Markowa" }, center: [50.02, 22.31] },
-  "pl-michniow": { country: "PL", region: "PL-26", name: { pl: "Michniów" }, center: [51.01, 20.85] },
-  "pl-miedzyrzec-podlaski": { country: "PL", region: "PL-06", name: { pl: "Międzyrzec Podlaski" }, center: [51.98, 22.78] },
   "pl-nadarzyn": { country: "PL", region: "PL-14", name: { pl: "Nadarzyn" }, center: [52.09, 20.81] },
-  "pl-palmiry": { country: "PL", region: "PL-14", name: { pl: "Palmiry" }, center: [52.37, 20.78] },
   "pl-piotrkow-trybunalski": { country: "PL", region: "PL-10", name: { pl: "Piotrków Trybunalski" }, center: [51.41, 19.69] },
   "pl-poznan": { country: "PL", region: "PL-30", name: { pl: "Poznań" }, center: [52.41, 16.94] },
   "pl-prusice": { country: "PL", region: "PL-02", name: { pl: "Prusice" }, center: [51.37, 16.96] },
   "pl-przedborz": { country: "PL", region: "PL-10", name: { pl: "Przedbórz" }, center: [51.09, 19.87] },
-  "pl-przemysl": { country: "PL", region: "PL-18", name: { pl: "Przemyśl" }, center: [49.78, 22.77] },
-  "pl-radzilow": { country: "PL", region: "PL-20", name: { pl: "Radziłów" }, center: [53.41, 22.41] },
-  "pl-rajgrod": { country: "PL", region: "PL-20", name: { pl: "Rajgród" }, center: [53.73, 22.69] },
   "pl-rakowiska": { country: "PL", region: "PL-06", name: { pl: "Rakowiska" }, center: [52.06, 23.09] },
   "pl-sieradz": { country: "PL", region: "PL-10", name: { pl: "Sieradz" }, center: [51.6, 18.73] },
-  "pl-skloby": { country: "PL", region: "PL-14", name: { pl: "Skłoby" }, center: [51.25, 20.69] },
   "pl-slupsk": { country: "PL", region: "PL-22", name: { pl: "Słupsk" }, center: [54.47, 17.03] },
-  "pl-sochaczew": { country: "PL", region: "PL-14", name: { pl: "Sochaczew" }, center: [52.23, 20.24] },
-  "pl-sochy": { country: "PL", region: "PL-06", name: { pl: "Sochy" }, center: [50.58, 22.95] },
-  "pl-sokoly": { country: "PL", region: "PL-20", name: { pl: "Sokoły" }, center: [52.99, 22.7] },
   "pl-sosnowiec": { country: "PL", region: "PL-24", name: { pl: "Sosnowiec" }, center: [50.29, 19.18] },
   "pl-stobnica": { country: "PL", region: "PL-30", name: { pl: "Stobnica" }, center: [52.7, 16.61] },
   "pl-swierczynek": { country: "PL", region: "PL-14", name: { pl: "Świerczynek" }, center: [52.73, 19.97] },
   "pl-szczucin": { country: "PL", region: "PL-12", name: { pl: "Szczucin" }, center: [50.31, 21.08] },
-  "pl-szczuczyn": { country: "PL", region: "PL-20", name: { pl: "Szczuczyn" }, center: [53.56, 22.29] },
-  "pl-szpegawsk": { country: "PL", region: "PL-22", name: { pl: "Szpęgawsk" }, center: [54.0, 18.61] },
-  "pl-sztutowo": { country: "PL", region: "PL-22", name: { pl: "Sztutowo" }, center: [54.33, 19.18] },
-  "pl-szumowo": { country: "PL", region: "PL-20", name: { pl: "Szumowo" }, center: [52.92, 22.08] },
   "pl-tarnobrzeg": { country: "PL", region: "PL-18", name: { pl: "Tarnobrzeg" }, center: [50.57, 21.68] },
   "pl-tarnow": { country: "PL", region: "PL-12", name: { pl: "Tarnów" }, center: [50.01, 20.99] },
-  "pl-tykocin": { country: "PL", region: "PL-20", name: { pl: "Tykocin" }, center: [53.21, 22.77] },
   "pl-warszawa": { country: "PL", region: "PL-14", name: { pl: "Warszawa" }, center: [52.23, 21.01] },
-  "pl-wasosz": { country: "PL", region: "PL-20", name: { pl: "Wąsosz" }, center: [53.52, 22.32] },
-  "pl-wielka-piasnica": { country: "PL", region: "PL-22", name: { pl: "Wielka Piaśnica" }, center: [54.69, 18.2] },
   "pl-wlodowo": { country: "PL", region: "PL-28", name: { pl: "Włodowo" }, center: [53.94, 20.15] },
   "pl-wola-galecka": { country: "PL", region: "PL-14", name: { pl: "Wola Gałecka" }, center: [51.45, 20.57] },
   "pl-wolow": { country: "PL", region: "PL-02", name: { pl: "Wołów" }, center: [51.34, 16.65] },
@@ -98,14 +61,6 @@ export const polishCases = [
       summary: "Metropolita prawosławny Jerzy zginął w zamachu w Warszawie.",
     } },
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zamach_na_metropolit%C4%99_Jerzego"],
-  },
-  {
-    id: "zabojstwo-widerszala-i-makowieckiego", place: "pl-warszawa", category: "history", years: [1944],
-    text: { pl: {
-      title: "Zabójstwo Widerszala i Makowieckiego",
-      summary: "Ludwik Widerszal i Jerzy Makowiecki, związani z Biurem Informacji i Propagandy AK, zostali zamordowani w okupowanej Warszawie i jej okolicach.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zab%C3%B3jstwo_Widerszala_i_Makowieckiego"],
   },
   {
     id: "zabojstwo-franciszka-koryzmy", place: "pl-warszawa", category: "homicide", years: [1928],
@@ -330,14 +285,6 @@ export const polishCases = [
       summary: "Funkcjonariusz milicji został śmiertelnie postrzelony podczas próby odebrania mu broni w warszawskim tramwaju.",
     } },
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zab%C3%B3jstwo_Zdzis%C5%82awa_Karosa"],
-  },
-  {
-    id: "zbrodnia-lubinska", place: "pl-lubin", category: "history", years: [1982],
-    text: { pl: {
-      title: "Zbrodnia lubińska",
-      summary: "Podczas demonstracji w Lubinie funkcjonariusze użyli ostrej amunicji. Zginęły trzy osoby.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_lubi%C5%84ska"],
   },
   {
     id: "zbrodnia-pleszewska", place: "pl-fabianow", category: "homicide", years: [1957],
@@ -572,47 +519,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_Pyjas"],
   },
   {
-    id: "krwawy-poniedzialek-w-czestochowie", place: "pl-czestochowa", category: "history", years: [1939],
-    text: { pl: {
-      title: "Krwawy poniedziałek w Częstochowie",
-      summary: "We wrześniu 1939 r. żołnierze Wehrmachtu zabijali cywilów w zajętej Częstochowie.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krwawy_poniedzia%C5%82ek_w_Cz%C4%99stochowie"],
-  },
-  {
-    id: "krwawy-poniedzialek-w-katowicach", place: "pl-katowice", category: "history", years: [1939],
-    text: { pl: {
-      title: "Krwawy poniedziałek w Katowicach",
-      summary: "Po wkroczeniu wojsk niemieckich do Katowic doszło do egzekucji i zabójstw mieszkańców.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krwawy_poniedzia%C5%82ek_w_Katowicach"],
-  },
-  {
-    id: "masakra-w-dynowie-1939", place: "pl-dynow", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Dynowie (1939)",
-      summary: "We wrześniu 1939 r. niemieccy sprawcy zamordowali żydowskich mieszkańców Dynowa i osoby, które znalazły się w mieście.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_Dynowie_(1939)"],
-  },
-  {
-    id: "krwawa-niedziela-w-inowroclawiu", place: "pl-inowroclaw", category: "history", years: [1939],
-    text: { pl: {
-      title: "Krwawa niedziela w Inowrocławiu",
-      summary: "W inowrocławskim więzieniu niemieccy sprawcy dokonali masowego mordu na polskich więźniach.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krwawa_niedziela_w_Inowroc%C5%82awiu"],
-  },
-  {
-    id: "pogrom-w-jedwabnem", place: "pl-jedwabne", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Jedwabnem",
-      summary: "Latem 1941 r. w Jedwabnem zamordowano żydowskich mieszkańców miasta i okolicy.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Jedwabnem"],
-  },
-  {
-    id: "pogrom-kielecki", place: "pl-kielce", category: "history", years: [1946],
+    id: "pogrom-kielecki", place: "pl-kielce", category: "homicide", years: [1946],
     text: { pl: {
       title: "Pogrom kielecki",
       summary: "Antyżydowska przemoc w Kielcach w lipcu 1946 r. doprowadziła do śmierci dziesiątek osób.",
@@ -620,276 +527,12 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_kielecki"],
   },
   {
-    id: "masakra-w-konskich", place: "pl-konskie", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Końskich",
-      summary: "We wrześniu 1939 r. niemieccy żołnierze zabili grupę żydowskich mieszkańców Końskich.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_Ko%C5%84skich"],
-  },
-  {
-    id: "masakra-w-krasnosielcu", place: "pl-krasnosielc", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Krasnosielcu",
-      summary: "Niemieccy żołnierze zamordowali Żydów w synagodze w Krasnosielcu na początku okupacji.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_Krasnosielcu"],
-  },
-  {
-    id: "pogrom-w-radzilowie", place: "pl-radzilow", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Radziłowie",
-      summary: "W Radziłowie doszło do masowego zabójstwa ludności żydowskiej na początku okupacji niemieckiej tego obszaru.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Radzi%C5%82owie"],
-  },
-  {
-    id: "pogrom-w-wasoszu", place: "pl-wasosz", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Wąsoszu",
-      summary: "W lipcu 1941 r. w Wąsoszu zamordowano żydowskich mieszkańców miejscowości.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_W%C4%85soszu"],
-  },
-  {
-    id: "masakra-w-tykocinie", place: "pl-tykocin", category: "history", years: [1941],
-    text: { pl: {
-      title: "Masakra w Tykocinie",
-      summary: "Żydowskich mieszkańców Tykocina wywieziono na miejsce egzekucji w lesie pod Łopuchowem.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_Tykocinie"],
-  },
-  {
-    id: "masakra-w-wiezieniu-na-radogoszczu", place: "pl-lodz", category: "history", years: [1945],
-    text: { pl: {
-      title: "Masakra w więzieniu na Radogoszczu",
-      summary: "W styczniu 1945 r. niemiecka załoga więzienia na łódzkim Radogoszczu zamordowała więźniów i podpaliła budynek.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_wi%C4%99zieniu_na_Radogoszczu"],
-  },
-  {
-    id: "masakra-w-przemyslu-1939", place: "pl-przemysl", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Przemyślu (1939)",
-      summary: "W pierwszych dniach okupacji niemieccy sprawcy przeprowadzili w Przemyślu egzekucje ludności żydowskiej.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_Przemy%C5%9Blu_(1939)"],
-  },
-  {
-    id: "pogrom-w-szczuczynie", place: "pl-szczuczyn", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Szczuczynie",
-      summary: "W Szczuczynie doszło do napadów na żydowskich mieszkańców i ich zabójstw.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Szczuczynie"],
-  },
-  {
-    id: "krwawe-dni-miedzyrzeca", place: "pl-miedzyrzec-podlaski", category: "history", years: [1918],
-    text: { pl: {
-      title: "Krwawe Dni Międzyrzeca",
-      summary: "W listopadzie 1918 r. niemieckie oddziały zabiły mieszkańców i osoby biorące udział w przejmowaniu miasta.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krwawe_Dni_Mi%C4%99dzyrzeca"],
-  },
-  {
-    id: "zbrodnia-w-baligrodzie", place: "pl-baligrod", category: "history", years: [1944],
-    text: { pl: {
-      title: "Zbrodnia w Baligrodzie",
-      summary: "W sierpniu 1944 r. w Baligrodzie członkowie UPA zamordowali grupę polskich mieszkańców.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Baligrodzie"],
-  },
-  {
-    id: "zbrodnia-w-szumowie", place: "pl-szumowo", category: "history", years: [1941],
-    text: { pl: {
-      title: "Zbrodnia w Szumowie",
-      summary: "W czasie okupacji niemieckiej w rejonie Szumowa przeprowadzono masową egzekucję Żydów.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Szumowie"],
-  },
-  {
-    id: "pogrom-w-przedborzu", place: "pl-przedborz", category: "history", years: [1945],
+    id: "pogrom-w-przedborzu", place: "pl-przedborz", category: "homicide", years: [1945],
     text: { pl: {
       title: "Pogrom w Przedborzu",
       summary: "W 1945 r. w Przedborzu zamordowano grupę Żydów, którzy przeżyli okupację.",
     } },
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Przedborzu"],
-  },
-  {
-    id: "rzez-woli", place: "pl-warszawa", category: "history", years: [1944],
-    text: { pl: {
-      title: "Rzeź Woli",
-      summary: "W pierwszych dniach Powstania Warszawskiego niemieckie formacje masowo mordowały cywilów na Woli.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Rze%C5%BA_Woli"],
-  },
-  {
-    id: "pacyfikacja-ochoty", place: "pl-warszawa", category: "history", years: [1944],
-    text: { pl: {
-      title: "Pacyfikacja Ochoty",
-      summary: "W czasie Powstania Warszawskiego cywilni mieszkańcy Ochoty padli ofiarą masowej przemocy niemieckich sił okupacyjnych i podległych im oddziałów.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pacyfikacja_Ochoty"],
-  },
-  {
-    id: "zbrodnia-w-michniowie", place: "pl-michniow", category: "history", years: [1943],
-    text: { pl: {
-      title: "Zbrodnia w Michniowie",
-      summary: "Niemieckie siły okupacyjne dokonały pacyfikacji Michniowa. Wieś stała się miejscem pamięci o pacyfikacjach polskich wsi.",
-    } },
-    source: ["Ministerstwo Kultury i Dziedzictwa Narodowego", "https://www.gov.pl/web/kultura/uroczyste-otwarcie-mauzoleum-martyrologii-wsi-polskich-w-michniowie"],
-  },
-  {
-    id: "zbrodnia-w-markowej", place: "pl-markowa", category: "history", years: [1944],
-    text: { pl: {
-      title: "Zabójstwo rodziny Ulmów i ukrywanych Żydów",
-      summary: "Niemieccy żandarmi zamordowali rodzinę Ulmów i ukrywających się u niej Żydów.",
-    } },
-    source: ["Muzeum Polaków Ratujących Żydów w Markowej", "https://muzeumulmow.pl/pl/muzeum/historia-rodziny-ulmow/"],
-  },
-  {
-    id: "zbrodnia-w-palmirach", place: "pl-palmiry", category: "history", years: [1939, 1940, 1941],
-    text: { pl: {
-      title: "Zbrodnia w Palmirach",
-      summary: "W lasach w rejonie Palmir niemieccy okupanci dokonywali egzekucji więźniów przywożonych m.in. z Warszawy.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Palmirach"],
-  },
-  {
-    id: "zbrodnia-w-piasnicy", place: "pl-wielka-piasnica", category: "history", years: [1939],
-    text: { pl: {
-      title: "Zbrodnia w Piaśnicy",
-      summary: "W lasach piaśnickich niemieccy sprawcy przeprowadzali masowe egzekucje w pierwszych miesiącach wojny.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Pia%C5%9Bnicy"],
-  },
-  {
-    id: "zbrodnia-w-lesie-szpegawskim", place: "pl-szpegawsk", category: "history", years: [1939, 1940],
-    text: { pl: {
-      title: "Zbrodnia w Lesie Szpęgawskim",
-      summary: "Niemieckie egzekucje w Lesie Szpęgawskim objęły m.in. mieszkańców Pomorza oraz pacjentów szpitali psychiatrycznych.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Lesie_Szp%C4%99gawskim"],
-  },
-  {
-    id: "pacyfikacja-wsi-sochy", place: "pl-sochy", category: "history", years: [1943],
-    text: { pl: {
-      title: "Pacyfikacja wsi Sochy",
-      summary: "Niemieckie oddziały spacyfikowały wieś Sochy na Zamojszczyźnie, zabijając jej mieszkańców.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pacyfikacja_wsi_Sochy"],
-  },
-  {
-    id: "pacyfikacja-wsi-skloby", place: "pl-skloby", category: "history", years: [1940],
-    text: { pl: {
-      title: "Pacyfikacja wsi Skłoby",
-      summary: "Niemieckie oddziały zamordowały mieszkańców Skłobów i spaliły wieś w ramach represji.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pacyfikacja_wsi_Sk%C5%82oby"],
-  },
-  {
-    id: "pacyfikacja-kopalni-wujek", place: "pl-katowice", category: "history", years: [1981],
-    text: { pl: {
-      title: "Pacyfikacja kopalni „Wujek”",
-      summary: "Siły państwowe użyły broni podczas tłumienia strajku w katowickiej kopalni. Zginęło dziewięciu górników.",
-    } },
-    source: ["Instytut Pamięci Narodowej", "https://katowice.ipn.gov.pl/pl3/archiwa/archiwalia-katowice/36414%2CPacyfikacja-KWK-quotWujekquot.html"],
-  },
-  {
-    id: "grudzien-1970", place: "pl-gdynia", category: "history", years: [1970],
-    text: { pl: {
-      title: "Grudzień 1970",
-      summary: "Podczas protestów na Wybrzeżu siły państwowe strzelały do ludzi. Gdynia była jednym z głównych miejsc tych wydarzeń.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Grudzie%C5%84_1970"],
-  },
-  {
-    id: "poznanski-czerwiec", place: "pl-poznan", category: "history", years: [1956],
-    text: { pl: {
-      title: "Poznański Czerwiec",
-      summary: "Protest robotników w Poznaniu został stłumiony przez władze z użyciem wojska. Zginęły dziesiątki osób.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pozna%C5%84ski_Czerwiec"],
-  },
-  {
-    id: "chelmno-nad-nerem-niemiecki-oboz-zaglady", place: "pl-chelmno", category: "history", years: [1941, 1942, 1943, 1944, 1945],
-    text: { pl: {
-      title: "Niemiecki ośrodek zagłady w Chełmnie nad Nerem",
-      summary: "Niemieccy okupanci uruchomili w Chełmnie nad Nerem ośrodek zagłady, do którego deportowano przede wszystkim Żydów.",
-    } },
-    source: ["United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/content/en/article/chelmno"],
-  },
-  {
-    id: "belzec-niemiecki-oboz-zaglady", place: "pl-belzec", category: "history", years: [1942],
-    text: { pl: {
-      title: "Niemiecki ośrodek zagłady w Bełżcu",
-      summary: "W Bełżcu działał niemiecki nazistowski ośrodek zagłady utworzony w ramach akcji „Reinhardt”.",
-    } },
-    source: ["United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/content/pl/article/belzec"],
-  },
-  {
-    id: "majdanek-kl-lublin", place: "pl-lublin", category: "history", years: [1941, 1942, 1943, 1944],
-    text: { pl: {
-      title: "Niemiecki obóz na Majdanku",
-      summary: "Niemiecki obóz koncentracyjny i miejsce masowej zagłady powstał na obrzeżach Lublina podczas okupacji.",
-    } },
-    source: ["United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/content/en/article/lublin-majdanek-concentration-camp-conditions"],
-  },
-  {
-    id: "erntefest", place: "pl-lublin", category: "history", years: [1943],
-    text: { pl: {
-      title: "Erntefest",
-      summary: "W ramach niemieckiej akcji masowych egzekucji zamordowano żydowskich więźniów m.in. w obozie na Majdanku.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Aktion_Erntefest"],
-  },
-  {
-    id: "stutthof-kl", place: "pl-sztutowo", category: "history", years: [1939, 1940, 1941, 1942, 1943, 1944, 1945],
-    text: { pl: {
-      title: "Stutthof (KL)",
-      summary: "W Sztutowie okupanci niemieccy uruchomili obóz, który z czasem stał się częścią systemu obozów koncentracyjnych.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stutthof_(KL)"],
-  },
-  {
-    id: "fort-vii-w-poznaniu", place: "pl-poznan", category: "history", years: [1939],
-    text: { pl: {
-      title: "Zbrodnie w Forcie VII w Poznaniu",
-      summary: "Poznański fort służył okupantom niemieckim jako obóz i miejsce egzekucji więźniów.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Fort_VII_w_Poznaniu"],
-  },
-  {
-    id: "zbrodnia-w-lesie-gielczynskim", place: "pl-gielczyn", category: "history", years: [1941, 1942, 1943, 1944],
-    text: { pl: {
-      title: "Zbrodnia w Lesie Giełczyńskim",
-      summary: "W lesie koło Giełczyna niemieccy okupanci przeprowadzali egzekucje ludności cywilnej.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Lesie_Gie%C5%82czy%C5%84skim"],
-  },
-  {
-    id: "zbrodnia-w-wawrze", place: "pl-warszawa", category: "history", years: [1939],
-    text: { pl: {
-      title: "Zbrodnia w Wawrze",
-      summary: "W grudniu 1939 r. niemieckie siły okupacyjne przeprowadziły zbiorową egzekucję mieszkańców Wawra i okolicy.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Wawrze"],
-  },
-  {
-    id: "zbrodnia-w-bochni", place: "pl-bochnia", category: "history", years: [1939],
-    text: { pl: {
-      title: "Zbrodnia w Bochni",
-      summary: "W grudniu 1939 r. niemieccy okupanci dokonali w Bochni zbiorowej egzekucji.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Bochni"],
-  },
-  {
-    id: "oblawa-augustowska", place: "pl-augustow", category: "history", years: [1945],
-    text: { pl: {
-      title: "Obława augustowska",
-      summary: "W lipcu 1945 r. sowieckie formacje przeprowadziły na ziemi augustowskiej masowe zatrzymania. Los wielu zatrzymanych pozostaje niewyjaśniony.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Ob%C5%82awa_augustowska"],
   },
   {
     id: "fundusz-obslugi-zadluzenia-zagranicznego", place: "pl-warszawa", category: "fraud", years: [1991],
@@ -898,86 +541,6 @@ export const polishCases = [
       summary: "Działalność państwowego funduszu doprowadziła do procesu w Warszawie dotyczącego wykorzystania pieniędzy publicznych.",
     } },
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Fundusz_Obs%C5%82ugi_Zad%C5%82u%C5%BCenia_Zagranicznego"],
-  },
-  {
-    id: "zbrodnia-w-strzebniowie", place: "pl-gogolin", category: "history", years: [1921],
-    text: { pl: {
-      title: "Zbrodnia w Strzebniowie",
-      summary: "W Strzebniowie, dziś części Gogolina, niemiecka formacja Selbstschutz zabiła cywilów i wziętych do niewoli powstańców śląskich.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Strzebniowie"],
-  },
-  {
-    id: "pogrom-w-jasionowce", place: "pl-jasionowka", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Jasionówce",
-      summary: "W Jasionówce doszło do antyżydowskich ataków i zabójstw w 1941 r.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Jasion%C3%B3wce"],
-  },
-  {
-    id: "pogrom-w-rajgrodzie", place: "pl-rajgrod", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Rajgrodzie",
-      summary: "W Rajgrodzie podczas okupacji niemieckiej miała miejsce przemoc wobec ludności żydowskiej.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Rajgrodzie"],
-  },
-  {
-    id: "pogrom-w-kolnie", place: "pl-kolno", category: "history", years: [1941],
-    text: { pl: {
-      title: "Pogrom w Kolnie",
-      summary: "W Kolnie doszło do masowej przemocy wobec mieszkańców żydowskich podczas okupacji niemieckiej.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_Kolnie"],
-  },
-  {
-    id: "pogrom-w-lodzi-1919", place: "pl-lodz", category: "history", years: [1919],
-    text: { pl: {
-      title: "Pogrom w Łodzi (1919)",
-      summary: "W Łodzi miały miejsce antyżydowskie rozruchy i napaści w 1919 r.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Pogrom_w_%C5%81odzi_(1919)"],
-  },
-  {
-    id: "masakra-w-bloniu-1939", place: "pl-blonie", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Błoniu (1939)",
-      summary: "Niemieckie oddziały zabiły cywilów w Błoniu we wrześniu 1939 r.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_B%C5%82oniu_(1939)"],
-  },
-  {
-    id: "masakra-w-bedzinie", place: "pl-bedzin", category: "history", years: [1939],
-    text: { pl: {
-      title: "Masakra w Będzinie",
-      summary: "W pierwszych dniach okupacji Niemcy zaatakowali żydowskich mieszkańców Będzina i spalili synagogę.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_B%C4%99dzinie"],
-  },
-  {
-    id: "zbrodnia-w-boryszewie", place: "pl-sochaczew", category: "history", years: [1939],
-    text: { pl: {
-      title: "Zbrodnia w Boryszewie",
-      summary: "W Boryszewie, dziś części Sochaczewa, niemieccy żołnierze zamordowali polskich jeńców.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zbrodnia_w_Boryszewie"],
-  },
-  {
-    id: "masakra-w-areszcie-w-augustowie", place: "pl-augustow", category: "history", years: [1941],
-    text: { pl: {
-      title: "Masakra w areszcie w Augustowie",
-      summary: "Po ataku Niemiec na ZSRR sowieckie służby zamordowały więźniów aresztu w Augustowie.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Masakra_w_areszcie_w_Augustowie"],
-  },
-  {
-    id: "tragedia-w-sokolach", place: "pl-sokoly", category: "history", years: [1945],
-    text: { pl: {
-      title: "Tragedia w Sokołach",
-      summary: "Po zakończeniu okupacji niemieckiej w Sokołach doszło do zabójstwa ocalałych Żydów.",
-    } },
-    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tragedia_w_Soko%C5%82ach"],
   },
   {
     id: "napad-na-bank-w-wolowie", place: "pl-wolow", category: "robbery", years: [1962],
