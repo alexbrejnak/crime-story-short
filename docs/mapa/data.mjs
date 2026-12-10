@@ -1,9 +1,11 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=true-crime-1';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=catalog-2';
 
 export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   regions: {
+    'PL-32': { pl: 'zachodniopomorskie' },
+    'PL-08': { pl: 'lubuskie' },
     'PL-02': { pl: 'dolnośląskie' },
     'PL-04': { pl: 'kujawsko-pomorskie' },
     'PL-06': { pl: 'lubelskie' },

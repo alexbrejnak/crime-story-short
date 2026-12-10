@@ -27,6 +27,48 @@ export const polishPlaces = {
   "pl-wlodowo": { country: "PL", region: "PL-28", name: { pl: "Włodowo" }, center: [53.94, 20.15] },
   "pl-wola-galecka": { country: "PL", region: "PL-14", name: { pl: "Wola Gałecka" }, center: [51.45, 20.57] },
   "pl-wolow": { country: "PL", region: "PL-02", name: { pl: "Wołów" }, center: [51.34, 16.65] },
+  "pl-augustow": { country: "PL", region: "PL-20", name: { pl: "Augustów" }, center: [53.84, 22.98] },
+  "pl-bialystok": { country: "PL", region: "PL-20", name: { pl: "Białystok" }, center: [53.13, 23.17] },
+  "pl-elblag": { country: "PL", region: "PL-28", name: { pl: "Elbląg" }, center: [54.16, 19.41] },
+  "pl-gasiorowo": { country: "PL", region: "PL-14", name: { pl: "Gąsiorowo" }, center: [52.71, 22.15] },
+  "pl-gdynia": { country: "PL", region: "PL-22", name: { pl: "Gdynia" }, center: [54.52, 18.54] },
+  "pl-gorzow-wielkopolski": { country: "PL", region: "PL-08", name: { pl: "Gorzów Wielkopolski" }, center: [52.73, 15.24] },
+  "pl-hornostaje": { country: "PL", region: "PL-20", name: { pl: "Hornostaje" }, center: [53.43, 22.79] },
+  "pl-jelenia-gora": { country: "PL", region: "PL-02", name: { pl: "Jelenia Góra" }, center: [50.9, 15.74] },
+  "pl-karlino": { country: "PL", region: "PL-32", name: { pl: "Karlino" }, center: [54.04, 15.88] },
+  "pl-koszalin": { country: "PL", region: "PL-32", name: { pl: "Koszalin" }, center: [54.19, 16.18] },
+  "pl-krepna": { country: "PL", region: "PL-16", name: { pl: "Krępna" }, center: [50.44, 18.08] },
+  "pl-lowicz": { country: "PL", region: "PL-10", name: { pl: "Łowicz" }, center: [52.11, 19.95] },
+  "pl-lublin": { country: "PL", region: "PL-06", name: { pl: "Lublin" }, center: [51.25, 22.57] },
+  "pl-lubon": { country: "PL", region: "PL-30", name: { pl: "Luboń" }, center: [52.35, 16.88] },
+  "pl-michalczew": { country: "PL", region: "PL-14", name: { pl: "Michalczew" }, center: [51.84, 21.12] },
+  "pl-mikuszewo": { country: "PL", region: "PL-30", name: { pl: "Mikuszewo" }, center: [52.18, 17.55] },
+  "pl-mlawa": { country: "PL", region: "PL-14", name: { pl: "Mława" }, center: [53.11, 20.38] },
+  "pl-mrowiny": { country: "PL", region: "PL-02", name: { pl: "Mrowiny" }, center: [50.95, 16.52] },
+  "pl-nowy-targ": { country: "PL", region: "PL-12", name: { pl: "Nowy Targ" }, center: [49.48, 20.03] },
+  "pl-olsztyn": { country: "PL", region: "PL-28", name: { pl: "Olsztyn" }, center: [53.78, 20.49] },
+  "pl-piaseczno": { country: "PL", region: "PL-14", name: { pl: "Piaseczno" }, center: [52.08, 21.03] },
+  "pl-pieruszyce": { country: "PL", region: "PL-30", name: { pl: "Pieruszyce" }, center: [51.99, 17.74] },
+  "pl-pieszyce": { country: "PL", region: "PL-02", name: { pl: "Pieszyce" }, center: [50.71, 16.58] },
+  "pl-podkowa-lesna": { country: "PL", region: "PL-14", name: { pl: "Podkowa Leśna" }, center: [52.12, 20.73] },
+  "pl-rybnik": { country: "PL", region: "PL-24", name: { pl: "Rybnik" }, center: [50.09, 18.54] },
+  "pl-rzeszow": { country: "PL", region: "PL-18", name: { pl: "Rzeszów" }, center: [50.04, 22.0] },
+  "pl-simoradz": { country: "PL", region: "PL-24", name: { pl: "Simoradz" }, center: [49.82, 18.75] },
+  "pl-skierniewice": { country: "PL", region: "PL-10", name: { pl: "Skierniewice" }, center: [51.96, 20.15] },
+  "pl-slawecin": { country: "PL", region: "PL-04", name: { pl: "Sławęcin" }, center: [52.82, 18.2] },
+  "pl-stara-wies": { country: "PL", region: "PL-12", name: { pl: "Stara Wieś" }, center: [49.68, 20.4] },
+  "pl-starachowice": { country: "PL", region: "PL-26", name: { pl: "Starachowice" }, center: [51.05, 21.07] },
+  "pl-stefankowice": { country: "PL", region: "PL-06", name: { pl: "Stefankowice" }, center: [50.9, 23.85] },
+  "pl-swarzedz": { country: "PL", region: "PL-30", name: { pl: "Swarzędz" }, center: [52.41, 17.08] },
+  "pl-szczecin": { country: "PL", region: "PL-32", name: { pl: "Szczecin" }, center: [53.42, 14.55] },
+  "pl-szczyrk": { country: "PL", region: "PL-24", name: { pl: "Szczyrk" }, center: [49.72, 19.02] },
+  "pl-walim": { country: "PL", region: "PL-02", name: { pl: "Walim" }, center: [50.7, 16.44] },
+  "pl-wolomin": { country: "PL", region: "PL-14", name: { pl: "Wołomin" }, center: [52.35, 21.25] },
+  "pl-zabrze": { country: "PL", region: "PL-24", name: { pl: "Zabrze" }, center: [50.3, 18.79] },
+  "pl-zakopane": { country: "PL", region: "PL-12", name: { pl: "Zakopane" }, center: [49.3, 19.95] },
+  "pl-zalno": { country: "PL", region: "PL-04", name: { pl: "Żalno" }, center: [53.61, 17.77] },
+  "pl-zary": { country: "PL", region: "PL-08", name: { pl: "Żary" }, center: [51.64, 15.14] },
+  "pl-zyrardow": { country: "PL", region: "PL-14", name: { pl: "Żyrardów" }, center: [52.06, 20.45] },
 };
 
 export const polishCases = [
@@ -565,5 +607,733 @@ export const polishCases = [
       summary: "Tarnów był jedną z miejscowości związanych ze śledztwem dotyczącym zabójstw osób prowadzących kantory.",
     } },
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tadeusz_Grzesik"],
+  },
+  {
+    id: "zabojstwo-zdzislawa-beksinskiego", place: "pl-warszawa", category: "homicide", years: [2005],
+    text: { pl: {
+      title: "Zabójstwo Zdzisława Beksińskiego",
+      summary: "Malarza i fotografa zamordowano w jego warszawskim mieszkaniu. Sprawa doprowadziła do skazania sprawcy i jego pomocnika.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zdzis%C5%82aw_Beksi%C5%84ski"],
+  },
+  {
+    id: "zabojstwo-jacka-debskiego", place: "pl-warszawa", category: "homicide", years: [2001],
+    text: { pl: {
+      title: "Zabójstwo Jacka Dębskiego",
+      summary: "Były minister sportu został śmiertelnie postrzelony po wyjściu z warszawskiej restauracji. Śledztwo objęło także osoby, które miały zorganizować zamach.",
+    } },
+    source: ["Polskie Radio 24", "https://polskieradio24.pl/artykul/1680209%2Ckulisy-spraw-zabojstwo-jacka-debskiego-w-kwietniu-2001-r"],
+  },
+  {
+    id: "zabojstwo-lekarki-aleksandry-gabrysiak", place: "pl-elblag", category: "homicide", years: [1993],
+    text: { pl: {
+      title: "Zabójstwo lekarki Aleksandry Gabrysiak",
+      summary: "W Elblągu zamordowano lekarkę Aleksandrę Gabrysiak i jej córkę. Sprawa dotyczyła mężczyzny, któremu lekarka wcześniej pomagała.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Aleksandra_Gabrysiak"],
+  },
+  {
+    id: "zabojstwo-edwarda-jancarza", place: "pl-gorzow-wielkopolski", category: "homicide", years: [1992],
+    text: { pl: {
+      title: "Zabójstwo Edwarda Jancarza",
+      summary: "Żużlowiec i trener Edward Jancarz zginął w Gorzowie Wielkopolskim. Za jego śmierć odpowiadała przed sądem jego żona.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Edward_Jancarz"],
+  },
+  {
+    id: "zabojstwo-andrzeja-pershinga-kolikowskiego", place: "pl-zakopane", category: "homicide", years: [1999],
+    text: { pl: {
+      title: "Zabójstwo Andrzeja „Pershinga” Kolikowskiego",
+      summary: "Członka grupy pruszkowskiej zastrzelono w Zakopanem. Dochodzenie objęło wykonanie i zlecenie zabójstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Andrzej_Kolikowski"],
+  },
+  {
+    id: "zabojstwo-agnieszki-kotlarskiej", place: "pl-wroclaw", category: "homicide", years: [1996],
+    text: { pl: {
+      title: "Zabójstwo Agnieszki Kotlarskiej",
+      summary: "Miss International zginęła we Wrocławiu w ataku mężczyzny, który wcześniej ją nękał. W tym samym zdarzeniu ranny został jej mąż.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Agnieszka_Kotlarska_(modelka)"],
+  },
+  {
+    id: "zabojstwo-krzysztofa-leskiego", place: "pl-warszawa", category: "homicide", years: [2020],
+    text: { pl: {
+      title: "Zabójstwo Krzysztofa Leskiego",
+      summary: "Dziennikarz zginął na przełomie 2019 i 2020 r. w Warszawie. Jego współlokator zgłosił się na policję i przyznał się do czynu.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krzysztof_Leski"],
+  },
+  {
+    id: "zabojstwo-wieslawa-wariata-niewiadomskiego", place: "pl-warszawa", category: "homicide", years: [1998],
+    text: { pl: {
+      title: "Zabójstwo Wiesława „Wariata” Niewiadomskiego",
+      summary: "Przywódca grupy ząbkowskiej został zastrzelony w Warszawie w okresie nasilonych porachunków między gangami.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Wies%C5%82aw_Niewiadomski"],
+  },
+  {
+    id: "zabojstwo-dietera-przewdzinga", place: "pl-krepna", category: "homicide", years: [2014],
+    text: { pl: {
+      title: "Zabójstwo Dietera Przewdzinga",
+      summary: "W Krępnej znaleziono ciało wieloletniego burmistrza Zdzieszowic. Prokuratura potwierdziła, że padł ofiarą zabójstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Dieter_Przewdzing"],
+  },
+  {
+    id: "sprawa-smierci-teresy-roszkowskiej", place: "pl-warszawa", category: "homicide", years: [1992],
+    text: { pl: {
+      title: "Sprawa śmierci Teresy Roszkowskiej",
+      summary: "Malarkę i scenografkę znaleziono martwą w Warszawie. Okoliczności jej śmierci badano jako sprawę zabójstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Teresa_Roszkowska"],
+  },
+  {
+    id: "zabojstwo-nikodema-nikosia-skotarczaka", place: "pl-gdynia", category: "homicide", years: [1998],
+    text: { pl: {
+      title: "Zabójstwo Nikodema „Nikosia” Skotarczaka",
+      summary: "Nikodem Skotarczak, postać związana z trójmiejskimi grupami przestępczymi, zginął w strzelaninie w gdyńskim lokalu.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Nikodem_Skotarczak"],
+  },
+  {
+    id: "zabojstwo-tadeusza-stecia", place: "pl-jelenia-gora", category: "homicide", years: [1993],
+    text: { pl: {
+      title: "Zabójstwo Tadeusza Stecia",
+      summary: "Przewodnik sudecki i autor książek został zamordowany w Jeleniej Górze. Proces w sprawie zakończył się uniewinnieniem oskarżonego.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tadeusz_Ste%C4%87"],
+  },
+  {
+    id: "zabojstwo-policjanta-andrzeja-struja", place: "pl-warszawa", category: "homicide", years: [2010],
+    text: { pl: {
+      title: "Zabójstwo policjanta Andrzeja Struja",
+      summary: "Policjant interweniował w czasie wolnym od służby przy warszawskim przystanku. Został ugodzony nożem i zmarł.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Andrzej_Struj"],
+  },
+  {
+    id: "zabojstwo-eugeniusza-wrobla", place: "pl-rybnik", category: "homicide", years: [2010],
+    text: { pl: {
+      title: "Zabójstwo Eugeniusza Wróbla",
+      summary: "Po zaginięciu byłego wiceministra z Rybnika śledztwo doprowadziło do ustalenia, że mężczyzna został zabity.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Eugeniusz_Wr%C3%B3bel"],
+  },
+  {
+    id: "zabojstwo-krzysztofa-zalewskiego", place: "pl-warszawa", category: "homicide", years: [2012],
+    text: { pl: {
+      title: "Zabójstwo Krzysztofa Zalewskiego",
+      summary: "W warszawskim wydawnictwie zginął redaktor czasopism historycznych. Sprawa doprowadziła do procesu prezesa wydawnictwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Krzysztof_Zalewski_(dziennikarz)"],
+  },
+  {
+    id: "zaginiecie-jaroslawa-zietary", place: "pl-poznan", category: "missing", years: [1992],
+    text: { pl: {
+      title: "Zaginięcie Jarosława Ziętary",
+      summary: "Dziennikarz wychodzący do pracy zaginął w Poznaniu. Późniejsze postępowania badały wątek jego uprowadzenia i zabójstwa.",
+    } },
+    source: ["Onet, relacja o śledztwie i postępowaniu", "https://wiadomosci.onet.pl/poznan/porwanie-i-zabojstwo-jaroslawa-zietary-sad-chce-poznac-dwa-kluczowe-watki/zvcpjh6"],
+  },
+  {
+    id: "zabojstwo-henryka-krolla", place: "pl-zalno", category: "homicide", years: [2006],
+    text: { pl: {
+      title: "Zabójstwo Henryka Krolla",
+      summary: "Proboszcz zginął podczas włamania na plebanię w Żalnie pod Tucholą. Śledztwo zakończyło się procesem sprawców.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Henryk_Kroll_(duchowny)"],
+  },
+  {
+    id: "zabojstwo-aktora-leszka-kowalewskiego", place: "pl-warszawa", category: "homicide", years: [1990],
+    text: { pl: {
+      title: "Zabójstwo aktora Leszka Kowalewskiego",
+      summary: "Ciało niezawodowego aktora znanego z filmu „Rejs” odnaleziono w Lesie Kabackim. Do sprawy wracano m.in. w programie „997”.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Leszek_Kowalewski_(aktor)"],
+  },
+  {
+    id: "zaginiecie-i-zabojstwo-michala-marka", place: "pl-nowy-targ", category: "homicide", years: [2015],
+    text: { pl: {
+      title: "Zaginięcie i zabójstwo Michała Marka",
+      summary: "Hokeista zaginął w Nowym Targu. W następnym roku śledczy odnaleźli ciało po uzyskaniu informacji o miejscu jego ukrycia.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Micha%C5%82_Marek_(hokeista)"],
+  },
+  {
+    id: "zabojstwo-policjanta-marka-sienickiego", place: "pl-bytom", category: "homicide", years: [1992],
+    text: { pl: {
+      title: "Zabójstwo policjanta Marka Sienickiego",
+      summary: "Policjant zginął podczas służby patrolowej w Bytomiu, gdy wraz z drugim funkcjonariuszem zwrócił uwagę na grupę mężczyzn.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Marek_Sienicki"],
+  },
+  {
+    id: "zabojstwo-lekarza-tomasza-soleckiego", place: "pl-krakow", category: "homicide", years: [2025],
+    text: { pl: {
+      title: "Zabójstwo lekarza Tomasza Soleckiego",
+      summary: "Ortopeda zginął w ataku w krakowskim szpitalu. Sąd umorzył postępowanie wobec sprawcy i orzekł jego pobyt w zamkniętym zakładzie psychiatrycznym.",
+    } },
+    source: ["Prokuratura Okręgowa w Krakowie", "https://www.gov.pl/web/po-krakow/umorzenie-postepowania-i-zastosowanie-srodka-zabezpieczajacego-wobec-zabojcy-lekarza-ze-szpitala-uniwersyteckiego-w-krakowie"],
+  },
+  {
+    id: "podwojne-zabojstwo-na-plebanii-w-michalczewie", place: "pl-michalczew", category: "homicide", years: [1990],
+    text: { pl: {
+      title: "Podwójne zabójstwo na plebanii w Michalczewie",
+      summary: "Na plebanii w Michalczewie zamordowano księdza Tadeusza Stokowskiego i Mariannę Kubiak.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tadeusz_Stokowski"],
+  },
+  {
+    id: "zabojstwo-jana-targosza", place: "pl-krakow", category: "homicide", years: [2022],
+    text: { pl: {
+      title: "Zabójstwo Jana Targosza",
+      summary: "W Krakowie zamordowano Jana Targosza, profesora Akademii Górniczo-Hutniczej.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Jan_Targosz"],
+  },
+  {
+    id: "sprawa-zabojstwa-piotra-bartoszcze", place: "pl-slawecin", category: "homicide", years: [1984],
+    text: { pl: {
+      title: "Sprawa zabójstwa Piotra Bartoszcze",
+      summary: "Rolnik i działacz Solidarności zginął w okolicy Sławęcina. Po latach IPN potwierdził, że jego śmierć była wynikiem zabójstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Piotr_Bartoszcze"],
+  },
+  {
+    id: "zabojstwo-zofii-dybowskiej-aleksandrowicz-i-jej-matki", place: "pl-warszawa", category: "homicide", years: [1989],
+    text: { pl: {
+      title: "Zabójstwo Zofii Dybowskiej-Aleksandrowicz i jej matki",
+      summary: "Reżyserkę dubbingu i jej matkę zamordowano w Warszawie. Do sprawy po latach powrócił policyjny zespół badający niewyjaśnione zbrodnie.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zofia_Dybowska-Aleksandrowicz"],
+  },
+  {
+    id: "zabojstwo-jana-gerharda", place: "pl-warszawa", category: "homicide", years: [1971],
+    text: { pl: {
+      title: "Zabójstwo Jana Gerharda",
+      summary: "Pisarz i publicysta został zamordowany w Warszawie. Po śledztwie sprawa znalazła finał w procesie karnym.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Jan_Gerhard"],
+  },
+  {
+    id: "zabojstwo-nauczycielki-anny-jakubowskiej", place: "pl-podkowa-lesna", category: "homicide", years: [1948],
+    text: { pl: {
+      title: "Zabójstwo nauczycielki Anny Jakubowskiej",
+      summary: "Założycielka warszawskiego gimnazjum zginęła w napadzie rabunkowym w Podkowie Leśnej.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Anna_Jakubowska_(nauczycielka)"],
+  },
+  {
+    id: "zabojstwo-prokuratora-romana-martiniego", place: "pl-krakow", category: "homicide", years: [1946],
+    text: { pl: {
+      title: "Zabójstwo prokuratora Romana Martiniego",
+      summary: "Prokurator został zamordowany w Krakowie. Powojenne śledztwo objęło okoliczności zabójstwa i doprowadziło do procesu.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Roman_Martini"],
+  },
+  {
+    id: "sprawa-smierci-stefana-niedzielaka", place: "pl-warszawa", category: "homicide", years: [1989],
+    text: { pl: {
+      title: "Sprawa śmierci Stefana Niedzielaka",
+      summary: "Księdza związanego z Rodziną Katyńską znaleziono martwego w Warszawie. Do sprawy okoliczności jego śmierci wracano po 1989 r.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stefan_Niedzielak"],
+  },
+  {
+    id: "sprawa-smierci-stanislawa-suchowolca", place: "pl-bialystok", category: "homicide", years: [1989],
+    text: { pl: {
+      title: "Sprawa śmierci Stanisława Suchowolca",
+      summary: "Duchowny zginął w pożarze w Białymstoku. Okoliczności jego śmierci stały się przedmiotem późniejszego śledztwa IPN.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_Suchowolec"],
+  },
+  {
+    id: "zabojstwo-malgorzaty-targowskiej-grabinskiej", place: "pl-warszawa", category: "homicide", years: [1985],
+    text: { pl: {
+      title: "Zabójstwo Małgorzaty Targowskiej-Grabińskiej",
+      summary: "Tłumaczkę zamordowano na warszawskiej Saskiej Kępie. Śledczy rozważali m.in. możliwość, że napastnik pomylił ją z inną osobą.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Ma%C5%82gorzata_Targowska-Grabi%C5%84ska"],
+  },
+  {
+    id: "zabojstwo-niny-bielicz", place: "pl-warszawa", category: "homicide", years: [1937],
+    text: { pl: {
+      title: "Zabójstwo Niny Bielicz",
+      summary: "Aktorka występująca na warszawskich scenach została zabita w stolicy. Sprawę opisywała przedwojenna prasa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Nina_Bielicz"],
+  },
+  {
+    id: "zabojstwo-prezydenta-lodzi-mariana-cynarskiego", place: "pl-lodz", category: "homicide", years: [1927],
+    text: { pl: {
+      title: "Zabójstwo prezydenta Łodzi Mariana Cynarskiego",
+      summary: "Urzędującego prezydenta Łodzi zamordowano w mieście, którym kierował. Sprawa doprowadziła do procesu napastnika.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Marian_Cynarski"],
+  },
+  {
+    id: "zabojstwo-rodziny-koniecznych", place: "pl-pieruszyce", category: "homicide", years: [1929],
+    text: { pl: {
+      title: "Zabójstwo rodziny Koniecznych",
+      summary: "W Pieruszycach zamordowano siedmioro członków rodziny Koniecznych. Za zbrodnię odpowiadał jeden z członków rodziny.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zab%C3%B3jstwo_rodziny_Koniecznych_w_Pieruszycach"],
+  },
+  {
+    id: "zabojstwo-igi-korczynskiej", place: "pl-warszawa", category: "homicide", years: [1931],
+    text: { pl: {
+      title: "Zabójstwo Igi Korczyńskiej",
+      summary: "Śmierć warszawskiej tancerki rewiowej z rąk byłego partnera była szeroko opisywana przez prasę II Rzeczypospolitej.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Iga_Korczy%C5%84ska"],
+  },
+  {
+    id: "zabojstwo-stanislawa-streicha", place: "pl-lubon", category: "homicide", years: [1938],
+    text: { pl: {
+      title: "Zabójstwo Stanisława Streicha",
+      summary: "Ksiądz Stanisław Streich został śmiertelnie postrzelony podczas mszy w Luboniu.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_Streich"],
+  },
+  {
+    id: "zabojstwo-aktorki-marii-wisnowskiej", place: "pl-warszawa", category: "homicide", years: [1890],
+    text: { pl: {
+      title: "Zabójstwo aktorki Marii Wisnowskiej",
+      summary: "Aktorka została zastrzelona w Warszawie. Proces oficera, z którym była związana, odbił się szerokim echem.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Maria_Wisnowska"],
+  },
+  {
+    id: "smiertelny-atak-na-polikarpa-girsztowta", place: "pl-warszawa", category: "homicide", years: [1877],
+    text: { pl: {
+      title: "Śmiertelny atak na Polikarpa Girsztowta",
+      summary: "Warszawski chirurg został zaatakowany nożem. Mimo operacji zmarł po kilku dniach.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Polikarp_Girsztowt"],
+  },
+  {
+    id: "zabojstwo-jana-gadomskiego", place: "pl-warszawa", category: "homicide", years: [1906],
+    text: { pl: {
+      title: "Zabójstwo Jana Gadomskiego",
+      summary: "Pisarz i dziennikarz zginął w Warszawie, kiedy stanął w obronie teścia.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Jan_Gadomski_(pisarz)"],
+  },
+  {
+    id: "napad-na-konwoj-w-swarzedzu", place: "pl-swarzedz", category: "robbery", years: [1993],
+    text: { pl: {
+      title: "Napad na konwój w Swarzędzu",
+      summary: "Sprawcy zabrali pieniądze przeznaczone na wypłaty w fabryce mebli. Policja zatrzymała trzech uczestników rozboju w ciągu miesiąca.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Napad_na_konw%C3%B3j_pieni%C4%99dzy_Swarz%C4%99dzkiej_Fabryki_Mebli"],
+  },
+  {
+    id: "sprawa-zamachu-w-autobusie-we-wroclawiu", place: "pl-wroclaw", category: "justice", years: [2016],
+    text: { pl: {
+      title: "Sprawa zamachu w autobusie we Wrocławiu",
+      summary: "W autobusie miejskim pozostawiono niebezpieczny ładunek. Kierowca wyniósł go poza pojazd, a sprawa zakończyła się procesem karnym.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Zamach_we_Wroc%C5%82awiu_(2016)"],
+  },
+  {
+    id: "falszywy-konsulat-we-wroclawiu", place: "pl-wroclaw", category: "fraud", years: [1969],
+    text: { pl: {
+      title: "Fałszywy konsulat we Wrocławiu",
+      summary: "Czesław Śliwa podawał się za austriackiego konsula i zorganizował we Wrocławiu pozorną placówkę dyplomatyczną.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Czes%C5%82aw_%C5%9Aliwa"],
+  },
+  {
+    id: "sprawa-wlamania-do-panstwowych-zakladow-graficznych", place: "pl-warszawa", category: "robbery", years: [1927],
+    text: { pl: {
+      title: "Sprawa włamania do Państwowych Zakładów Graficznych",
+      summary: "Głośna próba dostania się do skarbca warszawskich zakładów drukarskich była wiązana ze „Szpicbródką”. Jego udział w tym zdarzeniu stanowił przedmiot postępowania.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Stanis%C5%82aw_Cichocki"],
+  },
+  {
+    id: "zabojstwo-ireny-jarosz-na-niebuszewie", place: "pl-szczecin", category: "homicide", years: [1952],
+    text: { pl: {
+      title: "Zabójstwo Ireny Jarosz na Niebuszewie",
+      summary: "Zabójstwo mieszkanki szczecińskiego Niebuszewa doprowadziło do procesu jej sąsiada. Sprawa zyskała rozgłos i z czasem obrosła miejskimi legendami.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/J%C3%B3zef_Cyppek"],
+  },
+  {
+    id: "seria-atakow-karola-kota", place: "pl-krakow", category: "series", years: [1966],
+    text: { pl: {
+      title: "Seria ataków Karola Kota",
+      summary: "Sprawa dotyczyła ataków na mieszkańców Krakowa. Sąd przypisał Karolowi Kotowi dwa zabójstwa i szereg innych czynów.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Karol_Kot_(morderca)"],
+  },
+  {
+    id: "zabojstwo-dyrektora-lodzkiego-zus", place: "pl-lodz", category: "homicide", years: [1936],
+    text: { pl: {
+      title: "Zabójstwo dyrektora łódzkiego ZUS",
+      summary: "W holu łódzkiej centrali ZUS śmiertelnie postrzelono dyrektora placówki, Władysława Wąsowicza.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Mieczys%C5%82aw_Macander"],
+  },
+  {
+    id: "zabojstwo-waclawa-macocha", place: "pl-czestochowa", category: "homicide", years: [1910],
+    text: { pl: {
+      title: "Zabójstwo Wacława Macocha",
+      summary: "Odkrycie ciała w okolicy Częstochowy doprowadziło do procesu paulina Damazego Macocha. Proces szeroko relacjonowała prasa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Damazy_Macoch"],
+  },
+  {
+    id: "zabojstwo-milicjanta-zdzislawa-leckiego", place: "pl-warszawa", category: "homicide", years: [1955],
+    text: { pl: {
+      title: "Zabójstwo milicjanta Zdzisława Łęckiego",
+      summary: "Sprawa śmierci funkcjonariusza i rozbojów Jerzego Paramonowa stała się przedmiotem głośnego procesu w Warszawie.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Jerzy_Paramonow"],
+  },
+  {
+    id: "sprawa-zabojstwa-stanislawa-chrzanowskiego", place: "pl-warszawa", category: "homicide", years: [1910],
+    text: { pl: {
+      title: "Sprawa zabójstwa Stanisława Chrzanowskiego",
+      summary: "Śmierć Stanisława Chrzanowskiego w warszawskim hotelu doprowadziła do wieloletniego procesu jego szwagra, pisarza Bogdana Jaxy-Ronikiera.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Bogdan_Jaxa-Ronikier"],
+  },
+  {
+    id: "seria-zabojstw-na-warszawskiej-woli", place: "pl-warszawa", category: "series", years: [2006, 2007, 2008],
+    text: { pl: {
+      title: "Seria zabójstw na warszawskiej Woli",
+      summary: "Śledztwo połączyło kilka zabójstw popełnionych w Warszawie między 2006 a 2008 r.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Dusiciel_z_Woli"],
+  },
+  {
+    id: "seria-zabojstw-kobiet-w-rejonie-lowicza", place: "pl-lowicz", category: "series", years: [1933],
+    text: { pl: {
+      title: "Seria zabójstw kobiet w rejonie Łowicza",
+      summary: "W 1933 r. seria zabójstw kobiet w Łowiczu i okolicach doprowadziła do procesu Tadeusza Ensztajna.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tadeusz_Ensztajn"],
+  },
+  {
+    id: "seria-zabojstw-w-zarach", place: "pl-zary", category: "series", years: [1969, 1971],
+    text: { pl: {
+      title: "Seria zabójstw w Żarach",
+      summary: "W Żarach w latach 1969–1971 doszło do serii zabójstw. Za te czyny skazano Czesława Musińskiego.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Czes%C5%82aw_Musi%C5%84ski"],
+  },
+  {
+    id: "zabojstwa-w-walimiu", place: "pl-walim", category: "series", years: [1981],
+    text: { pl: {
+      title: "Zabójstwa w Walimiu",
+      summary: "W lutym 1981 r. w Walimiu i okolicy doszło do zabójstw, za które skazano Ryszarda Soboka.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Ryszard_Sobok"],
+  },
+  {
+    id: "seria-zabojstw-zwiazana-ze-stefankowicami", place: "pl-stefankowice", category: "series", years: [1994, 1997],
+    text: { pl: {
+      title: "Seria zabójstw związana ze Stefankowicami",
+      summary: "Jedna ze zbrodni przypisanych Mariuszowi Sowińskiemu wydarzyła się w Stefankowicach. Seria obejmowała także inne miejscowości.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Mariusz_Sowi%C5%84ski"],
+  },
+  {
+    id: "zabojstwa-grupy-trojanki", place: "pl-augustow", category: "series", years: [1967, 1968, 1971, 1972],
+    text: { pl: {
+      title: "Zabójstwa grupy Trojanki",
+      summary: "Grupa działała na terenie Augustowa i okolic. Jej członkowie zostali skazani za serię zabójstw oraz prób zabójstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Grupa_Trojanki"],
+  },
+  {
+    id: "zabojstwa-starszych-kobiet-w-warszawie", place: "pl-warszawa", category: "series", years: [1998, 1999],
+    text: { pl: {
+      title: "Zabójstwa starszych kobiet w Warszawie",
+      summary: "W ciągu kilku miesięcy w Warszawie zginęło osiem starszych kobiet. Śledztwo powiązało zabójstwa z rozbojami Wiesława Wiszniewskiego.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Wies%C5%82aw_Wiszniewski"],
+  },
+  {
+    id: "zaginiecie-barbary-chrzczonowicz", place: "pl-lodz", category: "missing", years: [1986],
+    text: { pl: {
+      title: "Zaginięcie Barbary Chrzczonowicz",
+      summary: "Łódzka dziennikarka i działaczka kulturalna zaginęła w grudniu 1986 r. W mieszkaniu pozostały jej rzeczy osobiste.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Barbara_Chrzczonowicz"],
+  },
+  {
+    id: "afera-dojlidzka", place: "pl-bialystok", category: "fraud", years: [1922],
+    text: { pl: {
+      title: "Afera dojlidzka",
+      summary: "Spór o sprzedaż majątku Dojlidy i warunki jego finansowania stał się jedną z głośnych spraw gospodarczych II Rzeczypospolitej. Dojlidy są dziś częścią Białegostoku.",
+    } },
+    source: ["Polskie Radio 24", "https://polskieradio24.pl/historia/bijatyka-w-sejmie-ii-rp-powodem-afera-ze-sprzedaza-ziemi"],
+  },
+  {
+    id: "afera-zyrardowska", place: "pl-zyrardow", category: "fraud", years: [1923],
+    text: { pl: {
+      title: "Afera żyrardowska",
+      summary: "Sprzedaż i zarządzanie zakładami włókienniczymi w Żyrardowie wywołały wieloletni spór o wyprowadzanie majątku przedsiębiorstwa.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Afera_%C5%BCyrardowska"],
+  },
+  {
+    id: "sprawa-galicyjskiego-trustu-kapitalowo-inwestycyjnego", place: "pl-rzeszow", category: "fraud", years: [1991, 1992, 1993, 1994],
+    text: { pl: {
+      title: "Sprawa Galicyjskiego Trustu Kapitałowo-Inwestycyjnego",
+      summary: "Parabank z siedzibą w Rzeszowie obiecywał zyski klientom. Jego upadek ujawnił mechanizm piramidy finansowej.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Galicyjski_Trust_Kapita%C5%82owo-Inwestycyjny"],
+  },
+  {
+    id: "sprawa-skok-wolomin", place: "pl-wolomin", category: "fraud", years: [2014],
+    text: { pl: {
+      title: "Sprawa SKOK Wołomin",
+      summary: "Po upadku kasy z siedzibą w Wołominie prokuratura badała m.in. wyłudzanie pożyczek i sposób nadzoru nad instytucją.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Sp%C3%B3%C5%82dzielcza_Kasa_Oszcz%C4%99dno%C5%9Bciowo-Kredytowa_w_Wo%C5%82ominie"],
+  },
+  {
+    id: "przeciek-starachowicki", place: "pl-starachowice", category: "justice", years: [2003],
+    text: { pl: {
+      title: "Przeciek starachowicki",
+      summary: "Ujawnienie przecieku dotyczącego planowanej akcji policji w Starachowicach doprowadziło do procesu polityków i innych osób związanych ze sprawą.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Afera_starachowicka"],
+  },
+  {
+    id: "sprawa-karna-po-publikacjach-o-olsztynskim-magistracie", place: "pl-olsztyn", category: "justice", years: [2008],
+    text: { pl: {
+      title: "Sprawa karna po publikacjach o olsztyńskim magistracie",
+      summary: "Publikacja o skargach pracownic olsztyńskiego urzędu doprowadziła do postępowania i wieloletniego procesu byłego prezydenta miasta.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Seksafera_w_Urz%C4%99dzie_Miasta_w_Olsztynie"],
+  },
+  {
+    id: "sledztwo-w-sprawie-ustawiania-meczow", place: "pl-wroclaw", category: "justice", years: [2005],
+    text: { pl: {
+      title: "Śledztwo w sprawie ustawiania meczów",
+      summary: "Sprawa dotycząca ustawiania meczów rozrosła się od wątków związanych z wrocławskim Polarem do wieloletnich postępowań w całym kraju.",
+    } },
+    source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Afera_korupcyjna_w_polskiej_pi%C5%82ce_no%C5%BCnej"],
+  },
+  {
+    id: "zabojstwo-w-mikuszewie", place: "pl-mikuszewo", category: "homicide", years: [1994],
+    text: { pl: {
+      title: "Zabójstwo w Mikuszewie",
+      summary: "Po latach śledczy wrócili do sprawy kobiety zabitej w Mikuszewie. Porównanie śladów biologicznych przyczyniło się do postawienia zarzutu w 2020 r.",
+    } },
+    source: ["Prokuratura Krajowa", "https://www.gov.pl/web/prokuratura-krajowa/rozwiazanie-sprawy-zabojstwa-sprzed-26-lat"],
+  },
+  {
+    id: "zaginiecie-i-zabojstwo-w-pieszycach", place: "pl-pieszyce", category: "homicide", years: [2009],
+    text: { pl: {
+      title: "Zaginięcie i zabójstwo w Pieszycach",
+      summary: "Młody mężczyzna zaginął w Pieszycach w 2009 r. Jedenaście lat później badania DNA potwierdziły tożsamość odnalezionych szczątków.",
+    } },
+    source: ["Policja Dolnośląska", "https://dolnoslaska.policja.gov.pl/wr1/aktualnosci/biezace-inf/21861,Sprawa-jak-z-Archiwum-X-Po-10-latach-wytezonej-pracy-policjanci-z-Bielawy-dotarl.html"],
+  },
+  {
+    id: "zabojstwo-mezczyzny-w-zabrzu", place: "pl-zabrze", category: "homicide", years: [2005],
+    text: { pl: {
+      title: "Zabójstwo mężczyzny w Zabrzu",
+      summary: "Po odnalezieniu ciała w lesie w Zabrzu wszczęto śledztwo. Zespół Archiwum X wznowił analizę i w 2023 r. prokuratura postawiła zarzuty trzem osobom.",
+    } },
+    source: ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/358234,Policjanci-ze-slaskiego-Archiwum-X-rozwiklali-zagadke-zabojstwa-sprzed-17-lat.html"],
+  },
+  {
+    id: "zabojstwo-heleny-sz", place: "pl-bialystok", category: "homicide", years: [2004],
+    text: { pl: {
+      title: "Zabójstwo Heleny Sz.",
+      summary: "W 2004 r. w Białymstoku zamordowano 82-letnią kobietę. Policja przypomniała sprawę w ramach Archiwum X i zwróciła się o informacje.",
+    } },
+    source: ["Komenda Główna Policji, Archiwum X", "https://policja.pl/pol/dzialania-policji/archiwum-x/nasze-sprawy/207333,Zabojstwo-82-letniej-Heleny-Sz-przy-ul-Traugutta-w-Bialymstoku-2004-r.html"],
+  },
+  {
+    id: "zabojstwo-iwony-k-pod-monkami", place: "pl-hornostaje", category: "homicide", years: [1988],
+    text: { pl: {
+      title: "Zabójstwo Iwony K. pod Mońkami",
+      summary: "Ciało 21-letniej kobiety znaleziono w pobliżu torów na trasie Mońki–Grajewo. Policja ustaliła po latach, że świadek widział ją idącą w kierunku Hornostajów.",
+    } },
+    source: ["Komenda Główna Policji, Archiwum X", "https://policja.pl/pol/dzialania-policji/archiwum-x/nasze-sprawy/206816,Zabojstwo-21-letniej-Iwony-K-przy-linii-kolejowej-Monki-Grajewo-1988-r.html"],
+  },
+  {
+    id: "zabojstwo-mysliwego-romana-k", place: "pl-gasiorowo", category: "homicide", years: [1997],
+    text: { pl: {
+      title: "Zabójstwo myśliwego Romana K.",
+      summary: "W rejonie Gąsiorowa i Podgórza przeprowadzono poszukiwania zaginionego myśliwego. Po odnalezieniu ciała policja prowadziła śledztwo i apelowała o informacje od świadków.",
+    } },
+    source: ["Komenda Główna Policji, Archiwum X", "https://policja.pl/pol/dzialania-policji/archiwum-x/nasze-sprawy/206849,Brutalne-zabojstwo-35-letniego-mysliwego-Romana-K-Gasiorowo-Podgorze-gm-Zareby-K.html"],
+  },
+  {
+    id: "zabojstwo-zygmunta-t", place: "pl-lublin", category: "homicide", years: [1992],
+    text: { pl: {
+      title: "Zabójstwo Zygmunta T.",
+      summary: "Po zabójstwie 60-letniego mieszkańca Lublina śledczy sporządzili portrety pamięciowe trzech osób, które mogły mieć związek ze sprawą.",
+    } },
+    source: ["Komenda Główna Policji, Archiwum X", "https://policja.pl/pol/dzialania-policji/archiwum-x/nasze-sprawy/37315,Zabojstwo-60-letniego-Zygmunta-T-z-Lublina-1992-r.html"],
+  },
+  {
+    id: "zabojstwo-seniorki-w-chorzowie", place: "pl-chorzow", category: "homicide", years: [1980],
+    text: { pl: {
+      title: "Zabójstwo seniorki w Chorzowie",
+      summary: "Kobietę znaleziono martwą w splądrowanym mieszkaniu w Chorzowie. Po ponownej analizie sprawy śledczy przedstawili zarzut w 2007 r.",
+    } },
+    source: ["Policja", "https://policja.pl/pol/aktualnosci/11960,Rozwiazana-zagadka-zabojstwa-sprzed-27-lat.html"],
+  },
+  {
+    id: "zabojstwo-piotra-w-w-warszawie", place: "pl-warszawa", category: "homicide", years: [1998],
+    text: { pl: {
+      title: "Zabójstwo Piotra W. w Warszawie",
+      summary: "Stołeczne śledztwo dotyczyło zabójstwa mężczyzny w 1998 r. Funkcjonariusze Archiwum X w 2024 r. zatrzymali podejrzanego.",
+    } },
+    source: ["Komenda Główna Policji, Archiwum X", "https://policja.pl/pol/dzialania-policji/archiwum-x/aktualnosci/243504,Policjanci-quotArchiwum-Xquot-Komendy-Glownej-Policji-rozwiklali-sprawe-zabojstw.html"],
+  },
+  {
+    id: "sprawa-darii-relugi", place: "pl-gdansk", category: "homicide", years: [1995],
+    text: { pl: {
+      title: "Sprawa Darii Relugi",
+      summary: "Nastolatka z Gdańska wyszła rano pobiegać i została zamordowana. Biegli porównywali jej sprawę z innymi zabójstwami na Pomorzu.",
+    } },
+    source: ["Onet, reportaż o śledztwach", "https://wiadomosci.onet.pl/krakow/niewyjasnione-morderstwa-sprzed-lat-bliscy-nadal-czekaja-na-poznanie-prawdy/r0fdh63"],
+  },
+  {
+    id: "sprawa-magdaleny-czechowskiej", place: "pl-kielce", category: "homicide", years: [2007],
+    text: { pl: {
+      title: "Sprawa Magdaleny Czechowskiej",
+      summary: "Jedenastoletnia Magda zniknęła po powrocie do Kielc. Przebieg jej ostatniej zarejestrowanej drogi odtworzono dzięki monitoringowi w rejonie dworca.",
+    } },
+    source: ["Onet, reportaż o śledztwach", "https://wiadomosci.onet.pl/krakow/niewyjasnione-morderstwa-sprzed-lat-bliscy-nadal-czekaja-na-poznanie-prawdy/r0fdh63"],
+  },
+  {
+    id: "zabojstwo-elizawiety-w-warszawie", place: "pl-warszawa", category: "homicide", years: [2024],
+    text: { pl: {
+      title: "Zabójstwo Elizawiety w Warszawie",
+      summary: "Kobieta została zaatakowana w centrum Warszawy i zmarła w szpitalu. Po jej śmierci odbyły się marsze milczenia.",
+    } },
+    source: ["Raport Warszawski", "https://www.raportwarszawski.pl/artykul/2009,ciemna-strona-miasta-najglosniejsze-sprawy-kryminalne-w-2024-roku-w-warszawie"],
+  },
+  {
+    id: "sprawa-zabojstw-w-pustostanie-na-woli", place: "pl-warszawa", category: "homicide", years: [2024],
+    text: { pl: {
+      title: "Sprawa zabójstw w pustostanie na Woli",
+      summary: "Po odkryciu ciał w opuszczonym budynku na Woli prokuratura skierowała do sądu pierwszy akt oskarżenia dotyczący dwóch zabójstw.",
+    } },
+    source: ["Prokuratura Krajowa", "https://www.gov.pl/web/prokuratura-krajowa/pierwszy-akt-oskarzenia-w-sprawie-zabojstw-w-pustostanie-przy-ul-grzybowskiej-71"],
+  },
+  {
+    id: "zabojstwo-seniora-w-gdansku-brzeznie", place: "pl-gdansk", category: "homicide", years: [2025],
+    text: { pl: {
+      title: "Zabójstwo seniora w Gdańsku Brzeźnie",
+      summary: "Po śmierci 78-letniego mężczyzny w Brzeźnie prokuratura oskarżyła trzy osoby. Sąd okręgowy ogłosił wyrok skazujący.",
+    } },
+    source: ["Prokuratura Okręgowa w Gdańsku", "https://www.gov.pl/web/po-gdansk/zapadl-wyrok-w-sprawie-o-zabojstwo-78-letniego-mezczyzny-w-gdansku-brzeznie"],
+  },
+  {
+    id: "pozar-escape-roomu-w-koszalinie", place: "pl-koszalin", category: "justice", years: [2019],
+    text: { pl: {
+      title: "Pożar escape roomu w Koszalinie",
+      summary: "W pożarze lokalu rozrywkowego zginęło pięć nastolatek. W postępowaniu badano, kto odpowiadał za warunki bezpieczeństwa w lokalu.",
+    } },
+    source: ["Policja Zachodniopomorska", "https://zachodniopomorska.policja.gov.pl/sz/aktualnosci/aktualnosci/22608,Podejrzany-w-sprawie-pozaru-w-Koszalinie-tymczasowo-aresztowany.html"],
+  },
+  {
+    id: "smierc-nastolatki-z-mlawy", place: "pl-mlawa", category: "homicide", years: [2025],
+    text: { pl: {
+      title: "Śmierć nastolatki z Mławy",
+      summary: "Po kilku dniach poszukiwań 16-latki odnaleziono jej ciało. W sprawie wydano list gończy i europejski nakaz aresztowania.",
+    } },
+    source: ["Policja Mazowiecka", "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/115572,Tragiczny-final-poszukiwan-16-latki-z-Mlawy.html"],
+  },
+  {
+    id: "podwojne-zabojstwo-w-starej-wsi", place: "pl-stara-wies", category: "homicide", years: [2025],
+    text: { pl: {
+      title: "Podwójne zabójstwo w Starej Wsi",
+      summary: "W strzelaninie w Starej Wsi zginęły dwie osoby, a trzecia została ranna. Policja rozpoczęła szeroko zakrojone poszukiwania mężczyzny związanego z atakiem.",
+    } },
+    source: ["Policja Małopolska", "https://malopolska.policja.gov.pl/krk/aktualnosci/aktualnosci/60639,Zakonczyla-sie-policyjna-operacja-zwiazana-z-poszukiwaniami-57-latka.html"],
+  },
+  {
+    id: "sprawa-zawalenia-budynku-w-szczyrku", place: "pl-szczyrk", category: "justice", years: [2019],
+    text: { pl: {
+      title: "Sprawa zawalenia budynku w Szczyrku",
+      summary: "W następstwie pożaru i zawalenia się domu w Szczyrku zginęło osiem osób. Prokuratura prowadziła postępowanie w sprawie sprowadzenia katastrofy.",
+    } },
+    source: ["Prokuratura Okręgowa w Bielsku-Białej", "https://www.gov.pl/web/po-bielsko-biala/katastrofa-w-szczyrku"],
+  },
+  {
+    id: "zabojstwo-izabeli-strzalkowskiej", place: "pl-gdynia", category: "homicide", years: [2011],
+    text: { pl: {
+      title: "Zabójstwo Izabeli Strzałkowskiej",
+      summary: "W Gdyni zginęła trzynastoletnia dziewczynka. Badania genetyczne po latach doprowadziły do zatrzymania podejrzanego.",
+    } },
+    source: ["Instytut Ekspertyz Sądowych", "https://www.gov.pl/web/ies/przelom-w-sprawie-zabojstwa-izabeli-strzalkowskiej---badania-genetyczne-z-udzialem-bieglych-ies"],
+  },
+  {
+    id: "zabojstwo-kristiny-z-mrowin", place: "pl-mrowiny", category: "homicide", years: [2019],
+    text: { pl: {
+      title: "Zabójstwo Kristiny z Mrowin",
+      summary: "Śmierć dziesięcioletniej dziewczynki z Mrowin doprowadziła do głośnego postępowania. Rzecznik Praw Obywatelskich przyglądał się także okolicznościom zatrzymania podejrzanego.",
+    } },
+    source: ["Rzecznik Praw Obywatelskich", "https://www.rpo.gov.pl/sites/default/files/INFORMACJA%20RPO%202019.pdf#page=72"],
+  },
+  {
+    id: "zaginiecie-anny-jalowiczor", place: "pl-simoradz", category: "missing", years: [1995],
+    text: { pl: {
+      title: "Zaginięcie Anny Jałowiczor",
+      summary: "Dziesięcioletnią Anię widziano po raz ostatni w Simoradzu po zabawie karnawałowej. Policja przypomniała jej historię w kampanii o zaginionych dzieciach.",
+    } },
+    source: ["Policja, kampania #zaginioneNIEzapomniane", "https://tuchola.policja.gov.pl/k43/informacje/wiadomosci/159002,zaginioneNIEzapomniane-kampania-ktora-przywraca-twarze-i-pamiec.html"],
+  },
+  {
+    id: "zaginiecie-ewy-wolynskiej", place: "pl-karlino", category: "missing", years: [2002],
+    text: { pl: {
+      title: "Zaginięcie Ewy Wołyńskiej",
+      summary: "Ewa Wołyńska zniknęła z podwórka w Karlinie nad Parsętą. Jej sprawę przypomniano w policyjnej kampanii dotyczącej wieloletnich zaginięć dzieci.",
+    } },
+    source: ["Policja, kampania #zaginioneNIEzapomniane", "https://tuchola.policja.gov.pl/k43/informacje/wiadomosci/159002,zaginioneNIEzapomniane-kampania-ktora-przywraca-twarze-i-pamiec.html"],
+  },
+  {
+    id: "kradziez-obrazu-moneta-plaza-w-pourville", place: "pl-poznan", category: "robbery", years: [2000],
+    text: { pl: {
+      title: "Kradzież obrazu Moneta „Plaża w Pourville”",
+      summary: "Obraz zniknął z Muzeum Narodowego w Poznaniu. Policja odzyskała go po niemal dziesięciu latach.",
+    } },
+    source: ["Muzeum Narodowe w Poznaniu", "https://mnp.art.pl/claude-monet-plaza-w-pourville-1882"],
+  },
+  {
+    id: "kradziez-obrazu-bruegla-w-gdansku", place: "pl-gdansk", category: "robbery", years: [1974],
+    text: { pl: {
+      title: "Kradzież obrazu Bruegla w Gdańsku",
+      summary: "Z Muzeum Narodowego w Gdańsku skradziono obraz znany jako „Kobieta przenosząca żar”. Sprawę przypominał policyjny miesięcznik w materiale o kradzieżach sztuki.",
+    } },
+    source: ["Miesięcznik „Policja 997”", "https://gazeta.policja.pl/download/7/31052/nr20listopad2006r.pdf#page=38"],
+  },
+  {
+    id: "kradziez-portretu-jozefa-chelmonskiego", place: "pl-skierniewice", category: "robbery", years: [1991],
+    text: { pl: {
+      title: "Kradzież „Portretu Józefa Chełmońskiego”",
+      summary: "Obraz Teodora Alchimowicza skradziono w Skierniewicach. Po dwudziestu dwóch latach dzieło odzyskało Muzeum Sztuki w Łodzi.",
+    } },
+    source: ["Gazeta Policyjna", "https://gazeta.policja.pl/download/7/301993/Nr14specjalny122018.pdf#page=36"],
+  },
+  {
+    id: "zabojstwo-dwoch-policjantow-we-wroclawiu", place: "pl-wroclaw", category: "homicide", years: [2023],
+    text: { pl: {
+      title: "Zabójstwo dwóch policjantów we Wrocławiu",
+      summary: "Dwaj policjanci zostali śmiertelnie postrzeleni w trakcie transportu zatrzymanego. Prokuratura badała osobno również przebieg czynności służbowych.",
+    } },
+    source: ["Prokuratura Krajowa", "https://www.gov.pl/web/prokuratura-krajowa/dolnoslaski-pion-pz-prokuratury-krajowej-przedstawil-zarzuty-niedopelnienia-obowiazkow-sluzbowych-w-zwiazku-z-zabojstwem-policjantow-we-wroclawiu"],
+  },
+  {
+    id: "podwojne-zabojstwo-w-barze-w-piasecznie", place: "pl-piaseczno", category: "homicide", years: [1999],
+    text: { pl: {
+      title: "Podwójne zabójstwo w barze w Piasecznie",
+      summary: "W barze w Piasecznie zginęły dwie osoby. Po dwunastu latach w ramach współpracy międzynarodowej zatrzymano poszukiwanego w tej sprawie mężczyznę.",
+    } },
+    source: ["Komenda Powiatowa Policji w Piasecznie", "https://piaseczno.policja.gov.pl/pp1/aktualnosci/27610,Zatrzymany-ENA-po-12-latach.html"],
   },
 ];
