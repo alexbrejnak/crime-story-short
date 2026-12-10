@@ -56,6 +56,13 @@ function link(label, url, className) {
   return element;
 }
 
+function newTabLink(label, url, className) {
+  const element = link(label, url, className);
+  element.target = '_blank';
+  element.rel = 'noopener';
+  return element;
+}
+
 function fillOptions(select, values, label) {
   for (const value of new Set(values)) select.add(new Option(label(value), value));
 }
@@ -106,10 +113,7 @@ function cardFor(entry) {
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
   if (entry.episode) {
-    const episodeLink = link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode');
-    episodeLink.target = '_blank';
-    episodeLink.rel = 'noopener';
-    actions.append(episodeLink);
+    actions.append(newTabLink('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
   }
   if (map) {
     const button = node('button', 'Pokaż na mapie');
@@ -129,16 +133,16 @@ function cardFor(entry) {
   }
   const sources = node('details');
   const reference = node('p');
-  reference.append(link(...entry.source));
+  reference.append(newTabLink(...entry.source));
   sources.append(node('summary', 'Źródła'), reference);
   if (entry.statusNote) sources.append(node('p', local(entry.statusNote)));
   if (entry.statusSource) {
     const statusReference = node('p');
-    statusReference.append(link(...entry.statusSource));
+    statusReference.append(newTabLink(...entry.statusSource));
     sources.append(statusReference);
   }
   if (entry.episode) {
-    sources.append(link('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
+    sources.append(newTabLink('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
   }
   card.append(metadata, title, caseStatus, node('p', entry.copy.summary), actions, sources);
   return card;
