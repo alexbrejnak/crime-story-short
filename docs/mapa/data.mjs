@@ -1,4 +1,4 @@
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=countries-1';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=countries-2';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
@@ -7,10 +7,14 @@ export const catalog = {
   countries: {
     PL: { pl: 'Polska' },
     AU: { pl: 'Australia' },
+    CA: { pl: 'Kanada' },
+    CZ: { pl: 'Czechy' },
+    DE: { pl: 'Niemcy' },
     FR: { pl: 'Francja' },
     IT: { pl: 'Włochy' },
     JP: { pl: 'Japonia' },
     US: { pl: 'Stany Zjednoczone' },
+    VE: { pl: 'Wenezuela' },
   },
   regions: {
     'PL-32': { pl: 'zachodniopomorskie' },
