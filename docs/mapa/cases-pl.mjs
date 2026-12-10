@@ -432,6 +432,8 @@ export const polishCases = [
   },
   {
     id: "afera-reprywatyzacyjna-w-warszawie", place: "pl-warszawa", category: "justice", years: [2016],
+    statusNote: { pl: "Wykaz sądu z listopada 2026 r. pokazuje rozstrzygnięcia dotyczące poszczególnych nieruchomości, w tym prawomocne orzeczenia." },
+    statusSource: ["WSA w Warszawie – wykaz spraw i orzeczeń", "https://bip.warszawa.wsa.gov.pl/download/attachment/5283/wykaz-spraw-komisji-do-spraw-reprywatyzacji-nieruchomosci-warszawskich-89-stan-na-dzien-06112026-r.pdf?v=1793975987"],
     text: { pl: {
       title: "Afera reprywatyzacyjna w Warszawie",
       summary: "Spory o zwroty warszawskich nieruchomości i decyzje urzędników doprowadziły do postępowań i powołania komisji weryfikacyjnej.",
@@ -1253,8 +1255,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-skok-wolomin", place: "pl-wolomin", category: "fraud", years: [2014],
-    statusNote: { pl: "Sprawa obejmuje odrębne postępowania. Cytowany wyrok dotyczył wątku prania pieniędzy." },
-    statusSource: ["PAP – wyrok w wątku prania pieniędzy", "https://www.pap.pl/aktualnosci/afera-skok-wolomin-jest-wyrok-ws-wyprania-ok-350-mln-zl"],
+    statusNote: { pl: "W 2026 r. zapadł prawomocny wyrok uniewinniający w sprawie jednej z pożyczek. Inne wątki afery były przedmiotem odrębnych procesów." },
+    statusSource: ["Rzeczpospolita – prawomocny wyrok w sprawie pożyczki", "https://www.rp.pl/prawo-karne/art44451041-michal-wisniewski-uniewinniony-w-sprawie-skok-wolomin-wyrok-prawomocny"],
     text: { pl: {
       title: "Sprawa SKOK Wołomin",
       summary: "Po upadku kasy z siedzibą w Wołominie prokuratura badała m.in. wyłudzanie pożyczek i sposób nadzoru nad instytucją.",
@@ -1305,6 +1307,8 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-i-zabojstwo-w-pieszycach", place: "pl-pieszyce", category: "homicide", years: [2009],
+    statusNote: { pl: "W maju 2021 r. Sąd Okręgowy w Świdnicy wydał wyrok. Dostępna relacja nie potwierdza jego prawomocności." },
+    statusSource: ["TV Sudecka – relacja z udziałem prokuratora", "https://www.tvsudecka.pl/artykul/18084,zapadl-wyrok-w-sprawie-zabojstwa-mieszkanca-pieszyc-aktualizacja-wideo"],
     text: { pl: {
       title: "Zaginięcie i zabójstwo w Pieszycach",
       summary: "Młody mężczyzna zaginął w Pieszycach w 2009 r. Jedenaście lat później badania DNA potwierdziły tożsamość odnalezionych szczątków.",
@@ -1357,6 +1361,9 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-seniorki-w-chorzowie", place: "pl-chorzow", category: "homicide", years: [1980],
+    status: "resolved",
+    statusNote: { pl: "Po wznowieniu śledztwa sąd skazał oskarżonego na 15 lat więzienia." },
+    statusSource: ["Policja 997 – wynik procesu", "https://gazeta.policja.pl/download/7/266806/Nr1011specjalny122017.pdf#page=69"],
     text: { pl: {
       title: "Zabójstwo seniorki w Chorzowie",
       summary: "Kobietę znaleziono martwą w splądrowanym mieszkaniu w Chorzowie. Po ponownej analizie sprawy śledczy przedstawili zarzut w 2007 r.",
@@ -1421,7 +1428,8 @@ export const polishCases = [
   },
   {
     id: "pozar-escape-roomu-w-koszalinie", place: "pl-koszalin", category: "justice", years: [2019],
-    statusSource: ["Radio Szczecin – postępowanie apelacyjne", "https://radioszczecin.pl/1%2C514951%2Ctragiczny-pozar-w-escape-roomie-konczy-sie-proce"],
+    statusNote: { pl: "Rozprawa apelacyjna 9 grudnia 2026 r. zakończyła się bez ogłoszenia wyroku." },
+    statusSource: ["TVP Szczecin – przebieg rozprawy apelacyjnej", "https://szczecin.tvp.pl/96960926/sprawa-escape-roomu-apelacja-bez-rozstrzygniecia"],
     text: { pl: {
       title: "Pożar escape roomu w Koszalinie",
       summary: "W pożarze lokalu rozrywkowego zginęło pięć nastolatek. W postępowaniu badano, kto odpowiadał za warunki bezpieczeństwa w lokalu.",
@@ -1440,6 +1448,8 @@ export const polishCases = [
   },
   {
     id: "podwojne-zabojstwo-w-starej-wsi", place: "pl-stara-wies", category: "homicide", years: [2025],
+    statusNote: { pl: "W 2026 r. prokuratura otrzymała wyniki ekspertyz. W opublikowanej relacji śledztwo nadal trwało." },
+    statusSource: ["Radio Kraków – informacje prokuratury o śledztwie", "https://radiokrakow.pl/wiadomosci/nowy-sacz/biegli-potwierdzili-autentycznosc-listu-zabojcy-ze-starej-wsi-rozpoczyna-sie-kolejny-etap-sledztwa/177489"],
     text: { pl: {
       title: "Podwójne zabójstwo w Starej Wsi",
       summary: "W strzelaninie w Starej Wsi zginęły dwie osoby, a trzecia została ranna. Policja rozpoczęła szeroko zakrojone poszukiwania mężczyzny związanego z atakiem.",
@@ -1506,6 +1516,8 @@ export const polishCases = [
   },
   {
     id: "kradziez-obrazu-bruegla-w-gdansku", place: "pl-gdansk", category: "robbery", years: [1974],
+    statusNote: { pl: "Po odnalezieniu obrazu w Holandii prokuratura wszczęła śledztwo. Komunikat nie wskazuje sprawcy kradzieży." },
+    statusSource: ["Prokuratura Okręgowa w Gdańsku – wszczęcie śledztwa", "https://www.gov.pl/web/po-gdansk/prokurator-wszczal-sledztwo-w-zwiazku-z-odnalezieniem-skradzionego-z-muzeum-narodowego-w-gdansku-obrazu-kobieta-przenoszaca-zar-autorstwa-pietera-brueghla"],
     text: { pl: {
       title: "Kradzież obrazu Bruegla w Gdańsku",
       summary: "Z Muzeum Narodowego w Gdańsku skradziono obraz znany jako „Kobieta przenosząca żar”. Sprawę przypominał policyjny miesięcznik w materiale o kradzieżach sztuki.",
@@ -1518,7 +1530,7 @@ export const polishCases = [
     statusSource: ["Policja – komunikat o odzyskaniu obrazu", "https://www.policja.pl/pol/aktualnosci/88155%2CZabytkowy-quotPortret-Jozefa-Chelmonskiegoquot-wrocil-do-muzeum.html"],
     text: { pl: {
       title: "Kradzież „Portretu Józefa Chełmońskiego”",
-      summary: "Obraz Teodora Alchimowicza skradziono w Skierniewicach. Po dwudziestu dwóch latach dzieło odzyskało Muzeum Sztuki w Łodzi.",
+      summary: "Obraz Kazimierza Alchimowicza skradziono w Skierniewicach. Po dwudziestu dwóch latach dzieło odzyskało Muzeum Sztuki w Łodzi.",
     } },
     source: ["Gazeta Policyjna", "https://gazeta.policja.pl/download/7/301993/Nr14specjalny122018.pdf#page=36"],
   },

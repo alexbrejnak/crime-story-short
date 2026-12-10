@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs?v=status-2';
+import { catalog } from './data.mjs?v=status-3';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];

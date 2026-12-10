@@ -1,4 +1,4 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-2';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-3';
 
 export const catalog = {
   schemaVersion: 1,
@@ -59,7 +59,8 @@ export const catalog = {
     },
     {
       id: 'kamilek', place: 'pl-czestochowa', category: 'homicide', years: [2023],
-      statusSource: ["Rzeczpospolita – apelacja od wyroku", "https://www.rp.pl/prawo-karne/art45533291-jest-apelacja-ws-smierci-kamilka-z-czestochowy-prokurator-zbyt-lagodne-kary-dla-winnych"],
+      statusNote: { pl: "Prokuratura złożyła apelację od wyroku pierwszej instancji." },
+      statusSource: ["Rzeczpospolita – apelacja prokuratury", "https://www.rp.pl/prawo-karne/art45533291-jest-apelacja-ws-smierci-kamilka-z-czestochowy-prokurator-zbyt-lagodne-kary-dla-winnych"],
       episode: 'NkbESIL6W1k',
       text: { pl: { title: 'Sprawa Kamilka', summary: 'Sprawa śmierci ośmioletniego Kamila z Częstochowy w 2023 r. Rzecznik Praw Dziecka informował o przebiegu procesu.' } },
       source: ['Rzecznik Praw Dziecka (informacja dla Sejmu)', 'https://orka.sejm.gov.pl/Druki10ka.nsf/0/B1BBF0E3D0A57A19C1258DD9003D4556/%24File/2425.pdf#page=63'],
