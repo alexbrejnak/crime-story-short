@@ -1,0 +1,167 @@
+import { catalog } from './data.mjs';
+
+const locale = document.documentElement.lang;
+const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
+const normalize = text => String(text).toLocaleLowerCase(locale).normalize('NFD')
+  .replace(/\p{Diacritic}/gu, '').replaceAll('ł', 'l');
+const cases = catalog.cases.map(entry => ({
+  ...entry,
+  location: catalog.places[entry.place],
+  copy: local(entry.text),
+})).filter(entry => entry.location.country === 'PL')
+  .sort((a, b) => Math.max(...b.years) - Math.max(...a.years));
+const regionName = id => local(catalog.regions[id]);
+const categoryName = id => local(catalog.categories[id]);
+const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
+const byId = id => document.getElementById(id);
+const query = byId('query');
+const region = byId('region');
+const category = byId('category');
+const year = byId('year');
+const cards = byId('cards');
+const mapStatus = byId('map-status');
+const leaflet = window.L;
+const bounds = [[49.0, 14.1], [54.85, 24.15]];
+const tiles = {
+  url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  options: {
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19,
+    referrerPolicy: 'strict-origin-when-cross-origin',
+  },
+};
+let map;
+let markers;
+
+function node(tag, label, className) {
+  const element = document.createElement(tag);
+  if (label) element.textContent = label;
+  if (className) element.className = className;
+  return element;
+}
+
+function link(label, url, className) {
+  const element = node('a', label, className);
+  element.href = url;
+  return element;
+}
+
+function fillOptions(select, values, label) {
+  for (const value of new Set(values)) select.add(new Option(label(value), value));
+}
+
+fillOptions(region, cases.map(entry => entry.location.region)
+  .sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
+fillOptions(category, cases.map(entry => entry.category)
+  .sort((a, b) => categoryName(a).localeCompare(categoryName(b), locale)), categoryName);
+fillOptions(year, cases.flatMap(entry => entry.years).sort((a, b) => b - a), String);
+
+function selectCase(entry) {
+  const card = byId(entry.id);
+  cards.querySelector('.selected')?.classList.remove('selected');
+  card.classList.add('selected');
+  card.focus({ preventScroll: true });
+  card.scrollIntoView({ block: 'nearest' });
+}
+
+function cardFor(entry) {
+  const card = node('article', null, 'card');
+  card.id = entry.id;
+  card.tabIndex = -1;
+  const title = node('h3', entry.copy.title);
+  const metadata = node('p', `${local(entry.location.name)} · ${regionName(entry.location.region)} · ${yearLabel(entry.years)} · ${categoryName(entry.category)}`, 'metadata');
+  const actions = node('div', null, 'actions');
+  actions.append(link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+  if (map) {
+    const button = node('button', 'Pokaż na mapie');
+    button.type = 'button';
+    button.addEventListener('click', () => {
+      map.setView(entry.location.center, 9);
+      byId('map').scrollIntoView({ block: 'nearest' });
+      markers.getLayers().find(marker => marker.options.place === entry.place)?.openPopup();
+    });
+    actions.append(button);
+  }
+  const sources = node('details');
+  const reference = node('p');
+  reference.append(link(...entry.source));
+  sources.append(node('summary', 'Źródła'),
+    reference,
+    link('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
+  card.append(metadata, title, node('p', entry.copy.summary), actions, sources);
+  return card;
+}
+
+function renderMarkers(results) {
+  if (!markers) return;
+  markers.clearLayers();
+  const byPlace = new Map();
+  for (const entry of results) {
+    if (!byPlace.has(entry.place)) byPlace.set(entry.place, []);
+    byPlace.get(entry.place).push(entry);
+  }
+  for (const entries of byPlace.values()) {
+    const { place, location } = entries[0];
+    const name = local(location.name);
+    const popup = node('div');
+    popup.append(node('strong', name));
+    for (const entry of entries) {
+      const row = node('p');
+      const anchor = link(entry.copy.title, `#${entry.id}`);
+      anchor.addEventListener('click', event => {
+        event.preventDefault();
+        selectCase(entry);
+      });
+      row.append(anchor);
+      popup.append(row);
+    }
+    const icon = leaflet.divIcon({
+      className: 'pin', html: String(entries.length), iconSize: [27, 27], iconAnchor: [13, 13],
+    });
+    const marker = leaflet.marker(location.center, { icon, title: name, place }).bindPopup(popup);
+    markers.addLayer(marker);
+    marker.getElement()?.setAttribute('aria-label', name);
+  }
+}
+
+function render() {
+  const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+  const results = cases.filter(entry => {
+    const searchable = normalize([
+      entry.copy.title, entry.copy.summary, local(entry.location.name),
+      regionName(entry.location.region), categoryName(entry.category), ...entry.years,
+    ].join(' '));
+    return words.every(word => searchable.includes(word))
+      && (!region.value || entry.location.region === region.value)
+      && (!category.value || entry.category === category.value)
+      && (!year.value || entry.years.includes(Number(year.value)));
+  });
+  byId('count').textContent = `${results.length} / ${cases.length}`;
+  cards.replaceChildren(...results.map(cardFor));
+  if (!results.length) cards.append(node('p', 'Brak spraw pasujących do filtrów.', 'empty'));
+  renderMarkers(results);
+}
+
+if (leaflet) {
+  map = leaflet.map('map', { scrollWheelZoom: false });
+  map.attributionControl.setPrefix(false);
+  map.fitBounds(bounds, { padding: [12, 12] });
+  const tileLayer = leaflet.tileLayer(tiles.url, tiles.options).addTo(map);
+  tileLayer.on('tileerror', () => {
+    mapStatus.hidden = false;
+    mapStatus.textContent = 'Część podkładu mapy może być niedostępna. Lista spraw jest dostępna.';
+  });
+  tileLayer.on('tileload', () => { mapStatus.hidden = true; });
+  markers = leaflet.layerGroup().addTo(map);
+  byId('overview').disabled = false;
+  byId('overview').addEventListener('click', () => map.fitBounds(bounds, { padding: [12, 12] }));
+} else {
+  byId('map').hidden = true;
+  mapStatus.hidden = false;
+  mapStatus.textContent = 'Mapa jest chwilowo niedostępna. Skorzystaj z listy spraw.';
+}
+const form = byId('filters');
+form.addEventListener('submit', event => event.preventDefault());
+form.addEventListener('input', render);
+form.addEventListener('reset', () => setTimeout(render, 0));
+render();
