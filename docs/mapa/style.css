@@ -23,7 +23,7 @@ a:hover { color: var(--red); }
 h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 6.5rem); line-height: .87; text-transform: uppercase; letter-spacing: -.075em; font-weight: 950; }
 h1 em { color: var(--red); font-style: normal; }
 .intro p { margin: 0; color: var(--muted); max-width: 34ch; }
-form { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) auto; gap: .6rem; align-items: end; padding: .8rem; background: var(--panel); border: 1px solid var(--line); border-radius: .65rem; margin-bottom: .85rem; }
+form { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)) minmax(10rem, 1fr) auto; gap: .6rem; align-items: end; padding: .8rem; background: var(--panel); border: 1px solid var(--line); border-radius: .65rem; margin-bottom: .85rem; }
 label { display: grid; gap: .25rem; font-size: .8rem; font-weight: 650; }
 input, select, button { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; min-height: 2.75rem; padding: .4rem .65rem; min-width: 0; }
 input, select { font-size: .94rem; width: 100%; }
@@ -61,6 +61,7 @@ button:disabled { opacity: .5; cursor: default; }
 #count, .metadata { color: var(--muted); font-size: .82rem; }
 #cards { max-height: clamp(360px, 62vh, 700px); overflow: auto; }
 .card { padding: 1rem; border-top: 1px solid var(--line); scroll-margin: .5rem; }
+.card .case-status { display: inline-block; font-size: .82rem; padding: .18rem .45rem; border: 1px solid var(--line); border-radius: .35rem; }
 .card:target, .card.selected { background: #302129; }
 .card h3 { margin: .2rem 0; line-height: 1.2; }
 .card p { margin: .45rem 0; }

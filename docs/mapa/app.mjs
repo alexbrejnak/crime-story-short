@@ -1,11 +1,18 @@
-import { catalog } from './data.mjs?v=catalog-2';
+import { catalog } from './data.mjs?v=status-1';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
 const normalize = text => String(text).toLocaleLowerCase(locale).normalize('NFD')
   .replace(/\p{Diacritic}/gu, '').replaceAll('ł', 'l');
+const statusLabels = {
+  resolved: { pl: 'Rozwiązane' },
+  unresolved: { pl: 'Niewyjaśnione' },
+  unconfirmed: { pl: 'Brak potwierdzenia' },
+};
+const statusName = value => local(statusLabels[value]);
 const cases = catalog.cases.map(entry => ({
   ...entry,
+  status: entry.status ?? "unconfirmed",
   location: catalog.places[entry.place],
   copy: local(entry.text),
 })).filter(entry => entry.location.country === 'PL')
@@ -18,6 +25,7 @@ const query = byId('query');
 const region = byId('region');
 const category = byId('category');
 const year = byId('year');
+const status = byId('status');
 const episodeOnly = byId('episode-only');
 const cards = byId('cards');
 const mapStatus = byId('map-status');
@@ -51,6 +59,7 @@ function fillOptions(select, values, label) {
   for (const value of new Set(values)) select.add(new Option(label(value), value));
 }
 
+fillOptions(status, Object.keys(statusLabels), statusName);
 fillOptions(region, cases.map(entry => entry.location.region)
   .sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
 fillOptions(category, cases.map(entry => entry.category)
@@ -93,6 +102,7 @@ function cardFor(entry) {
   card.tabIndex = -1;
   const title = node('h3', entry.copy.title);
   const metadata = node('p', `${local(entry.location.name)} · ${regionName(entry.location.region)} · ${yearLabel(entry.years)} · ${categoryName(entry.category)}`, 'metadata');
+  const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
   if (entry.episode) {
     actions.append(link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
@@ -117,10 +127,15 @@ function cardFor(entry) {
   const reference = node('p');
   reference.append(link(...entry.source));
   sources.append(node('summary', 'Źródła'), reference);
+  if (entry.statusSource) {
+    const statusReference = node('p');
+    statusReference.append(link(...entry.statusSource));
+    sources.append(statusReference);
+  }
   if (entry.episode) {
     sources.append(link('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
   }
-  card.append(metadata, title, node('p', entry.copy.summary), actions, sources);
+  card.append(metadata, title, caseStatus, node('p', entry.copy.summary), actions, sources);
   return card;
 }
 
@@ -176,6 +191,7 @@ function render() {
       && (!region.value || entry.location.region === region.value)
       && (!category.value || entry.category === category.value)
       && (!year.value || entry.years.includes(Number(year.value)))
+      && (!status.value || entry.status === status.value)
       && (!episodeOnly.checked || entry.episode);
   });
   byId('count').textContent = `${results.length} / ${cases.length}`;

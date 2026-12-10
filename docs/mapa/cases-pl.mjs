@@ -74,6 +74,7 @@ export const polishPlaces = {
 export const polishCases = [
   {
     id: "zamach-na-gabriela-narutowicza", place: "pl-warszawa", category: "homicide", years: [1922],
+    status: "resolved",
     text: { pl: {
       title: "Zamach na Gabriela Narutowicza",
       summary: "Pierwszy prezydent II Rzeczypospolitej zginął podczas wizyty w warszawskiej Zachęcie.",
@@ -82,6 +83,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-bronislawa-pierackiego", place: "pl-warszawa", category: "homicide", years: [1934],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Bronisława Pierackiego",
       summary: "Minister spraw wewnętrznych Bronisław Pieracki został śmiertelnie postrzelony w Warszawie.",
@@ -90,6 +92,7 @@ export const polishCases = [
   },
   {
     id: "zamach-na-piotra-wojkowa", place: "pl-warszawa", category: "homicide", years: [1927],
+    status: "resolved",
     text: { pl: {
       title: "Zamach na Piotra Wojkowa",
       summary: "Radziecki dyplomata Piotr Wojkow został zastrzelony na warszawskim dworcu.",
@@ -98,6 +101,7 @@ export const polishCases = [
   },
   {
     id: "zamach-na-metropolite-jerzego", place: "pl-warszawa", category: "homicide", years: [1923],
+    status: "resolved",
     text: { pl: {
       title: "Zamach na metropolitę Jerzego",
       summary: "Metropolita prawosławny Jerzy zginął w zamachu w Warszawie.",
@@ -106,6 +110,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-franciszka-koryzmy", place: "pl-warszawa", category: "homicide", years: [1928],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Franciszka Koryzmy",
       summary: "Żandarm Franciszek Koryzma zginął przy warszawskim Belwederze w okolicznościach, których nie wyjaśniono.",
@@ -114,6 +119,7 @@ export const polishCases = [
   },
   {
     id: "zamach-na-pawla-adamowicza", place: "pl-gdansk", category: "homicide", years: [2019],
+    status: "resolved",
     text: { pl: {
       title: "Zamach na Pawła Adamowicza",
       summary: "Prezydent Gdańska został zaatakowany podczas finału Wielkiej Orkiestry Świątecznej Pomocy i zmarł następnego dnia.",
@@ -130,6 +136,7 @@ export const polishCases = [
   },
   {
     id: "wybuch-gazu-w-gdansku-1995", place: "pl-gdansk", category: "homicide", years: [1995],
+    status: "unresolved",
     text: { pl: {
       title: "Wybuch gazu na gdańskim osiedlu Strzyża",
       summary: "Wybuch gazu zniszczył budynek mieszkalny na gdańskim osiedlu Strzyża. Śledczy badali sprawę pod kątem celowego działania.",
@@ -170,6 +177,7 @@ export const polishCases = [
   },
   {
     id: "afera-lowcow-skor", place: "pl-lodz", category: "homicide", years: [2002],
+    status: "resolved",
     text: { pl: {
       title: "Afera „łowców skór”",
       summary: "Reportaż z 2002 r. ujawnił handel informacjami o zgonach w łódzkim pogotowiu. Część spraw dotyczyła zabójstw pacjentów.",
@@ -178,6 +186,7 @@ export const polishCases = [
   },
   {
     id: "atak-na-biuro-poselskie-prawa-i-sprawiedliwosci-w-lodzi", place: "pl-lodz", category: "homicide", years: [2010],
+    status: "resolved",
     text: { pl: {
       title: "Atak na biuro poselskie Prawa i Sprawiedliwości w Łodzi",
       summary: "W ataku na łódzkie biuro poselskie zginął Marek Rosiak, a drugi pracownik został ranny.",
@@ -186,6 +195,7 @@ export const polishCases = [
   },
   {
     id: "dzieciobojstwo-w-lodzi", place: "pl-lodz", category: "homicide", years: [2003],
+    status: "resolved",
     text: { pl: {
       title: "Dzieciobójstwo w Łodzi",
       summary: "Odkrycie ciał dzieci w Łodzi doprowadziło do śledztwa i procesu ich rodziców.",
@@ -194,6 +204,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-madzi-z-sosnowca", place: "pl-sosnowiec", category: "homicide", years: [2012],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Madzi z Sosnowca",
       summary: "Sprawa śmierci dziecka w Sosnowcu zaczęła się od zgłoszenia rzekomego porwania.",
@@ -210,6 +221,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-zabojstwa-krzysztofa-olewnika", place: "pl-swierczynek", category: "kidnapping", years: [2001],
+    status: "resolved",
     text: { pl: {
       title: "Sprawa zabójstwa Krzysztofa Olewnika",
       summary: "Krzysztof Olewnik został uprowadzony ze Świerczynka koło Drobina. Sprawa doprowadziła do zbadania działań instytucji po zgłoszeniu porwania.",
@@ -218,6 +230,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-marka-papaly", place: "pl-warszawa", category: "homicide", years: [1998],
+    status: "unresolved",
+    statusSource: ["TVP Info – decyzja Sądu Najwyższego", "https://www.tvp.info/96852225/zabojstwo-gen-marka-papaly-sad-najwyzszy-zdecydowal-w-sprawie-kasacji-prokuratura-chciala-uchylenia-wyroku-uniewinniajacego-igora-m-ps-patyk"],
     text: { pl: {
       title: "Zabójstwo Marka Papały",
       summary: "Były komendant główny Policji Marek Papała został zastrzelony w Warszawie.",
@@ -226,6 +240,7 @@ export const polishCases = [
   },
   {
     id: "wybuch-gazu-w-poznaniu-2018", place: "pl-poznan", category: "homicide", years: [2018],
+    status: "resolved",
     text: { pl: {
       title: "Wybuch gazu w Poznaniu (2018)",
       summary: "Sprawa zawalenia budynku po wybuchu na poznańskim Dębcu objęła również śledztwo dotyczące zabójstwa.",
@@ -234,6 +249,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-dokonane-przez-kajetana-poznanskiego", place: "pl-warszawa", category: "homicide", years: [2016],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo dokonane przez Kajetana Poznańskiego",
       summary: "Zabójstwo kobiety w Warszawie doprowadziło do międzynarodowych poszukiwań sprawcy.",
@@ -242,6 +258,7 @@ export const polishCases = [
   },
   {
     id: "strzelanina-w-prusicach-2005", place: "pl-prusice", category: "homicide", years: [2005],
+    status: "resolved",
     text: { pl: {
       title: "Strzelanina w Prusicach (2005)",
       summary: "Oficer Straży Granicznej zastrzelił członków swojej rodziny w dolnośląskich Prusicach.",
@@ -250,6 +267,7 @@ export const polishCases = [
   },
   {
     id: "zbrodnia-w-rakowiskach", place: "pl-rakowiska", category: "homicide", years: [2014],
+    status: "resolved",
     text: { pl: {
       title: "Zbrodnia w Rakowiskach",
       summary: "W Rakowiskach na Lubelszczyźnie zamordowano małżeństwo. Sąd skazał dwoje sprawców.",
@@ -258,6 +276,7 @@ export const polishCases = [
   },
   {
     id: "strzelanina-w-zakladzie-karnym-w-sieradzu", place: "pl-sieradz", category: "homicide", years: [2007],
+    status: "resolved",
     text: { pl: {
       title: "Strzelanina w Zakładzie Karnym w Sieradzu",
       summary: "W zakładzie karnym w Sieradzu zginęło trzech policjantów konwojujących zatrzymanego.",
@@ -266,6 +285,7 @@ export const polishCases = [
   },
   {
     id: "zamieszki-w-slupsku", place: "pl-slupsk", category: "justice", years: [1998],
+    status: "resolved",
     text: { pl: {
       title: "Zamieszki w Słupsku",
       summary: "Śmierć Przemysława Czai po interwencji policji przyczyniła się do kilkudniowych protestów w Słupsku.",
@@ -274,6 +294,7 @@ export const polishCases = [
   },
   {
     id: "smierc-igora-stachowiaka", place: "pl-wroclaw", category: "justice", years: [2016],
+    status: "resolved",
     text: { pl: {
       title: "Śmierć Igora Stachowiaka",
       summary: "Igor Stachowiak zmarł po zatrzymaniu i doprowadzeniu na komisariat we Wrocławiu.",
@@ -282,6 +303,7 @@ export const polishCases = [
   },
   {
     id: "napad-na-filie-kredyt-banku-przy-ul-zelaznej-w-warszawie", place: "pl-warszawa", category: "robbery", years: [2001],
+    status: "resolved",
     text: { pl: {
       title: "Napad na Kredyt Bank w Warszawie",
       summary: "W czasie napadu na warszawską filię Kredyt Banku zginęły cztery osoby.",
@@ -290,6 +312,7 @@ export const polishCases = [
   },
   {
     id: "samosad-we-wlodowie", place: "pl-wlodowo", category: "homicide", years: [2005],
+    status: "resolved",
     text: { pl: {
       title: "Samosąd we Włodowie",
       summary: "Śmierć mężczyzny we Włodowie doprowadziła do procesu, w którym badano też zgłoszenia mieszkańców na policję.",
@@ -298,6 +321,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-katarzyny-zowady", place: "pl-krakow", category: "homicide", years: [1998, 1999],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Katarzyny Zowady",
       summary: "Krakowska studentka zaginęła w 1998 r. Na początku następnego roku w Wiśle odnaleziono jej szczątki.",
@@ -314,6 +338,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-bohdana-piaseckiego", place: "pl-warszawa", category: "kidnapping", years: [1957],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Bohdana Piaseckiego",
       summary: "Bohdan Piasecki został uprowadzony w Warszawie. Jego ciało odnaleziono po blisko dwóch latach.",
@@ -322,6 +347,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-zdzislawa-karosa", place: "pl-warszawa", category: "homicide", years: [1982],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Zdzisława Karosa",
       summary: "Funkcjonariusz milicji został śmiertelnie postrzelony podczas próby odebrania mu broni w warszawskim tramwaju.",
@@ -330,6 +356,7 @@ export const polishCases = [
   },
   {
     id: "zbrodnia-pleszewska", place: "pl-fabianow", category: "homicide", years: [1957],
+    status: "resolved",
     text: { pl: {
       title: "Zbrodnia pleszewska",
       summary: "Głośna sprawa zabójstwa w Fabianowie koło Pleszewa przeszła do prasy pod nazwą zbrodni pleszewskiej.",
@@ -338,6 +365,7 @@ export const polishCases = [
   },
   {
     id: "rabunek-na-jasnej-gorze-1909", place: "pl-czestochowa", category: "robbery", years: [1909],
+    status: "unresolved",
     text: { pl: {
       title: "Rabunek na Jasnej Górze (1909)",
       summary: "Z jasnogórskiego sanktuarium zrabowano elementy dekoracji obrazu Matki Boskiej, a sprawa odbiła się szerokim echem.",
@@ -354,6 +382,7 @@ export const polishCases = [
   },
   {
     id: "amber-gold", place: "pl-gdansk", category: "fraud", years: [2012],
+    status: "resolved",
     text: { pl: {
       title: "Amber Gold",
       summary: "Firma z siedzibą w Gdańsku przestała wypłacać klientom środki. Sprawa doprowadziła do procesu i prac sejmowej komisji śledczej.",
@@ -362,6 +391,7 @@ export const polishCases = [
   },
   {
     id: "art-b", place: "pl-cieszyn", category: "fraud", years: [1991],
+    status: "resolved",
     text: { pl: {
       title: "Art-B",
       summary: "Spółka Art-B, która miała siedzibę w Cieszynie, i stosowany przez nią mechanizm rozliczeń bankowych stały się przedmiotem głośnego śledztwa.",
@@ -426,6 +456,7 @@ export const polishCases = [
   },
   {
     id: "bogdan-arnold", place: "pl-katowice", category: "series", years: [1967],
+    status: "resolved",
     text: { pl: {
       title: "Bogdan Arnold",
       summary: "W Katowicach odkryto zbrodnie Bogdana Arnolda, którego następnie skazano za zabójstwa.",
@@ -434,6 +465,7 @@ export const polishCases = [
   },
   {
     id: "wladyslaw-baczynski-morderca", place: "pl-wroclaw", category: "series", years: [1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957],
+    status: "resolved",
     text: { pl: {
       title: "Władysław Baczyński (morderca)",
       summary: "Wrocław był jednym z miejsc związanych z serią zabójstw Władysława Baczyńskiego w latach 50.",
@@ -442,6 +474,7 @@ export const polishCases = [
   },
   {
     id: "joachim-knychala", place: "pl-bytom", category: "series", years: [1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982],
+    status: "resolved",
     text: { pl: {
       title: "Joachim Knychała",
       summary: "Bytom i okoliczne miasta były związane z działalnością Joachima Knychały, zatrzymanego w 1982 r.",
@@ -450,6 +483,7 @@ export const polishCases = [
   },
   {
     id: "edmund-kolanowski", place: "pl-poznan", category: "series", years: [1983],
+    status: "resolved",
     text: { pl: {
       title: "Edmund Kolanowski",
       summary: "Sprawa Edmunda Kolanowskiego dotyczyła zabójstw i przestępstw popełnianych w Poznaniu i okolicy.",
@@ -458,6 +492,7 @@ export const polishCases = [
   },
   {
     id: "wladyslaw-mazurkiewicz-morderca", place: "pl-krakow", category: "series", years: [1956],
+    status: "resolved",
     text: { pl: {
       title: "Sprawa Władysława Mazurkiewicza",
       summary: "W Krakowie odbył się głośny proces Władysława Mazurkiewicza, skazanego za serię zabójstw.",
@@ -466,6 +501,7 @@ export const polishCases = [
   },
   {
     id: "morderca-gejow-z-lodzi", place: "pl-lodz", category: "series", years: [1988, 1989, 1990, 1991, 1992, 1993],
+    status: "unresolved",
     text: { pl: {
       title: "Seria zabójstw mężczyzn w Łodzi",
       summary: "Łódzkie śledztwa dotyczyły serii zabójstw mężczyzn pod koniec lat 80. i na początku lat 90.",
@@ -474,6 +510,7 @@ export const polishCases = [
   },
   {
     id: "mariusz-trynkiewicz", place: "pl-piotrkow-trybunalski", category: "series", years: [1988],
+    status: "resolved",
     text: { pl: {
       title: "Mariusz Trynkiewicz",
       summary: "W Piotrkowie Trybunalskim doszło do zabójstw chłopców, za które skazano Mariusza Trynkiewicza.",
@@ -482,6 +519,7 @@ export const polishCases = [
   },
   {
     id: "pawel-tuchlin", place: "pl-gdansk", category: "series", years: [1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983],
+    status: "resolved",
     text: { pl: {
       title: "Paweł Tuchlin",
       summary: "Śledztwo w sprawie Pawła Tuchlina objęło serię napaści na kobiety w Gdańsku i innych miejscowościach Pomorza.",
@@ -498,6 +536,8 @@ export const polishCases = [
   },
   {
     id: "sprawa-iwony-cygan", place: "pl-szczucin", category: "homicide", years: [1998],
+    status: "unresolved",
+    statusSource: ["Radio Kraków – stan postępowania apelacyjnego", "https://radiokrakow.pl/wiadomosci/tarnow/sprawa-iwony-cygan-na-rozpatrzenie-apelacji-trzeba-bedzie-czekac-nawet-do-2028-roku/185814"],
     text: { pl: {
       title: "Sprawa Iwony Cygan",
       summary: "Nastolatka ze Szczucina zginęła w 1998 r. Do sprawy powrócono po latach.",
@@ -506,6 +546,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-iwony-wieczorek", place: "pl-gdansk", category: "missing", years: [2010],
+    status: "unresolved",
     text: { pl: {
       title: "Zaginięcie Iwony Wieczorek",
       summary: "Iwona Wieczorek zaginęła po wyjściu z sopockiego klubu. Kamery zarejestrowały ją na odcinku trasy w Gdańsku.",
@@ -514,6 +555,8 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-ewy-tylman", place: "pl-poznan", category: "missing", years: [2015],
+    status: "unresolved",
+    statusSource: ["Radio Poznań – decyzja sądu", "https://radiopoznan.fm/informacje/pozostale/ostateczny-wyrok-po-10-latach-dzis-decyzja-w-sprawie-ewy-tylman"],
     text: { pl: {
       title: "Zaginięcie Ewy Tylman",
       summary: "Ewa Tylman zaginęła w Poznaniu. Jej ciało odnaleziono w Warcie w następnym roku.",
@@ -538,6 +581,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-jerzego-popieluszki", place: "pl-gorsk", category: "kidnapping", years: [1984],
+    status: "resolved",
     text: { pl: {
       title: "Uprowadzenie i zabójstwo Jerzego Popiełuszki",
       summary: "Księdza Jerzego Popiełuszkę uprowadzili funkcjonariusze SB. Punkt wskazuje Górsk, w którego rejonie doszło do porwania.",
@@ -554,6 +598,7 @@ export const polishCases = [
   },
   {
     id: "stanislaw-pyjas", place: "pl-krakow", category: "justice", years: [1977],
+    status: "unresolved",
     text: { pl: {
       title: "Stanisław Pyjas",
       summary: "Ciało studenta i działacza opozycji Stanisława Pyjasa znaleziono w bramie krakowskiej kamienicy.",
@@ -578,6 +623,7 @@ export const polishCases = [
   },
   {
     id: "fundusz-obslugi-zadluzenia-zagranicznego", place: "pl-warszawa", category: "fraud", years: [1991],
+    status: "resolved",
     text: { pl: {
       title: "Fundusz Obsługi Zadłużenia Zagranicznego",
       summary: "Działalność państwowego funduszu doprowadziła do procesu w Warszawie dotyczącego wykorzystania pieniędzy publicznych.",
@@ -586,6 +632,7 @@ export const polishCases = [
   },
   {
     id: "napad-na-bank-w-wolowie", place: "pl-wolow", category: "robbery", years: [1962],
+    status: "resolved",
     text: { pl: {
       title: "Napad na bank w Wołowie",
       summary: "W sierpniu 1962 r. z oddziału banku w Wołowie wykradziono znaczne sumy. Sprawa doprowadziła do głośnego procesu.",
@@ -594,6 +641,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-andrzeja-zauchy", place: "pl-krakow", category: "homicide", years: [1991],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Andrzeja Zauchy i Zuzanny Leśniak",
       summary: "Andrzej Zaucha i Zuzanna Leśniak zostali zastrzeleni po spektaklu w Krakowie.",
@@ -602,6 +650,7 @@ export const polishCases = [
   },
   {
     id: "tadeusz-grzesik", place: "pl-tarnow", category: "series", years: [2007],
+    status: "resolved",
     text: { pl: {
       title: "Tadeusz Grzesik",
       summary: "Tarnów był jedną z miejscowości związanych ze śledztwem dotyczącym zabójstw osób prowadzących kantory.",
@@ -610,6 +659,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-zdzislawa-beksinskiego", place: "pl-warszawa", category: "homicide", years: [2005],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Zdzisława Beksińskiego",
       summary: "Malarza i fotografa zamordowano w jego warszawskim mieszkaniu. Sprawa doprowadziła do skazania sprawcy i jego pomocnika.",
@@ -626,6 +676,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-lekarki-aleksandry-gabrysiak", place: "pl-elblag", category: "homicide", years: [1993],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo lekarki Aleksandry Gabrysiak",
       summary: "W Elblągu zamordowano lekarkę Aleksandrę Gabrysiak i jej córkę. Sprawa dotyczyła mężczyzny, któremu lekarka wcześniej pomagała.",
@@ -634,6 +685,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-edwarda-jancarza", place: "pl-gorzow-wielkopolski", category: "homicide", years: [1992],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Edwarda Jancarza",
       summary: "Żużlowiec i trener Edward Jancarz zginął w Gorzowie Wielkopolskim. Za jego śmierć odpowiadała przed sądem jego żona.",
@@ -642,6 +694,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-andrzeja-pershinga-kolikowskiego", place: "pl-zakopane", category: "homicide", years: [1999],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Andrzeja „Pershinga” Kolikowskiego",
       summary: "Członka grupy pruszkowskiej zastrzelono w Zakopanem. Dochodzenie objęło wykonanie i zlecenie zabójstwa.",
@@ -650,6 +703,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-agnieszki-kotlarskiej", place: "pl-wroclaw", category: "homicide", years: [1996],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Agnieszki Kotlarskiej",
       summary: "Miss International zginęła we Wrocławiu w ataku mężczyzny, który wcześniej ją nękał. W tym samym zdarzeniu ranny został jej mąż.",
@@ -666,6 +720,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-wieslawa-wariata-niewiadomskiego", place: "pl-warszawa", category: "homicide", years: [1998],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Wiesława „Wariata” Niewiadomskiego",
       summary: "Przywódca grupy ząbkowskiej został zastrzelony w Warszawie w okresie nasilonych porachunków między gangami.",
@@ -674,6 +729,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-dietera-przewdzinga", place: "pl-krepna", category: "homicide", years: [2014],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Dietera Przewdzinga",
       summary: "W Krępnej znaleziono ciało wieloletniego burmistrza Zdzieszowic. Prokuratura potwierdziła, że padł ofiarą zabójstwa.",
@@ -682,6 +738,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-smierci-teresy-roszkowskiej", place: "pl-warszawa", category: "homicide", years: [1992],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa śmierci Teresy Roszkowskiej",
       summary: "Malarkę i scenografkę znaleziono martwą w Warszawie. Okoliczności jej śmierci badano jako sprawę zabójstwa.",
@@ -690,6 +747,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-nikodema-nikosia-skotarczaka", place: "pl-gdynia", category: "homicide", years: [1998],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Nikodema „Nikosia” Skotarczaka",
       summary: "Nikodem Skotarczak, postać związana z trójmiejskimi grupami przestępczymi, zginął w strzelaninie w gdyńskim lokalu.",
@@ -698,6 +756,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-tadeusza-stecia", place: "pl-jelenia-gora", category: "homicide", years: [1993],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Tadeusza Stecia",
       summary: "Przewodnik sudecki i autor książek został zamordowany w Jeleniej Górze. Proces w sprawie zakończył się uniewinnieniem oskarżonego.",
@@ -706,6 +765,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-policjanta-andrzeja-struja", place: "pl-warszawa", category: "homicide", years: [2010],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo policjanta Andrzeja Struja",
       summary: "Policjant interweniował w czasie wolnym od służby przy warszawskim przystanku. Został ugodzony nożem i zmarł.",
@@ -730,6 +790,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-jaroslawa-zietary", place: "pl-poznan", category: "missing", years: [1992],
+    status: "unresolved",
     text: { pl: {
       title: "Zaginięcie Jarosława Ziętary",
       summary: "Dziennikarz wychodzący do pracy zaginął w Poznaniu. Późniejsze postępowania badały wątek jego uprowadzenia i zabójstwa.",
@@ -738,6 +799,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-henryka-krolla", place: "pl-zalno", category: "homicide", years: [2006],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Henryka Krolla",
       summary: "Proboszcz zginął podczas włamania na plebanię w Żalnie pod Tucholą. Śledztwo zakończyło się procesem sprawców.",
@@ -746,6 +808,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-aktora-leszka-kowalewskiego", place: "pl-warszawa", category: "homicide", years: [1990],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo aktora Leszka Kowalewskiego",
       summary: "Ciało niezawodowego aktora znanego z filmu „Rejs” odnaleziono w Lesie Kabackim. Do sprawy wracano m.in. w programie „997”.",
@@ -754,6 +817,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-i-zabojstwo-michala-marka", place: "pl-nowy-targ", category: "homicide", years: [2015],
+    status: "resolved",
     text: { pl: {
       title: "Zaginięcie i zabójstwo Michała Marka",
       summary: "Hokeista zaginął w Nowym Targu. W następnym roku śledczy odnaleźli ciało po uzyskaniu informacji o miejscu jego ukrycia.",
@@ -762,6 +826,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-policjanta-marka-sienickiego", place: "pl-bytom", category: "homicide", years: [1992],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo policjanta Marka Sienickiego",
       summary: "Policjant zginął podczas służby patrolowej w Bytomiu, gdy wraz z drugim funkcjonariuszem zwrócił uwagę na grupę mężczyzn.",
@@ -770,6 +835,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-lekarza-tomasza-soleckiego", place: "pl-krakow", category: "homicide", years: [2025],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo lekarza Tomasza Soleckiego",
       summary: "Ortopeda zginął w ataku w krakowskim szpitalu. Sąd umorzył postępowanie wobec sprawcy i orzekł jego pobyt w zamkniętym zakładzie psychiatrycznym.",
@@ -778,6 +844,7 @@ export const polishCases = [
   },
   {
     id: "podwojne-zabojstwo-na-plebanii-w-michalczewie", place: "pl-michalczew", category: "homicide", years: [1990],
+    status: "unresolved",
     text: { pl: {
       title: "Podwójne zabójstwo na plebanii w Michalczewie",
       summary: "Na plebanii w Michalczewie zamordowano księdza Tadeusza Stokowskiego i Mariannę Kubiak.",
@@ -794,6 +861,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-zabojstwa-piotra-bartoszcze", place: "pl-slawecin", category: "homicide", years: [1984],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa zabójstwa Piotra Bartoszcze",
       summary: "Rolnik i działacz Solidarności zginął w okolicy Sławęcina. Po latach IPN potwierdził, że jego śmierć była wynikiem zabójstwa.",
@@ -802,6 +870,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-zofii-dybowskiej-aleksandrowicz-i-jej-matki", place: "pl-warszawa", category: "homicide", years: [1989],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Zofii Dybowskiej-Aleksandrowicz i jej matki",
       summary: "Reżyserkę dubbingu i jej matkę zamordowano w Warszawie. Do sprawy po latach powrócił policyjny zespół badający niewyjaśnione zbrodnie.",
@@ -810,6 +879,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-jana-gerharda", place: "pl-warszawa", category: "homicide", years: [1971],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Jana Gerharda",
       summary: "Pisarz i publicysta został zamordowany w Warszawie. Po śledztwie sprawa znalazła finał w procesie karnym.",
@@ -826,6 +896,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-prokuratora-romana-martiniego", place: "pl-krakow", category: "homicide", years: [1946],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo prokuratora Romana Martiniego",
       summary: "Prokurator został zamordowany w Krakowie. Powojenne śledztwo objęło okoliczności zabójstwa i doprowadziło do procesu.",
@@ -834,6 +905,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-smierci-stefana-niedzielaka", place: "pl-warszawa", category: "homicide", years: [1989],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa śmierci Stefana Niedzielaka",
       summary: "Księdza związanego z Rodziną Katyńską znaleziono martwego w Warszawie. Do sprawy okoliczności jego śmierci wracano po 1989 r.",
@@ -842,6 +914,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-smierci-stanislawa-suchowolca", place: "pl-bialystok", category: "homicide", years: [1989],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa śmierci Stanisława Suchowolca",
       summary: "Duchowny zginął w pożarze w Białymstoku. Okoliczności jego śmierci stały się przedmiotem późniejszego śledztwa IPN.",
@@ -850,6 +923,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-malgorzaty-targowskiej-grabinskiej", place: "pl-warszawa", category: "homicide", years: [1985],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Małgorzaty Targowskiej-Grabińskiej",
       summary: "Tłumaczkę zamordowano na warszawskiej Saskiej Kępie. Śledczy rozważali m.in. możliwość, że napastnik pomylił ją z inną osobą.",
@@ -858,6 +932,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-niny-bielicz", place: "pl-warszawa", category: "homicide", years: [1937],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Niny Bielicz",
       summary: "Aktorka występująca na warszawskich scenach została zabita w stolicy. Sprawę opisywała przedwojenna prasa.",
@@ -874,6 +949,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-rodziny-koniecznych", place: "pl-pieruszyce", category: "homicide", years: [1929],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo rodziny Koniecznych",
       summary: "W Pieruszycach zamordowano siedmioro członków rodziny Koniecznych. Za zbrodnię odpowiadał jeden z członków rodziny.",
@@ -882,6 +958,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-igi-korczynskiej", place: "pl-warszawa", category: "homicide", years: [1931],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Igi Korczyńskiej",
       summary: "Śmierć warszawskiej tancerki rewiowej z rąk byłego partnera była szeroko opisywana przez prasę II Rzeczypospolitej.",
@@ -890,6 +967,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-stanislawa-streicha", place: "pl-lubon", category: "homicide", years: [1938],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Stanisława Streicha",
       summary: "Ksiądz Stanisław Streich został śmiertelnie postrzelony podczas mszy w Luboniu.",
@@ -898,6 +976,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-aktorki-marii-wisnowskiej", place: "pl-warszawa", category: "homicide", years: [1890],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo aktorki Marii Wisnowskiej",
       summary: "Aktorka została zastrzelona w Warszawie. Proces oficera, z którym była związana, odbił się szerokim echem.",
@@ -922,6 +1001,7 @@ export const polishCases = [
   },
   {
     id: "napad-na-konwoj-w-swarzedzu", place: "pl-swarzedz", category: "robbery", years: [1993],
+    status: "resolved",
     text: { pl: {
       title: "Napad na konwój w Swarzędzu",
       summary: "Sprawcy zabrali pieniądze przeznaczone na wypłaty w fabryce mebli. Policja zatrzymała trzech uczestników rozboju w ciągu miesiąca.",
@@ -930,6 +1010,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-zamachu-w-autobusie-we-wroclawiu", place: "pl-wroclaw", category: "justice", years: [2016],
+    status: "resolved",
     text: { pl: {
       title: "Sprawa zamachu w autobusie we Wrocławiu",
       summary: "W autobusie miejskim pozostawiono niebezpieczny ładunek. Kierowca wyniósł go poza pojazd, a sprawa zakończyła się procesem karnym.",
@@ -938,6 +1019,7 @@ export const polishCases = [
   },
   {
     id: "falszywy-konsulat-we-wroclawiu", place: "pl-wroclaw", category: "fraud", years: [1969],
+    status: "resolved",
     text: { pl: {
       title: "Fałszywy konsulat we Wrocławiu",
       summary: "Czesław Śliwa podawał się za austriackiego konsula i zorganizował we Wrocławiu pozorną placówkę dyplomatyczną.",
@@ -954,6 +1036,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-ireny-jarosz-na-niebuszewie", place: "pl-szczecin", category: "homicide", years: [1952],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Ireny Jarosz na Niebuszewie",
       summary: "Zabójstwo mieszkanki szczecińskiego Niebuszewa doprowadziło do procesu jej sąsiada. Sprawa zyskała rozgłos i z czasem obrosła miejskimi legendami.",
@@ -962,6 +1045,7 @@ export const polishCases = [
   },
   {
     id: "seria-atakow-karola-kota", place: "pl-krakow", category: "series", years: [1966],
+    status: "resolved",
     text: { pl: {
       title: "Seria ataków Karola Kota",
       summary: "Sprawa dotyczyła ataków na mieszkańców Krakowa. Sąd przypisał Karolowi Kotowi dwa zabójstwa i szereg innych czynów.",
@@ -970,6 +1054,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-dyrektora-lodzkiego-zus", place: "pl-lodz", category: "homicide", years: [1936],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo dyrektora łódzkiego ZUS",
       summary: "W holu łódzkiej centrali ZUS śmiertelnie postrzelono dyrektora placówki, Władysława Wąsowicza.",
@@ -978,6 +1063,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-waclawa-macocha", place: "pl-czestochowa", category: "homicide", years: [1910],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo Wacława Macocha",
       summary: "Odkrycie ciała w okolicy Częstochowy doprowadziło do procesu paulina Damazego Macocha. Proces szeroko relacjonowała prasa.",
@@ -986,6 +1072,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-milicjanta-zdzislawa-leckiego", place: "pl-warszawa", category: "homicide", years: [1955],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwo milicjanta Zdzisława Łęckiego",
       summary: "Sprawa śmierci funkcjonariusza i rozbojów Jerzego Paramonowa stała się przedmiotem głośnego procesu w Warszawie.",
@@ -994,6 +1081,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-zabojstwa-stanislawa-chrzanowskiego", place: "pl-warszawa", category: "homicide", years: [1910],
+    status: "resolved",
     text: { pl: {
       title: "Sprawa zabójstwa Stanisława Chrzanowskiego",
       summary: "Śmierć Stanisława Chrzanowskiego w warszawskim hotelu doprowadziła do wieloletniego procesu jego szwagra, pisarza Bogdana Jaxy-Ronikiera.",
@@ -1002,6 +1090,7 @@ export const polishCases = [
   },
   {
     id: "seria-zabojstw-na-warszawskiej-woli", place: "pl-warszawa", category: "series", years: [2006, 2007, 2008],
+    status: "resolved",
     text: { pl: {
       title: "Seria zabójstw na warszawskiej Woli",
       summary: "Śledztwo połączyło kilka zabójstw popełnionych w Warszawie między 2006 a 2008 r.",
@@ -1018,6 +1107,7 @@ export const polishCases = [
   },
   {
     id: "seria-zabojstw-w-zarach", place: "pl-zary", category: "series", years: [1969, 1971],
+    status: "resolved",
     text: { pl: {
       title: "Seria zabójstw w Żarach",
       summary: "W Żarach w latach 1969–1971 doszło do serii zabójstw. Za te czyny skazano Czesława Musińskiego.",
@@ -1026,6 +1116,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwa-w-walimiu", place: "pl-walim", category: "series", years: [1981],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwa w Walimiu",
       summary: "W lutym 1981 r. w Walimiu i okolicy doszło do zabójstw, za które skazano Ryszarda Soboka.",
@@ -1034,6 +1125,7 @@ export const polishCases = [
   },
   {
     id: "seria-zabojstw-zwiazana-ze-stefankowicami", place: "pl-stefankowice", category: "series", years: [1994, 1997],
+    status: "resolved",
     text: { pl: {
       title: "Seria zabójstw związana ze Stefankowicami",
       summary: "Jedna ze zbrodni przypisanych Mariuszowi Sowińskiemu wydarzyła się w Stefankowicach. Seria obejmowała także inne miejscowości.",
@@ -1042,6 +1134,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwa-grupy-trojanki", place: "pl-augustow", category: "series", years: [1967, 1968, 1971, 1972],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwa grupy Trojanki",
       summary: "Grupa działała na terenie Augustowa i okolic. Jej członkowie zostali skazani za serię zabójstw oraz prób zabójstwa.",
@@ -1050,6 +1143,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwa-starszych-kobiet-w-warszawie", place: "pl-warszawa", category: "series", years: [1998, 1999],
+    status: "resolved",
     text: { pl: {
       title: "Zabójstwa starszych kobiet w Warszawie",
       summary: "W ciągu kilku miesięcy w Warszawie zginęło osiem starszych kobiet. Śledztwo powiązało zabójstwa z rozbojami Wiesława Wiszniewskiego.",
@@ -1058,6 +1152,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-barbary-chrzczonowicz", place: "pl-lodz", category: "missing", years: [1986],
+    status: "unresolved",
     text: { pl: {
       title: "Zaginięcie Barbary Chrzczonowicz",
       summary: "Łódzka dziennikarka i działaczka kulturalna zaginęła w grudniu 1986 r. W mieszkaniu pozostały jej rzeczy osobiste.",
@@ -1074,6 +1169,7 @@ export const polishCases = [
   },
   {
     id: "afera-zyrardowska", place: "pl-zyrardow", category: "fraud", years: [1923],
+    status: "unresolved",
     text: { pl: {
       title: "Afera żyrardowska",
       summary: "Sprzedaż i zarządzanie zakładami włókienniczymi w Żyrardowie wywołały wieloletni spór o wyprowadzanie majątku przedsiębiorstwa.",
@@ -1082,6 +1178,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-galicyjskiego-trustu-kapitalowo-inwestycyjnego", place: "pl-rzeszow", category: "fraud", years: [1991, 1992, 1993, 1994],
+    status: "resolved",
     text: { pl: {
       title: "Sprawa Galicyjskiego Trustu Kapitałowo-Inwestycyjnego",
       summary: "Parabank z siedzibą w Rzeszowie obiecywał zyski klientom. Jego upadek ujawnił mechanizm piramidy finansowej.",
@@ -1098,6 +1195,7 @@ export const polishCases = [
   },
   {
     id: "przeciek-starachowicki", place: "pl-starachowice", category: "justice", years: [2003],
+    status: "resolved",
     text: { pl: {
       title: "Przeciek starachowicki",
       summary: "Ujawnienie przecieku dotyczącego planowanej akcji policji w Starachowicach doprowadziło do procesu polityków i innych osób związanych ze sprawą.",
@@ -1146,6 +1244,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-heleny-sz", place: "pl-bialystok", category: "homicide", years: [2004],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Heleny Sz.",
       summary: "W 2004 r. w Białymstoku zamordowano 82-letnią kobietę. Policja przypomniała sprawę w ramach Archiwum X i zwróciła się o informacje.",
@@ -1154,6 +1253,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-iwony-k-pod-monkami", place: "pl-hornostaje", category: "homicide", years: [1988],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Iwony K. pod Mońkami",
       summary: "Ciało 21-letniej kobiety znaleziono w pobliżu torów na trasie Mońki–Grajewo. Policja ustaliła po latach, że świadek widział ją idącą w kierunku Hornostajów.",
@@ -1162,6 +1262,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-mysliwego-romana-k", place: "pl-gasiorowo", category: "homicide", years: [1997],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo myśliwego Romana K.",
       summary: "W rejonie Gąsiorowa i Podgórza przeprowadzono poszukiwania zaginionego myśliwego. Po odnalezieniu ciała policja prowadziła śledztwo i apelowała o informacje od świadków.",
@@ -1170,6 +1271,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-zygmunta-t", place: "pl-lublin", category: "homicide", years: [1992],
+    status: "unresolved",
     text: { pl: {
       title: "Zabójstwo Zygmunta T.",
       summary: "Po zabójstwie 60-letniego mieszkańca Lublina śledczy sporządzili portrety pamięciowe trzech osób, które mogły mieć związek ze sprawą.",
@@ -1194,6 +1296,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-darii-relugi", place: "pl-gdansk", category: "homicide", years: [1995],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa Darii Relugi",
       summary: "Nastolatka z Gdańska wyszła rano pobiegać i została zamordowana. Biegli porównywali jej sprawę z innymi zabójstwami na Pomorzu.",
@@ -1202,6 +1305,7 @@ export const polishCases = [
   },
   {
     id: "sprawa-magdaleny-czechowskiej", place: "pl-kielce", category: "homicide", years: [2007],
+    status: "unresolved",
     text: { pl: {
       title: "Sprawa Magdaleny Czechowskiej",
       summary: "Jedenastoletnia Magda zniknęła po powrocie do Kielc. Przebieg jej ostatniej zarejestrowanej drogi odtworzono dzięki monitoringowi w rejonie dworca.",
@@ -1210,6 +1314,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-elizawiety-w-warszawie", place: "pl-warszawa", category: "homicide", years: [2024],
+    status: "resolved",
+    statusSource: ["Radio ZET – prawomocny wyrok", "https://wiadomosci.radiozet.pl/polska/sad-zadecydowal-ws-doriana-s-jest-prawomocny-wyrok-po-zabojstwie-lizy-w-warszawie"],
     text: { pl: {
       title: "Zabójstwo Elizawiety w Warszawie",
       summary: "Kobieta została zaatakowana w centrum Warszawy i zmarła w szpitalu. Po jej śmierci odbyły się marsze milczenia.",
@@ -1234,6 +1340,7 @@ export const polishCases = [
   },
   {
     id: "pozar-escape-roomu-w-koszalinie", place: "pl-koszalin", category: "justice", years: [2019],
+    statusSource: ["Radio Szczecin – postępowanie apelacyjne", "https://radioszczecin.pl/1%2C514951%2Ctragiczny-pozar-w-escape-roomie-konczy-sie-proce"],
     text: { pl: {
       title: "Pożar escape roomu w Koszalinie",
       summary: "W pożarze lokalu rozrywkowego zginęło pięć nastolatek. W postępowaniu badano, kto odpowiadał za warunki bezpieczeństwa w lokalu.",
@@ -1274,6 +1381,8 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-kristiny-z-mrowin", place: "pl-mrowiny", category: "homicide", years: [2019],
+    status: "resolved",
+    statusSource: ["Interia – prawomocny wyrok", "https://wydarzenia.interia.pl/dolnoslaskie/news-sprawa-10-letniej-kristiny-z-mrowin-jest-prawomocny-wyrok-sa%2CnId%2C7319578"],
     text: { pl: {
       title: "Zabójstwo Kristiny z Mrowin",
       summary: "Śmierć dziesięcioletniej dziewczynki z Mrowin doprowadziła do głośnego postępowania. Rzecznik Praw Obywatelskich przyglądał się także okolicznościom zatrzymania podejrzanego.",
@@ -1282,6 +1391,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-anny-jalowiczor", place: "pl-simoradz", category: "missing", years: [1995],
+    status: "unresolved",
     text: { pl: {
       title: "Zaginięcie Anny Jałowiczor",
       summary: "Dziesięcioletnią Anię widziano po raz ostatni w Simoradzu po zabawie karnawałowej. Policja przypomniała jej historię w kampanii o zaginionych dzieciach.",
@@ -1290,6 +1400,7 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-ewy-wolynskiej", place: "pl-karlino", category: "missing", years: [2002],
+    status: "unresolved",
     text: { pl: {
       title: "Zaginięcie Ewy Wołyńskiej",
       summary: "Ewa Wołyńska zniknęła z podwórka w Karlinie nad Parsętą. Jej sprawę przypomniano w policyjnej kampanii dotyczącej wieloletnich zaginięć dzieci.",
@@ -1298,6 +1409,7 @@ export const polishCases = [
   },
   {
     id: "kradziez-obrazu-moneta-plaza-w-pourville", place: "pl-poznan", category: "robbery", years: [2000],
+    status: "resolved",
     text: { pl: {
       title: "Kradzież obrazu Moneta „Plaża w Pourville”",
       summary: "Obraz zniknął z Muzeum Narodowego w Poznaniu. Policja odzyskała go po niemal dziesięciu latach.",

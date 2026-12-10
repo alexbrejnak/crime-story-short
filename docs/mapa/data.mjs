@@ -1,4 +1,4 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=catalog-2';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-1';
 
 export const catalog = {
   schemaVersion: 1,
@@ -45,24 +45,28 @@ export const catalog = {
     ...polishCases,
     {
       id: 'cyklop', place: 'pl-katowice', category: 'series', years: [2023],
+      status: "resolved",
       episode: 'pSYDCCFOn7E',
       text: { pl: { title: 'Sprawa „Cyklopa”', summary: 'Katowice były jedną z miejscowości związanych z serią przestępstw Marcina J. W 2023 r. skazany wyszedł z więzienia.' } },
       source: ['Onet, z odpowiedzią Ministerstwa Sprawiedliwości', 'https://wiadomosci.onet.pl/slask/pedofil-cyklop-wyszedl-z-wiezienia-przed-czasem-na-mieszkancow-padl-blady-strach/t2kmwbz'],
     },
     {
       id: 'piotr-o', place: 'pl-bilgoraj', category: 'fraud', years: [2003],
+      status: "resolved",
       episode: 'xsuXbJcOLjg',
       text: { pl: { title: 'Oszust z Biłgoraja', summary: 'Biłgoraj to miasto, z którym wiązano Piotra O. W 2003 r. zatrzymano go w Lublinie w sprawie wielomilionowych wyłudzeń.' } },
       source: ['Centralne Biuro Śledcze Policji', 'https://cbsp.policja.pl/download/3/349261/nr17specjalny062020Magazyu997.pdf#page=16'],
     },
     {
       id: 'kamilek', place: 'pl-czestochowa', category: 'homicide', years: [2023],
+      statusSource: ["Rzeczpospolita – apelacja od wyroku", "https://www.rp.pl/prawo-karne/art45533291-jest-apelacja-ws-smierci-kamilka-z-czestochowy-prokurator-zbyt-lagodne-kary-dla-winnych"],
       episode: 'NkbESIL6W1k',
       text: { pl: { title: 'Sprawa Kamilka', summary: 'Sprawa śmierci ośmioletniego Kamila z Częstochowy w 2023 r. Rzecznik Praw Dziecka informował o przebiegu procesu.' } },
       source: ['Rzecznik Praw Dziecka (informacja dla Sejmu)', 'https://orka.sejm.gov.pl/Druki10ka.nsf/0/B1BBF0E3D0A57A19C1258DD9003D4556/%24File/2425.pdf#page=63'],
     },
     {
       id: 'mieczyslaw-zub', place: 'pl-chorzow', category: 'series', years: [1977],
+      status: "resolved",
       episode: 'vE7_aB9oDWk',
       text: { pl: { title: 'Sprawa Mieczysława Zuba', summary: 'Odcinek o serii przestępstw na Górnym Śląsku. Z Chorzowem wiąże się jeden z wątków sprawy z 1977 r.' } },
       source: ['Nowe Zagłębie, archiwum Śląskiej Biblioteki Cyfrowej', 'https://sbc.org.pl/Content/132559/PDF/NoweZaglebie_2012_R000_003_%2821%29.pdf#page=21'],
@@ -81,12 +85,14 @@ export const catalog = {
     },
     {
       id: 'dariusz-janiszewski', place: 'pl-wroclaw', category: 'homicide', years: [2000],
+      status: "resolved",
       episode: 'eZ0DKxldsi8',
       text: { pl: { title: 'Zabójstwo Dariusza Janiszewskiego', summary: 'Zaginięcie wrocławskiego przedsiębiorcy w 2000 r. zapoczątkowało sprawę, w której prawomocnie skazano Krystiana Balę, autora powieści „Amok”.' } },
       source: ['Uniwersytet im. Adama Mickiewicza', 'https://przedprawem.web.amu.edu.pl/haslo/bala-krystian-amok/'],
     },
     {
       id: 'polaniec', place: 'pl-polaniec', category: 'homicide', years: [1976],
+      status: "resolved",
       episode: 'W6NRcg7-ttI',
       text: { pl: { title: 'Zbrodnia połaniecka', summary: 'W grudniu 1976 r. na drodze między Połańcem a Zrębinem zginęły trzy osoby.' } },
       source: ['Głos Wielkopolski, wydanie archiwalne', 'https://www.wbc.poznan.pl/Content/576225/PDF/GW_1979_Wyd.AB_0258.pdf#page=4'],
