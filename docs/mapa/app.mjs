@@ -106,7 +106,10 @@ function cardFor(entry) {
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
   if (entry.episode) {
-    actions.append(link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode'));
+    const episodeLink = link('Otwórz odcinek na YouTube ↗', `https://www.youtube.com/watch?v=${entry.episode}`, 'episode');
+    episodeLink.target = '_blank';
+    episodeLink.rel = 'noopener';
+    actions.append(episodeLink);
   }
   if (map) {
     const button = node('button', 'Pokaż na mapie');
