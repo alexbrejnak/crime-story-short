@@ -159,7 +159,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-malzenstwa-jaroszewiczow", place: "pl-warszawa", category: "homicide", years: [1992],
-    status: "unresolved",
+    status: "ongoing",
     statusNote: { pl: "Sąd pierwszej instancji uniewinnił oskarżonych. Prokuratura złożyła apelację." },
     statusSource: ["TVN Warszawa – apelacja od wyroku uniewinniającego", "https://tvn24.pl/tvnwarszawa/wawer/zabojstwo-malzenstwa-jaroszewiczow-jest-ruch-prokuratury-st8626121"],
     text: { pl: {
@@ -582,7 +582,9 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-iwony-wieczorek", place: "pl-gdansk", category: "missing", years: [2010],
-    status: "unresolved",
+    status: "ongoing",
+    statusNote: { pl: "Prokuratura w 2026 r. informowała o dalszych czynnościach w śledztwie." },
+    statusSource: ["PAP – informacje prokuratury o śledztwie", "https://www.pap.pl/aktualnosci/sprawa-iwony-wieczorek-prokuratura-sa-nowe-ustalenia"],
     text: { pl: {
       title: "Zaginięcie Iwony Wieczorek",
       summary: "Iwona Wieczorek zaginęła po wyjściu z sopockiego klubu. Kamery zarejestrowały ją na odcinku trasy w Gdańsku.",
@@ -591,8 +593,9 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-ewy-tylman", place: "pl-poznan", category: "missing", years: [2015],
-    status: "unresolved",
-    statusSource: ["Radio Poznań – decyzja sądu", "https://radiopoznan.fm/informacje/pozostale/ostateczny-wyrok-po-10-latach-dzis-decyzja-w-sprawie-ewy-tylman"],
+    status: "ongoing",
+    statusNote: { pl: "W marcu 2026 r. sąd apelacyjny uchylił wyrok uniewinniający i skierował sprawę do ponownego rozpoznania." },
+    statusSource: ["TVP Info – decyzja sądu apelacyjnego", "https://www.tvp.info/92131472/sprawa-smierci-ewy-tylman-sad-apelacyjny-w-poznaniu-uchylil-wyrok-sadu-i-instancji-uniewinniajacy-adama-z-od-zarzutu-zabojstwa"],
     text: { pl: {
       title: "Zaginięcie Ewy Tylman",
       summary: "Ewa Tylman zaginęła w Poznaniu. Jej ciało odnaleziono w Warcie w następnym roku.",
@@ -847,7 +850,9 @@ export const polishCases = [
   },
   {
     id: "zaginiecie-jaroslawa-zietary", place: "pl-poznan", category: "missing", years: [1992],
-    status: "unresolved",
+    status: "ongoing",
+    statusNote: { pl: "Postępowanie w sprawie uprowadzenia i pomocnictwa w zabójstwie jest kontynuowane. W 2026 r. sąd zajął się uzupełnieniem materiału dowodowego." },
+    statusSource: ["Onet – przebieg postępowania sądowego", "https://wiadomosci.onet.pl/poznan/porwanie-i-zabojstwo-jaroslawa-zietary-sad-chce-poznac-dwa-kluczowe-watki/zvcpjh6"],
     text: { pl: {
       title: "Zaginięcie Jarosława Ziętary",
       summary: "Dziennikarz wychodzący do pracy zaginął w Poznaniu. Późniejsze postępowania badały wątek jego uprowadzenia i zabójstwa.",
@@ -1428,6 +1433,7 @@ export const polishCases = [
   },
   {
     id: "pozar-escape-roomu-w-koszalinie", place: "pl-koszalin", category: "justice", years: [2019],
+    status: "ongoing",
     statusNote: { pl: "Rozprawa apelacyjna 9 grudnia 2026 r. zakończyła się bez ogłoszenia wyroku." },
     statusSource: ["TVP Szczecin – przebieg rozprawy apelacyjnej", "https://szczecin.tvp.pl/96960926/sprawa-escape-roomu-apelacja-bez-rozstrzygniecia"],
     text: { pl: {
@@ -1438,6 +1444,7 @@ export const polishCases = [
   },
   {
     id: "smierc-nastolatki-z-mlawy", place: "pl-mlawa", category: "homicide", years: [2025],
+    status: "ongoing",
     statusNote: { pl: "Proces rozpoczął się w 2026 r." },
     statusSource: ["TVN – przebieg procesu", "https://dziendobry.tvn.pl/gorace-tematy/uwaga-tvn-co-w-sadzie-mowil-oskarzony-o-zamordowanie-16-letniej-mai-z-mlawy-st9372913"],
     text: { pl: {
@@ -1448,6 +1455,7 @@ export const polishCases = [
   },
   {
     id: "podwojne-zabojstwo-w-starej-wsi", place: "pl-stara-wies", category: "homicide", years: [2025],
+    status: "ongoing",
     statusNote: { pl: "W 2026 r. prokuratura otrzymała wyniki ekspertyz. W opublikowanej relacji śledztwo nadal trwało." },
     statusSource: ["Radio Kraków – informacje prokuratury o śledztwie", "https://radiokrakow.pl/wiadomosci/nowy-sacz/biegli-potwierdzili-autentycznosc-listu-zabojcy-ze-starej-wsi-rozpoczyna-sie-kolejny-etap-sledztwa/177489"],
     text: { pl: {
@@ -1469,6 +1477,7 @@ export const polishCases = [
   },
   {
     id: "zabojstwo-izabeli-strzalkowskiej", place: "pl-gdynia", category: "homicide", years: [2011],
+    status: "ongoing",
     statusNote: { pl: "Prokuratura poinformowała o aresztowaniu podejrzanego i dalszych czynnościach w śledztwie." },
     statusSource: ["Prokuratura Regionalna w Gdańsku – stan śledztwa", "https://www.gov.pl/web/pr-gdansk/komunikat-o-przebiegu-sledztwa-w-sprawie-o-zabojstwo-izy-strzalkowskiej"],
     text: { pl: {

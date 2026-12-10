@@ -1,4 +1,4 @@
-import { catalog } from './data.mjs?v=status-3';
+import { catalog } from './data.mjs?v=status-4';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -7,6 +7,7 @@ const normalize = text => String(text).toLocaleLowerCase(locale).normalize('NFD'
 const statusLabels = {
   resolved: { pl: 'Rozwiązane' },
   unresolved: { pl: 'Niewyjaśnione' },
+  ongoing: { pl: 'W toku' },
   unconfirmed: { pl: 'Brak potwierdzenia' },
 };
 const statusName = value => local(statusLabels[value]);

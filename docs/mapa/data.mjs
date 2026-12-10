@@ -1,4 +1,4 @@
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-3';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
   schemaVersion: 1,
@@ -59,6 +59,7 @@ export const catalog = {
     },
     {
       id: 'kamilek', place: 'pl-czestochowa', category: 'homicide', years: [2023],
+      status: "ongoing",
       statusNote: { pl: "Prokuratura złożyła apelację od wyroku pierwszej instancji." },
       statusSource: ["Rzeczpospolita – apelacja prokuratury", "https://www.rp.pl/prawo-karne/art45533291-jest-apelacja-ws-smierci-kamilka-z-czestochowy-prokurator-zbyt-lagodne-kary-dla-winnych"],
       episode: 'NkbESIL6W1k',
