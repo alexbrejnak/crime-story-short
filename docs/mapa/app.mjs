@@ -85,7 +85,7 @@ function refreshCountryOptions() {
   const regionIds = available.map(entry => entry.location.region).filter(Boolean);
   region.replaceChildren(new Option('Wszystkie', ''));
   fillOptions(region, regionIds.sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
-  byId('overview').textContent = country.value ? 'Widok kraju' : 'Widok wszystkich krajów';
+  byId('overview').disabled = !map || !country.value;
   region.disabled = regionIds.length === 0;
   byId('region-filter').hidden = region.disabled;
   byId('region-label').textContent = country.value === 'PL' ? 'Województwo' : 'Region';
@@ -104,6 +104,10 @@ function refreshCountryOptions() {
 
 function showCountryView() {
   if (!map) return;
+  if (!country.value) {
+    map.setView([0, 0], map.getMinZoom(), { animate: false });
+    return;
+  }
   const centers = countryCases().map(entry => entry.location.center);
   const bounds = country.value === 'PL' ? polandBounds : centers;
   if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8, animate: false });
@@ -279,8 +283,13 @@ if (leaflet) {
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
   byId('group-legend').hidden = !markers.zoomToShowLayer;
-  byId('overview').disabled = false;
   byId('overview').addEventListener('click', showCountryView);
+  const worldView = byId('world-view');
+  worldView.disabled = false;
+  worldView.addEventListener('click', () => {
+    country.value = '';
+    updateCountryView();
+  });
 } else {
   byId('map').hidden = true;
   mapStatus.hidden = false;
@@ -288,17 +297,16 @@ if (leaflet) {
 }
 const form = byId('filters');
 form.addEventListener('submit', event => event.preventDefault());
-form.addEventListener('input', event => {
-  if (event.target === country) {
-    refreshCountryOptions();
-    showCountryView();
-  }
-  render();
-});
-form.addEventListener('reset', () => setTimeout(() => {
+function updateCountryView() {
   refreshCountryOptions();
   showCountryView();
   render();
-}, 0));
+}
+
+form.addEventListener('input', event => {
+  if (event.target === country) updateCountryView();
+  else render();
+});
+form.addEventListener('reset', () => setTimeout(updateCountryView, 0));
 refreshCountryOptions();
 render();
