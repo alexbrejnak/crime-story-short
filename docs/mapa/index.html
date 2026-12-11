@@ -9,13 +9,13 @@
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=language-1">
+  <link rel="stylesheet" href="./style.css?v=language-7">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=language-6"></script>
+  <script type="module" src="./app.mjs?v=language-7"></script>
 </head>
 <body>
   <header class="masthead">
@@ -39,7 +39,11 @@
     </form>
     <div class="explorer">
       <section class="map-column" aria-label="Mapa miejscowości">
-        <label class="map-language">Język nazw na mapie (miasta i kraje)
+        <div class="map-options">
+        <label class="map-language">Widok mapy
+          <select id="map-style"><option value="simple">Mapa uproszczona</option><option value="detail">Mapa szczegółowa</option></select>
+        </label>
+        <label class="map-language">Język nazw
           <select id="map-language">
             <option value="pl">Polski</option>
             <option value="en">English</option>
@@ -47,6 +51,7 @@
             <option value="local">Nazwy lokalne</option>
           </select>
         </label>
+        </div>
         <p id="language-message" role="status" hidden></p>
         <div id="map" aria-label="Interaktywna mapa spraw"></div>
         <ul class="map-legend" aria-label="Legenda">

@@ -168,14 +168,30 @@ export function setupMapLanguage(map, raster, select, message) {
     return graphics;
   }
 
-  // Natural Earth 1:10m populated places and 1:110m countries (public domain).
-  let atlas, outlines, labels;
+  // Natural Earth 1:10m populated places and 1:50m countries (public domain).
+  let atlas, outlines, labels, pending;
+  const mode = document.getElementById('map-style');
+  let frame;
+  function refresh() {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(drawNames);
+  }
+  new MutationObserver(refresh).observe(map.getPane('markerPane'), {childList:true});
+  map.on('zoomend moveend resize',refresh);
   const atlasPane = map.createPane('atlas');
   atlasPane.style.cssText = 'z-index:215;pointer-events:none';
   function drawNames() {
     if (!labels) return;
     const z = map.getZoom(), bounds = map.getBounds(), occupied = [];
-    const field = {pl:2,en:3,zh:4}[select.value];
+    const field = {pl:2,en:3,zh:4,local:7}[select.value];
+    const root = map.getContainer().getBoundingClientRect();
+    for (const pin of map.getPane('markerPane').querySelectorAll('.leaflet-marker-icon')) {
+      const r = pin.getBoundingClientRect();
+      const p = map.containerPointToLayerPoint([r.left-root.left+r.width/2,r.top-root.top+r.height/2]);
+      occupied.push([p.x,p.y,r.width+10,r.height/2+13]);
+    }
+    const size = map.getSize();
+    const canvas = document.createElement('canvas').getContext('2d');
     labels.replaceChildren();
     for (const row of atlas[1]) {
       const [lat,lon,,,,country,rank] = row;
@@ -183,10 +199,16 @@ export function setupMapLanguage(map, raster, select, message) {
       if (!bounds.contains([lat,lon])) continue;
       const pt = map.latLngToLayerPoint([lat,lon]);
       const name = row[field];
-      const width = name.length * (field === 4 ? 13 : 7) + 10;
-      const x = pt.x, y = pt.y + (country ? 0 : 20);
-      if (occupied.some(([a,b,w])=>Math.abs(y-b)<19 && Math.abs(x-a)<(width+w)/2)) continue;
-      occupied.push([x,y,width]);
+      canvas.font = country ? 'bold 14px system-ui' : '12px system-ui';
+      const width = canvas.measureText(name).width + 10;
+      const base = map.layerPointToContainerPoint(pt);
+      const offsets = country ? [0,20,-20] : [0,30,-30,42,-42];
+      const offset = offsets.find(d => base.x >= width/2 && base.x <= size.x-width/2 &&
+        base.y+d > 10 && base.y+d < size.y-20 &&
+        !occupied.some(([a,b,w,h])=>Math.abs(pt.y+d-b)<h && Math.abs(pt.x-a)<(width+w)/2));
+      if (offset === undefined) continue;
+      const x = pt.x, y = pt.y + offset;
+      occupied.push([x,y,width,19]);
       const el = document.createElement('span');
       el.textContent = name;
       el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'bold 14px':'12px'} system-ui;color:${country?'#9eb6dc':'#eee'};text-shadow:0 1px 3px #000,0 0 3px #000`;
@@ -203,7 +225,8 @@ export function setupMapLanguage(map, raster, select, message) {
     clearTimeout(timer);
     discardVector();
     try {
-      atlas ??= await fetch('./atlas.json').then(r=>r.json());
+      pending ??= fetch('./atlas.json?v=7').then(r=>r.json());
+      atlas = await pending;
       if (request !== revision) return;
       outlines ??= L.geoJSON(atlas[0],{pane:'atlas',interactive:false,
         attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
@@ -214,10 +237,12 @@ export function setupMapLanguage(map, raster, select, message) {
       map.on('moveend zoomend resize',drawNames);
       drawNames();
       map.removeLayer(raster);
-      status('Mapa uproszczona · główne miasta i kraje. Szczegóły ulic znajdziesz w trybie „Nazwy lokalne”.');
+      status();
     } catch (error) {
       if (request !== revision) return;
       stopAtlas();
+      pending = null;
+      mode.value = 'detail';
       select.value = 'local';
       restoreLocal('Nie udało się pobrać atlasu. Wyświetlam nazwy lokalne.');
       select.dispatchEvent(new Event('input'));
@@ -227,17 +252,22 @@ export function setupMapLanguage(map, raster, select, message) {
     const request = ++revision;
     const language = select.value;
     clearTimeout(timer);
+    if (mode.value === 'simple') {
+      if (labels) return drawNames();
+      return showAtlas(request);
+    }
+    stopAtlas();
     if (language === 'local') {
       stopAtlas();
       restoreLocal('');
       return;
     }
-    if (labels) return drawNames();
     function fail() {
       if (request !== revision) return;
+      mode.value = 'simple';
       return showAtlas(++revision);
     }
-    if (atlas) return showAtlas(request);
+
     if (!supportsGraphics()) return fail();
     status('Wczytywanie nazw…');
     timer = setTimeout(fail, 18000);
@@ -301,6 +331,7 @@ export function setupMapLanguage(map, raster, select, message) {
       });
       gl.once('webglcontextlost', () => {
         if (vector?.getMaplibreMap() === gl) {
+          mode.value = 'simple';
           showAtlas(++revision);
         }
       });
@@ -309,6 +340,7 @@ export function setupMapLanguage(map, raster, select, message) {
     }
   }
 
+  mode.addEventListener('change', change);
   select.addEventListener('change', change);
   change();
 }

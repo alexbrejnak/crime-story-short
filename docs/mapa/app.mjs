@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName } from './map-language.mjs?v=language-6';
+import { setupMapLanguage, placeName } from './map-language.mjs?v=language-7';
 import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;
@@ -24,6 +24,16 @@ const language = document.getElementById('map-language');
 const placeLabel = id => placeName(id, local(catalog.places[id].name), language.value);
 const countryName = id => local(catalog.countries[id]);
 if (navigator.language.toLowerCase().startsWith('zh')) language.value = 'zh';
+for (const control of [language, document.getElementById('map-style')]) {
+  const key = 'css.mapa.' + control.id;
+  try {
+    const saved = localStorage.getItem(key);
+    if ([...control.options].some(o => o.value === saved)) control.value = saved;
+  } catch {}
+  control.addEventListener('change', () => {
+    try { localStorage.setItem(key, control.value); } catch {}
+  });
+}
 const categoryName = id => local(catalog.categories[id]);
 const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
 const byId = id => document.getElementById(id);
@@ -279,7 +289,7 @@ if (leaflet) {
   fitMinimumZoom();
   map.on('resize', fitMinimumZoom);
   showCountryView();
-  const tileLayer = leaflet.tileLayer(tiles.url, tiles.options).addTo(map);
+  const tileLayer = leaflet.tileLayer(tiles.url, tiles.options);
   tileLayer.on('tileerror', () => {
     mapStatus.hidden = false;
     mapStatus.textContent = 'Część podkładu mapy może być niedostępna. Lista spraw jest dostępna.';
