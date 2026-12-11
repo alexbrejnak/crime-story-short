@@ -110,3 +110,15 @@ body > footer { color: var(--muted); }
 .change-date { display:inline-block; padding:.13rem .5rem; background:#392e1e; border-radius:.35rem; }
 .leaflet-marker-icon.recent,.legend-pin.recent { outline:2px solid #ffca60; outline-offset:2px; box-shadow:0 0 0 2px #161720,0 2px 8px #000b; }
 #recent-legend { gap:.6rem; }
+
+#recent-legend { flex-wrap:wrap; row-gap:.8rem; }
+.recent.updated:is(.leaflet-marker-icon,.legend-pin) { outline-color:#51e59c; }
+.recent.mixed:is(.leaflet-marker-icon,.legend-pin) { outline:none; }
+.recent.mixed:is(.leaflet-marker-icon,.legend-pin)::after {
+  content:""; position:absolute; inset:-6px; border-radius:50%; pointer-events:none;
+  border:2px solid #ffca60; border-right-color:#51e59c; border-bottom-color:#51e59c;
+  transform:rotate(-45deg);
+}
+.legend-pin.mixed { position:relative; }
+.legend-pin.recent.mixed::after { inset:-5px; }
+.change-date.updated { color:#72efae; background:#15392b; }

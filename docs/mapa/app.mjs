@@ -29,6 +29,13 @@ const isRecent = entry => {
   const age = Date.now()/1000 - updated;
   return age >= 0 && age < week;
 };
+const changeKind = entry => {
+  if (!isRecent(entry)) return 0;
+  const [added, updated] = changes[entry.id];
+  return added === updated ? 1 : 2;
+};
+const ringClass = ['', ' recent', ' recent updated', ' recent mixed'];
+const ringText = ['', ' · nowe', ' · zaktualizowane', ' · nowe i zaktualizowane'];
 const cases = catalog.cases.map(entry => ({
   ...entry,
   status: entry.status ?? "unconfirmed",
@@ -174,12 +181,12 @@ function groupIcon(cluster) {
   const children = cluster.getAllChildMarkers();
   const caseCount = children.reduce((total, marker) => total + marker.options.caseCount, 0);
   const hasEpisode = children.some(marker => marker.options.hasEpisode);
-  const recent = children.some(marker => marker.options.recent);
+  const recent = children.reduce((mask, marker) => mask | marker.options.recent, 0);
   const badge = markerBadge(caseCount, hasEpisode);
   const label = hasEpisode ? ' · grupa spraw z odcinkiem CSS' : ' · grupa spraw';
-  badge.append(node('span', label + (recent ? ' · zmiany w ciągu 7 dni' : '') + ' · przybliż mapę', 'group-label'));
+  badge.append(node('span', label + ringText[recent] + ' · przybliż mapę', 'group-label'));
   return leaflet.divIcon({
-    className: recent ? 'place-group recent' : 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
+    className: 'place-group' + ringClass[recent], html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
   });
 }
 
@@ -234,7 +241,7 @@ function cardFor(entry) {
   }
   if (isRecent(entry)) {
     const [added,updated] = changes[entry.id];
-    const time = node('time', (added===updated ? 'Nowa' : 'Aktualizacja') + ' · ' + new Date(updated*1000).toLocaleDateString('pl-PL',{day:'numeric', month:'short',timeZone:'Europe/Warsaw'}),'change-date');
+    const time = node('time', (added===updated ? 'Nowa' : 'Aktualizacja') + ' · ' + new Date(updated*1000).toLocaleDateString('pl-PL',{day:'numeric', month:'short',timeZone:'Europe/Warsaw'}),'change-date' + (changeKind(entry) === 2 ? ' updated' : ''));
     time.dateTime = new Date(updated*1000).toISOString();
     time.title = 'Dodano na mapę: ' + new Date(added*1000).toLocaleString('pl-PL') + ' · Ostatnia zmiana: ' + new Date(updated*1000).toLocaleString('pl-PL');
     card.append(time);
@@ -267,11 +274,11 @@ function renderMarkers(results) {
       popup.append(row);
     }
     const hasEpisode = entries.some(entry => entry.episode);
-    const recent = entries.some(isRecent);
+    const recent = entries.reduce((mask, entry) => mask | changeKind(entry), 0);
     const badge = markerBadge(entries.length, hasEpisode);
     const size = hasEpisode ? 34 : 29;
     const icon = leaflet.divIcon({
-      className: (hasEpisode ? 'pin has-episode' : 'pin') + (recent ? ' recent' : ''), html: badge,
+      className: (hasEpisode ? 'pin has-episode' : 'pin') + ringClass[recent], html: badge,
       iconSize: [size, size], iconAnchor: [size / 2, size / 2],
     });
     const marker = leaflet.marker(location.center, {
@@ -279,7 +286,7 @@ function renderMarkers(results) {
     })
       .bindPopup(popup, { maxHeight: 250 });
     marker.on('add', () => {
-      marker.getElement()?.setAttribute('aria-label', name + (hasEpisode ? ' · z odcinkiem CSS' : '') + (recent ? ' · zmiany w ciągu 7 dni' : ''));
+      marker.getElement()?.setAttribute('aria-label', name + (hasEpisode ? ' · z odcinkiem CSS' : '') + ringText[recent]);
     });
     markers.addLayer(marker);
   }
