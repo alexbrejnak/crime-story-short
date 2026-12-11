@@ -104,3 +104,9 @@ body > footer { color: var(--muted); }
 .news-actions { margin-top:auto; }
 .news-actions a { padding:.65rem 0; }
 #news-more { margin-top:1rem; }
+.quick-filters { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.7rem 1.5rem; }
+.quick-filters .episode-filter { grid-column:auto; }
+.episode-filter span,.change-date { color:#ffcf70; font-size:.8rem; font-weight:650; }
+.change-date { display:inline-block; padding:.13rem .5rem; background:#392e1e; border-radius:.35rem; }
+.leaflet-marker-icon.recent,.legend-pin.recent { outline:2px solid #ffca60; outline-offset:2px; box-shadow:0 0 0 2px #161720,0 2px 8px #000b; }
+#recent-legend { gap:.6rem; }

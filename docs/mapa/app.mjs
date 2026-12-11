@@ -12,6 +12,17 @@ const statusLabels = {
   unconfirmed: { pl: 'Brak potwierdzenia' },
 };
 const statusName = value => local(statusLabels[value]);
+const recentOnly = document.getElementById('recent-only');
+const changes = await fetch('./changes.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>null);
+if (!changes) {
+  recentOnly.disabled = true;
+  document.getElementById('recent-legend').textContent = 'Daty zmian są chwilowo niedostępne.';
+}
+const week = 7 * 86400;
+const isRecent = entry => {
+  const age = Date.now()/1000 - changes?.[entry.id]?.[1];
+  return age >= 0 && age < week;
+};
 const cases = catalog.cases.map(entry => ({
   ...entry,
   status: entry.status ?? "unconfirmed",
@@ -157,11 +168,12 @@ function groupIcon(cluster) {
   const children = cluster.getAllChildMarkers();
   const caseCount = children.reduce((total, marker) => total + marker.options.caseCount, 0);
   const hasEpisode = children.some(marker => marker.options.hasEpisode);
+  const recent = children.some(marker => marker.options.recent);
   const badge = markerBadge(caseCount, hasEpisode);
   const label = hasEpisode ? ' · grupa spraw z odcinkiem CSS' : ' · grupa spraw';
-  badge.append(node('span', label + ' · przybliż mapę', 'group-label'));
+  badge.append(node('span', label + (recent ? ' · zmiany w ciągu 7 dni' : '') + ' · przybliż mapę', 'group-label'));
   return leaflet.divIcon({
-    className: 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
+    className: recent ? 'place-group recent' : 'place-group', html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
   });
 }
 
@@ -214,6 +226,13 @@ function cardFor(entry) {
   if (typeof entry.episode === 'string') {
     sources.append(newTabLink('Karta odcinka Crime Story Short', `https://crimestoryshort.us.ci/odcinki/${entry.episode}/`));
   }
+  if (isRecent(entry)) {
+    const [added,updated] = changes[entry.id];
+    const time = node('time', (added===updated ? 'Nowa' : 'Aktualizacja') + ' · ' + new Date(updated*1000).toLocaleDateString('pl-PL',{day:'numeric', month:'short',timeZone:'Europe/Warsaw'}),'change-date');
+    time.dateTime = new Date(updated*1000).toISOString();
+    time.title = 'Dodano na mapę: ' + new Date(added*1000).toLocaleString('pl-PL') + ' · Ostatnia zmiana: ' + new Date(updated*1000).toLocaleString('pl-PL');
+    card.append(time);
+  }
   card.append(metadata, title, caseStatus, node('p', entry.copy.summary), actions, sources);
   return card;
 }
@@ -242,18 +261,19 @@ function renderMarkers(results) {
       popup.append(row);
     }
     const hasEpisode = entries.some(entry => entry.episode);
+    const recent = entries.some(isRecent);
     const badge = markerBadge(entries.length, hasEpisode);
     const size = hasEpisode ? 34 : 29;
     const icon = leaflet.divIcon({
-      className: hasEpisode ? 'pin has-episode' : 'pin', html: badge,
+      className: (hasEpisode ? 'pin has-episode' : 'pin') + (recent ? ' recent' : ''), html: badge,
       iconSize: [size, size], iconAnchor: [size / 2, size / 2],
     });
     const marker = leaflet.marker(location.center, {
-      icon, title: name, place, caseCount: entries.length, hasEpisode,
+      icon, title: name, place, caseCount: entries.length, hasEpisode, recent,
     })
       .bindPopup(popup, { maxHeight: 250 });
     marker.on('add', () => {
-      marker.getElement()?.setAttribute('aria-label', hasEpisode ? name + ' · z odcinkiem CSS' : name);
+      marker.getElement()?.setAttribute('aria-label', name + (hasEpisode ? ' · z odcinkiem CSS' : '') + (recent ? ' · zmiany w ciągu 7 dni' : ''));
     });
     markers.addLayer(marker);
   }
@@ -273,6 +293,7 @@ function render() {
       && (!category.value || entry.category === category.value)
       && (!year.value || entry.years.includes(Number(year.value)))
       && (!status.value || entry.status === status.value)
+      && (!recentOnly.checked || isRecent(entry))
       && (!episodeOnly.checked || entry.episode);
   });
   byId('count').textContent = `${results.length} / ${available.length}`;
@@ -361,7 +382,7 @@ function openNewsCase(entry) {
   country.value = 'PL';
   query.value = '';
   region.value = category.value = year.value = status.value = '';
-  episodeOnly.checked = false;
+  episodeOnly.checked = recentOnly.checked = false;
   refreshCountryOptions();
   render();
   selectCase(entry);
@@ -403,3 +424,14 @@ function showReports() {
 }
 more.addEventListener('click',showReports);
 showReports();
+
+// Re-evaluate only when an item crosses the rolling seven-day boundary.
+let expiryTimer;
+function scheduleExpiry() {
+  clearTimeout(expiryTimer);
+  const now = Date.now();
+  const next = Object.values(changes || {}).flatMap(([,t])=>[t*1000,(t+week)*1000])
+    .filter(t=>t>now).sort((a,b)=>a-b)[0];
+  if (next) expiryTimer = setTimeout(()=>{ render(); scheduleExpiry(); }, Math.min(next-now+50,2147483647));
+}
+scheduleExpiry();

@@ -9,13 +9,13 @@
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=news-1">
+  <link rel="stylesheet" href="./style.css?v=recent-1">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=news-1"></script>
+  <script type="module" src="./app.mjs?v=recent-1"></script>
 </head>
 <body>
   <header class="masthead">
@@ -35,7 +35,10 @@
       <label>Rok<select id="year"><option value="">Wszystkie</option></select></label>
       <label>Status<select id="status"><option value="">Wszystkie</option></select></label>
       <button type="reset">Wyczyść</button>
+      <div class="quick-filters">
       <label class="episode-filter"><input id="episode-only" type="checkbox"> Tylko z odcinkiem CSS</label>
+      <label class="episode-filter"><input id="recent-only" type="checkbox"> Nowe i zaktualizowane <span>7 dni</span></label>
+      </div>
     </form>
     <div class="explorer">
       <section class="map-column" aria-label="Mapa miejscowości">
@@ -63,6 +66,7 @@
         <ul class="map-legend" aria-label="Legenda">
           <li><span class="legend-pin has-episode" aria-hidden="true">▶</span> Z odcinkiem CSS</li>
           <li><span class="legend-pin" aria-hidden="true">●</span> Opis sprawy</li>
+          <li id="recent-legend"><span class="legend-pin recent" aria-hidden="true">●</span> Nowa lub zaktualizowana sprawa w ciągu 7 dni</li>
           <li id="group-legend" hidden><span class="legend-pin place-group" aria-hidden="true">2</span> Grupa spraw · ▶ oznacza co najmniej jeden odcinek CSS</li>
           <li>Liczby oznaczają sprawy pasujące do filtrów.</li>
         </ul>
