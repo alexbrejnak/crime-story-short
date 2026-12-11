@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName } from './map-language.mjs?v=language-7';
+import { setupMapLanguage, placeName } from './map-language.mjs?v=language-8';
 import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;
@@ -268,6 +268,7 @@ function render() {
   if (!results.length) cards.append(node('p', 'Brak spraw pasujących do filtrów.', 'empty'));
   displayedCases = results;
   renderMarkers(results);
+  map?.fire('casesupdated');
 }
 
 function fitMinimumZoom() {
@@ -301,7 +302,7 @@ if (leaflet) {
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
   language.addEventListener('input', () => renderMarkers(displayedCases));
-  setupMapLanguage(map, tileLayer, language, byId('language-message'));
+  setupMapLanguage(map, tileLayer, language, byId('language-message'), () => markers.getLayers());
   byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').addEventListener('click', showCountryView);
   for (const [buttonId, countryId] of [['world-view', ''], ['poland-view', 'PL']]) {

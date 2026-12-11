@@ -120,7 +120,7 @@ function languageField(language, layer) {
   return ['coalesce', ...fields, fallback];
 }
 
-export function setupMapLanguage(map, raster, select, message) {
+export function setupMapLanguage(map, raster, select, message, getMarkers) {
   const L = window.L;
   let vector;
   let originalStyle;
@@ -177,7 +177,28 @@ export function setupMapLanguage(map, raster, select, message) {
     frame = requestAnimationFrame(drawNames);
   }
   new MutationObserver(refresh).observe(map.getPane('markerPane'), {childList:true});
-  map.on('zoomend moveend resize',refresh);
+  map.on('zoomend moveend resize casesupdated',refresh);
+  let towns, loadingTowns;
+  // GeoNames PL, CC BY 4.0: selected settlements, rounded and grouped by degree.
+  function nearby(bounds,z) {
+    if (z < 8 || !bounds.intersects([[48.9,14],[55,24.3]])) return [];
+    if (!towns) {
+      loadingTowns ??= fetch('./towns-pl.json?v=1').then(r=>r.json()).then(data=>{
+        towns = data;
+        refresh();
+      }).catch(()=>{ loadingTowns = null; });
+      return [];
+    }
+    const rows = [];
+    for (let y=Math.floor(bounds.getSouth()); y<=bounds.getNorth(); y++) {
+      for (let x=Math.floor(bounds.getWest()); x<=bounds.getEast(); x++) {
+        for (const [rank,lat,lon,name] of towns[y+','+x] ?? []) {
+          if (rank<=z && bounds.contains([lat,lon])) rows.push([lat,lon,name,name,name,0,rank,name]);
+        }
+      }
+    }
+    return rows.sort((a,b)=>a[6]-b[6]);
+  }
   const atlasPane = map.createPane('atlas');
   atlasPane.style.cssText = 'z-index:215;pointer-events:none';
   function drawNames() {
@@ -193,25 +214,45 @@ export function setupMapLanguage(map, raster, select, message) {
     const size = map.getSize();
     const canvas = document.createElement('canvas').getContext('2d');
     labels.replaceChildren();
-    for (const row of atlas[1]) {
+    const priority = [];
+    if (z >= 7) for (const marker of getMarkers()) {
+      const {lat,lng} = marker.getLatLng();
+      if (!bounds.contains([lat,lng])) continue;
+      const name = marker.options.title;
+      priority.push([lat,lng,name,name,name,0,0,name,true]);
+    }
+    const seen = new Map();
+    for (const row of priority.concat(atlas[1],nearby(bounds,z))) {
       const [lat,lon,,,,country,rank] = row;
       if (country ? z > 7 || rank > z+1 : rank > z+1 || z < 3) continue;
       if (!bounds.contains([lat,lon])) continue;
       const pt = map.latLngToLayerPoint([lat,lon]);
       const name = row[field];
-      canvas.font = country ? 'bold 14px system-ui' : '12px system-ui';
+      const important = row[8];
+      const key = row[2].toLowerCase().split(' (')[0];
+      if (seen.get(key)?.some(([a,b])=>Math.abs(a-lat)<.045 && Math.abs(b-lon)<.07)) continue;
+      canvas.font = country ? 'bold 14px system-ui' : important ? 'bold 13px system-ui' : '12px system-ui';
       const width = canvas.measureText(name).width + 10;
       const base = map.layerPointToContainerPoint(pt);
-      const offsets = country ? [0,20,-20] : [0,30,-30,42,-42];
-      const offset = offsets.find(d => base.x >= width/2 && base.x <= size.x-width/2 &&
-        base.y+d > 10 && base.y+d < size.y-20 &&
-        !occupied.some(([a,b,w,h])=>Math.abs(pt.y+d-b)<h && Math.abs(pt.x-a)<(width+w)/2));
-      if (offset === undefined) continue;
-      const x = pt.x, y = pt.y + offset;
+      const side = width/2+24;
+      const offsets = important ? [[0,30],[0,-30],[side,0],[-side,0],[0,43],[0,-43]]
+        : country ? [[0,0],[0,20],[0,-20]] : z < 8 ? [[0,0],[0,30],[0,-30],[0,42],[0,-42]] : [[0,0],[0,17],[0,-17]];
+      const offset = offsets.find(([dx,dy]) => base.x+dx >= width/2 && base.x+dx <= size.x-width/2 &&
+        base.y+dy > 10 && base.y+dy < size.y-20 &&
+        !occupied.some(([a,b,w,h])=>Math.abs(pt.y+dy-b)<h && Math.abs(pt.x+dx-a)<(width+w)/2));
+      if (!offset) continue;
+      const x = pt.x+offset[0], y = pt.y+offset[1];
+      if (!seen.has(key)) seen.set(key,[]);
+      seen.get(key).push([lat,lon]);
       occupied.push([x,y,width,19]);
       const el = document.createElement('span');
       el.textContent = name;
       el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'bold 14px':'12px'} system-ui;color:${country?'#9eb6dc':'#eee'};text-shadow:0 1px 3px #000,0 0 3px #000`;
+      if (important) {
+        el.className = 'case-town';
+        el.style.font = 'bold 13px system-ui';
+        el.style.color = '#fff';
+      }
       labels.append(el);
     }
   }
@@ -229,7 +270,7 @@ export function setupMapLanguage(map, raster, select, message) {
       atlas = await pending;
       if (request !== revision) return;
       outlines ??= L.geoJSON(atlas[0],{pane:'atlas',interactive:false,
-        attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+        attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)',
         style:{color:'#697182',weight:1,fillColor:'#35363e',fillOpacity:1}});
       outlines.addTo(map);
       labels = L.DomUtil.create('div','leaflet-zoom-hide',atlasPane);
