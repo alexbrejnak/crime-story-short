@@ -1,4 +1,5 @@
 export const internationalPlaces = {
+  "gb-birmingham": { country: "GB", name: { pl: "Birmingham" }, center: [52.48, -1.92] },
   "at-amstetten": { country: "AT", name: { pl: "Amstetten" }, center: [48.12, 14.87] },
   "at-graz": { country: "AT", name: { pl: "Graz" }, center: [47.07, 15.44] },
   "at-strasshof": { country: "AT", name: { pl: "Strasshof an der Nordbahn" }, center: [48.32, 16.67] },
@@ -82,6 +83,14 @@ export const internationalPlaces = {
 };
 
 export const internationalCases = [
+  {
+    id: 'tomasz-samel-birmingham', place: 'gb-birmingham', category: 'homicide', years: [2019],
+    status: 'resolved',
+    episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=5MMIqjKEBh0' },
+    text: { pl: { title: 'Porwanie i zabójstwo Tomasza Samela', summary: 'W marcu 2019 r. mężczyźni podający się za funkcjonariuszy Interpolu porwali Tomasza Samela w Birmingham. W 2026 r. brytyjski sąd skazał dwóch mężczyzn za jego zabójstwo.' } },
+    source: ['West Midlands Police – porwanie i wyroki', 'https://www.westmidlands.police.uk/news/west-midlands/news/news/2026/october/international-investigation-sees-gangf-for-killing-man/'],
+    statusSource: ['Crown Prosecution Service – werdykt sądu', 'https://www.cps.gov.uk/west-midlands/news/men-convicted-killing-tomasz-samel'],
+  },
   {
     id: 'zabojstwo-anity-cobby', place: 'au-prospect', category: 'homicide', years: [1986],
     status: 'resolved',
