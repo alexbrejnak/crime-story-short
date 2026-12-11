@@ -168,27 +168,79 @@ export function setupMapLanguage(map, raster, select, message) {
     return graphics;
   }
 
+  // Natural Earth 1:10m populated places and 1:110m countries (public domain).
+  let atlas, outlines, labels;
+  const atlasPane = map.createPane('atlas');
+  atlasPane.style.cssText = 'z-index:215;pointer-events:none';
+  function drawNames() {
+    if (!labels) return;
+    const z = map.getZoom(), bounds = map.getBounds(), occupied = [];
+    const field = {pl:2,en:3,zh:4}[select.value];
+    labels.replaceChildren();
+    for (const row of atlas[1]) {
+      const [lat,lon,,,,country,rank] = row;
+      if (country ? z > 7 || rank > z+1 : rank > z+1 || z < 3) continue;
+      if (!bounds.contains([lat,lon])) continue;
+      const pt = map.latLngToLayerPoint([lat,lon]);
+      const name = row[field];
+      const width = name.length * (field === 4 ? 13 : 7) + 10;
+      const x = pt.x, y = pt.y + (country ? 0 : 20);
+      if (occupied.some(([a,b,w])=>Math.abs(y-b)<19 && Math.abs(x-a)<(width+w)/2)) continue;
+      occupied.push([x,y,width]);
+      const el = document.createElement('span');
+      el.textContent = name;
+      el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'bold 14px':'12px'} system-ui;color:${country?'#9eb6dc':'#eee'};text-shadow:0 1px 3px #000,0 0 3px #000`;
+      labels.append(el);
+    }
+  }
+  function stopAtlas() {
+    map.off('moveend zoomend resize',drawNames);
+    labels?.remove();
+    labels = null;
+    outlines?.remove();
+  }
+  async function showAtlas(request) {
+    clearTimeout(timer);
+    discardVector();
+    try {
+      atlas ??= await fetch('./atlas.json').then(r=>r.json());
+      if (request !== revision) return;
+      outlines ??= L.geoJSON(atlas[0],{pane:'atlas',interactive:false,
+        attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a>',
+        style:{color:'#697182',weight:1,fillColor:'#35363e',fillOpacity:1}});
+      outlines.addTo(map);
+      labels = L.DomUtil.create('div','leaflet-zoom-hide',atlasPane);
+      labels.style.cssText = 'position:absolute;z-index:300;left:0;top:0';
+      map.on('moveend zoomend resize',drawNames);
+      drawNames();
+      map.removeLayer(raster);
+      status('Mapa uproszczona · główne miasta i kraje. Szczegóły ulic znajdziesz w trybie „Nazwy lokalne”.');
+    } catch (error) {
+      if (request !== revision) return;
+      stopAtlas();
+      select.value = 'local';
+      restoreLocal('Nie udało się pobrać atlasu. Wyświetlam nazwy lokalne.');
+      select.dispatchEvent(new Event('input'));
+    }
+  }
   async function change() {
     const request = ++revision;
     const language = select.value;
     clearTimeout(timer);
     if (language === 'local') {
+      stopAtlas();
       restoreLocal('');
       return;
     }
+    if (labels) return drawNames();
     function fail() {
       if (request !== revision) return;
-      revision++;
-      const supported = supportsGraphics();
-      select.value = 'local';
-      restoreLocal(supported
-        ? 'Nie udało się załadować nazw. Wyświetlam nazwy lokalne. Wybierz język ponownie, aby spróbować jeszcze raz.'
-        : 'Wyświetlam nazwy lokalne. Do zmiany języka potrzebny jest WebGL 2. W Chrome włącz akcelerację graficzną w ustawieniach systemowych przeglądarki i uruchom ją ponownie.');
-      select.dispatchEvent(new Event('input'));
+      return showAtlas(++revision);
     }
+    if (atlas) return showAtlas(request);
     if (!supportsGraphics()) return fail();
     status('Wczytywanie nazw…');
-    timer = setTimeout(fail, 12000);
+    timer = setTimeout(fail, 18000);
     try {
       if (ready && vector) {
         const gl = vector.getMaplibreMap();
@@ -249,10 +301,7 @@ export function setupMapLanguage(map, raster, select, message) {
       });
       gl.once('webglcontextlost', () => {
         if (vector?.getMaplibreMap() === gl) {
-          revision++;
-          select.value = 'local';
-          restoreLocal('Utracono połączenie z grafiką mapy. Wybierz język ponownie.');
-          select.dispatchEvent(new Event('input'));
+          showAtlas(++revision);
         }
       });
     } catch {
