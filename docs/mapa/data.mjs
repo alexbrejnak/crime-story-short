@@ -1,7 +1,9 @@
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=1';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=css-sync-1';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=status-4';
 
 export const catalog = {
+  reports,
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
@@ -49,6 +51,7 @@ export const catalog = {
     'PL-30': { pl: 'wielkopolskie' },
   },
   categories: {
+    violence: { pl: 'Przestępstwa przeciwko życiu i zdrowiu' },
     homicide: { pl: 'Zabójstwo' },
     series: { pl: 'Seria przestępstw' },
     fraud: { pl: 'Oszustwo' },
@@ -59,6 +62,7 @@ export const catalog = {
   },
   places: {
     ...polishPlaces,
+    ...newsPlaces,
     ...internationalPlaces,
     'pl-bilgoraj': { country: 'PL', region: 'PL-06', name: { pl: 'Biłgoraj' }, center: [50.54, 22.72] },
     'pl-czestochowa': { country: 'PL', region: 'PL-24', name: { pl: 'Częstochowa' }, center: [50.81, 19.12] },
@@ -70,6 +74,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...newsCases,
     ...polishCases,
     ...internationalCases,
     {

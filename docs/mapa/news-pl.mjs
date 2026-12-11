@@ -1,0 +1,29 @@
+export const newsPlaces = {
+  'pl-szaflary': {country:'PL', region:'PL-12', name:{pl:'Szaflary'}, center:[49.43,20.03]},
+  'pl-gorczyca-plaska': {country:'PL', region:'PL-20', name:{pl:'Gorczyca'}, center:[53.91,23.28]},
+};
+
+export const newsCases = [
+  {
+    id:'szaflary-smierc-2026', place:'pl-szaflary', years:[2026], category:'violence', status:'ongoing',
+    text:{pl:{title:'Śmierć 62-latka w Szaflarach', summary:'2 grudnia 2026 r. w Szaflarach znaleziono ciało 62-letniego mężczyzny. Prokuratura w Nowym Targu prowadzi śledztwo w sprawie ciężkiego uszczerbku na zdrowiu ze skutkiem śmiertelnym.'}},
+    source:['Prokuratura Okręgowa w Nowym Sączu','https://www.gov.pl/web/po-nowy-sacz/tymczasowe-aresztowanie-podejrzanego-o-spowodowanie-smierci-ojca']
+  },
+  {
+    id:'czestochowa-ataki-2025', place:'pl-czestochowa', years:[2025], category:'violence', status:'resolved',
+    text:{pl:{title:'Ataki na cudzoziemców w Częstochowie',summary:'W lipcu 2025 r. w centrum Częstochowy zaatakowano obywateli Zimbabwe i Włoch. Jeden z napastników został prawomocnie skazany m.in. za usiłowanie zabójstwa.'}},
+    source:['Prokuratura Okręgowa w Częstochowie','https://www.gov.pl/web/po-czestochowa/prawomocny-wyrok-w-sprawie-usilowania-zabojstwa-obywatela-zimbabwe']
+  },
+  {
+    id:'gorczyca-smierc-2026',place:'pl-gorczyca-plaska',years:[2026],category:'homicide',status:'ongoing',
+    text:{pl:{title:'Śmierć kobiety w Gorczycy',summary:'Sprawa dotyczy śmierci kobiety 14 lutego 2026 r. w Gorczycy w gminie Płaska. Prokuratura oskarżyła jej partnera o zabójstwo oraz o znęcanie się nad trzema kobietami.'}},
+    source:['Prokuratura Okręgowa w Suwałkach','https://www.gov.pl/web/po-suwalki/mieszkaniec-augustowa-oskarzony-o-zabojstwo-partnerki-i-znecanie-sie-nad-innymi-kobietami']
+  }
+];
+
+// Publication dates of the sources, independent of the year of each case.
+export const reports = [
+  {date:'2026-12-08',id:'szaflary-smierc-2026',stage:'Śledztwo',title:'Areszt po śmierci 62-latka',summary:'Sąd w Nowym Targu zdecydował o trzymiesięcznym areszcie dla syna zmarłego. Śledztwo trwa.'},
+  {date:'2026-12-03',id:'czestochowa-ataki-2025',stage:'Prawomocny wyrok',title:'12 lat więzienia za ataki na cudzoziemców',summary:'Sąd Apelacyjny w Katowicach utrzymał kary dla obu skazanych. Podwyższył też nawiązki dla poszkodowanych Włochów.'},
+  {date:'2026-12-01',id:'gorczyca-smierc-2026',stage:'Akt oskarżenia',title:'Śmierć kobiety w Gorczycy. Sprawa trafiła do sądu',summary:'Prokuratura w Augustowie skierowała do sądu akt oskarżenia przeciwko partnerowi kobiety. Zarzuty obejmują m.in. zabójstwo.'}
+];

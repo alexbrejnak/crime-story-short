@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=language-11';
-import { catalog } from './data.mjs?v=css-sync-1';
+import { catalog } from './data.mjs?v=news-1';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -200,6 +200,11 @@ function cardFor(entry) {
   const reference = node('p');
   reference.append(newTabLink(...entry.source));
   sources.append(node('summary', 'Źródła'), reference);
+  for (const report of catalog.reports.filter(r => r.id === entry.id)) {
+    const update = node('p', formatNewsDate(report.date) + ' · ' + report.summary + ' ');
+    if (report.source && report.source[1] !== entry.source[1]) update.append(newTabLink(...report.source));
+    sources.append(update);
+  }
   if (entry.statusNote) sources.append(node('p', local(entry.statusNote)));
   if (entry.statusSource) {
     const statusReference = node('p');
@@ -348,3 +353,53 @@ form.addEventListener('input', event => {
 form.addEventListener('reset', () => setTimeout(updateCountryView, 0));
 refreshCountryOptions();
 render();
+
+function formatNewsDate(date) {
+  return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
+}
+function openNewsCase(entry) {
+  country.value = 'PL';
+  query.value = '';
+  region.value = category.value = year.value = status.value = '';
+  episodeOnly.checked = false;
+  refreshCountryOptions();
+  render();
+  selectCase(entry);
+  if (!map) return;
+  map.closePopup();
+  map.setView(entry.location.center, 10, {animate:false});
+  const popup = node('div');
+  popup.append(node('strong',placeLabel(entry.place)),node('p',entry.copy.title));
+  leaflet.popup({autoPan:false}).setLatLng(entry.location.center).setContent(popup).openOn(map);
+  byId('map').scrollIntoView({block:'center'});
+}
+const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
+const more = byId('news-more');
+let shown = 0;
+function showReports() {
+  for (const report of reports.slice(shown,shown+3)) {
+    const entry = cases.find(e=>e.id===report.id);
+    if (entry?.location.country !== 'PL') continue;
+    const article = node('article');
+    const date = node('time',formatNewsDate(report.date));
+    date.dateTime = report.date;
+    const meta = node('div',null,'news-meta');
+    meta.append(date,node('span',report.stage));
+    const action = node('button','Pokaż sprawę na mapie');
+    action.type='button';
+    action.addEventListener('click',()=>openNewsCase(entry));
+    const source = report.source ?? entry.source;
+    const sourceLink = newTabLink('Źródło',source[1]);
+    sourceLink.title = source[0];
+    sourceLink.setAttribute('aria-label','Źródło: '+source[0]+' (nowa karta)');
+    const actions = node('div',null,'news-actions');
+    actions.append(action,sourceLink);
+    article.append(meta,node('strong',local(entry.location.name),'news-place'),node('h3',report.title),node('p',report.summary),actions);
+    byId('news-list').append(article);
+  }
+  shown += 3;
+  more.hidden = shown >= reports.length;
+  byId('news-title').parentElement.hidden = !byId('news-list').childElementCount;
+}
+more.addEventListener('click',showReports);
+showReports();
