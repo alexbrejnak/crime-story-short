@@ -1,4 +1,8 @@
 export const internationalPlaces = {
+  "us-hutchins": {"country": "US", "name": {"pl": "Hutchins"}, "center": [32.6493, -96.71305]},
+  "us-temple-city": {"country": "US", "name": {"pl": "Temple City"}, "center": [34.10723, -118.05785]},
+  "jp-asaka": {"country": "JP", "name": {"pl": "Asaka"}, "center": [35.80472, 139.60194]},
+  "gb-salford": {"country": "GB", "name": {"pl": "Salford"}, "center": [53.48771, -2.29042]},
   "gb-birmingham": { country: "GB", name: { pl: "Birmingham" }, center: [52.48, -1.92] },
   "at-amstetten": { country: "AT", name: { pl: "Amstetten" }, center: [48.12, 14.87] },
   "at-graz": { country: "AT", name: { pl: "Graz" }, center: [47.07, 15.44] },
@@ -83,6 +87,10 @@ export const internationalPlaces = {
 };
 
 export const internationalCases = [
+  {"id": "int-uIef3GmUBk0", "place": "us-hutchins", "category": "violence", "years": [2001], "status": "resolved", "episode": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=uIef3GmUBk0"}, "text": {"pl": {"title": "Sprawa krzywdzenia dziecka w Hutchins", "summary": "W czerwcu 2001 r. w Hutchins w Teksasie wyszło na jaw, że dziewczynkę przez wiele miesięcy zamykano w szafie. W 2002 r. jej matkę skazano na dożywocie."}}, "source": ["The Dallas Morning News – chronologia sprawy", "https://res.dallasnews.com/interactives/2013_October/lauren/timeline/"]},
+  {"id": "int-7wM59Ryeq_A", "place": "us-temple-city", "category": "violence", "years": [1970], "status": "unconfirmed", "episode": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=7wM59Ryeq_A"}, "text": {"pl": {"title": "Wieloletnia izolacja dziecka w Temple City", "summary": "W 1970 r. pracownicy pomocy społecznej poznali historię dziewczynki opisanej później pod pseudonimem Genie. Przez lata była izolowana od ludzi w domu rodzinnym w Kalifornii."}}, "source": ["The Guardian", "https://www.theguardian.com/society/2016/jul/14/genie-feral-child-los-angeles-researchers"]},
+  {"id": "int--bj9rBpB7rY", "place": "jp-asaka", "category": "kidnapping", "years": [2014], "status": "resolved", "episode": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=-bj9rBpB7rY"}, "text": {"pl": {"title": "Uprowadzenie nastolatki w Asace", "summary": "W marcu 2014 r. w Asace uprowadzono nastolatkę wracającą ze szkoły. Po dwóch latach odzyskała wolność. Sąd apelacyjny w Tokio skazał sprawcę na 12 lat więzienia."}}, "source": ["Japan OFW – wyrok apelacyjny", "https://japanofw.com/man-confine-girl/"]},
+  {"id": "int-6ny4-i3W5QA", "place": "gb-salford", "category": "homicide", "years": [2024], "status": "resolved", "episode": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=6ny4-i3W5QA"}, "text": {"pl": {"title": "Zabójstwo Stuarta Everetta", "summary": "W kwietniu 2024 r. w Salford odnaleziono szczątki Stuarta Everetta. W marcu 2025 r. sąd w Manchesterze skazał sprawcę na dożywocie. Pinezka wskazuje miejscowość pierwszego odkrycia."}}, "source": ["Greater Manchester Police", "https://www.gmp.police.uk/news/greater-manchester/news/news/2025/march/man-jailed-for-life-after-murdering-stuart-everett/"]},
   {
     id: 'tomasz-samel-birmingham', place: 'gb-birmingham', category: 'homicide', years: [2019],
     status: 'resolved',
