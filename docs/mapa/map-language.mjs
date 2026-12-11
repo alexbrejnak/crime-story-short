@@ -197,6 +197,10 @@ export function setupMapLanguage(map, raster, select, message) {
         const field = layer.layout?.['text-field'];
         if (field && JSON.stringify(field).includes('name')) {
           layer.layout['text-field'] = languageField(language, layer);
+          if (layer['source-layer'] === 'place') {
+            layer.paint = { ...layer.paint, 'text-color': '#dedee5',
+              'text-halo-color': '#15151b', 'text-halo-width': 1.3 };
+          }
         }
       }
       if (vector) map.removeLayer(vector);

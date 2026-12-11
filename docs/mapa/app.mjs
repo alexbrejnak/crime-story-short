@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName, countryLabel } from './map-language.mjs?v=language-3';
+import { setupMapLanguage, placeName } from './map-language.mjs?v=language-4';
 import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;
@@ -22,7 +22,7 @@ const cases = catalog.cases.map(entry => ({
 const regionName = id => id ? local(catalog.regions[id]) : '';
 const language = document.getElementById('map-language');
 const placeLabel = id => placeName(id, local(catalog.places[id].name), language.value);
-const countryName = id => countryLabel(id, language.value, local(catalog.countries[id]));
+const countryName = id => local(catalog.countries[id]);
 if (navigator.language.toLowerCase().startsWith('zh')) language.value = 'zh';
 const categoryName = id => local(catalog.categories[id]);
 const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
@@ -153,7 +153,7 @@ function cardFor(entry) {
   card.id = entry.id;
   card.tabIndex = -1;
   const title = node('h3', entry.copy.title);
-  const locationDetails = [placeLabel(entry.place), regionName(entry.location.region), countryName(entry.location.country)];
+  const locationDetails = [local(entry.location.name), regionName(entry.location.region), countryName(entry.location.country)];
   const metadata = node('p', [...locationDetails, yearLabel(entry.years), categoryName(entry.category)].filter(Boolean).join(' · '), 'metadata');
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'actions');
@@ -237,13 +237,14 @@ function renderMarkers(results) {
   }
 }
 
+let displayedCases = [];
 function render() {
   const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
   const available = countryCases();
   const results = available.filter(entry => {
     const searchable = normalize([
-      entry.copy.title, entry.copy.summary, local(entry.location.name), placeLabel(entry.place),
-      regionName(entry.location.region), countryName(entry.location.country), local(catalog.countries[entry.location.country]), categoryName(entry.category), ...entry.years,
+      entry.copy.title, entry.copy.summary, local(entry.location.name),
+      regionName(entry.location.region), countryName(entry.location.country), categoryName(entry.category), ...entry.years,
     ].join(' '));
     return words.every(word => searchable.includes(word))
       && (!region.value || entry.location.region === region.value)
@@ -255,6 +256,7 @@ function render() {
   byId('count').textContent = `${results.length} / ${available.length}`;
   cards.replaceChildren(...results.map(cardFor));
   if (!results.length) cards.append(node('p', 'Brak spraw pasujących do filtrów.', 'empty'));
+  displayedCases = results;
   renderMarkers(results);
 }
 
@@ -288,12 +290,7 @@ if (leaflet) {
     maxClusterRadius: 45,
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
-  language.addEventListener('input', () => {
-    for (const option of country.options) {
-      if (option.value) option.textContent = countryName(option.value);
-    }
-    render();
-  });
+  language.addEventListener('input', () => renderMarkers(displayedCases));
   setupMapLanguage(map, tileLayer, language, byId('language-message'));
   byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').addEventListener('click', showCountryView);
