@@ -124,6 +124,7 @@ export function setupMapLanguage(map, raster, select, message) {
   const L = window.L;
   let vector;
   let originalStyle;
+  let ready = false;
   let revision = 0;
   let timer;
   const credit = '<a href="https://openfreemap.org/">OpenFreeMap</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
@@ -137,6 +138,7 @@ export function setupMapLanguage(map, raster, select, message) {
     if (vector) {
       map.removeLayer(vector);
       vector = null;
+      ready = false;
     }
     if (!map.hasLayer(raster)) raster.addTo(map);
     message.textContent = notice;
@@ -154,14 +156,35 @@ export function setupMapLanguage(map, raster, select, message) {
     function fail() {
       if (request !== revision) return;
       revision++;
+      const supported = !!document.createElement('canvas').getContext('webgl2');
       select.value = 'local';
-      restoreLocal('Nie udało się wczytać tłumaczeń mapy. Wyświetlam nazwy lokalne.');
+      restoreLocal(supported
+        ? 'Nie udało się załadować nazw. Wyświetlam nazwy lokalne. Wybierz język ponownie, aby spróbować jeszcze raz.'
+        : 'Wyświetlam nazwy lokalne. Do zmiany języka potrzebny jest WebGL 2. W Chrome włącz akcelerację graficzną w ustawieniach systemowych przeglądarki i uruchom ją ponownie.');
       select.dispatchEvent(new Event('input'));
     }
     message.hidden = false;
     message.textContent = 'Wczytywanie nazw…';
     timer = setTimeout(fail, 20000);
     try {
+      if (ready && vector) {
+        const gl = vector.getMaplibreMap();
+        for (const layer of originalStyle.layers) {
+          if (JSON.stringify(layer.layout?.['text-field'] ?? '').includes('name')) {
+            gl.setLayoutProperty(layer.id, 'text-field', languageField(language, layer));
+          }
+        }
+        clearTimeout(timer);
+        gl.once('idle', () => {
+          if (request === revision) message.hidden = true;
+        });
+        gl.triggerRepaint();
+        return;
+      }
+      if (document.readyState !== 'complete' && (!L.maplibreGL || !window.maplibregl)) {
+        await new Promise(resolve => window.addEventListener('load', resolve, {once:true}));
+        if (request !== revision) return;
+      }
       if (!L.maplibreGL || !window.maplibregl) throw new Error('MapLibre unavailable');
       if (!originalStyle) {
         const response = await fetch('https://tiles.openfreemap.org/styles/dark');
@@ -189,10 +212,18 @@ export function setupMapLanguage(map, raster, select, message) {
       gl.once('load', () => {
         if (request !== revision) return;
         clearTimeout(timer);
+        ready = true;
         if (map.hasLayer(raster)) map.removeLayer(raster);
         message.hidden = true;
       });
-      gl.once('webglcontextlost', fail);
+      gl.once('webglcontextlost', () => {
+        if (vector?.getMaplibreMap() === gl) {
+          revision++;
+          select.value = 'local';
+          restoreLocal('Utracono połączenie z grafiką mapy. Wybierz język ponownie.');
+          select.dispatchEvent(new Event('input'));
+        }
+      });
     } catch {
       fail();
     }
