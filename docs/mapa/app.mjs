@@ -19,8 +19,14 @@ if (!changes) {
   document.getElementById('recent-legend').textContent = 'Daty zmian są chwilowo niedostępne.';
 }
 const week = 7 * 86400;
+// Last import of the initial 255 cases. Only the launch news counts as recent.
+const baseline = 1796970776;
+const launchNews = new Set(['szaflary-smierc-2026','czestochowa-ataki-2025','gorczyca-smierc-2026']);
+const eligible = (id, updated) => updated > baseline || launchNews.has(id);
 const isRecent = entry => {
-  const age = Date.now()/1000 - changes?.[entry.id]?.[1];
+  const updated = changes?.[entry.id]?.[1];
+  if (!eligible(entry.id, updated)) return false;
+  const age = Date.now()/1000 - updated;
   return age >= 0 && age < week;
 };
 const cases = catalog.cases.map(entry => ({
@@ -430,7 +436,7 @@ let expiryTimer;
 function scheduleExpiry() {
   clearTimeout(expiryTimer);
   const now = Date.now();
-  const next = Object.values(changes || {}).flatMap(([,t])=>[t*1000,(t+week)*1000])
+  const next = Object.entries(changes || {}).filter(([id,[,t]])=>eligible(id,t)).flatMap(([, [,t]])=>[t*1000,(t+week)*1000])
     .filter(t=>t>now).sort((a,b)=>a-b)[0];
   if (next) expiryTimer = setTimeout(()=>{ render(); scheduleExpiry(); }, Math.min(next-now+50,2147483647));
 }
