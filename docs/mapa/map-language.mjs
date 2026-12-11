@@ -79,7 +79,15 @@ export function countryLabel(id, language, fallback) {
   return displayNames.get(languageCode).of(id) ?? fallback;
 }
 
+// Natural Earth names matched by name and location.
+const extraLanguages = ['ja','de','fr','es','ru'];
+const caseNames = {"pl-bytom": ["ビトム", "Bytom", "Bytom", "Bytom", "Бытом"], "pl-gdansk": ["グダニスク", "Danzig", "Gdańsk", "Gdansk", "Гданьск"], "pl-kielce": ["キェルツェ", "Kielce", "Kielce", "Kielce", "Кельце"], "pl-krakow": ["クラクフ", "Krakau", "Cracovie", "Cracovia", "Краков"], "pl-lodz": ["ウッチ", "Łódź", "Łódź", "Łódź", "Лодзь"], "pl-poznan": ["ポズナン", "Posen", "Poznań", "Poznań", "Познань"], "pl-warszawa": ["ワルシャワ", "Warschau", "Varsovie", "Varsovia", "Варшава"], "pl-bialystok": ["ビャウィストク", "Białystok", "Białystok", "Białystok", "Белосток"], "pl-elblag": ["エルブロンク", "Elbląg", "Elbląg", "Elbląg", "Эльблонг"], "pl-gdynia": ["グディニャ", "Gdynia", "Gdynia", "Gdynia", "Гдыня"], "pl-koszalin": ["コシャリン", "Koszalin", "Koszalin", "Koszalin", "Кошалин"], "pl-lublin": ["ルブリン", "Lublin", "Lublin", "Lublin", "Люблин"], "pl-olsztyn": ["オルシュティン", "Olsztyn", "Olsztyn", "Olsztyn", "Ольштын"], "pl-rzeszow": ["ジェシュフ", "Rzeszów", "Rzeszów", "Resovia", "Жешув"], "pl-szczecin": ["シュチェチン", "Stettin", "Szczecin", "Szczecin", "Щецин"], "at-graz": ["グラーツ", "Graz", "Graz", "Graz", "Грац"], "at-vienna": ["ウィーン", "Wien", "Vienne", "Viena", "Вена"], "co-villavicencio": ["ビリャビセンシオ", "Villavicencio", "Villavicencio", "Villavicencio", "Вильявисенсьо"], "fr-le-mans": ["ル・マン", "Le Mans", "Le Mans", "Le Mans", "Ле-Ман"], "fr-paris": ["パリ", "Paris", "Paris", "París", "Париж"], "gb-gorton": ["マンチェスター", "Manchester", "Manchester", "Mánchester", "Манчестер"], "gb-moston": ["マンチェスター", "Manchester", "Manchester", "Mánchester", "Манчестер"], "gb-muswell-hill": ["ロンドン", "London", "Londres", "Londres", "Лондон"], "gb-newcastle": ["ニューカッスル・アポン・タイン", "Newcastle upon Tyne", "Newcastle upon Tyne", "Newcastle upon Tyne", "Ньюкасл-апон-Тайн"], "gb-stoke-on-trent": ["ストーク・オン・トレント", "Stoke-on-Trent", "Stoke-on-Trent", "Stoke-on-Trent", "Сток-он-Трент"], "hu-budapest-cinkota": ["ブダペスト", "Budapest", "Budapest", "Budapest", "Будапешт"], "it-rome": ["ローマ", "Rom", "Rome", "Roma", "Рим"], "jp-kitakyushu": ["北九州市", "Kitakyūshū", "Kitakyūshū", "Kitakyūshū", "Китакюсю"], "jp-tokyo": ["東京都", "Tokio", "Tokyo", "Tokio", "Токио"], "mx-matamoros": ["マタモロス", "Heroica Matamoros", "Matamoros", "Heroica Matamoros", "Матаморос"], "ph-cagayan-de-oro": ["カガヤン・デ・オロ", "Cagayan de Oro", "Cagayán de Oro", "Cagayán de Oro", "Кагаян-де-Оро"], "pk-lahore": ["ラホール", "Lahore", "Lahore", "Lahore", "Лахор"], "ru-angarsk": ["アンガルスク", "Angarsk", "Angarsk", "Angarsk", "Ангарск"], "ru-nizhny-novgorod": ["ニジニ・ノヴゴロド", "Nischni Nowgorod", "Nijni Novgorod", "Nizhni Nóvgorod", "Нижний Новгород"], "ru-rostov": ["ロストフ・ナ・ドヌ", "Rostow am Don", "Rostov-sur-le-Don", "Rostov del Don", "Ростов-на-Дону"], "us-anchorage": ["アンカレッジ", "Anchorage", "Anchorage", "Anchorage", "Анкоридж"], "us-berkeley": ["バークレー", "Berkeley", "Berkeley", "Berkeley", "Беркли"], "us-chicago": ["シカゴ", "Chicago", "Chicago", "Chicago", "Чикаго"], "us-cleveland": ["クリーヴランド", "Cleveland", "Cleveland", "Cleveland", "Кливленд"], "us-dallas": ["ダラス", "Dallas", "Dallas", "Dallas", "Даллас"], "us-fort-wayne": ["フォートウェイン", "Fort Wayne", "Fort Wayne", "Fort Wayne", "Форт-Уэйн"], "us-indianapolis": ["インディアナポリス", "Indianapolis", "Indianapolis", "Indianápolis", "Индианаполис"], "us-kansas-city-mo": ["カンザスシティ", "Kansas City", "Kansas City", "Kansas City", "Канзас-Сити"], "us-los-angeles": ["ロサンゼルス", "Los Angeles", "Los Angeles", "Los Ángeles", "Лос-Анджелес"], "us-merced": ["マーセド", "Merced", "Merced", "Merced", "Мерсед"], "us-new-orleans": ["ニューオーリンズ", "New Orleans", "La Nouvelle-Orléans", "Nueva Orleans", "Новый Орлеан"], "us-new-york": ["ニューヨーク", "New York City", "New York", "Nueva York", "Нью-Йорк"], "us-philadelphia": ["フィラデルフィア", "Philadelphia", "Philadelphie", "Filadelfia", "Филадельфия"], "us-portland-or": ["ポートランド", "Portland", "Portland", "Portland", "Портленд"], "us-queens": ["ニューヨーク", "New York City", "New York", "Nueva York", "Нью-Йорк"], "us-salt-lake-city": ["ソルトレイクシティ", "Salt Lake City", "Salt Lake City", "Salt Lake City", "Солт-Лейк-Сити"], "us-springfield-or": ["スプリングフィールド", "Springfield", "Springfield", "Springfield", "Спрингфилд"], "us-tampa": ["タンパ", "Tampa", "Tampa", "Tampa", "Тампа"], "jp-tokyo-adachi": ["東京都", "Tokio", "Tokyo", "Tokio", "Токио"], "jp-kobe": ["神戸市", "Kōbe", "Kōbe", "Kōbe", "Кобе"], "pl-wroclaw": ["ヴロツワフ", "Breslau", "Wrocław", "Breslavia", "Вроцлав"], "pl-katowice": ["カトヴィツェ", "Katowice", "Katowice", "Katowice", "Катовице"]};
 export function placeName(id, polishName, language) {
+  const column = extraLanguages.indexOf(language);
+  if (column >= 0) {
+    if (language === 'ja' && id.startsWith('jp-')) return localNames[id] || polishName;
+    return caseNames[id]?.[column] || placeName(id, polishName, 'en');
+  }
   if (language === 'pl') return polishName;
   if (language === 'zh' && chineseNames[id]) return chineseNames[id];
   const base = polishName.split(' (')[0];
@@ -111,7 +119,7 @@ function languageField(language, layer) {
   const values = keys => keys.map(key => ['get', key]);
   const latin = values(['name:latin', 'name_latin', 'name:en', 'name_en', 'int_name']);
   const english = ['coalesce', ...values(['name:en', 'name_en']), ...latin, ''];
-  const fallback = language === 'zh' ? ['coalesce', ['get', 'name'], ...latin, ''] : ['coalesce', ...latin, ''];
+  const fallback = ['zh','ja','ru'].includes(language) ? ['coalesce', ['get', 'name'], ...latin, ''] : ['coalesce', ...latin, ''];
   const fields = values(['name:' + language, 'name_' + language]);
   if (language === 'zh') fields.unshift(...values(['name:zh-Hans', 'name:zh-Hans-CN', 'name_zh_hans']));
   if (language === 'pl' && layer['source-layer'] === 'place') {
@@ -219,7 +227,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   function drawNames() {
     if (!labels) return;
     const z = map.getZoom(), bounds = map.getBounds(), occupied = [];
-    const field = {pl:2,en:3,zh:4,local:7}[select.value];
+    const field = {pl:2,en:3,zh:4,local:7}[select.value] ?? (10 + extraLanguages.indexOf(select.value));
     const root = map.getContainer().getBoundingClientRect();
     for (const pin of map.getPane('markerPane').querySelectorAll('.leaflet-marker-icon')) {
       const r = pin.getBoundingClientRect();
@@ -242,7 +250,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       if (country ? z > 7 || rank > z+1 : rank > z+1 || z < 3) continue;
       if (!bounds.contains([lat,lon])) continue;
       const pt = map.latLngToLayerPoint([lat,lon]);
-      const name = row[field];
+      const name = row[field] || row[3];
       const important = row[8];
       if (row[9] && known.some(([a,b]) => Math.abs(a-lat)<.012 && Math.abs(b-lon)<.018)) continue;
       if (!row[9] && !country) known.push([lat,lon]);
@@ -284,7 +292,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
     clearTimeout(timer);
     discardVector();
     try {
-      pending ??= fetch('./atlas.json?v=7').then(r=>r.json());
+      pending ??= fetch('./atlas.json?v=10').then(r=>r.json());
       atlas = await pending;
       if (request !== revision) return;
       outlines ??= L.geoJSON(atlas[0],{pane:'atlas',interactive:false,
