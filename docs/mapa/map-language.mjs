@@ -1,0 +1,203 @@
+const localNames = {
+  'at-vienna': 'Wien', 'fr-paris': 'Paris', 'it-rome': 'Roma',
+  'gb-muswell-hill': 'London (Muswell Hill)', 'hu-budapest-cinkota': 'Budapest (Cinkota)',
+  'jp-amagasaki': '尼崎市', 'jp-ichikawa': '市川市', 'jp-kitakyushu': '北九州市',
+  'jp-tokyo': '東京', 'jp-tokyo-adachi': '東京都足立区', 'jp-kobe': '神戸市', 'jp-zama': '座間市',
+  'ru-angarsk': 'Ангарск', 'ru-nizhny-novgorod': 'Нижний Новгород', 'ru-rostov': 'Ростов-на-Дону',
+  'pk-lahore': 'لاہور', 'th-koh-tao': 'เกาะเต่า', 'us-new-york': 'New York',
+  'us-queens': 'New York (Queens)', 'us-new-orleans': 'New Orleans', 'us-philadelphia': 'Philadelphia',
+};
+
+const chineseNames = {
+  'pl-borowce': '博罗夫采', 'pl-bytom': '比托姆', 'pl-cieszyn': '切申', 'pl-fabianow': '法比亚努夫',
+  'pl-gorsk': '古尔斯克', 'pl-magdalenka': '马格达伦卡', 'pl-nadarzyn': '纳达任',
+  'pl-piotrkow-trybunalski': '皮奥特库夫-特雷布纳尔斯基', 'pl-prusice': '普鲁西采',
+  'pl-przedborz': '普热德布日', 'pl-rakowiska': '拉科维斯卡', 'pl-sieradz': '谢拉兹',
+  'pl-slupsk': '斯武普斯克', 'pl-sosnowiec': '索斯诺维茨', 'pl-stobnica': '斯托布尼察',
+  'pl-swierczynek': '希维尔奇内克', 'pl-szczucin': '什丘钦', 'pl-tarnobrzeg': '塔尔诺布热格',
+  'pl-tarnow': '塔尔努夫', 'pl-wlodowo': '沃多沃', 'pl-wola-galecka': '沃拉加文茨卡',
+  'pl-wolow': '沃武夫', 'pl-augustow': '奥古斯图夫', 'pl-elblag': '埃尔布隆格',
+  'pl-gasiorowo': '贡肖罗沃', 'pl-gorzow-wielkopolski': '大波兰地区戈茹夫',
+  'pl-hornostaje': '霍尔诺斯塔耶', 'pl-jelenia-gora': '耶莱尼亚古拉', 'pl-karlino': '卡尔利诺',
+  'pl-koszalin': '科沙林', 'pl-krepna': '克伦普纳', 'pl-lowicz': '沃维奇',
+  'pl-lubon': '卢邦', 'pl-michalczew': '米哈尔切夫', 'pl-mikuszewo': '米库舍沃',
+  'pl-mlawa': '姆瓦瓦', 'pl-mrowiny': '姆罗维内', 'pl-nowy-targ': '新塔尔格',
+  'pl-piaseczno': '皮亚塞奇诺', 'pl-pieruszyce': '皮耶鲁希采', 'pl-pieszyce': '皮耶希采',
+  'pl-podkowa-lesna': '波德科瓦莱希纳', 'pl-rybnik': '雷布尼克', 'pl-simoradz': '西莫拉兹',
+  'pl-skierniewice': '斯凯尔涅维采', 'pl-slawecin': '斯瓦文钦', 'pl-stara-wies': '斯塔拉维希',
+  'pl-starachowice': '斯塔拉霍维采', 'pl-stefankowice': '斯泰凡科维采', 'pl-swarzedz': '斯瓦任兹',
+  'pl-szczyrk': '什奇尔克', 'pl-walim': '瓦利姆', 'pl-wolomin': '沃沃明', 'pl-zabrze': '扎布热',
+  'pl-zakopane': '扎科帕内', 'pl-zalno': '扎尔诺', 'pl-zary': '扎雷', 'pl-zyrardow': '日拉尔杜夫',
+  'pl-bilgoraj': '比乌戈拉伊', 'pl-chorzow': '霍茹夫', 'pl-gostynin': '戈斯蒂宁',
+  'pl-ziebice': '津比采', 'pl-polaniec': '波瓦涅茨',
+  'at-amstetten': '阿姆施泰滕', 'at-strasshof': '北铁道施特拉斯霍夫', 'au-aberdeen-nsw': '阿伯丁',
+  'au-belanglo': '贝兰格洛', 'au-somerton-park': '萨默顿公园', 'be-marcinelle': '马尔西内勒',
+  'ca-st-catharines': '圣凯瑟琳斯', 'ch-seewen': '泽文', 'co-villavicencio': '比亚维森西奥',
+  'gb-gloucester': '格洛斯特', 'gb-stoke-on-trent': '特伦特河畔斯托克', 'mx-matamoros': '马塔莫罗斯',
+  'ph-cagayan-de-oro': '卡加延德奥罗', 'pt-praia-da-luz': '卢什海滩', 'se-blomberg': '布隆贝里',
+  'us-berkeley': '伯克利', 'us-cheshire-ct': '柴郡', 'us-clemmons': '克莱蒙斯',
+  'us-clifton-park': '克利夫顿帕克', 'us-clinton-in': '克林顿', 'us-decatur-ga': '迪凯特',
+  'us-elephant-butte': '埃勒芬特比尤特', 'us-fort-wayne': '韦恩堡', 'us-hamilton-nj': '汉密尔顿镇',
+  'us-indianapolis': '印第安纳波利斯', 'us-kansas-city-mo': '堪萨斯城', 'us-kent-wa': '肯特',
+  'us-merced': '默塞德', 'us-new-boston-tx': '新波士顿', 'us-north-bend-wa': '北本德',
+  'us-plainfield-wi': '普莱恩菲尔德', 'us-red-bluff': '雷德布拉夫', 'us-savona': '萨沃纳',
+  'us-slaughter': '斯劳特', 'us-springfield-or': '斯普林菲尔德', 'us-tampa': '坦帕',
+  'us-townsend': '汤森', 'us-westfield-nj': '韦斯特菲尔德', 'ca-squamish': '斯阔米什',
+  'cz-kurim': '库日姆', 'de-rotenburg-fulda': '富尔达河畔罗滕堡', 've-tariba': '塔里瓦',
+  'fr-guermantes': '盖尔芒特', 'it-correggio': '科雷焦', 'us-covina': '科维纳',
+  'pl-warszawa': '华沙', 'pl-krakow': '克拉科夫', 'pl-wroclaw': '弗罗茨瓦夫',
+  'pl-gdansk': '格但斯克', 'pl-lodz': '罗兹', 'pl-poznan': '波兹南', 'pl-szczecin': '什切青',
+  'pl-katowice': '卡托维兹', 'pl-lublin': '卢布林', 'pl-bialystok': '比亚韦斯托克',
+  'pl-gdynia': '格丁尼亚', 'pl-rzeszow': '热舒夫', 'pl-kielce': '凯尔采',
+  'pl-czestochowa': '琴斯托霍瓦', 'pl-olsztyn': '奥尔什丁',
+  'at-vienna': '维也纳', 'at-graz': '格拉茨', 'fr-paris': '巴黎', 'fr-le-mans': '勒芒',
+  'it-rome': '罗马', 'jp-amagasaki': '尼崎市', 'jp-ichikawa': '市川市',
+  'jp-kitakyushu': '北九州市', 'jp-tokyo': '东京', 'jp-tokyo-adachi': '东京都足立区',
+  'jp-kobe': '神户市', 'jp-zama': '座间市', 'ru-angarsk': '安加尔斯克',
+  'ru-nizhny-novgorod': '下诺夫哥罗德', 'ru-rostov': '顿河畔罗斯托夫',
+  'pk-lahore': '拉合尔', 'th-koh-tao': '龟岛', 'us-new-york': '纽约', 'us-queens': '纽约（皇后区）',
+  'us-philadelphia': '费城', 'us-los-angeles': '洛杉矶', 'us-chicago': '芝加哥',
+  'us-new-orleans': '新奥尔良', 'us-anchorage': '安克雷奇', 'us-dallas': '达拉斯',
+  'us-salt-lake-city': '盐湖城', 'us-cleveland': '克利夫兰', 'us-portland-or': '波特兰',
+  'gb-muswell-hill': '伦敦（马斯韦尔山）', 'gb-gorton': '曼彻斯特（戈顿）',
+  'gb-moston': '曼彻斯特（莫斯顿）', 'gb-newcastle': '纽卡斯尔', 'fi-espoo': '埃斯波',
+  'hu-budapest-cinkota': '布达佩斯（钦科陶）', 'au-prospect': '悉尼（普罗斯佩克特）',
+};
+
+const countryLocales = {
+  AT: 'de', AU: 'en', BE: 'fr', CA: 'en', CH: 'de', CO: 'es', CZ: 'cs', DE: 'de',
+  FI: 'fi', FR: 'fr', GB: 'en', HU: 'hu', IT: 'it', JP: 'ja', MX: 'es', PH: 'fil',
+  PK: 'ur', PL: 'pl', PT: 'pt', RU: 'ru', SE: 'sv', TH: 'th', US: 'en', VE: 'es',
+};
+const displayNames = new Map();
+export function countryLabel(id, language, fallback) {
+  const languageCode = language === 'local' ? countryLocales[id] : language;
+  if (!languageCode || languageCode === 'pl' || !Intl.DisplayNames) return fallback;
+  if (!displayNames.has(languageCode)) {
+    displayNames.set(languageCode, new Intl.DisplayNames(languageCode, { type: 'region' }));
+  }
+  return displayNames.get(languageCode).of(id) ?? fallback;
+}
+
+export function placeName(id, polishName, language) {
+  if (language === 'pl') return polishName;
+  if (language === 'zh' && chineseNames[id]) return chineseNames[id];
+  const base = polishName.split(' (')[0];
+  if (language === 'local') return localNames[id] ?? base;
+  if (language === 'en') {
+    const english = {
+      'at-vienna': 'Vienna', 'it-rome': 'Rome', 'pl-warszawa': 'Warsaw',
+      'jp-tokyo': 'Tokyo', 'jp-tokyo-adachi': 'Tokyo (Adachi)', 'pk-lahore': 'Lahore',
+      'ru-nizhny-novgorod': 'Nizhny Novgorod', 'ru-rostov': 'Rostov-on-Don',
+    };
+    return english[id] ?? (/^(us|gb|fr|hu)-/.test(id) ? localNames[id] : null) ?? base;
+  }
+  return base;
+}
+
+const polishExonyms = {
+  London: 'Londyn', Paris: 'Paryż', Berlin: 'Berlin', Prague: 'Praga', Vienna: 'Wiedeń',
+  Rome: 'Rzym', Munich: 'Monachium', Moscow: 'Moskwa', Kyiv: 'Kijów', Kiev: 'Kijów',
+  Vilnius: 'Wilno', Lviv: 'Lwów', Minsk: 'Mińsk', Copenhagen: 'Kopenhaga',
+  Madrid: 'Madryt', Lisbon: 'Lizbona', Stockholm: 'Sztokholm', Brussels: 'Bruksela',
+  Warsaw: 'Warszawa', Krakow: 'Kraków', Budapest: 'Budapeszt', Bratislava: 'Bratysława',
+  Beijing: 'Pekin', Tokyo: 'Tokio', Seoul: 'Seul', Shanghai: 'Szanghaj', Cairo: 'Kair',
+  'New York': 'Nowy Jork', 'New York City': 'Nowy Jork', 'New Orleans': 'Nowy Orlean',
+  'Saint Petersburg': 'Petersburg', 'Nizhny Novgorod': 'Niżny Nowogród',
+  'Rostov-on-Don': 'Rostów nad Donem', Philadelphia: 'Filadelfia', Athens: 'Ateny',
+};
+
+function languageField(language, layer) {
+  const values = keys => keys.map(key => ['get', key]);
+  const latin = values(['name:latin', 'name_latin', 'name:en', 'name_en', 'int_name']);
+  const english = ['coalesce', ...values(['name:en', 'name_en']), ...latin, ''];
+  const fallback = language === 'zh' ? ['coalesce', ['get', 'name'], ...latin, ''] : ['coalesce', ...latin, ''];
+  const fields = values(['name:' + language, 'name_' + language]);
+  if (language === 'zh') fields.unshift(...values(['name:zh-Hans', 'name:zh-Hans-CN', 'name_zh_hans']));
+  if (language === 'pl' && layer['source-layer'] === 'place') {
+    fields.push(['match', english, ...Object.entries(polishExonyms).flat(), fallback]);
+  }
+  return ['coalesce', ...fields, fallback];
+}
+
+export function setupMapLanguage(map, raster, select, message) {
+  const L = window.L;
+  let vector;
+  let originalStyle;
+  let revision = 0;
+  let timer;
+  const credit = '<a href="https://openfreemap.org/">OpenFreeMap</a> · © <a href="https://openmaptiles.org/">OpenMapTiles</a> · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  const pane = map.createPane('localized');
+  pane.style.zIndex = '210';
+  pane.style.pointerEvents = 'none';
+
+  function restoreLocal(notice) {
+    map.attributionControl.removeAttribution(credit);
+    clearTimeout(timer);
+    if (vector) {
+      map.removeLayer(vector);
+      vector = null;
+    }
+    if (!map.hasLayer(raster)) raster.addTo(map);
+    message.textContent = notice;
+    message.hidden = !notice;
+  }
+
+  async function change() {
+    const request = ++revision;
+    const language = select.value;
+    clearTimeout(timer);
+    if (language === 'local') {
+      restoreLocal('');
+      return;
+    }
+    function fail() {
+      if (request !== revision) return;
+      revision++;
+      select.value = 'local';
+      restoreLocal('Nie udało się wczytać tłumaczeń mapy. Wyświetlam nazwy lokalne.');
+      select.dispatchEvent(new Event('input'));
+    }
+    message.hidden = false;
+    message.textContent = 'Wczytywanie nazw…';
+    timer = setTimeout(fail, 20000);
+    try {
+      if (!L.maplibreGL || !window.maplibregl) throw new Error('MapLibre unavailable');
+      if (!originalStyle) {
+        const response = await fetch('https://tiles.openfreemap.org/styles/dark');
+        if (!response.ok) throw new Error('Map style unavailable');
+        originalStyle = await response.json();
+      }
+      if (request !== revision) return;
+      const style = structuredClone(originalStyle);
+      for (const layer of style.layers) {
+        const field = layer.layout?.['text-field'];
+        if (field && JSON.stringify(field).includes('name')) {
+          layer.layout['text-field'] = languageField(language, layer);
+        }
+      }
+      if (vector) map.removeLayer(vector);
+      vector = L.maplibreGL({
+        pane: 'localized', style, attributionControl: false,
+        renderWorldCopies: false, interactive: false, minZoom: -2, padding: 0,
+        localIdeographFontFamily: 'PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif',
+      });
+      map.attributionControl.removeAttribution(credit);
+      map.attributionControl.addAttribution(credit);
+      vector.addTo(map);
+      const gl = vector.getMaplibreMap();
+      gl.once('load', () => {
+        if (request !== revision) return;
+        clearTimeout(timer);
+        if (map.hasLayer(raster)) map.removeLayer(raster);
+        message.hidden = true;
+      });
+      gl.once('webglcontextlost', fail);
+    } catch {
+      fail();
+    }
+  }
+
+  select.addEventListener('change', change);
+  change();
+}
