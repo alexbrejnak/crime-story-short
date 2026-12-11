@@ -178,22 +178,37 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   }
   new MutationObserver(refresh).observe(map.getPane('markerPane'), {childList:true});
   map.on('zoomend moveend resize casesupdated',refresh);
-  let towns, loadingTowns;
-  // GeoNames PL, CC BY 4.0: selected settlements, rounded and grouped by degree.
-  function nearby(bounds,z) {
-    if (z < 8 || !bounds.intersects([[48.9,14],[55,24.3]])) return [];
-    if (!towns) {
-      loadingTowns ??= fetch('./towns-pl.json?v=1').then(r=>r.json()).then(data=>{
-        towns = data;
+  // GeoNames PL and cities500, CC BY 4.0. Only fetch visible degree cells' bundles.
+  const chunks = new Map(), pendingChunks = new Set();
+  function load(name) {
+    if (chunks.has(name)) return chunks.get(name);
+    if (!pendingChunks.has(name)) {
+      pendingChunks.add(name);
+      fetch('./' + name + '.json?v=1').then(response => {
+        if (!response.ok) throw Error(response.status);
+        return response.json();
+      }).then(data => {
+        chunks.set(name,data);
         refresh();
-      }).catch(()=>{ loadingTowns = null; });
-      return [];
+      }).catch(() => console.warn('Nie udało się pobrać nazw:',name))
+        .finally(() => pendingChunks.delete(name));
     }
+  }
+  function nearby(bounds,z) {
+    if (z < 8) return [];
+    const pl = bounds.intersects([[48.9,14],[55,24.3]]) && load('towns-pl');
+    const index = load('world-towns-index');
     const rows = [];
     for (let y=Math.floor(bounds.getSouth()); y<=bounds.getNorth(); y++) {
       for (let x=Math.floor(bounds.getWest()); x<=bounds.getEast(); x++) {
-        for (const [rank,lat,lon,name] of towns[y+','+x] ?? []) {
-          if (rank<=z && bounds.contains([lat,lon])) rows.push([lat,lon,name,name,name,0,rank,name]);
+        const key = y+','+x;
+        const id = index?.[key];
+        const world = id === undefined ? null : load('world-towns-'+id);
+        for (const cell of [pl?.[key],world?.[key]]) {
+          if (!cell) continue;
+          for (const [rank,lat,lon,name,native] of cell) {
+            if (rank<=z && bounds.contains([lat,lon])) rows.push([lat,lon,name,name,name,0,rank,native || name,false,true]);
+          }
         }
       }
     }
@@ -221,7 +236,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       const name = marker.options.title;
       priority.push([lat,lng,name,name,name,0,0,name,true]);
     }
-    const seen = new Map();
+    const seen = new Map(), known = [];
     for (const row of priority.concat(atlas[1],nearby(bounds,z))) {
       const [lat,lon,,,,country,rank] = row;
       if (country ? z > 7 || rank > z+1 : rank > z+1 || z < 3) continue;
@@ -229,6 +244,8 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       const pt = map.latLngToLayerPoint([lat,lon]);
       const name = row[field];
       const important = row[8];
+      if (row[9] && known.some(([a,b]) => Math.abs(a-lat)<.012 && Math.abs(b-lon)<.018)) continue;
+      if (!row[9] && !country) known.push([lat,lon]);
       const key = row[2].toLowerCase().split(' (')[0];
       if (seen.get(key)?.some(([a,b])=>Math.abs(a-lat)<.045 && Math.abs(b-lon)<.07)) continue;
       canvas.font = country ? 'bold 14px system-ui' : important ? 'bold 13px system-ui' : '12px system-ui';
@@ -248,6 +265,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       const el = document.createElement('span');
       el.textContent = name;
       el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'bold 14px':'12px'} system-ui;color:${country?'#9eb6dc':'#eee'};text-shadow:0 1px 3px #000,0 0 3px #000`;
+      if (row[9]) el.className = 'nearby-town';
       if (important) {
         el.className = 'case-town';
         el.style.font = 'bold 13px system-ui';
