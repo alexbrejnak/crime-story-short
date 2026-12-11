@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName } from './map-language.mjs?v=language-4';
+import { setupMapLanguage, placeName } from './map-language.mjs?v=language-5';
 import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;

@@ -132,17 +132,40 @@ export function setupMapLanguage(map, raster, select, message) {
   pane.style.zIndex = '210';
   pane.style.pointerEvents = 'none';
 
-  function restoreLocal(notice) {
-    map.attributionControl.removeAttribution(credit);
-    clearTimeout(timer);
-    if (vector) {
-      map.removeLayer(vector);
-      vector = null;
-      ready = false;
+  function status(text = '') {
+    message.textContent = text;
+    message.hidden = !text;
+  }
+
+  function discardVector() {
+    const old = vector;
+    vector = null;
+    ready = false;
+    if (old) {
+      try { map.removeLayer(old); }
+      catch (error) { console.warn('Niepełna inicjalizacja mapy', error); }
     }
+    pane.replaceChildren();
+    map.attributionControl.removeAttribution(credit);
+  }
+
+  function restoreLocal(notice) {
+    clearTimeout(timer);
+    status(notice);
     if (!map.hasLayer(raster)) raster.addTo(map);
-    message.textContent = notice;
-    message.hidden = !notice;
+    discardVector();
+  }
+
+  let graphics;
+  function supportsGraphics() {
+    if (graphics === undefined) {
+      try {
+        const context = document.createElement('canvas').getContext('webgl2');
+        graphics = !!context;
+        context?.getExtension('WEBGL_lose_context')?.loseContext();
+      } catch { graphics = false; }
+    }
+    return graphics;
   }
 
   async function change() {
@@ -156,16 +179,16 @@ export function setupMapLanguage(map, raster, select, message) {
     function fail() {
       if (request !== revision) return;
       revision++;
-      const supported = !!document.createElement('canvas').getContext('webgl2');
+      const supported = supportsGraphics();
       select.value = 'local';
       restoreLocal(supported
         ? 'Nie udało się załadować nazw. Wyświetlam nazwy lokalne. Wybierz język ponownie, aby spróbować jeszcze raz.'
         : 'Wyświetlam nazwy lokalne. Do zmiany języka potrzebny jest WebGL 2. W Chrome włącz akcelerację graficzną w ustawieniach systemowych przeglądarki i uruchom ją ponownie.');
       select.dispatchEvent(new Event('input'));
     }
-    message.hidden = false;
-    message.textContent = 'Wczytywanie nazw…';
-    timer = setTimeout(fail, 20000);
+    if (!supportsGraphics()) return fail();
+    status('Wczytywanie nazw…');
+    timer = setTimeout(fail, 12000);
     try {
       if (ready && vector) {
         const gl = vector.getMaplibreMap();
@@ -175,9 +198,13 @@ export function setupMapLanguage(map, raster, select, message) {
           }
         }
         clearTimeout(timer);
-        gl.once('idle', () => {
-          if (request === revision) message.hidden = true;
-        });
+        const finish = () => {
+          if (request !== revision) return;
+          clearTimeout(timer);
+          status();
+        };
+        timer = setTimeout(finish, 4000);
+        gl.once('idle', finish);
         gl.triggerRepaint();
         return;
       }
@@ -203,7 +230,7 @@ export function setupMapLanguage(map, raster, select, message) {
           }
         }
       }
-      if (vector) map.removeLayer(vector);
+      if (vector) discardVector();
       vector = L.maplibreGL({
         pane: 'localized', style, attributionControl: false,
         renderWorldCopies: false, interactive: false, minZoom: -2, padding: 0,
@@ -218,7 +245,7 @@ export function setupMapLanguage(map, raster, select, message) {
         clearTimeout(timer);
         ready = true;
         if (map.hasLayer(raster)) map.removeLayer(raster);
-        message.hidden = true;
+        status();
       });
       gl.once('webglcontextlost', () => {
         if (vector?.getMaplibreMap() === gl) {
