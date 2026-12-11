@@ -407,36 +407,11 @@ function openNewsCase(entry) {
   leaflet.popup({autoPan:false}).setLatLng(entry.location.center).setContent(popup).openOn(map);
   byId('map').scrollIntoView({block:'center'});
 }
-const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
-const more = byId('news-more');
-let shown = 0;
-function showReports() {
-  for (const report of reports.slice(shown,shown+3)) {
-    const entry = cases.find(e=>e.id===report.id);
-    if (entry?.location.country !== 'PL') continue;
-    const article = node('article');
-    const date = node('time',formatNewsDate(report.date));
-    date.dateTime = report.date;
-    const meta = node('div',null,'news-meta');
-    meta.append(date,node('span',report.stage));
-    const action = node('button','Pokaż sprawę na mapie');
-    action.type='button';
-    action.addEventListener('click',()=>openNewsCase(entry));
-    const source = report.source ?? entry.source;
-    const sourceLink = newTabLink('Źródło',source[1]);
-    sourceLink.title = source[0];
-    sourceLink.setAttribute('aria-label','Źródło: '+source[0]+' (nowa karta)');
-    const actions = node('div',null,'news-actions');
-    actions.append(action,sourceLink);
-    article.append(meta,node('strong',local(entry.location.name),'news-place'),node('h3',report.title),node('p',report.summary),actions);
-    byId('news-list').append(article);
-  }
-  shown += 3;
-  more.hidden = shown >= reports.length;
-  byId('news-title').parentElement.hidden = !byId('news-list').childElementCount;
-}
-more.addEventListener('click',showReports);
-showReports();
+import {showNews} from './news-feed.mjs?v=1';
+showNews(catalog,openNewsCase);
+const requestedCase = new URLSearchParams(location.search).get('sprawa');
+const selectedNews = cases.find(entry=>entry.id===requestedCase);
+if (selectedNews) openNewsCase(selectedNews);
 
 // Re-evaluate only when an item crosses the rolling seven-day boundary.
 let expiryTimer;
