@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName } from './map-language.mjs?v=language-10';
+import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=language-11';
 import { catalog } from './data.mjs?v=world-catalog-1';
 
 const locale = document.documentElement.lang;
@@ -21,9 +21,16 @@ const cases = catalog.cases.map(entry => ({
   .sort((a, b) => Math.max(...b.years) - Math.max(...a.years));
 const regionName = id => id ? local(catalog.regions[id]) : '';
 const language = document.getElementById('map-language');
-const placeLabel = id => placeName(id, local(catalog.places[id].name), language.value);
+const placeLabel = id => placeName(id, local(catalog.places[id].name), effectiveLanguage(language));
 const countryName = id => local(catalog.countries[id]);
-if (navigator.language.toLowerCase().startsWith('zh')) language.value = 'zh';
+function detectLanguage() {
+  const detected = browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
+  language.dataset.detected = detected;
+  const name = language.querySelector('option[value="' + detected + '"]').textContent.split(' (')[0];
+  language.querySelector('option[value="auto"]').textContent = 'Auto · ' + name;
+}
+detectLanguage();
+language.value = 'auto';
 for (const control of [language, document.getElementById('map-style')]) {
   const key = 'css.mapa.' + control.id;
   try {
@@ -303,6 +310,14 @@ if (leaflet) {
   }) ?? leaflet.layerGroup()).addTo(map);
   language.addEventListener('input', () => renderMarkers(displayedCases));
   setupMapLanguage(map, tileLayer, language, byId('language-message'), () => markers.getLayers());
+  window.addEventListener('languagechange', () => {
+    const previous = effectiveLanguage(language);
+    detectLanguage();
+    if (previous !== effectiveLanguage(language)) {
+      renderMarkers(displayedCases);
+      language.dispatchEvent(new Event('change'));
+    }
+  });
   byId('group-legend').hidden = !markers.zoomToShowLayer;
   byId('overview').addEventListener('click', showCountryView);
   for (const [buttonId, countryId] of [['world-view', ''], ['poland-view', 'PL']]) {

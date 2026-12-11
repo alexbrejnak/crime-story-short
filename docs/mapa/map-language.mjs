@@ -128,6 +128,18 @@ function languageField(language, layer) {
   return ['coalesce', ...fields, fallback];
 }
 
+export function browserLanguage(preferences) {
+  for (const tag of preferences) {
+    const code = tag.toLowerCase().split(/[-_]/)[0];
+    if (['pl','en','zh',...extraLanguages].includes(code)) return code;
+  }
+  return 'pl';
+}
+
+export function effectiveLanguage(select) {
+  return select.value === 'auto' ? select.dataset.detected : select.value;
+}
+
 export function setupMapLanguage(map, raster, select, message, getMarkers) {
   const L = window.L;
   let vector;
@@ -227,7 +239,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   function drawNames() {
     if (!labels) return;
     const z = map.getZoom(), bounds = map.getBounds(), occupied = [];
-    const field = {pl:2,en:3,zh:4,local:7}[select.value] ?? (10 + extraLanguages.indexOf(select.value));
+    const field = {pl:2,en:3,zh:4,local:7}[effectiveLanguage(select)] ?? (10 + extraLanguages.indexOf(effectiveLanguage(select)));
     const root = map.getContainer().getBoundingClientRect();
     for (const pin of map.getPane('markerPane').querySelectorAll('.leaflet-marker-icon')) {
       const r = pin.getBoundingClientRect();
@@ -317,7 +329,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   }
   async function change() {
     const request = ++revision;
-    const language = select.value;
+    const language = effectiveLanguage(select);
     clearTimeout(timer);
     if (mode.value === 'simple') {
       if (labels) return drawNames();
