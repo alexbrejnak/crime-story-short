@@ -1,6 +1,6 @@
-import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=3';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=case-review-2';
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-2';
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=case-review-3';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=case-review-3';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-3';
 
 export const catalog = {
   reports,

@@ -7,12 +7,12 @@ export const newsCases = [
   {"id": "katowice-dab-smierc-po-pozarze-2026", "place": "pl-katowice", "years": [2026], "category": "homicide", "status": "ongoing", "text": {"pl": {"title": "Śmierć mężczyzny po pożarze w katowickim Dębie", "summary": "Po pożarze mieszkania w katowickim Dębie w sierpniu 2026 r. zmarł mężczyzna. Prokuratura oskarżyła jego brata m.in. o zabójstwo."}}, "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {
     id:'szaflary-smierc-2026', place:'pl-szaflary', years:[2026], category:'violence', status:'ongoing',
-    text:{pl:{title:'Śmierć 62-latka w Szaflarach', summary:'2 grudnia 2026 r. w Szaflarach znaleziono ciało 62-letniego mężczyzny. Prokuratura w Nowym Targu prowadzi śledztwo w sprawie ciężkiego uszczerbku na zdrowiu ze skutkiem śmiertelnym.'}},
+    text:{pl:{title:'Śmierć 62-latka w Szaflarach', summary:'2 grudnia 2026 r. w domu w Szaflarach znaleziono ciało 62-letniego mężczyzny z obrażeniami głowy i twarzy. Policja zatrzymała jego syna, Wojciecha P., wcześniej skazanego za znęcanie się nad ojcem. Według wstępnej opinii obrażenia powstały od wielokrotnych uderzeń. Na etapie komunikatu prokuratury śledczy czekali jeszcze na wyniki badań, które miały pomóc ustalić przyczynę śmierci.'}},
     source:['Prokuratura Okręgowa w Nowym Sączu','https://www.gov.pl/web/po-nowy-sacz/tymczasowe-aresztowanie-podejrzanego-o-spowodowanie-smierci-ojca']
   },
   {
     id:'czestochowa-ataki-2025', place:'pl-czestochowa', years:[2025], category:'violence', status:'resolved',
-    text:{pl:{title:'Ataki na cudzoziemców w Częstochowie',summary:'W lipcu 2025 r. w centrum Częstochowy zaatakowano obywateli Zimbabwe i Włoch. Jeden z napastników został prawomocnie skazany m.in. za usiłowanie zabójstwa.'}},
+    text:{pl:{title:'Ataki na cudzoziemców w Częstochowie',summary:'26 lipca 2025 r. dwaj obywatele Zimbabwe zostali zaatakowani po wyjściu z baru w centrum Częstochowy. Patryk R. ugodził jednego z nich nożem, a Paweł T. powstrzymał kolejny cios. Sprawa obejmowała również atak na obywateli Włoch. Sąd wymierzył Patrykowi R. 12 lat więzienia, a Pawłowi T. rok w zawieszeniu i grzywnę. W grudniu 2026 r. sąd apelacyjny utrzymał kary i zwiększył kwoty nawiązek dla pokrzywdzonych Włochów.'}},
     source:['Prokuratura Okręgowa w Częstochowie','https://www.gov.pl/web/po-czestochowa/prawomocny-wyrok-w-sprawie-usilowania-zabojstwa-obywatela-zimbabwe']
   },
   {
