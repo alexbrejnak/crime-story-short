@@ -100,7 +100,7 @@ export const internationalCases = [
   {"id": "uprowadzenie-greenlease-kansas-city", "place": "us-kansas-city-mo", "category": "kidnapping", "years": [1953], "status": "resolved", "text": {"pl": {"title": "Uprowadzenie dla okupu w Kansas City w 1953 r.", "summary": "We wrześniu 1953 r. z placówki w Kansas City uprowadzono sześcioletnie dziecko. Sprawa zakończyła się skazaniem dwojga porywaczy za porwanie ze skutkiem śmiertelnym."}}, "source": ["FBI", "https://www.fbi.gov/history/cases-and-criminals/greenlease-kidnapping"]},
   {"id": "uprowadzenie-dziecka-lindbergha", "place": "us-hopewell-nj", "category": "kidnapping", "years": [1932], "status": "resolved", "text": {"pl": {"title": "Uprowadzenie dziecka Lindberghów", "summary": "W marcu 1932 r. w okolicach Hopewell uprowadzono syna lotnika Charlesa Lindbergha. Dziecko znaleziono martwe. W 1935 r. sąd uznał Brunona Hauptmanna za winnego zabójstwa. Pinezka wskazuje pobliskie Hopewell."}}, "source": ["FBI", "https://www.fbi.gov/history/cases-and-criminals/lindbergh-kidnapping"]},
   {"id": "zabojstwa-studentow-moscow-idaho", "place": "us-moscow-id", "category": "homicide", "years": [2022], "status": "resolved", "text": {"pl": {"title": "Zabójstwo czworga studentów w Moscow w stanie Idaho", "summary": "W listopadzie 2022 r. w Moscow zginęło czworo studentów. Bryan Kohberger przyznał się do winy i w lipcu 2025 r. został skazany na cztery kary dożywocia bez możliwości zwolnienia warunkowego."}}, "source": ["Policja stanowa Idaho", "https://isp.idaho.gov/Moscow/"]},
-  {"id": "sprawa-btk-wichita", "place": "us-wichita", "category": "series", "years": [1974, 1991], "status": "resolved", "text": {"pl": {"title": "Seria zabójstw BTK w Wichita i okolicach", "summary": "Od 1974 do 1991 r. w Wichita i okolicach zginęło dziesięć osób. W 2005 r. śledczy ustalili tożsamość sprawcy, Dennisa Radera, któremu wymierzono wielokrotne dożywocie."}}, "source": ["FBI", "https://www.fbi.gov/history/field-office-histories/kansascity"]},
+  {"id": "sprawa-btk-wichita", "place": "us-wichita", "category": "serial-killer", "years": [1974, 1991], "status": "resolved", "text": {"pl": {"title": "Seria zabójstw BTK w Wichita i okolicach", "summary": "Od 1974 do 1991 r. w Wichita i okolicach zginęło dziesięć osób. W 2005 r. śledczy ustalili tożsamość sprawcy, Dennisa Radera, któremu wymierzono wielokrotne dożywocie."}}, "source": ["FBI", "https://www.fbi.gov/history/field-office-histories/kansascity"]},
   {"id": "piramida-bernarda-madoffa", "place": "us-new-york", "category": "fraud", "years": [2008, 2009], "status": "resolved", "text": {"pl": {"title": "Piramida finansowa Bernarda Madoffa", "summary": "W 2008 r. ujawniono piramidę finansową, w której tysiące inwestorów poniosło straty. W 2009 r. sąd federalny na Manhattanie skazał Bernarda Madoffa na 150 lat więzienia."}}, "source": ["Departament Sprawiedliwości USA", "https://www.justice.gov/usao-sdny/programs/victim-witness-services/united-states-v-bernard-l-madoff-and-related-cases"]},
   {"id": "uprowadzenie-williama-hamma", "place": "us-saint-paul", "category": "kidnapping", "years": [1933], "status": "resolved", "text": {"pl": {"title": "Uprowadzenie Williama Hamma w Saint Paul", "summary": "W czerwcu 1933 r. w Saint Paul grupa Barkera i Karpisa uprowadziła właściciela browaru dla okupu. Ślady daktyloskopijne pomogły powiązać grupę ze sprawą, a Alvin Karpis otrzymał karę dożywocia."}}, "source": ["FBI", "https://www.fbi.gov/history/cases-and-criminals/barker-karpis-gang"]},
   {"id": "oszustwo-theranos", "place": "us-palo-alto", "category": "fraud", "years": [2018, 2022], "status": "resolved", "text": {"pl": {"title": "Sprawa oszustw inwestycyjnych Theranos", "summary": "Theranos, firma z Palo Alto, pozyskiwała kapitał na technologię badań krwi. W 2022 r. sąd federalny skazał Elizabeth Holmes za przestępstwa związane z oszukiwaniem inwestorów."}}, "source": ["Departament Sprawiedliwości USA", "https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al"]},
@@ -160,7 +160,7 @@ export const internationalCases = [
     source: ['Sąd Apelacyjny w Tokio – orzeczenie z 1991 r.', 'https://www.courts.go.jp/assets/hanrei/hanrei-pdf-20261.pdf'],
   },
   {
-    id: 'zabojstwa-dzieci-w-kobe', place: 'jp-kobe', category: 'series', years: [1997],
+    id: 'zabojstwa-dzieci-w-kobe', place: 'jp-kobe', category: 'serial-killer', years: [1997],
     status: 'resolved',
     episode: { platform: 'YouTube', url: 'https://www.youtube.com/watch?v=AMSOILn63l4' },
     text: { pl: {
@@ -260,7 +260,7 @@ export const internationalCases = [
     source: ["ORF – chronologia sprawy z Amstetten", "https://noe.orf.at/stories/3242103/"],
   },
   {
-    id: "int-SjY1B720h4A", place: "us-tampa", category: "series", years: [1984],
+    id: "int-SjY1B720h4A", place: "us-tampa", category: "serial-killer", years: [1984],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=SjY1B720h4A" },
     text: { pl: {
@@ -291,7 +291,7 @@ export const internationalCases = [
     source: ["The Brussels Times – przebieg sprawy", "https://www.brusselstimes.com/belgium/181332/marc-dutroux-the-serial-killer-whose-crimes-changed-belgium/"],
   },
   {
-    id: "int-Zn2Iqgt_zRo", place: "pk-lahore", category: "series", years: [1999],
+    id: "int-Zn2Iqgt_zRo", place: "pk-lahore", category: "serial-killer", years: [1999],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=Zn2Iqgt_zRo" },
     text: { pl: {
@@ -421,7 +421,7 @@ export const internationalCases = [
     source: ["ORF – sprawa Kampusch w Strasshof", "https://noe.orf.at/stories/3366955/"],
   },
   {
-    id: "int-dgeFeRBj3UI", place: "us-cleveland", category: "series", years: [2007, 2009],
+    id: "int-dgeFeRBj3UI", place: "us-cleveland", category: "serial-killer", years: [2007, 2009],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=dgeFeRBj3UI" },
     text: { pl: {
@@ -451,7 +451,7 @@ export const internationalCases = [
     source: ["AFP – sprawa Sagawy w Paryżu", "https://www.afpbb.com/articles/-/3441590"],
   },
   {
-    id: "int-utgRfAuigEg", place: "us-los-angeles", category: "series", years: [1984, 1985],
+    id: "int-utgRfAuigEg", place: "us-los-angeles", category: "serial-killer", years: [1984, 1985],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=utgRfAuigEg" },
     text: { pl: {
@@ -481,7 +481,7 @@ export const internationalCases = [
     source: ["The Washington Post – miejsce zaginięcia i ustalenia śledczych", "https://www.washingtonpost.com/history/2023/03/09/matamoros-mexico-kidnapping-mark-kilroy/"],
   },
   {
-    id: "int-5aA9gh5-_Uo", place: "gb-gloucester", category: "series", years: [1994],
+    id: "int-5aA9gh5-_Uo", place: "gb-gloucester", category: "serial-killer", years: [1994],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=5aA9gh5-_Uo" },
     text: { pl: {
@@ -521,7 +521,7 @@ export const internationalCases = [
     source: ["FBI – historia biura w Atlancie", "https://www.fbi.gov/history/field-office-histories/atlanta"],
   },
   {
-    id: "int-hvc-609cBXc", place: "jp-zama", category: "series", years: [2017],
+    id: "int-hvc-609cBXc", place: "jp-zama", category: "serial-killer", years: [2017],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=hvc-609cBXc" },
     text: { pl: {
@@ -651,7 +651,7 @@ export const internationalCases = [
     source: ["KPTV – lokalizacja i przebieg sprawy", "https://www.kptv.com/2025/12/16/diane-downs-convicted-killing-7-year-old-daughter-springfield-1983-denied-parole/"],
   },
   {
-    id: "int-E5ucWEWYmys", place: "jp-kitakyushu", category: "series", years: [1996, 1998],
+    id: "int-E5ucWEWYmys", place: "jp-kitakyushu", category: "serial-killer", years: [1996, 1998],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=E5ucWEWYmys" },
     text: { pl: {
@@ -731,7 +731,7 @@ export const internationalCases = [
     source: ["Death Penalty Information Center – uniewinnienie i tło sprawy", "https://deathpenaltyinfo.org/anthony-porter-exoneree-whose-case-spurred-abolition-of-death-penalty-in-illinois-has-died"],
   },
   {
-    id: "int--15pD_gyL8Y", place: "us-new-york", category: "series", years: [1976, 1977],
+    id: "int--15pD_gyL8Y", place: "us-new-york", category: "serial-killer", years: [1976, 1977],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=-15pD_gyL8Y" },
     text: { pl: {
@@ -761,7 +761,7 @@ export const internationalCases = [
     source: ["ABC News – lokalizacja i wyrok Sądu Najwyższego Tajlandii", "https://www.abc.net.au/news/2019-08-29/thai-court-myanmar-workers-death-penalty-backpacker-murders/11462290"],
   },
   {
-    id: "int-54H0Y0wfxVc", place: "au-belanglo", category: "series", years: [1989, 1992],
+    id: "int-54H0Y0wfxVc", place: "au-belanglo", category: "serial-killer", years: [1989, 1992],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=54H0Y0wfxVc" },
     text: { pl: {
@@ -771,7 +771,7 @@ export const internationalCases = [
     source: ["Sąd koronera Nowej Południowej Walii – ustalenia w sprawie Milata", "https://coroners.nsw.gov.au/documents/findings/2021/MILAT_Ivan_-_Findings.pdf"],
   },
   {
-    id: "int-EWdurjJw44g", place: "us-anchorage", category: "series", years: [1971, 1983],
+    id: "int-EWdurjJw44g", place: "us-anchorage", category: "serial-killer", years: [1971, 1983],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=EWdurjJw44g" },
     text: { pl: {
@@ -801,7 +801,7 @@ export const internationalCases = [
     source: ["Sąd Najwyższy Filipin – decyzja w sprawie Scully’ego", "https://sc.judiciary.gov.ph/sc-upholds-life-sentence-of-peter-scully-for-qualified-trafficking/"],
   },
   {
-    id: "int-CuqejKY7qxU", place: "us-kent-wa", category: "series", years: [1982],
+    id: "int-CuqejKY7qxU", place: "us-kent-wa", category: "serial-killer", years: [1982],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=CuqejKY7qxU" },
     text: { pl: {
@@ -831,7 +831,7 @@ export const internationalCases = [
     source: ["Manchester Metropolitan University – opracowanie sprawy", "https://e-space.mmu.ac.uk/617133/1/C3%20Domestic%20Homicide%20Chapter%20Wright%20%26%20Manning%20%282016%29%20Final.pdf"],
   },
   {
-    id: "int-nGGBicD-RHs", place: "ca-st-catharines", category: "series", years: [1991, 1992],
+    id: "int-nGGBicD-RHs", place: "ca-st-catharines", category: "serial-killer", years: [1991, 1992],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=nGGBicD-RHs" },
     text: { pl: {
@@ -861,7 +861,7 @@ export const internationalCases = [
     source: ["Austriackie MSW – proces i wyrok", "https://www.bmi.gv.at/magazin/2024_03_04/30_true_crime.html"],
   },
   {
-    id: "int-J1BA95YSWrw", place: "us-clinton-in", category: "series", years: [1993, 1995],
+    id: "int-J1BA95YSWrw", place: "us-clinton-in", category: "serial-killer", years: [1993, 1995],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=J1BA95YSWrw" },
     text: { pl: {
@@ -881,7 +881,7 @@ export const internationalCases = [
     source: ["ABC News – ustalenia policji i lokalizacja", "https://abcnews.com/us/peter-keller-police-find-body-bunker-believed-alleged/story?id=16233994"],
   },
   {
-    id: "int-uxHVQq3MmII", place: "co-villavicencio", category: "series", years: [1999],
+    id: "int-uxHVQq3MmII", place: "co-villavicencio", category: "serial-killer", years: [1999],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=uxHVQq3MmII" },
     text: { pl: {
@@ -931,7 +931,7 @@ export const internationalCases = [
     source: ["Sąd apelacyjny Illinois – People v. Gecht", "https://www.illinoiscourts.gov/Resources/63a74182-9c74-49ab-bf91-97185f6d292c/1063487.pdf"],
   },
   {
-    id: "int-jdIMQNhmBxE", place: "gb-muswell-hill", category: "series", years: [1983],
+    id: "int-jdIMQNhmBxE", place: "gb-muswell-hill", category: "serial-killer", years: [1983],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=jdIMQNhmBxE" },
     text: { pl: {
@@ -941,7 +941,7 @@ export const internationalCases = [
     source: ["BBC – relacja o wyroku w sprawie Nilsena", "https://www.youtube.com/watch?v=0QQsTJuQrq0"],
   },
   {
-    id: "int-mcPO90NxHuE", place: "ru-angarsk", category: "series", years: [2015],
+    id: "int-mcPO90NxHuE", place: "ru-angarsk", category: "serial-killer", years: [2015],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=mcPO90NxHuE" },
     text: { pl: {
@@ -951,7 +951,7 @@ export const internationalCases = [
     source: ["Interfax – wyrok za zabójstwa w obwodzie irkuckim", "https://www.interfax-russia.ru/military/news_eng/237208"],
   },
   {
-    id: "int-mc51ECZStuM", place: "us-los-angeles", category: "series", years: [2014],
+    id: "int-mc51ECZStuM", place: "us-los-angeles", category: "serial-killer", years: [2014],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=mc51ECZStuM" },
     text: { pl: {

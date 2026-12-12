@@ -919,7 +919,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Afera_mi%C4%99sna"],
   },
   {
-    id: "bogdan-arnold", place: "pl-katowice", category: "series", years: [1967],
+    id: "bogdan-arnold", place: "pl-katowice", category: "serial-killer", years: [1967],
     status: "resolved",
     text: { pl: {
       title: "Bogdan Arnold",
@@ -928,7 +928,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Bogdan_Arnold"],
   },
   {
-    id: "wladyslaw-baczynski-morderca", place: "pl-wroclaw", category: "series", years: [1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957],
+    id: "wladyslaw-baczynski-morderca", place: "pl-wroclaw", category: "serial-killer", years: [1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957],
     status: "resolved",
     text: { pl: {
       title: "Władysław Baczyński (morderca)",
@@ -937,7 +937,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Baczy%C5%84ski_(morderca)"],
   },
   {
-    id: "joachim-knychala", place: "pl-bytom", category: "series", years: [1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982],
+    id: "joachim-knychala", place: "pl-bytom", category: "serial-killer", years: [1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982],
     status: "resolved",
     text: { pl: {
       title: "Joachim Knychała",
@@ -946,7 +946,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Joachim_Knycha%C5%82a"],
   },
   {
-    id: "edmund-kolanowski", place: "pl-poznan", category: "series", years: [1983],
+    id: "edmund-kolanowski", place: "pl-poznan", category: "serial-killer", years: [1983],
     status: "resolved",
     text: { pl: {
       title: "Edmund Kolanowski",
@@ -955,7 +955,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Edmund_Kolanowski"],
   },
   {
-    id: "wladyslaw-mazurkiewicz-morderca", place: "pl-krakow", category: "series", years: [1956],
+    id: "wladyslaw-mazurkiewicz-morderca", place: "pl-krakow", category: "serial-killer", years: [1956],
     status: "resolved",
     text: { pl: {
       title: "Sprawa Władysława Mazurkiewicza",
@@ -973,7 +973,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Morderca_gej%C3%B3w_z_%C5%81odzi"],
   },
   {
-    id: "mariusz-trynkiewicz", place: "pl-piotrkow-trybunalski", category: "series", years: [1988],
+    id: "mariusz-trynkiewicz", place: "pl-piotrkow-trybunalski", category: "serial-killer", years: [1988],
     status: "resolved",
     text: { pl: {
       title: "Mariusz Trynkiewicz",
@@ -982,7 +982,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Mariusz_Trynkiewicz"],
   },
   {
-    id: "pawel-tuchlin", place: "pl-gdansk", category: "series", years: [1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983],
+    id: "pawel-tuchlin", place: "pl-gdansk", category: "serial-killer", years: [1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983],
     status: "resolved",
     text: { pl: {
       title: "Paweł Tuchlin",
@@ -1542,7 +1542,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/J%C3%B3zef_Cyppek"],
   },
   {
-    id: "seria-atakow-karola-kota", place: "pl-krakow", category: "series", years: [1966],
+    id: "seria-atakow-karola-kota", place: "pl-krakow", category: "serial-killer", years: [1966],
     status: "resolved",
     text: { pl: {
       title: "Seria ataków Karola Kota",
@@ -1596,7 +1596,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Dusiciel_z_Woli"],
   },
   {
-    id: "seria-zabojstw-kobiet-w-rejonie-lowicza", place: "pl-lowicz", category: "series", years: [1933],
+    id: "seria-zabojstw-kobiet-w-rejonie-lowicza", place: "pl-lowicz", category: "serial-killer", years: [1933],
     status: "resolved",
     statusNote: { pl: "W procesie sąd uznał oskarżonego za winnego trzech zabójstw." },
     statusSource: ["Problemy Współczesnej Kryminalistyki – opis procesu", "https://kryminalistyka.pl/wp-content/uploads/2021/01/PWK-nr-XXIII.pdf#page=117"],
@@ -1607,7 +1607,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Tadeusz_Ensztajn"],
   },
   {
-    id: "seria-zabojstw-w-zarach", place: "pl-zary", category: "series", years: [1969, 1971],
+    id: "seria-zabojstw-w-zarach", place: "pl-zary", category: "serial-killer", years: [1969, 1971],
     status: "resolved",
     text: { pl: {
       title: "Seria zabójstw w Żarach",
@@ -1625,7 +1625,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Ryszard_Sobok"],
   },
   {
-    id: "seria-zabojstw-zwiazana-ze-stefankowicami", place: "pl-stefankowice", category: "series", years: [1994, 1997],
+    id: "seria-zabojstw-zwiazana-ze-stefankowicami", place: "pl-stefankowice", category: "serial-killer", years: [1994, 1997],
     status: "resolved",
     text: { pl: {
       title: "Seria zabójstw związana ze Stefankowicami",
@@ -1643,7 +1643,7 @@ export const polishCases = [
     source: ["Wikipedia", "https://pl.wikipedia.org/wiki/Grupa_Trojanki"],
   },
   {
-    id: "zabojstwa-starszych-kobiet-w-warszawie", place: "pl-warszawa", category: "series", years: [1998, 1999],
+    id: "zabojstwa-starszych-kobiet-w-warszawie", place: "pl-warszawa", category: "serial-killer", years: [1998, 1999],
     status: "resolved",
     text: { pl: {
       title: "Zabójstwa starszych kobiet w Warszawie",

@@ -1,6 +1,6 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=3';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=us-cases-1';
-import { polishCases, polishPlaces } from './cases-pl.mjs?v=pl-expansion-150';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=serial-killer-1';
+import { polishCases, polishPlaces } from './cases-pl.mjs?v=serial-killer-1';
 
 export const catalog = {
   reports,
@@ -55,6 +55,7 @@ export const catalog = {
     violence: { pl: 'Przestępstwa przeciwko życiu i zdrowiu' },
     homicide: { pl: 'Zabójstwo' },
     series: { pl: 'Seria przestępstw' },
+    'serial-killer': { pl: 'Seryjni mordercy' },
     fraud: { pl: 'Oszustwo' },
     justice: { pl: 'Wymiar sprawiedliwości' },
     robbery: { pl: 'Napad lub kradzież' },
@@ -102,7 +103,7 @@ export const catalog = {
       source: ['Rzecznik Praw Dziecka (informacja dla Sejmu)', 'https://orka.sejm.gov.pl/Druki10ka.nsf/0/B1BBF0E3D0A57A19C1258DD9003D4556/%24File/2425.pdf#page=63'],
     },
     {
-      id: 'mieczyslaw-zub', place: 'pl-chorzow', category: 'series', years: [1977],
+      id: 'mieczyslaw-zub', place: 'pl-chorzow', category: 'serial-killer', years: [1977],
       status: "resolved",
       episode: 'vE7_aB9oDWk',
       text: { pl: { title: 'Sprawa Mieczysława Zuba', summary: 'Odcinek o serii przestępstw na Górnym Śląsku. Z Chorzowem wiąże się jeden z wątków sprawy z 1977 r.' } },
