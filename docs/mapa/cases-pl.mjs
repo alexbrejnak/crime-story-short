@@ -1,4 +1,7 @@
 export const polishPlaces = {
+  "pl-boguchwala": {"country": "PL", "region": "PL-18", "name": {"pl": "Boguchwała"}, "center": [49.98473, 21.94528]},
+  "pl-ciechanow": {"country": "PL", "region": "PL-14", "name": {"pl": "Ciechanów"}, "center": [52.88141, 20.61996]},
+  "pl-chelm": {"country": "PL", "region": "PL-06", "name": {"pl": "Chełm"}, "center": [51.14312, 23.4716]},
   "pl-borowce": { country: "PL", region: "PL-24", name: { pl: "Borowce" }, center: [50.83, 19.62] },
   "pl-bytom": { country: "PL", region: "PL-24", name: { pl: "Bytom" }, center: [50.35, 18.92] },
   "pl-cieszyn": { country: "PL", region: "PL-24", name: { pl: "Cieszyn" }, center: [49.75, 18.63] },
@@ -72,6 +75,11 @@ export const polishPlaces = {
 };
 
 export const polishCases = [
+  {"id": "boguchwala-smierc-w-pozarze-2025", "place": "pl-boguchwala", "category": "homicide", "years": [2025], "status": "resolved", "text": {"pl": {"title": "Śmierć mężczyzny w pożarze w Boguchwale", "summary": "We wrześniu 2025 r. w Boguchwale zginął mężczyzna. Sąd prawomocnie umorzył postępowanie wobec podejrzanego z powodu niepoczytalności i nakazał jego pobyt w zakładzie psychiatrycznym."}}, "source": ["Prokuratura Okręgowa w Rzeszowie", "https://www.gov.pl/web/po-rzeszow/10092026-1"]},
+  {"id": "ciechanow-zabojstwo-partnerki-2025", "place": "pl-ciechanow", "category": "homicide", "years": [2025], "status": "unconfirmed", "text": {"pl": {"title": "Śmierć kobiety w Ciechanowie", "summary": "W styczniu 2025 r. w Ciechanowie zginęła kobieta. Sąd Okręgowy w Płocku skazał jej partnera za zabójstwo i wcześniejsze znęcanie się nad nią."}}, "source": ["Prokuratura Okręgowa w Płocku", "https://www.gov.pl/web/po-plock/ciechanow-znecanie-i-zabojstwo-wyrok"]},
+  {"id": "chelm-podwojne-zabojstwo-2025", "place": "pl-chelm", "category": "homicide", "years": [2025], "status": "unconfirmed", "text": {"pl": {"title": "Podwójne zabójstwo w Chełmie", "summary": "W marcu 2025 r. w Chełmie zginęło dwóch mężczyzn. W maju 2026 r. Sąd Okręgowy w Lublinie wydał wyrok skazujący w sprawie."}}, "source": ["Prokuratura Okręgowa w Lublinie", "https://www.gov.pl/web/po-lublin/komunikat-najwyzszy-wymiar-kary-za-podwojne-zabojstwo-w-chelmie-sad-orzekl-dozywocie-zgodnie-z-wnioskami-prokuratora"]},
+  {"id": "lublin-zabojstwo-podczas-rozboju-1995", "place": "pl-lublin", "category": "homicide", "years": [1995], "status": "resolved", "text": {"pl": {"title": "Zabójstwo podczas rozboju w Lublinie", "summary": "W czerwcu 1995 r. w Lublinie doszło do zabójstwa podczas rozboju. Śledztwo podjęto ponownie w 2024 r. i doprowadziło ono do prawomocnego skazania na 25 lat więzienia."}}, "source": ["Prokuratura Okręgowa w Lublinie", "https://www.gov.pl/web/po-lublin/prawomocne-skazanie-za-zbrodnie-sprzed-30-lat"]},
+  {"id": "slupsk-smierc-mezczyzny-2023", "place": "pl-slupsk", "category": "homicide", "years": [2023], "status": "unconfirmed", "text": {"pl": {"title": "Śmierć mężczyzny w Słupsku", "summary": "Sprawa dotyczy śmierci mężczyzny w grudniu 2023 r. w Słupsku. Prokuratura skierowała do sądu akt oskarżenia obejmujący m.in. zabójstwo i utrudnianie postępowania."}}, "source": ["Prokuratura Regionalna w Gdańsku", "https://www.gov.pl/web/pr-gdansk/akt-oskarzenia-przeciwko-dwom-oskarzonym-o-zabojstwo-zbezczeszczenie-zwlok-i-utrudnianie-sledztwa-przez-zacieranie-sladow-przestepstwa"]},
   {
     id: "zamach-na-gabriela-narutowicza", place: "pl-warszawa", category: "homicide", years: [1922],
     status: "resolved",
