@@ -1,5 +1,5 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=3';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=css-sync-3';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=us-cases-1';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=pl-expansion-150';
 
 export const catalog = {
