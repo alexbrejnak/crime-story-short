@@ -299,7 +299,6 @@ export const internationalCases = [
   {"id": "lam-kor-wan", "place": "hk-lam-kor-wan", "category": "serial-killer", "years": [1982, 1983], "status": "resolved", "text": {"pl": {"title": "Lam Kor-wan", "summary": "W 1982 r. w Hongkongu zginęły cztery kobiety. W 1983 r. sąd skazał Lama Kor-wana za ich zabójstwa."}}, "source": ["South China Morning Post", "https://www.scmp.com/lifestyle/article/2106697/remembering-jars-killer-35-years-after-he-was-caught"]},
   {"id": "chisako-kakehi", "place": "jp-chisako-kakehi", "category": "serial-killer", "years": [2017, 2021], "status": "resolved", "text": {"pl": {"title": "Chisako Kakehi", "summary": "Sąd okręgowy w Kioto skazał Chisako Kakehi za trzy zabójstwa i jedno usiłowanie zabójstwa w regionie Kansai. Sąd Najwyższy Japonii utrzymał wyrok w 2021 r. Pinezka wskazuje miasto pierwszego procesu."}}, "source": ["CBS News", "https://www.cbsnews.com/news/japan-black-widow-death-row-inmate-chisako-kakehi-dead/"]},
   {"id": "kanae-kijima", "place": "jp-kanae-kijima", "category": "serial-killer", "years": [2009, 2012, 2017], "status": "resolved", "text": {"pl": {"title": "Kanae Kijima", "summary": "W 2009 r. w regionie Tokio zginęło trzech mężczyzn. Sąd okręgowy w Saitamie skazał Kanae Kijimę za trzy zabójstwa. W 2017 r. Sąd Najwyższy utrzymał wyrok."}}, "source": ["Japan Case Database", "https://jiken-db.com/en/cases/kanae-kijima-case/"]},
-  {"id": "matsunaga-ogata", "place": "jp-kitakyushu", "category": "serial-killer", "years": [1996, 2002, 2007], "status": "resolved", "text": {"pl": {"title": "Futoshi Matsunaga i Junko Ogata", "summary": "Sprawa dotyczyła siedmiu ofiar w Kitakyūshū. Sąd apelacyjny utrzymał karę śmierci dla Futoshiego Matsunagi, a Junko Ogacie wymierzył dożywocie, biorąc pod uwagę stosowaną wobec niej przemoc."}}, "source": ["Asia-Japan Women’s Resource Center", "https://www.ajwrc.org/819"]},
   {"id": "akira-nishiguchi", "place": "jp-akira-nishiguchi", "category": "serial-killer", "years": [1963], "status": "resolved", "text": {"pl": {"title": "Akira Nishiguchi", "summary": "W 1963 r. Akira Nishiguchi zabił pięć osób w różnych miejscach Japonii. Dwie ofiary zginęły w Hamamatsu."}}, "source": ["Japan Case Database", "https://jiken-db.com/en/cases/akira-nishiguchi-case/"]},
   {"id": "sachiko-eto", "place": "jp-sachiko-eto", "category": "serial-killer", "years": [1995, 2005], "status": "resolved", "text": {"pl": {"title": "Sachiko Etō", "summary": "W 1995 r. w Sukagawie zginęło sześć osób w następstwie powtarzających się napaści. Sąd ustalił, że Sachiko Etō kierowała grupą odpowiedzialną za przemoc. W 2005 r. zapadł wyrok w postępowaniu odwoławczym."}}, "source": ["Japan Case Database", "https://jiken-db.com/en/cases/fukushima-devil-exorcism-murders/"]},
   {"id": "raman-raghav", "place": "in-raman-raghav", "category": "serial-killer", "years": [1968], "status": "resolved", "text": {"pl": {"title": "Raman Raghav", "summary": "W 1968 r. w Bombaju, dzisiejszym Mumbaju, policja prowadziła śledztwo w sprawie serii zabójstw. Raman Raghav został zatrzymany i później skazany. Źródło opisuje przebieg śledztwa."}}, "source": ["The Indian Express", "https://indianexpress.com/article/cities/mumbai/mumbai-policeman-who-nabbed-big-ticket-serial-killer-raman-raghav-dies-7051800/"]},
@@ -973,14 +972,15 @@ export const internationalCases = [
     source: ["KPTV – lokalizacja i przebieg sprawy", "https://www.kptv.com/2025/12/16/diane-downs-convicted-killing-7-year-old-daughter-springfield-1983-denied-parole/"],
   },
   {
-    id: "int-E5ucWEWYmys", place: "jp-kitakyushu", category: "serial-killer", years: [1996, 1998],
+    id: "int-E5ucWEWYmys", place: "jp-kitakyushu", category: "serial-killer", years: [1996, 2002, 2007],
     status: "resolved",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=E5ucWEWYmys" },
     text: { pl: {
       title: "Sprawa Futoshiego Matsunagi",
-      summary: "Sprawa dotyczyła serii zabójstw w Kitakyūshū. Sąd wydał wyroki wobec Futoshiego Matsunagi i Junko Ogaty.",
+      summary: "W latach 1996–2002 w Kitakyūshū Futoshi Matsunaga i Junko Ogata przetrzymywali osoby, z których siedem zginęło. W 2007 r. sąd apelacyjny utrzymał karę śmierci dla Matsunagi, a Ogacie wymierzył dożywocie, uwzględniając stosowaną wobec niej przemoc.",
     } },
     source: ["Jiken DB – opracowanie na podstawie orzeczeń", "https://jiken-db.com/en/cases/kitakyushu-confinement-murders/"],
+    statusSource: ["Asia-Japan Women’s Resource Center – wyrok apelacyjny", "https://www.ajwrc.org/819"],
   },
   {
     id: "int-H5kKJE74SDA", place: "us-queens", category: "homicide", years: [1964],
