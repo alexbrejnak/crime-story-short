@@ -4,6 +4,7 @@ export const newsPlaces = {
 };
 
 export const newsCases = [
+  {"id": "katowice-dab-smierc-po-pozarze-2026", "place": "pl-katowice", "years": [2026], "category": "homicide", "status": "ongoing", "text": {"pl": {"title": "Śmierć mężczyzny po pożarze w katowickim Dębie", "summary": "Po pożarze mieszkania w katowickim Dębie w sierpniu 2026 r. zmarł mężczyzna. Prokuratura oskarżyła jego brata m.in. o zabójstwo."}}, "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {
     id:'szaflary-smierc-2026', place:'pl-szaflary', years:[2026], category:'violence', status:'ongoing',
     text:{pl:{title:'Śmierć 62-latka w Szaflarach', summary:'2 grudnia 2026 r. w Szaflarach znaleziono ciało 62-letniego mężczyzny. Prokuratura w Nowym Targu prowadzi śledztwo w sprawie ciężkiego uszczerbku na zdrowiu ze skutkiem śmiertelnym.'}},
@@ -23,6 +24,7 @@ export const newsCases = [
 
 // Publication dates of the sources, independent of the year of each case.
 export const reports = [
+  {"date": "2026-12-11", "id": "katowice-dab-smierc-po-pozarze-2026", "stage": "Akt oskarżenia", "title": "Sprawa śmierci mężczyzny w katowickim Dębie trafiła do sądu", "summary": "Policja poinformowała, że po zakończeniu śledztwa prokuratura skierowała do sądu akt oskarżenia w sprawie śmierci mężczyzny po pożarze mieszkania.", "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {"date": "2026-12-11", "id": "smierc-nastolatki-z-mlawy", "stage": "Proces", "title": "Kolejna rozprawa w sprawie śmierci nastolatki z Mławy", "summary": "Sąd Okręgowy w Płocku 11 grudnia 2026 r. przesłuchał świadka w procesie dotyczącym śmierci nastolatki z Mławy. Proces trwa.", "source": ["Radio dla Ciebie", "https://web.rdc.pl/aktualnosci/plock/proces-ws-zabojstwa-16-letniej-mai-rodzice-oskarzonego-chca-badan-psychiatrycznych-dla-syna_gMV2zvMSJ8WXAEPUSC1T"]},
   {date:'2026-12-08',id:'szaflary-smierc-2026',stage:'Śledztwo',title:'Areszt po śmierci 62-latka',summary:'Sąd w Nowym Targu zdecydował o trzymiesięcznym areszcie dla syna zmarłego. Śledztwo trwa.'},
   {date:'2026-12-03',id:'czestochowa-ataki-2025',stage:'Prawomocny wyrok',title:'12 lat więzienia za ataki na cudzoziemców',summary:'Sąd Apelacyjny w Katowicach utrzymał kary dla obu skazanych. Podwyższył też nawiązki dla poszkodowanych Włochów.'},
