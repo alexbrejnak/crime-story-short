@@ -23,6 +23,7 @@ export const newsCases = [
 
 // Publication dates of the sources, independent of the year of each case.
 export const reports = [
+  {"date": "2026-12-11", "id": "smierc-nastolatki-z-mlawy", "stage": "Proces", "title": "Kolejna rozprawa w sprawie śmierci nastolatki z Mławy", "summary": "Sąd Okręgowy w Płocku 11 grudnia 2026 r. przesłuchał świadka w procesie dotyczącym śmierci nastolatki z Mławy. Proces trwa.", "source": ["Radio dla Ciebie", "https://web.rdc.pl/aktualnosci/plock/proces-ws-zabojstwa-16-letniej-mai-rodzice-oskarzonego-chca-badan-psychiatrycznych-dla-syna_gMV2zvMSJ8WXAEPUSC1T"]},
   {date:'2026-12-08',id:'szaflary-smierc-2026',stage:'Śledztwo',title:'Areszt po śmierci 62-latka',summary:'Sąd w Nowym Targu zdecydował o trzymiesięcznym areszcie dla syna zmarłego. Śledztwo trwa.'},
   {date:'2026-12-03',id:'czestochowa-ataki-2025',stage:'Prawomocny wyrok',title:'12 lat więzienia za ataki na cudzoziemców',summary:'Sąd Apelacyjny w Katowicach utrzymał kary dla obu skazanych. Podwyższył też nawiązki dla poszkodowanych Włochów.'},
   {date:'2026-12-01',id:'gorczyca-smierc-2026',stage:'Akt oskarżenia',title:'Śmierć kobiety w Gorczycy. Sprawa trafiła do sądu',summary:'Prokuratura w Augustowie skierowała do sądu akt oskarżenia przeciwko partnerowi kobiety. Zarzuty obejmują m.in. zabójstwo.'}

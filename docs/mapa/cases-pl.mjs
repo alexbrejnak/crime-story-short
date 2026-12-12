@@ -1445,8 +1445,8 @@ export const polishCases = [
   {
     id: "smierc-nastolatki-z-mlawy", place: "pl-mlawa", category: "homicide", years: [2025],
     status: "ongoing",
-    statusNote: { pl: "Proces rozpoczął się w 2026 r." },
-    statusSource: ["TVN – przebieg procesu", "https://dziendobry.tvn.pl/gorace-tematy/uwaga-tvn-co-w-sadzie-mowil-oskarzony-o-zamordowanie-16-letniej-mai-z-mlawy-st9372913"],
+    statusNote: { pl: "Sąd Okręgowy w Płocku 11 grudnia 2026 r. przesłuchał świadka w procesie dotyczącym śmierci nastolatki z Mławy. Proces trwa." },
+    statusSource: ["Radio dla Ciebie", "https://web.rdc.pl/aktualnosci/plock/proces-ws-zabojstwa-16-letniej-mai-rodzice-oskarzonego-chca-badan-psychiatrycznych-dla-syna_gMV2zvMSJ8WXAEPUSC1T"],
     text: { pl: {
       title: "Śmierć nastolatki z Mławy",
       summary: "Po kilku dniach poszukiwań 16-latki odnaleziono jej ciało. W sprawie wydano list gończy i europejski nakaz aresztowania.",
