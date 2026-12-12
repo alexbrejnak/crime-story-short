@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=language-11';
-import { catalog } from './data.mjs?v=pl-expansion-50';
+import { catalog } from './data.mjs?v=pl-expansion-67';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
