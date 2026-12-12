@@ -1,5 +1,5 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=3';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=intl-serial-3';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=intl-serial-4';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=serial-killer-1';
 
 export const catalog = {
@@ -7,6 +7,10 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    BR: { pl: "Brazylia" },
+    CN: { pl: "Chiny" },
+    HK: { pl: "Hongkong" },
+    IN: { pl: "Indie" },
     ES: { pl: "Hiszpania" },
     KR: { pl: "Korea Południowa" },
     NP: { pl: "Nepal" },
