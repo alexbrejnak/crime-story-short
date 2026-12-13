@@ -1,9 +1,15 @@
 export const newsPlaces = {
+  'pl-gryfino': {country:'PL', region:'PL-32', name:{pl:'Gryfino'}, center:[53.25,14.49]},
   'pl-szaflary': {country:'PL', region:'PL-12', name:{pl:'Szaflary'}, center:[49.43,20.03]},
   'pl-gorczyca-plaska': {country:'PL', region:'PL-20', name:{pl:'Gorczyca'}, center:[53.91,23.28]},
 };
 
 export const newsCases = [
+  {
+    id:'gryfino-atak-2026', place:'pl-gryfino', years:[2026], category:'violence', status:'ongoing',
+    text:{pl:{title:'Sprawa ataku na mężczyznę w Gryfinie', summary:'9 kwietnia 2026 r. w Gryfinie mężczyzna został ciężko ranny. Według prokuratury zaatakował go przyrodni brat. Prokuratura skierowała do Sądu Okręgowego w Szczecinie akt oskarżenia o usiłowanie zabójstwa i spowodowanie ciężkiego uszczerbku na zdrowiu.'}},
+    source:['Prokuratura Okręgowa w Szczecinie','https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa']
+  },
   {"id": "katowice-dab-smierc-po-pozarze-2026", "place": "pl-katowice", "years": [2026], "category": "homicide", "status": "ongoing", "text": {"pl": {"title": "Śmierć mężczyzny po pożarze w katowickim Dębie", "summary": "Po pożarze mieszkania w katowickim Dębie w sierpniu 2026 r. zmarł mężczyzna. Prokuratura oskarżyła jego brata m.in. o zabójstwo."}}, "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {
     id:'szaflary-smierc-2026', place:'pl-szaflary', years:[2026], category:'violence', status:'ongoing',
@@ -24,6 +30,7 @@ export const newsCases = [
 
 // Publication dates of the sources, independent of the year of each case.
 export const reports = [
+  {date:'2026-12-11', id:'gryfino-atak-2026', stage:'Akt oskarżenia', title:'Akt oskarżenia w sprawie ataku w Gryfinie', summary:'Prokuratura poinformowała o skierowaniu do sądu sprawy dotyczącej usiłowania zabójstwa po ataku z 9 kwietnia.', source:['Prokuratura Okręgowa w Szczecinie','https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa']},
   {"date": "2026-12-11", "id": "katowice-dab-smierc-po-pozarze-2026", "stage": "Akt oskarżenia", "title": "Sprawa śmierci mężczyzny w katowickim Dębie trafiła do sądu", "summary": "Policja poinformowała, że po zakończeniu śledztwa prokuratura skierowała do sądu akt oskarżenia w sprawie śmierci mężczyzny po pożarze mieszkania.", "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {"date": "2026-12-11", "id": "smierc-nastolatki-z-mlawy", "stage": "Proces", "title": "Kolejna rozprawa w sprawie śmierci nastolatki z Mławy", "summary": "Sąd Okręgowy w Płocku 11 grudnia 2026 r. przesłuchał świadka w procesie dotyczącym śmierci nastolatki z Mławy. Proces trwa.", "source": ["Radio dla Ciebie", "https://web.rdc.pl/aktualnosci/plock/proces-ws-zabojstwa-16-letniej-mai-rodzice-oskarzonego-chca-badan-psychiatrycznych-dla-syna_gMV2zvMSJ8WXAEPUSC1T"]},
   {date:'2026-12-08',id:'szaflary-smierc-2026',stage:'Śledztwo',title:'Areszt po śmierci 62-latka',summary:'Sąd w Nowym Targu zdecydował o trzymiesięcznym areszcie dla syna zmarłego. Śledztwo trwa.'},
