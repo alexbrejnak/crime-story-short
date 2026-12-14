@@ -6,6 +6,12 @@ export const newsPlaces = {
 
 export const newsCases = [
   {
+    id:'swinoujscie-nieudzielenie-pomocy-2026', place:'pl-swinoujscie', years:[2026], category:'violence', status:'ongoing',
+    text:{pl:{title:'Śmierć 19-latka i zarzuty nieudzielenia pomocy w Świnoujściu', summary:'11 grudnia 2026 r. w Świnoujściu znaleziono ciało 19-letniego mężczyzny. Prokuratura przedstawiła trzem osobom zarzuty nieudzielenia pomocy. W chwili ogłoszenia zarzutów przyczyna śmierci pozostawała nieustalona.'}},
+    source:['Radio Szczecin','https://radioszczecin.pl/1%2C515156%2Csmierc-19-latka-w-swinoujsciu-trzech-mezczyzn-z-'],
+    statusSource:['TVP3 Szczecin','https://szczecin.tvp.pl/97032523/smierc-19-latka-w-swinoujsciu-trzech-mezczyzn-uslyszalo-zarzuty']
+  },
+  {
     id:'gryfino-atak-2026', place:'pl-gryfino', years:[2026], category:'violence', status:'ongoing',
     text:{pl:{title:'Sprawa ataku na mężczyznę w Gryfinie', summary:'9 kwietnia 2026 r. w Gryfinie mężczyzna został ciężko ranny. Według prokuratury zaatakował go przyrodni brat. Prokuratura skierowała do Sądu Okręgowego w Szczecinie akt oskarżenia o usiłowanie zabójstwa i spowodowanie ciężkiego uszczerbku na zdrowiu.'}},
     source:['Prokuratura Okręgowa w Szczecinie','https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa']
@@ -30,6 +36,7 @@ export const newsCases = [
 
 // Publication dates of the sources, independent of the year of each case.
 export const reports = [
+  {date:'2026-12-14', id:'swinoujscie-nieudzielenie-pomocy-2026', stage:'Zarzuty', title:'Zarzuty nieudzielenia pomocy po śmierci 19-latka', summary:'Prokuratura przedstawiła zarzuty trzem osobom. Przyczyna śmierci pozostawała nieustalona.', source:['Radio Szczecin','https://radioszczecin.pl/1%2C515156%2Csmierc-19-latka-w-swinoujsciu-trzech-mezczyzn-z-']},
   {date:'2026-12-11', id:'gryfino-atak-2026', stage:'Akt oskarżenia', title:'Akt oskarżenia w sprawie ataku w Gryfinie', summary:'Prokuratura poinformowała o skierowaniu do sądu sprawy dotyczącej usiłowania zabójstwa po ataku z 9 kwietnia.', source:['Prokuratura Okręgowa w Szczecinie','https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa']},
   {"date": "2026-12-11", "id": "katowice-dab-smierc-po-pozarze-2026", "stage": "Akt oskarżenia", "title": "Sprawa śmierci mężczyzny w katowickim Dębie trafiła do sądu", "summary": "Policja poinformowała, że po zakończeniu śledztwa prokuratura skierowała do sądu akt oskarżenia w sprawie śmierci mężczyzny po pożarze mieszkania.", "source": ["Policja Śląska", "https://slaska.policja.gov.pl/kat/informacje/wiadomosci/455270,Akt-oskarzenia-za-zabojstwo-ze-szczegolnym-okrucienstwem.html"]},
   {"date": "2026-12-11", "id": "smierc-nastolatki-z-mlawy", "stage": "Proces", "title": "Kolejna rozprawa w sprawie śmierci nastolatki z Mławy", "summary": "Sąd Okręgowy w Płocku 11 grudnia 2026 r. przesłuchał świadka w procesie dotyczącym śmierci nastolatki z Mławy. Proces trwa.", "source": ["Radio dla Ciebie", "https://web.rdc.pl/aktualnosci/plock/proces-ws-zabojstwa-16-letniej-mai-rodzice-oskarzonego-chca-badan-psychiatrycznych-dla-syna_gMV2zvMSJ8WXAEPUSC1T"]},

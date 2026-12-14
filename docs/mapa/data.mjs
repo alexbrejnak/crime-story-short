@@ -1,4 +1,4 @@
-import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=gryfino-2026';
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=swinoujscie-2026';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=miyazaki-css';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
