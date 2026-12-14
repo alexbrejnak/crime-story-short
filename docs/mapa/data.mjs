@@ -1,5 +1,5 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=swinoujscie-2026';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=russia-first-ten';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=russia-second';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
