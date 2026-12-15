@@ -135,6 +135,7 @@ export const catalog = {
   categories: {
     violence: { pl: 'Przestępstwa przeciwko życiu i zdrowiu' },
     homicide: { pl: 'Zabójstwo' },
+    terrorism: { pl: 'Zamach terrorystyczny' },
     series: { pl: 'Seria przestępstw' },
     'serial-killer': { pl: 'Seryjni mordercy' },
     fraud: { pl: 'Oszustwo' },
