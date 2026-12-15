@@ -1,3 +1,4 @@
+import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
 import { taafCases, taafPlaces } from './cases-taaf.mjs?v=20261215';
 import { libyaCases, libyaPlaces } from './cases-libya.mjs?v=20261215';
 import { italyExtraCases, italyExtraPlaces } from './cases-italy-extra.mjs?v=20261215';
@@ -30,6 +31,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    PG: { pl: 'Papua-Nowa Gwinea' },
     TF: { pl: 'Francuskie Terytoria Południowe i Antarktyczne' },
     LY: { pl: 'Libia' },
     FK: { pl: 'Falklandy', en: 'Falkland Islands' },
@@ -160,6 +162,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...pngPlaces,
     ...taafPlaces,
     ...libyaPlaces,
     ...italyExtraPlaces,
@@ -192,6 +195,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...pngCases,
     ...taafCases,
     ...libyaCases,
     ...italyExtraCases,
