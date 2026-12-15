@@ -541,7 +541,7 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   bubble.scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=7';
+import {showNews} from './news-feed.mjs?v=8';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);

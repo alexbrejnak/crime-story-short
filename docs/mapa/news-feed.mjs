@@ -70,9 +70,20 @@ export function showNews(catalog,onCase) {
   const archiveLink = document.querySelector('.archive-link');
   const isArchive = list.hasAttribute('data-news-archive');
   const count = document.getElementById('archive-count');
+  const query = document.getElementById('archive-query');
+  const year = document.getElementById('archive-year');
+  const month = document.getElementById('archive-month');
+  const category = document.getElementById('archive-category');
+  const order = document.getElementById('archive-order');
+  const pagination = document.getElementById('archive-pagination');
+  const years = new Set();
+  const categories = new Map();
+  const normalize = s => String(s ?? '').toLocaleLowerCase('pl').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
+  let page = 1;
   const featuredCount = 6;
   const compactCount = 20;
   const cards = [];
+  const pageSize = featuredCount + compactCount;
   const featured = node('div',null,'news-featured-grid');
   const compact = node('div',null,'news-compact-grid');
   const compactHeading = node('h3','Pozostałe wiadomości','news-section-heading');
@@ -137,17 +148,86 @@ export function showNews(catalog,onCase) {
       article.append(visual,body);
     }
     article.dataset.country = country;
-    cards.push(article);
+    const kind = report.category ?? entry?.category ?? 'uncategorized';
+    const kindName = catalog.categories?.[kind]?.pl ?? (kind === 'uncategorized' ? 'Bez kategorii' : kind);
+    years.add(report.date.slice(0,4));
+    categories.set(kind,kindName);
+    cards.push({article,country,date:report.date,kind,search:normalize([report.title,report.summary,place,report.stage,source?.[0],kindName].join(' '))});
   }
   for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
     filter.add(new Option(country, country));
   }
-  const selected = new URLSearchParams(location.search).get('kraj');
-  filter.value = countries.has(selected) ? selected : '';
-  function applyFilter() {
-    const matches = cards.filter(card => !filter.value || filter.value === card.dataset.country);
-    const top = matches.slice(0,featuredCount);
-    const rest = isArchive ? matches.slice(featuredCount) : matches.slice(featuredCount,featuredCount+compactCount);
+  for (const value of [...years].sort().reverse()) year?.add(new Option(value,value));
+  for (const [key,label] of [...categories].sort((a,b)=>a[1].localeCompare(b[1],'pl'))) category?.add(new Option(label,key));
+  function readParams() {
+    const params = new URLSearchParams(location.search);
+    const selected = params.get('kraj');
+    filter.value = countries.has(selected) ? selected : '';
+    if (!isArchive) return;
+    query.value = params.get('q') ?? '';
+    const selectParam = (control,key,defaultValue='') => {
+      const value = params.get(key);
+      control.value = [...control.options].some(option=>option.value===value) ? value : defaultValue;
+    };
+    selectParam(year,'rok');
+    selectParam(month,'miesiac');
+    selectParam(category,'kategoria');
+    selectParam(order,'sort','new');
+    const requested = Number(params.get('strona'));
+    page = Number.isSafeInteger(requested) && requested > 0 ? requested : 1;
+  }
+  function pageUrl(target) {
+    const url = new URL(location.href);
+    const values = {kraj:filter.value,q:query?.value.trim(),rok:year?.value,miesiac:month?.value,kategoria:category?.value,sort:order?.value==='old'?'old':'',strona:target>1?String(target):''};
+    for (const [key,value] of Object.entries(values)) {
+      if (value) url.searchParams.set(key,value);
+      else url.searchParams.delete(key);
+    }
+    return url;
+  }
+  function renderPagination(total) {
+    if (!pagination) return;
+    pagination.replaceChildren();
+    pagination.hidden = total < 2;
+    if (total < 2) return;
+    function pageLink(label,target,ariaLabel,current=false) {
+      const a = link(label,pageUrl(target).href,'archive-page-link');
+      a.setAttribute('aria-label',ariaLabel);
+      if (current) a.setAttribute('aria-current','page');
+      a.addEventListener('click',event=>{
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        page = target;
+        applyFilter('push');
+        list.scrollIntoView({block:'start'});
+        list.tabIndex = -1;
+        list.focus({preventScroll:true});
+      });
+      pagination.append(a);
+    }
+    if (page>1) pageLink('‹ Poprzednia',page-1,'Poprzednia strona');
+    const visible = [...new Set([1,total,...Array.from({length:5},(_,i)=>page+i-2).filter(n=>n>=1&&n<=total)])].sort((a,b)=>a-b);
+    visible.forEach((n,i)=>{
+      if (i && n-visible[i-1]>1) pagination.append(node('span','…','archive-page-gap'));
+      pageLink(String(n),n,'Strona '+n,n===page);
+    });
+    if (page<total) pageLink('Następna ›',page+1,'Następna strona');
+  }
+  function applyFilter(historyMode='replace') {
+    const words = normalize(query?.value).trim().split(/\s+/).filter(Boolean);
+    const matches = cards.filter(card =>
+      (!filter.value || filter.value === card.country) &&
+      (!year?.value || card.date.startsWith(year.value+'-')) &&
+      (!month?.value || card.date.slice(5,7)===month.value) &&
+      (!category?.value || card.kind===category.value) &&
+      words.every(word=>card.search.includes(word)));
+    if (order?.value==='old') matches.sort((a,b)=>a.date.localeCompare(b.date));
+    const total = Math.max(1,Math.ceil(matches.length/pageSize));
+    page = Math.max(1,Math.min(page,total));
+    const offset = isArchive ? (page-1)*pageSize : 0;
+    const visible = matches.slice(offset,offset+pageSize).map(card=>card.article);
+    const top = visible.slice(0,featuredCount);
+    const rest = visible.slice(featuredCount);
     for (const card of top) card.className = 'news-card news-card-featured';
     for (const card of rest) card.className = 'news-card news-card-compact';
     featured.replaceChildren(...top);
@@ -156,23 +236,33 @@ export function showNews(catalog,onCase) {
     compact.hidden = rest.length === 0;
     featured.hidden = top.length === 0;
     empty.hidden = matches.length > 0;
+    empty.textContent = 'Nie znaleziono wiadomości spełniających wybrane kryteria.';
     list.replaceChildren(featured,compactHeading,compact,empty);
-    if (count) count.textContent = 'Wiadomości: ' + matches.length + ' / ' + cards.length;
+    if (count) count.textContent = matches.length ? 'Wiadomości '+(offset+1)+'–'+(offset+visible.length)+' z '+matches.length+' (łącznie w archiwum: '+cards.length+')' : 'Brak wyników (łącznie w archiwum: '+cards.length+')';
     if (isArchive) {
-      const url = new URL(location.href);
-      if (filter.value) url.searchParams.set('kraj',filter.value);
-      else url.searchParams.delete('kraj');
-      history.replaceState(history.state,'',url.href);
+      const url = pageUrl(page);
+      if (historyMode==='push') history.pushState(history.state,'',url.href);
+      else history.replaceState(history.state,'',url.href);
+      renderPagination(total);
     } else if (archiveLink) {
       const url = new URL(archiveLink.href);
       url.searchParams.delete('kraj');
       archiveLink.href = url.href;
     }
   }
+  function resetPage() { page=1; applyFilter(); }
   document.getElementById('archive-reset')?.addEventListener('click',()=>{
     filter.value = '';
-    applyFilter();
+    query.value = '';
+    year.value = '';
+    month.value = '';
+    category.value = '';
+    order.value = 'new';
+    resetPage();
   });
-  filter.addEventListener('change', applyFilter);
+  for (const control of [filter,year,month,category,order]) control?.addEventListener('change',resetPage);
+  query?.addEventListener('input',resetPage);
+  if (isArchive) window.addEventListener('popstate',()=>{readParams(); applyFilter();});
+  readParams();
   applyFilter();
 }
