@@ -1,6 +1,6 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-am';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=archive-20261215-03';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=archive-20261215-04';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
@@ -11,6 +11,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    PE: { pl: "Peru" },
     BD: { pl: "Bangladesz" },
     NZ: { pl: "Nowa Zelandia" },
     SG: { pl: "Singapur" },
