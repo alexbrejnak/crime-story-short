@@ -1,3 +1,4 @@
+import { italyExtraCases, italyExtraPlaces } from './cases-italy-extra.mjs?v=20261215';
 import { antarcticaExtraCases, antarcticaExtraPlaces } from './cases-antarctica-extra.mjs?v=20261215';
 import { falklandsCases, falklandsPlaces } from './cases-falklands.mjs?v=20261215';
 import { argentinaExtraCases, argentinaExtraPlaces } from './cases-argentina-extra.mjs?v=20261215';
@@ -155,6 +156,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...italyExtraPlaces,
     ...antarcticaExtraPlaces,
     ...falklandsPlaces,
     ...argentinaExtraPlaces,
@@ -184,6 +186,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...italyExtraCases,
     ...antarcticaExtraCases,
     ...falklandsCases,
     ...argentinaExtraCases,
