@@ -25,7 +25,7 @@
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=russia-arctic-20261215"></script>
+  <script type="module" src="./app.mjs?v=remove-case-list-20261215"></script>
   <script defer src="../analytics-consent.js"></script>
 </head>
 <body>
@@ -106,7 +106,8 @@
         <p id="language-message" role="status" hidden></p>
         <p id="map-status" role="status" hidden></p>
         <div class="map-footer">
-          <button type="button" id="toggle-cases" aria-controls="case-bubble" aria-haspopup="dialog" aria-expanded="false"><span id="tally">Ładowanie…</span> <b>Spis spraw ↑</b></button>
+          <span id="tally" aria-live="polite">Ładowanie…</span>
+          <button type="button" id="toggle-cases" aria-controls="case-bubble" aria-haspopup="dialog" aria-expanded="false" hidden><b>Otwórz listę awaryjną ↑</b></button>
           <div class="key">
             <span><i class="legend-pin has-episode" aria-hidden="true">▶</i> Z odcinkiem CSS</span>
             <span><i class="legend-pin" aria-hidden="true"></i> Bez odcinka</span>

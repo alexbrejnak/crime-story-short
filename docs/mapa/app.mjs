@@ -222,7 +222,7 @@ function closeBubble(restoreFocus=true) {
   bubble.hidden = true;
   anchor = null;
   toggleCases.setAttribute('aria-expanded','false');
-  if (restoreFocus) (opener?.isConnected ? opener : toggleCases).focus({preventScroll:true});
+  if (restoreFocus) (opener?.isConnected && !opener.hidden ? opener : toggleCases.hidden ? toggleFilters : toggleCases).focus({preventScroll:true});
   opener = null;
 }
 
@@ -508,6 +508,7 @@ if (leaflet) {
 } else {
   byId('map').hidden = true;
   document.querySelector('.map-stage').classList.add('map-unavailable');
+  toggleCases.hidden = false;
   mapStatus.hidden = false;
   mapStatus.textContent = 'Mapa jest chwilowo niedostępna. Skorzystaj z listy spraw.';
 }
