@@ -1,6 +1,6 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=milomlyn-grunwald-20261215';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=germany-cases-20261215';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=africa-cases-20261215';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
@@ -11,6 +11,16 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    EG: { pl: "Egipt" },
+    MW: { pl: "Malawi" },
+    ZW: { pl: "Zimbabwe" },
+    SN: { pl: "Senegal" },
+    MA: { pl: "Maroko" },
+    MU: { pl: "Mauritius" },
+    MZ: { pl: "Mozambik" },
+    ZM: { pl: "Zambia" },
+    NA: { pl: "Namibia" },
+    TZ: { pl: "Tanzania" },
     NG: { pl: "Nigeria" },
     GH: { pl: "Ghana" },
     GM: { pl: "Gambia" },
