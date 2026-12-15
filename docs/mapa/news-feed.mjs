@@ -1,5 +1,6 @@
-import {newsTranslation} from './news-i18n.mjs?v=1';
-import {uiLanguage,translate,localize} from './ui-i18n.mjs?v=1';
+import {newsTranslation} from './news-i18n.mjs?v=2';
+import {translate,localize} from './ui-i18n.mjs?v=2';
+const uiLanguage = () => document.documentElement.lang || 'pl';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
 // Each entry links to the original file page for provenance and license.
 const photo = (file,thumb,author,alt) => ({
@@ -294,4 +295,6 @@ export function showNews(catalog,onCase) {
     localize();
   }
   document.addEventListener('css-ui-language',updateLanguage);
+  new MutationObserver(updateLanguage).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  updateLanguage();
 }
