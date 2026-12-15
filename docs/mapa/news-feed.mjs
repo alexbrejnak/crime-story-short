@@ -25,6 +25,15 @@ const locationPhoto = (file,author,license,alt) => ({
  credit:author+' / Wikimedia Commons ('+license+')',alt,kind:'illustration'
 });
 const locationPhotos = {
+ "ostroleka-rod-bemowo-zabojstwo-2024":locationPhoto("Ratusz miejski ostroleka.jpg","Blamster19","CC0","Ratusz w Ostrołęce"),
+ "Londyn · Wielka Brytania":locationPhoto("London - Old Bailey.jpg","Txllxt TxllxT","CC BY-SA 4.0","Old Bailey w Londynie"),
+ "czestochowa-ataki-2025":locationPhoto("Częstochowa pl. Biegańskiego, dawny ratusz.jpg","Cytryniasta","CC BY-SA 3.0","Dawny ratusz w Częstochowie"),
+ "gorczyca-smierc-2026":locationPhoto("Gorczyca sluzowanie 1.jpg","Ludek","CC BY-SA 2.5","Kanał Augustowski w Gorczycy"),
+ "Lawrence · USA":locationPhoto("Lawrence Superior Courthouse - Lawrence, MA - DSC03650.JPG","Daderot","CC0","Budynek sądu w Lawrence"),
+ "katowice-dab-smierc-po-pozarze-2026":locationPhoto("Panoramic view of Katowice.jpg","Derbrauni","CC BY 4.0","Panorama Katowic"),
+ "ca-winnipeg-lyons-2026":locationPhoto("Winnipeg skyline snowy.jpg","Quintin Soloviev","CC0","Panorama Winnipeg"),
+ "Auckland · Nowa Zelandia":locationPhoto("Auckland CBD sunset PA02.jpg","Paora","CC0","Panorama Auckland"),
+ "ca-aurora-xuereb-2026":locationPhoto("Aurora ON.JPG","P199","CC BY-SA 3.0","Ratusz w Aurorze"),
  'Tuchola · Polska':locationPhoto('Tuchola Rynek Wolności Square.jpg','Bornholm','CC BY-SA 4.0','Rynek w Tucholi'),
  'gryfino-atak-2026':locationPhoto('Gryfino zza Odry.jpg','Albus z Vengerbergu','CC BY-SA 4.0','Widok Gryfina zza Odry'),
  'smierc-nastolatki-z-mlawy':locationPhoto('Episcopal palace in Płock (now courthouse).jpg','Mens','CC BY-SA 3.0 PL','Budynek Sądu Okręgowego w Płocku'),
