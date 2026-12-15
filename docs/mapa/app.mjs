@@ -81,9 +81,7 @@ async function detectVisitorCountry() {
     detectLanguage();
     if (language.value === 'auto') { renderMarkers(displayedCases); language.dispatchEvent(new Event('change')); }
     if (![...country.options].some(o => o.value === id)) country.add(new Option(countryName(id), id));
-    button.textContent = countryName(id);
-    button.title = 'Kraj rozpoznany na podstawie IP: ' + countryName(id);
-    button.setAttribute('aria-label', 'Widok kraju: ' + countryName(id));
+    updateMapControls();
     button.setAttribute('aria-pressed', String(country.value === id));
     if (id !== 'PL') {
       try {
@@ -106,6 +104,36 @@ const countryLanguages = {
   ES:'es', MX:'es', AR:'es', BO:'es', CL:'es', CO:'es', CR:'es', CU:'es', DO:'es', EC:'es', GT:'es', HN:'es', NI:'es', PA:'es', PE:'es', PY:'es', SV:'es', UY:'es', VE:'es',
   JP:'ja', CN:'zh', TW:'zh', RU:'ru', BY:'ru'
 };
+const controlLabels = {
+  pl:['Świat','Widok kraju'], en:['World','Country view'], fr:['Monde','Vue du pays'],
+  de:['Welt','Landesansicht'], es:['Mundo','Vista del país'], ru:['Мир','Вид страны'],
+  ja:['世界','国の表示'], zh:['世界','国家视图'], tr:['Dünya','Ülke görünümü'],
+  it:['Mondo','Vista del paese'], pt:['Mundo','Vista do país'], nl:['Wereld','Landweergave'],
+  sv:['Världen','Landsvy'], fi:['Maailma','Maanäkymä'], no:['Verden','Landsvisning'],
+  da:['Verden','Landevisning'], cs:['Svět','Zobrazení země'], uk:['Світ','Вигляд країни'],
+  ar:['العالم','عرض البلد'], el:['Κόσμος','Προβολή χώρας'], ko:['세계','국가 보기'],
+  he:['עולם','תצוגת מדינה'], ro:['Lume','Vizualizare țară'], hu:['Világ','Országnézet'],
+  id:['Dunia','Tampilan negara'], hi:['विश्व','देश का दृश्य'], th:['โลก','มุมมองประเทศ'],
+  vi:['Thế giới','Chế độ xem quốc gia']
+};
+const localControlLanguages = {TR:'tr',IT:'it',PT:'pt',BR:'pt',NL:'nl',SE:'sv',FI:'fi',NO:'no',DK:'da',CZ:'cs',UA:'uk',SA:'ar',EG:'ar',AE:'ar',IQ:'ar',JO:'ar',MA:'ar',DZ:'ar',TN:'ar',GR:'el',KR:'ko',IL:'he',RO:'ro',HU:'hu',ID:'id',IN:'hi',TH:'th',VN:'vi'};
+function updateMapControls() {
+  let lang = effectiveLanguage(language);
+  if (lang === 'local') lang = countryLanguages[visitorCountry] || localControlLanguages[visitorCountry] || 'en';
+  const [world, overview] = controlLabels[lang] || controlLabels.en;
+  const worldButton = byId('world-view');
+  const svg = worldButton.querySelector('svg');
+  worldButton.replaceChildren(...(svg ? [svg] : []), document.createTextNode(world));
+  worldButton.setAttribute('aria-label', world);
+  let name = countryName(visitorCountry);
+  try { name = new Intl.DisplayNames([lang], {type:'region'}).of(visitorCountry) || name; } catch {}
+  const button = byId('poland-view');
+  button.textContent = name;
+  button.setAttribute('aria-label', overview + ': ' + name);
+  button.title = name;
+  byId('overview').textContent = overview;
+  byId('overview').setAttribute('aria-label', overview);
+}
 function detectLanguage() {
   const detected = detectedCountry ? (countryLanguages[detectedCountry] || 'local') : browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
   language.dataset.detected = detected;
@@ -602,6 +630,8 @@ form.addEventListener('input', event => {
 form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout(updateCountryView, 0); });
 refreshCountryOptions();
 render();
+updateMapControls();
+language.addEventListener('change', updateMapControls);
 if (map) detectVisitorCountry();
 
 function formatNewsDate(date) {
