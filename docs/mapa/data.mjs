@@ -1,4 +1,4 @@
-import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=case-search-20261215';
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-2019';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=middle-east-cases-20261215';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
