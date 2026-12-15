@@ -8,14 +8,19 @@
   try { choice = localStorage.getItem(KEY); } catch {}
   let started = false;
   function start() {
-    if (started || !production) return;
+    if (!production) return;
+    if (started) {
+      window['ga-disable-' + ID] = false;
+      window.gtag('consent','update',{analytics_storage:'granted'});
+      return;
+    }
     started = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
     window['ga-disable-' + ID] = false;
     window.gtag('consent', 'default', {analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('js', new Date());
-    window.gtag('config', ID, {allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
+    window.gtag('config', ID, {allow_google_signals:false,allow_ad_personalization_signals:false,cookie_domain:location.hostname,page_location:location.origin+location.pathname});
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
@@ -25,7 +30,7 @@
     for (const item of document.cookie.split(';')) {
       const name = item.split('=')[0].trim();
       if (!/^_ga(?:_|$)/.test(name)) continue;
-      for (const domain of ['', location.hostname, '.'+location.hostname, '.us.ci']) {
+      for (const domain of ['', location.hostname, '.'+location.hostname]) {
         document.cookie = name+'=; Max-Age=0; Path=/; SameSite=Lax; Secure'+(domain?'; Domain='+domain:'');
       }
     }
@@ -49,7 +54,7 @@
     const panel=document.createElement('section');
     panel.id='css-cookie-panel';
     panel.setAttribute('aria-labelledby','css-cookie-heading');
-    panel.innerHTML='<strong id="css-cookie-heading">Prywatność i pliki cookies</strong><p>Za Twoją zgodą używamy Google Analytics do pomiaru odwiedzin, popularności treści i kliknięć w linki. Google otrzymuje dane dotyczące korzystania z witryny. Analityka nie jest konieczna do korzystania ze strony. Twój wybór zapisujemy lokalnie w przeglądarce. Możesz go zmienić w dowolnym momencie.</p><p><a href="https://policies.google.com/privacy?hl=pl" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a></p><div id="css-cookie-actions"><button type="button" data-choice="denied">Odrzucam</button><button type="button" data-choice="granted">Akceptuję analitykę</button></div>';
+    panel.innerHTML='<strong id="css-cookie-heading">Prywatność i pliki cookies</strong><p>Za Twoją zgodą używamy Google Analytics do pomiaru odwiedzin, popularności treści i kliknięć w linki. Google otrzymuje dane dotyczące korzystania z witryny. Analityka nie jest konieczna do korzystania ze strony. Twój wybór zapisujemy lokalnie w przeglądarce. Możesz go zmienić w dowolnym momencie.</p><p><a href="https://policies.google.com/privacy?hl=pl" target="_blank" rel="noopener noreferrer">Polityka prywatności Google</a> · Kontakt w sprawie prywatności: <a href="mailto:crimestoryshort@gmail.com">crimestoryshort@gmail.com</a></p><div id="css-cookie-actions"><button type="button" data-choice="denied">Odrzucam</button><button type="button" data-choice="granted">Akceptuję analitykę</button></div>';
     const settings=document.createElement('button');
     settings.id='css-cookie-settings';
     settings.type='button';
