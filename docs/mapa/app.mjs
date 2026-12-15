@@ -480,7 +480,9 @@ function renderMarkers(results) {
     if (!byPlace.has(entry.place)) byPlace.set(entry.place, []);
     byPlace.get(entry.place).push(entry);
   }
+  let skippedPlaces = 0;
   for (const entries of byPlace.values()) {
+    try {
     const { place, location } = entries[0];
     const name = placeLabel(place);
     const hasEpisode = entries.some(entry => entry.episode);
@@ -507,6 +509,10 @@ function renderMarkers(results) {
       pin.setAttribute('aria-label', name + ' · ' + entries.length + ' ' + plural(entries.length,'sprawa','sprawy','spraw') + (hasEpisode ? ' · z odcinkiem CSS' : '') + ringText[recent]);
     });
     markers.addLayer(marker);
+    } catch (error) {
+      skippedPlaces++;
+      console.warn('Skipped invalid map place', entries[0]?.place, error);
+    }
   }
 }
 
