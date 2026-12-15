@@ -1,4 +1,3 @@
-import {worldReports} from './news-world.mjs?v=1';
 function node(tag, label, className) {
   const element = document.createElement(tag);
   if (label) element.textContent = label;
@@ -25,12 +24,16 @@ function formatNewsDate(date) {
 
 export function showNews(catalog,onCase) {
   const archive = document.getElementById('archive');
-  const reports = [...catalog.reports,...worldReports].sort((a,b)=>b.date.localeCompare(a.date));
+  const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
   for (const report of reports) {
     const item = report.id && catalog.cases.find(e=>e.id===report.id);
     const entry = item && {...item, location:catalog.places[item.place]};
     if (report.id && !entry) continue;
-    const scope = entry?.location.country === 'PL' ? 'pl' : 'world';
+    const country = entry?.location.country ?? report.country;
+    const scope = country === 'PL' ? 'pl' : 'world';
+    const place = entry
+      ? entry.location.name.pl + ' · ' + catalog.countries[country].pl
+      : report.place;
     const article = node('article');
     const date = node('time',formatNewsDate(report.date));
     date.dateTime = report.date;
@@ -50,7 +53,7 @@ export function showNews(catalog,onCase) {
       actions.append(action);
     }
     actions.append(sourceLink);
-    article.append(meta,node('strong',entry ? entry.location.name.pl + ' · Polska' : report.place,'news-place'),node('h3',report.title),node('p',report.summary),actions);
+    article.append(meta,node('strong',place,'news-place'),node('h3',report.title),node('p',report.summary),actions);
 
     article.dataset.scope = scope;
     (archive || document.getElementById(scope==='pl'?'news-list':'world-list')).append(article);

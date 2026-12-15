@@ -1,4 +1,22 @@
 export const worldReports = [
+  {
+    date:'2026-12-14', id:'jp-komae-luffy-2023', stage:'Wyrok I instancji',
+    title:'Wyrok w sprawie serii napadów grupy „Luffy”',
+    summary:'Sąd w Tokio skazał przywódcę grupy na karę śmierci. Wśród siedmiu napadów objętych wyrokiem był rozbój w Komae, w którym w 2023 r. zginęła 90-letnia kobieta.',
+    source:['TBS News Dig','https://newsdig.tbs.co.jp/articles/-/3155767?display=1']
+  },
+  {
+    date:'2026-12-14', id:'ca-winnipeg-lyons-2026', stage:'Zarzut',
+    title:'Zatrzymanie po śmierci 24-latka w Winnipeg',
+    summary:'Mężczyzna znaleziony 10 grudnia w dzielnicy William Whyte zmarł w szpitalu. Policja zatrzymała 18-latka i przedstawiła mu zarzut spowodowania śmierci (manslaughter).',
+    source:['Winnipeg Police Service','https://www.winnipeg.ca/police/community/news-releases/2026-12-14-homicide-investigation-and-arrest-c26-314101']
+  },
+  {
+    date:'2026-12-14', id:'ca-aurora-xuereb-2026', stage:'Zarzuty',
+    title:'Zarzut zabójstwa po śmierci kobiety w Aurorze',
+    summary:'12 grudnia policjanci znaleźli w Aurorze ciężko ranną kobietę. 48-latka zmarła. Zatrzymany w pobliżu 24-latek usłyszał m.in. zarzut zabójstwa drugiego stopnia.',
+    source:['York Regional Police','https://www.yrp.ca/news/man-charged-aurora-homicide']
+  },
   {date:'2026-12-04',place:'Londyn · Wielka Brytania',stage:'Wyrok',title:'Dożywocie za zabójstwo Sarah Reynolds',summary:'Sąd w Londynie skazał Earlstona Bennetta za zabójstwo partnerki. Zanim będzie mógł ubiegać się o zwolnienie, musi spędzić w więzieniu co najmniej 25 lat.',source:['Crown Prosecution Service','https://www.cps.gov.uk/london-north/news/man-sentenced-murdering-partner-after-controlling-behaviour']},
   {date:'2026-12-01',place:'Lawrence · USA',stage:'Przyznanie się do winy',title:'Zabójstwo przed klubem w Massachusetts',summary:'Jean Delgado przyznał przed sądem, że zabił Hugo Del Rosario w ramach przyjęcia do gangu Trinitarios. Do zabójstwa doszło we wrześniu 2025 roku.',source:['Departament Sprawiedliwości USA','https://www.justice.gov/usao-ma/pr/probationary-member-trinitarios-admits-racketeering-conspiracy-and-murder']},
   {date:'2026-09-24',place:'Auckland · Nowa Zelandia',stage:'Zarzut',title:'Zatrzymanie po śmierci 21-latka w Blockhouse Bay',summary:'Policja poinformowała, że 23-latek usłyszał zarzut zabójstwa. Star Sami zmarł w wyniku obrażeń odniesionych 22 sierpnia. Śledczy przesłuchiwali świadków zajścia.',source:['Policja Nowej Zelandii','https://www.police.govt.nz/news/release/police-make-arrest-blockhouse-bay-homicide-investigation']}

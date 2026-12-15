@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=language-11';
-import { catalog } from './data.mjs?v=pl-20261215-am';
+import { catalog } from './data.mjs?v=20261215-linked';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -392,7 +392,7 @@ function formatNewsDate(date) {
   return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
 }
 function openNewsCase(entry) {
-  country.value = 'PL';
+  country.value = entry.location.country;
   query.value = '';
   region.value = category.value = year.value = status.value = '';
   episodeOnly.checked = recentOnly.checked = false;
@@ -407,7 +407,7 @@ function openNewsCase(entry) {
   leaflet.popup({autoPan:false}).setLatLng(entry.location.center).setContent(popup).openOn(map);
   byId('map').scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=1';
+import {showNews} from './news-feed.mjs?v=2';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);

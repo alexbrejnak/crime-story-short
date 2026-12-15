@@ -1,9 +1,13 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-am';
+import {worldReports} from './news-world.mjs?v=20261215-linked';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=russia-51-60';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
-  reports,
+  reports: [
+    ...reports.map(report => report.id ? report : {...report, country: 'PL'}),
+    ...worldReports,
+  ],
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
