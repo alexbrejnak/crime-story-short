@@ -47,9 +47,9 @@ const cases = catalog.cases.map(entry => ({
 }))
   .filter(entry => entry.location && Array.isArray(entry.location.center) && entry.copy)
   .sort((a, b) => Math.max(...b.years) - Math.max(...a.years));
-const regionName = id => id ? local(catalog.regions[id]) : '';
+const regionName = id => id ? (catalog.regions[id] ? local(catalog.regions[id]) : String(id)) : '';
 const language = document.getElementById('map-language');
-const placeLabel = id => placeName(id, local(catalog.places[id].name), effectiveLanguage(language));
+const placeLabel = id => placeName(id, catalog.places[id]?.name ? local(catalog.places[id].name) : String(id), effectiveLanguage(language));
 const countryName = id => catalog.countries[id] ? local(catalog.countries[id]) : new Intl.DisplayNames([locale || 'pl'], {type:'region'}).of(id);
 let visitorCountry = 'PL';
 let visitorBounds;
