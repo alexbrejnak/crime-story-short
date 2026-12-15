@@ -1,4 +1,5 @@
 export const newsPlaces = {
+  'pl-okuninka': {country:'PL', region:'PL-06', name:{pl:'Okuninka'}, center:[51.50619,23.52572]},
   'pl-czeladz': {country:'PL', region:'PL-24', name:{pl:'Czeladź'}, center:[50.31542,19.07824]},
   'pl-gryfino': {country:'PL', region:'PL-32', name:{pl:'Gryfino'}, center:[53.25,14.49]},
   'pl-szaflary': {country:'PL', region:'PL-12', name:{pl:'Szaflary'}, center:[49.43,20.03]},
@@ -6,6 +7,7 @@ export const newsPlaces = {
 };
 
 export const newsCases = [
+  {"id":"okuninka-smierc-po-wychlodzeniu-2026","place":"pl-okuninka","years":[2026],"category":"violence","status":"ongoing","text":{"pl":{"title":"Śmierć kobiety po pozostawieniu na mrozie w Okunince","summary":"Według śledczych 6 stycznia 2026 r. w Okunince mężczyzna zostawił żonę nocą na mrozie z dala od zabudowań i nie wezwał pomocy. Kobieta zmarła z wychłodzenia w pobliskim Orchówku, najpóźniej 11 stycznia. Prokuratura zarzuciła mężowi nieudzielenie pomocy i nieumyślne spowodowanie śmierci. Mężczyzna nie przyznał się do winy."}},"source":["Prokuratura Okręgowa w Lublinie","https://www.gov.pl/web/po-lublin/prokuratura-rejonowa-we-wlodawie-przedstawila-zarzut-mezczyznie-podejrzanemu-o-nieudzielenie-pomocy-zonie-i-nieumyslne-spowodowanie-jej-smierci"]},
   {
     id:'wroclaw-upadek-lipiec-2026', place:'pl-wroclaw', years:[2026], category:'homicide', status:'ongoing',
     text:{pl:{title:'Śmierć kobiety po upadku z balkonu we Wrocławiu', summary:'W nocy z 24 na 25 lipca 2026 r. we Wrocławiu kobieta zmarła po upadku z balkonu. Według prokuratury mężczyzna uniemożliwił jej wyjście z mieszkania, a następnie wypchnął ją z balkonu. Podejrzany usłyszał zarzut zabójstwa. Nie przyznał się do winy.'}},
@@ -47,6 +49,9 @@ export const newsCases = [
 
 // Publication dates of the sources, independent of the year of each case.
 export const reports = [
+  {"date":"2026-12-15","place":"Warszawa · Polska","stage":"Tymczasowy areszt","title":"Trzech podejrzanych w areszcie po atakach na Mokotowie","summary":"8 grudnia w Warszawie zaatakowano kilka osób. Jeden z pokrzywdzonych trafił do szpitala i przeszedł operację. Trzej zatrzymani usłyszeli zarzuty dotyczące m.in. rozboju z użyciem niebezpiecznego narzędzia. Sąd aresztował ich na trzy miesiące.","source":["Komenda Rejonowa Policji Warszawa II","https://mokotow.policja.gov.pl/r2/aktualnosci/155044,Zaatakowali-kilka-osob-i-uzyli-noza-Trzech-podejrzanych-tymczasowo-aresztowanych.html"]},
+  {"date":"2026-12-15","place":"Tuchola · Polska","stage":"Akt oskarżenia","title":"Cztery osoby oskarżone w sprawie produkcji 17 milionów papierosów","summary":"Według prokuratury od marca do maja 2024 r. w Tucholi i Kamieniu Krajeńskim grupa nielegalnie wyprodukowała co najmniej 17 mln papierosów. Śledczy oszacowali straty podatkowe na ponad 25 mln zł. Akt oskarżenia trafił do Sądu Okręgowego w Bydgoszczy.","source":["Prokuratura Regionalna w Gdańsku","https://www.gov.pl/web/pr-gdansk/czterech-oskarzonych-17-milionow-nielegalnych-papierosow-25-mln-zl-uszczuplen-podatkowych"]},
+  {"date":"2026-12-14","id":"okuninka-smierc-po-wychlodzeniu-2026","stage":"Zarzut","title":"Zarzut po śmierci kobiety, która miała zostać sama na mrozie","summary":"Prokuratura we Włodawie zarzuciła mężczyźnie, że 6 stycznia w Okunince nie udzielił pomocy żonie i nieumyślnie spowodował jej śmierć. Podejrzany nie przyznał się do winy. Śledztwo trwa.","source":["Prokuratura Okręgowa w Lublinie","https://www.gov.pl/web/po-lublin/prokuratura-rejonowa-we-wlodawie-przedstawila-zarzut-mezczyznie-podejrzanemu-o-nieudzielenie-pomocy-zonie-i-nieumyslne-spowodowanie-jej-smierci"]},
   {date:'2026-12-14', id:'wroclaw-upadek-lipiec-2026', stage:'Zarzuty', title:'Zarzut zabójstwa po śmierci kobiety we Wrocławiu', summary:'Śledczy uzupełnili zarzuty w sprawie lipcowego upadku z balkonu. Podejrzany nie przyznał się do winy.', source:['Prokuratura Okręgowa we Wrocławiu','https://www.gov.pl/web/po-wroclaw/zarzuty-zabojstwa-i-gwaltu-ze-szczegolnym-okrucienstwem-w-glosnej-sprawie-z-lipca-2026-r']},
   {date:'2026-12-14', id:'swinoujscie-nieudzielenie-pomocy-2026', stage:'Zarzuty', title:'Zarzuty nieudzielenia pomocy po śmierci 19-latka', summary:'Prokuratura przedstawiła zarzuty trzem osobom. Przyczyna śmierci pozostawała nieustalona.', source:['Radio Szczecin','https://radioszczecin.pl/1%2C515156%2Csmierc-19-latka-w-swinoujsciu-trzech-mezczyzn-z-']},
   {date:'2026-12-11', id:'gryfino-atak-2026', stage:'Akt oskarżenia', title:'Akt oskarżenia w sprawie ataku w Gryfinie', summary:'Prokuratura poinformowała o skierowaniu do sądu sprawy dotyczącej usiłowania zabójstwa po ataku z 9 kwietnia.', source:['Prokuratura Okręgowa w Szczecinie','https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa']},
