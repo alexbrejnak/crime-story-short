@@ -314,3 +314,13 @@ button:disabled { opacity:.5; cursor:default }
 #news-list { scroll-margin-top:16px; }
 @media(max-width:980px) { .archive-filters { grid-template-columns:repeat(2,minmax(0,1fr)); } .archive-search { grid-column:1/-1; } }
 @media(max-width:480px) { .archive-filters { grid-template-columns:1fr; } }
+
+/* Minimal map header and centered, automatically dated footer. */
+.map-masthead { justify-content:flex-end; }
+.map-masthead .podcast { display:inline; text-align:right; color:#f4f5f6; font-size:clamp(.78rem,1.35vw,.96rem); font-weight:750; }
+.map-masthead .podcast span { margin-left:.3em; font-weight:600; }
+.map-masthead .podcast:hover { color:var(--red); }
+body>footer.map-site-footer { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:.6rem; padding-block:1.5rem; }
+.map-site-footer>span { grid-column:2; text-align:center; }
+.map-site-footer>a { grid-column:3; justify-self:end; }
+@media(max-width:480px) { body>footer.map-site-footer { grid-template-columns:1fr; } .map-site-footer>span,.map-site-footer>a { grid-column:1; justify-self:center; } }

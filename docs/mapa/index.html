@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&amp;family=DM+Sans:wght@400..800&amp;display=swap">
-  <link id="map-styles" rel="stylesheet" href="./style.css?v=news-pagination-20261215">
+  <link id="map-styles" rel="stylesheet" href="./style.css?v=map-header-footer-20261215">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
@@ -29,9 +29,8 @@
   <script defer src="../analytics-consent.js"></script>
 </head>
 <body>
-  <header class="masthead">
-    <a class="brand" href="https://alexbrejnak.github.io/crime-story-short/"><svg aria-hidden="true" viewBox="0 0 34 30"><path d="M2 12v6M7 7v16M12 2v26M17 8v14M22 5v20M27 10v10M32 13v4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg> Crime Story Short</a>
-    <a class="podcast" href="https://alexbrejnak.github.io/crime-story-short/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5a2 2 0 0 1-2-2zM21 13h-4v8h2a2 2 0 0 0 2-2z"/></svg> CSS Podcast Kryminalny ↗</a>
+  <header class="masthead map-masthead">
+    <a class="podcast" href="https://alexbrejnak.github.io/crime-story-short/">Crime Story Short <span>PODCAST KRYMINALNY</span></a>
   </header>
   <main>
     <noscript>Włącz JavaScript, aby zobaczyć mapę i listę spraw.</noscript>
@@ -134,8 +133,9 @@
       <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Zobacz archiwum wiadomości ↗</a>
     </section>
   </main>
-  <footer><span>Crime Story Short</span><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></footer>
+  <footer class="map-site-footer"><span>Crime Story Short © <span id="copyright-year">2026</span></span><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></footer>
   <script>
+    document.getElementById('copyright-year').textContent = new Intl.DateTimeFormat('pl-PL', {year:'numeric', timeZone:'Europe/Warsaw'}).format(new Date());
     const warning = document.getElementById('load-warning');
     const count = document.getElementById('tally');
     const styles = document.getElementById('map-styles');
