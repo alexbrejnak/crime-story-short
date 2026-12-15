@@ -47,7 +47,35 @@ const cases = catalog.cases.map(entry => ({
 const regionName = id => id ? local(catalog.regions[id]) : '';
 const language = document.getElementById('map-language');
 const placeLabel = id => placeName(id, local(catalog.places[id].name), effectiveLanguage(language));
-const countryName = id => local(catalog.countries[id]);
+const countryName = id => catalog.countries[id] ? local(catalog.countries[id]) : new Intl.DisplayNames([locale || 'pl'], {type:'region'}).of(id);
+let visitorCountry = 'PL';
+let visitorBounds;
+async function detectVisitorCountry() {
+  try {
+    const response = await fetch('https://ipapi.co/country/', {credentials:'omit', referrerPolicy:'no-referrer', signal:AbortSignal.timeout(4500)});
+    if (!response.ok) return;
+    const id = (await response.text()).trim().toUpperCase();
+    if (!/^[A-Z]{2}$/.test(id) || id === 'ZZ') return;
+    visitorCountry = id;
+    if (![...country.options].some(o => o.value === id)) country.add(new Option(countryName(id), id));
+    const button = byId('poland-view');
+    button.textContent = countryName(id);
+    button.setAttribute('aria-label', 'Widok kraju: ' + countryName(id));
+    button.setAttribute('aria-pressed', String(country.value === id));
+    if (id !== 'PL') {
+      try {
+        const response = await fetch('https://raw.githubusercontent.com/sandstrom/country-bounding-boxes/master/bounding-boxes.json', {credentials:'omit', referrerPolicy:'no-referrer', signal:AbortSignal.timeout(4500)});
+        if (!response.ok) return;
+        const data = await response.json();
+        const b = data[id]?.[1];
+        if (Array.isArray(b) && b.length === 4 && b.every(Number.isFinite)) {
+          visitorBounds = [[Math.max(-85,b[1]),b[0]],[Math.min(85,b[3]),b[2]]];
+          if (country.value === id && !countryCases().length) showCountryView();
+        }
+      } catch {}
+    }
+  } catch {}
+}
 function detectLanguage() {
   const detected = browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
   language.dataset.detected = detected;
@@ -134,7 +162,7 @@ function refreshCountryOptions() {
   byId('overview').disabled = !map || !country.value;
   byId('overview').hidden = !country.value || country.value === 'PL';
   byId('world-view').setAttribute('aria-pressed', String(!country.value));
-  byId('poland-view').setAttribute('aria-pressed', String(country.value === 'PL'));
+  byId('poland-view').setAttribute('aria-pressed', String(country.value === visitorCountry));
   region.disabled = regionIds.length === 0;
   byId('region-filter').hidden = region.disabled;
   byId('region-label').textContent = country.value === 'PL' ? 'Województwo' : 'Region';
@@ -158,7 +186,7 @@ function showCountryView() {
     return;
   }
   const centers = countryCases().map(entry => entry.location.center);
-  const bounds = country.value === 'PL' ? polandBounds : centers;
+  const bounds = country.value === 'PL' ? polandBounds : (country.value === visitorCountry && visitorBounds ? visitorBounds : centers);
   if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8, animate: false });
 }
 
@@ -501,7 +529,7 @@ if (leaflet) {
     const button = byId(buttonId);
     button.disabled = false;
     button.addEventListener('click', () => {
-      country.value = countryId;
+      country.value = buttonId === 'poland-view' ? visitorCountry : countryId;
       updateCountryView();
     });
   }
@@ -544,6 +572,7 @@ form.addEventListener('input', event => {
 form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout(updateCountryView, 0); });
 refreshCountryOptions();
 render();
+if (map) detectVisitorCountry();
 
 function formatNewsDate(date) {
   return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
