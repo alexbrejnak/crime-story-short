@@ -168,14 +168,16 @@ export function showNews(catalog,onCase) {
       img.loading = 'lazy';
       img.decoding = 'async';
       img.referrerPolicy = 'no-referrer';
-      const label = node('span',picture.kind==='case'?'Zdjęcie ze sprawy':'Zdjęcie ilustracyjne','news-photo-label');
-      credit = newTabLink('Fot. '+picture.credit,picture.source,'news-photo-credit');
+      // Contextual photos have no overlay; their caption identifies the actual subject.
+      const label = picture.kind==='case' ? node('span','Zdjęcie ze sprawy','news-photo-label') : null;
+      credit = newTabLink((picture.kind==='case'?'':picture.alt+' · ')+'Fot. '+picture.credit,picture.source,'news-photo-credit');
       credit.title = 'Autor, źródło i warunki wykorzystania fotografii';
       img.addEventListener('error',()=>{
         visual.hidden=true;
         credit.hidden=true;
       },{once:true});
-      visual.append(img,label);
+      visual.append(img);
+      if(label) visual.append(label);
       img.src = picture.url;
       }
       const body = node('div',null,'news-card-body');
