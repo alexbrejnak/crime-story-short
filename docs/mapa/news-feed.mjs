@@ -26,6 +26,8 @@ export function showNews(catalog,onCase) {
   const list = document.getElementById('news-list') ?? document.getElementById('archive');
   const filter = document.getElementById('news-country');
   const archiveLink = document.querySelector('.archive-link');
+  const olderNews = document.getElementById('older-news');
+  const batchSize = 6;
   const countries = new Set();
   const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
   for (const report of reports) {
@@ -67,11 +69,28 @@ export function showNews(catalog,onCase) {
   }
   const selected = new URLSearchParams(location.search).get('kraj');
   filter.value = countries.has(selected) ? selected : '';
+  let matches = [];
+  let shown = 0;
+  function showNextBatch() {
+    const batch = olderNews ? matches.slice(shown, shown + batchSize) : matches;
+    for (const card of batch) card.hidden = false;
+    shown += batch.length;
+    if (olderNews) olderNews.hidden = shown === matches.length;
+  }
+  olderNews?.addEventListener('click', () => {
+    const firstNewCard = matches[shown];
+    showNextBatch();
+    firstNewCard.tabIndex = -1;
+    firstNewCard.focus({preventScroll:true});
+  });
   function applyFilter() {
+    matches = [];
+    shown = 0;
     for (const card of list.children) {
-      card.hidden = Boolean(filter.value) && filter.value !== card.dataset.country;
+      card.hidden = true;
+      if (!filter.value || filter.value === card.dataset.country) matches.push(card);
     }
-    list.scrollTop = 0;
+    showNextBatch();
     const url = new URL(archiveLink?.href ?? location.href);
     if (filter.value) url.searchParams.set('kraj', filter.value);
     else url.searchParams.delete('kraj');
