@@ -1,3 +1,45 @@
+// Editorial fallback photographs: CC0, not photographs of the reported events.
+// Each entry links to the original file page for provenance and license.
+const photo = (file,thumb,author,alt) => ({
+  url:'https://thumb.wikimedia.org/wikipedia/commons/thumb/'+thumb,
+  source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),
+  credit:author+' / Wikimedia Commons (CC0)',
+  alt, kind:'illustration'
+});
+const stock = {
+  police:photo('Polish_Police_Patrol_Car.webp','d/dc/Polish_Police_Patrol_Car.webp/330px-Polish_Police_Patrol_Car.webp','Cekay','Radiowóz polskiej policji'),
+  patrol:photo('Mitsubishi_L200_police_vehicle.jpg','7/78/Mitsubishi_L200_police_vehicle.jpg/960px-Mitsubishi_L200_police_vehicle.jpg','Brandmeister','Samochód polskiej policji'),
+  court:photo('Inside_Salisbury,_Engpand_guildhall.jpg','6/66/Inside_Salisbury%2C_Engpand_guildhall.jpg/960px-Inside_Salisbury%2C_Engpand_guildhall.jpg','Hu Nhu','Historyczna sala sądowa w Salisbury'),
+  winter:photo('Winter-343512.jpg','c/c4/Winter-343512.jpg/960px-Winter-343512.jpg','cocoparisienne','Zaśnieżone drzewa w parku'),
+  cigarettes:photo('Blank_cigarette_packet_with_logo_removed_and_cigarettes_sticking_out.JPG','2/27/Blank_cigarette_packet_with_logo_removed_and_cigarettes_sticking_out.JPG/960px-Blank_cigarette_packet_with_logo_removed_and_cigarettes_sticking_out.JPG','Kiwiev','Paczka papierosów bez oznaczeń'),
+  tape:photo('Crime-scene-do-not-cross.jpg','0/09/Crime-scene-do-not-cross.jpg/960px-Crime-scene-do-not-cross.jpg','Kat Wilcox','Taśma zabezpieczająca miejsce zdarzenia'),
+  canada:photo('TorontoPoliceCars.JPG','7/76/TorontoPoliceCars.JPG/960px-TorontoPoliceCars.JPG','Raysonho','Radiowozy w Toronto')
+};
+const selectedPhotos = {
+  'okuninka-smierc-po-wychlodzeniu-2026':'winter',
+  'wroclaw-upadek-lipiec-2026':'tape',
+  'swinoujscie-nieudzielenie-pomocy-2026':'patrol',
+  'gryfino-atak-2026':'patrol',
+  'katowice-dab-smierc-po-pozarze-2026':'court',
+  'smierc-nastolatki-z-mlawy':'court',
+  'czeladz-zabojstwo-2017':'court',
+  'szaflary-smierc-2026':'police',
+  'czestochowa-ataki-2025':'court',
+  'gorczyca-smierc-2026':'court',
+  'jp-komae-luffy-2023':'court',
+  'ca-winnipeg-lyons-2026':'tape',
+  'ca-aurora-xuereb-2026':'canada'
+};
+function reportPhoto(report) {
+  // Actual case photos require manually verified provenance and publication rights.
+  if (report.photo?.url && report.photo?.source && report.photo?.credit && report.photo?.alt && ['case','illustration'].includes(report.photo.kind)) return report.photo;
+  if (selectedPhotos[report.id]) return stock[selectedPhotos[report.id]];
+  if (/papieros/i.test(report.title)) return stock.cigarettes;
+  if (/Mokotow/i.test(report.title)) return stock.police;
+  if (/wyrok|sąd|proces|oskarżenia|przyznanie/i.test(report.stage)) return stock.court;
+  return stock.tape;
+}
+
 function node(tag, label, className) {
   const element = document.createElement(tag);
   if (label) element.textContent = label;
@@ -70,12 +112,26 @@ export function showNews(catalog,onCase) {
     const summary = node('p',report.summary);
     if (isMapFeed) {
       const visual = node('div',null,'news-visual');
-      visual.setAttribute('aria-hidden','true');
-      visual.append(node('span','CSS / NEWS','news-visual-label'),node('span',code || 'WORLD','news-visual-code'));
+      const picture = reportPhoto(report);
+      const img = node('img',null,'news-photo');
+      img.alt = picture.alt;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.referrerPolicy = 'no-referrer';
+      const label = node('span',picture.kind==='case'?'Zdjęcie ze sprawy':'Zdjęcie ilustracyjne','news-photo-label');
+      const credit = newTabLink('Fot. '+picture.credit,picture.source,'news-photo-credit');
+      credit.title = 'Autor, źródło i warunki wykorzystania fotografii';
+      img.addEventListener('error',()=>{
+        img.hidden=true;
+        label.textContent='Zdjęcie niedostępne';
+        credit.hidden=true;
+      },{once:true});
+      visual.append(img,label);
+      img.src = picture.url;
       const body = node('div',null,'news-card-body');
       const detail = node('details',null,'news-detail');
       detail.append(node('summary','Czytaj więcej'),summary.cloneNode(true));
-      body.append(placeLabel,meta,headline,summary,detail,actions);
+      body.append(placeLabel,meta,headline,summary,detail,credit,actions);
       article.append(visual,body);
     } else {
       article.append(meta,placeLabel,headline,summary,actions);
