@@ -25,6 +25,9 @@ const locationPhoto = (file,author,license,alt) => ({
  credit:author+' / Wikimedia Commons ('+license+')',alt,kind:'illustration'
 });
 const locationPhotos = {
+ 'wroclaw-upadek-lipiec-2026':locationPhoto('Wrocław, Rynek.jpg','Aktron','CC BY 3.0','Rynek we Wrocławiu'),
+ 'okuninka-smierc-po-wychlodzeniu-2026':locationPhoto('Jezioro Białe, Okuninka ~22jashnt.jpg','Grzegorz W. Tężycki','CC BY-SA 4.0','Jezioro Białe w Okunince'),
+ 'swinoujscie-nieudzielenie-pomocy-2026':locationPhoto('Świnoujście, Polska, Plac Słowiański - panoramio.jpg','Mietek Ł','CC BY-SA 3.0','Plac Słowiański w Świnoujściu'),
  'Warszawa · Polska':locationPhoto('2023 Warszawa Wyjazd, 2.jpg','Cybularny','CC0 1.0','Ulica Wyjazd na osiedlu Marina Mokotów w Warszawie'),
  "ostroleka-rod-bemowo-zabojstwo-2024":locationPhoto("Ratusz miejski ostroleka.jpg","Blamster19","CC0","Ratusz w Ostrołęce"),
  "Londyn · Wielka Brytania":locationPhoto("London - Old Bailey.jpg","Txllxt TxllxT","CC BY-SA 4.0","Old Bailey w Londynie"),
@@ -48,9 +51,13 @@ const selectedPhotos = {
  'szaflary-smierc-2026':'police',
  'ca-aurora-xuereb-2026':'canada'
 };
-function reportPhoto(report) {
+function reportPhoto(report, countryCode) {
  if (report.photo?.url && report.photo?.source && report.photo?.credit && report.photo?.alt && ['case','illustration'].includes(report.photo.kind)) return report.photo;
- return locationPhotos[report.id || report.place] || stock[selectedPhotos[report.id]] || null;
+ const contextual = locationPhotos[report.id || report.place];
+ if (contextual) return contextual;
+ const key = selectedPhotos[report.id];
+ if (countryCode === 'PL' && !['police','patrol'].includes(key)) return null;
+ return stock[key] || null;
 }
 
 function node(tag, label, className) {
@@ -158,7 +165,7 @@ export function showNews(catalog,onCase) {
     };
     {
       const visual = node('div',null,'news-visual');
-      const candidate = reportPhoto(report);
+      const candidate = reportPhoto(report, regionCode);
       const photoKey = candidate && (candidate.source || candidate.url);
       const picture = candidate && !usedPhotos.has(photoKey) ? candidate : null;
       if(picture) usedPhotos.add(photoKey);
