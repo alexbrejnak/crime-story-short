@@ -1,3 +1,4 @@
+import { argentinaExtraCases, argentinaExtraPlaces } from './cases-argentina-extra.mjs?v=20261215';
 import { chileExtraCases, chileExtraPlaces } from './cases-chile-extra.mjs?v=20261215';
 import { uruguayCases, uruguayPlaces } from './cases-uruguay.mjs?v=20261215';
 import { paraguayCases, paraguayPlaces } from './cases-paraguay.mjs?v=20261215';
@@ -151,6 +152,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...argentinaExtraPlaces,
     ...chileExtraPlaces,
     ...uruguayPlaces,
     ...paraguayPlaces,
@@ -177,6 +179,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...argentinaExtraCases,
     ...chileExtraCases,
     ...uruguayCases,
     ...paraguayCases,
