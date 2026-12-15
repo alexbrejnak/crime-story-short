@@ -1,5 +1,6 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
-import { catalog } from './data.mjs?v=middle-east-cases-20261215';
+import { catalog } from './data.mjs?v=case-search-20261215';
+import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -421,14 +422,13 @@ function plural(n, one, few, many) {
   return n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many;
 }
 function render() {
-  const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+  const words = searchWords(query.value);
   const available = countryCases();
   const results = available.filter(entry => {
-    const searchable = normalize([
-      entry.copy.title, entry.copy.summary, local(entry.location.name),
+    const searchable = makeSearchIndex(entry, [
       regionName(entry.location.region), countryName(entry.location.country), categoryName(entry.category), ...entry.years,
-    ].join(' '));
-    return words.every(word => searchable.includes(word))
+    ]);
+    return matchesSearch(searchable, words)
       && (!region.value || entry.location.region === region.value)
       && (!category.value || entry.category === category.value)
       && (!year.value || entry.years.includes(Number(year.value)))
@@ -513,7 +513,20 @@ if (leaflet) {
   mapStatus.textContent = 'Mapa jest chwilowo niedostępna. Skorzystaj z listy spraw.';
 }
 const form = byId('filters');
-form.addEventListener('submit', event => event.preventDefault());
+let searchZoomTimer;
+function focusSearchResults() {
+  clearTimeout(searchZoomTimer);
+  if (!map || !searchWords(query.value).length || !displayedCases.length) return;
+  const centers = [...new Map(displayedCases.map(e=>[e.place,e.location.center])).values()];
+  closeBubble(false);
+  if (centers.length === 1) map.setView(centers[0], Math.max(10, Math.min(map.getZoom(),13)), {animate:false});
+  else map.fitBounds(centers, {padding:[45,45],maxZoom:10,animate:false});
+}
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  render();
+  focusSearchResults();
+});
 function updateCountryView() {
   refreshCountryOptions();
   showCountryView();
@@ -521,10 +534,14 @@ function updateCountryView() {
 }
 
 form.addEventListener('input', event => {
+  clearTimeout(searchZoomTimer);
   if (event.target === country) updateCountryView();
-  else render();
+  else {
+    render();
+    if (event.target === query && searchWords(query.value).length) searchZoomTimer = setTimeout(focusSearchResults, 350);
+  }
 });
-form.addEventListener('reset', () => setTimeout(updateCountryView, 0));
+form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout(updateCountryView, 0); });
 refreshCountryOptions();
 render();
 
