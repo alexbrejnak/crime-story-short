@@ -1,3 +1,5 @@
+import {newsTranslation} from './news-i18n.mjs?v=1';
+import {uiLanguage,translate,localize} from './ui-i18n.mjs?v=1';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
 // Each entry links to the original file page for provenance and license.
 const photo = (file,thumb,author,alt) => ({
@@ -61,7 +63,7 @@ function newTabLink(label, url, className) {
 }
 
 function formatNewsDate(date) {
-  return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
+  return new Date(date+'T12:00:00Z').toLocaleDateString(uiLanguage(),{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
 }
 
 export function showNews(catalog,onCase) {
@@ -83,6 +85,9 @@ export function showNews(catalog,onCase) {
   const featuredCount = 6;
   const compactCount = 20;
   const cards = [];
+  const countryCodes = new Map();
+  const regionNames = () => new Intl.DisplayNames([uiLanguage()],{type:'region'});
+  const standaloneCodes = {'Polska':'PL','Wielka Brytania':'GB','USA':'US','Nowa Zelandia':'NZ'};
   const pageSize = featuredCount + compactCount;
   const featured = node('div',null,'news-featured-grid');
   const compact = node('div',null,'news-compact-grid');
@@ -98,12 +103,15 @@ export function showNews(catalog,onCase) {
     const name = catalog.countries[code]?.pl ?? report.place?.split(' · ').pop().trim() ?? 'Nieustalony kraj';
     const country = name === 'USA' ? catalog.countries.US.pl : name;
     countries.add(country);
+    const regionCode = code || standaloneCodes[report.place?.split(' · ').pop().trim()];
+    if(regionCode) countryCodes.set(country,regionCode);
     const place = entry?.location ? entry.location.name.pl + ' · ' + country : (report.place ?? country);
     const article = node('article');
     const date = node('time',formatNewsDate(report.date));
     date.dateTime = report.date;
     const meta = node('div',null,'news-meta');
-    meta.append(date,node('span',report.stage));
+    const stage = node('span',report.stage);
+    meta.append(date,stage);
     const source = report.source ?? entry?.source;
     const sourceLink = source ? newTabLink(source[0],source[1]) : null;
     if (sourceLink) {
@@ -123,6 +131,19 @@ export function showNews(catalog,onCase) {
     const placeLabel = node('strong',place,'news-place');
     const headline = node('h3',report.title);
     const summary = node('p',report.summary);
+    const localized = () => {
+      const copy = newsTranslation(report,uiLanguage());
+      headline.textContent = copy.title;
+      summary.textContent = copy.summary;
+      stage.textContent = copy.stage;
+      date.textContent = formatNewsDate(report.date);
+      article.lang = copy.translated ? uiLanguage() : 'pl';
+      const extra = article.querySelector('.news-detail p');
+      if(extra) extra.textContent = copy.summary;
+      const displayCountry = regionCode ? regionNames().of(regionCode) : country;
+      placeLabel.textContent = place.includes(' · ') ? place.slice(0,place.lastIndexOf(' · '))+' · '+displayCountry : displayCountry;
+      return normalize([report.title,report.summary,copy.title,copy.summary,place,placeLabel.textContent,copy.stage,report.stage,source?.[0]].join(' '));
+    };
     {
       const visual = node('div',null,'news-visual');
       const picture = reportPhoto(report);
@@ -152,10 +173,10 @@ export function showNews(catalog,onCase) {
     const kindName = catalog.categories?.[kind]?.pl ?? (kind === 'uncategorized' ? 'Bez kategorii' : kind);
     years.add(report.date.slice(0,4));
     categories.set(kind,kindName);
-    cards.push({article,country,date:report.date,kind,search:normalize([report.title,report.summary,place,report.stage,source?.[0],kindName].join(' '))});
+    cards.push({article,country,date:report.date,kind,localized,search:localized()+' '+normalize(kindName)});
   }
   for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
-    filter.add(new Option(country, country));
+    filter.add(new Option(countryCodes.has(country)?regionNames().of(countryCodes.get(country)):country, country));
   }
   for (const value of [...years].sort().reverse()) year?.add(new Option(value,value));
   for (const [key,label] of [...categories].sort((a,b)=>a[1].localeCompare(b[1],'pl'))) category?.add(new Option(label,key));
@@ -247,6 +268,7 @@ export function showNews(catalog,onCase) {
     } else if (archiveLink) {
       const url = new URL(archiveLink.href);
       url.searchParams.delete('kraj');
+      url.searchParams.set('lang',uiLanguage());
       archiveLink.href = url.href;
     }
   }
@@ -265,4 +287,11 @@ export function showNews(catalog,onCase) {
   if (isArchive) window.addEventListener('popstate',()=>{readParams(); applyFilter();});
   readParams();
   applyFilter();
+  function updateLanguage(){
+    for(const card of cards) card.search=card.localized()+' '+normalize(categories.get(card.kind));
+    for(const option of filter.options) if(countryCodes.has(option.value)) option.textContent=regionNames().of(countryCodes.get(option.value));
+    applyFilter();
+    localize();
+  }
+  document.addEventListener('css-ui-language',updateLanguage);
 }
