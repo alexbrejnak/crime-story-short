@@ -1,3 +1,4 @@
+import { barbadosCases, barbadosPlaces } from './cases-barbados.mjs?v=20261215';
 import { puertoRicoCases, puertoRicoPlaces } from './cases-puerto-rico.mjs?v=20261215';
 import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-2019';
@@ -13,6 +14,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    BB: { pl: 'Barbados' },
     PR: { pl: 'Portoryko' },
     HT: { pl: 'Haiti' },
     CV: { pl: "Republika Zielonego Przylądka" },
@@ -134,6 +136,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...barbadosPlaces,
     ...puertoRicoPlaces,
     ...haitiPlaces,
     ...polishPlaces,
@@ -149,6 +152,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...barbadosCases,
     ...puertoRicoCases,
     ...haitiCases,
     ...newsCases,
