@@ -6,16 +6,25 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Kryminalna Mapa Świata | Crime Story Short</title>
+  <base href="/crime-story-short/mapa/">
+  <script>
+    if (location.protocol === 'file:') {
+      location.replace('https://alexbrejnak.github.io/crime-story-short/mapa/' + location.search + location.hash);
+    } else if (location.hostname !== 'alexbrejnak.github.io') {
+      // Local preview servers can mount the map at any path.
+      document.querySelector('base').remove();
+    }
+  </script>
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link rel="stylesheet" href="./style.css?v=feeds-1">
+  <link id="map-styles" rel="stylesheet" href="./style.css?v=map-start-2">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=pl-20261215-news"></script>
+  <script type="module" src="./app.mjs?v=map-start-2"></script>
   <script defer src="../analytics-consent.js"></script>
 </head>
 <body>
@@ -24,6 +33,9 @@
     <a href="https://alexbrejnak.github.io/crime-story-short/odcinki/">Katalog odcinków ↗</a>
   </header>
   <main>
+    <p id="load-warning" role="alert" hidden>
+      <span></span> <button type="button">Spróbuj ponownie</button>
+    </p>
     <div class="intro">
       <h1>Kryminalna<br>Mapa <em>Świata</em></h1>
       <p>Odkrywaj sprawy kryminalne z całego świata, w tym historie z odcinków Crime Story Short. Pinezki wskazują miejscowości związane ze sprawami.</p>
@@ -92,5 +104,30 @@
     <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Wszystkie wiadomości ↗</a>
   </main>
   <footer><span>Crime Story Short</span><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></footer>
+  <script>
+    const warning = document.getElementById('load-warning');
+    const count = document.getElementById('count');
+    const styles = document.getElementById('map-styles');
+    let catalogReady = false;
+    function checkMapStart() {
+      warning.hidden = Boolean(styles.sheet) && catalogReady;
+      count.hidden = !catalogReady;
+      warning.querySelector('span').textContent = !catalogReady
+        ? 'Nie udało się jeszcze wczytać mapy i katalogu spraw.'
+        : 'Nie udało się wczytać stylów mapy.';
+    }
+    warning.querySelector('button').addEventListener('click', () => location.reload());
+    const startupTimer = setTimeout(checkMapStart, 15000);
+    const observer = new MutationObserver(() => {
+      observer.disconnect();
+      catalogReady = true;
+      clearTimeout(startupTimer);
+      checkMapStart();
+    });
+    observer.observe(count, { childList: true });
+    styles.addEventListener('load', () => {
+      if (catalogReady) checkMapStart();
+    });
+  </script>
 </body>
 </html>
