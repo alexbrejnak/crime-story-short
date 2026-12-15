@@ -141,6 +141,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...ecuadorPlaces,
     ...colombiaExtraPlaces,
     ...venezuelaPlaces,
     ...trinidadTobagoPlaces,
