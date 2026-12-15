@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=language-11';
+import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=atlas-night-1';
 import { catalog } from './data.mjs?v=20261215-linked';
 
 const locale = document.documentElement.lang;
@@ -132,6 +132,9 @@ function refreshCountryOptions() {
   region.replaceChildren(new Option('Wszystkie', ''));
   fillOptions(region, regionIds.sort((a, b) => regionName(a).localeCompare(regionName(b), locale)), regionName);
   byId('overview').disabled = !map || !country.value;
+  byId('overview').hidden = !country.value || country.value === 'PL';
+  byId('world-view').setAttribute('aria-pressed', String(!country.value));
+  byId('poland-view').setAttribute('aria-pressed', String(country.value === 'PL'));
   region.disabled = regionIds.length === 0;
   byId('region-filter').hidden = region.disabled;
   byId('region-label').textContent = country.value === 'PL' ? 'Województwo' : 'Region';
@@ -151,7 +154,7 @@ function refreshCountryOptions() {
 function showCountryView() {
   if (!map) return;
   if (!country.value) {
-    map.setView([0, 0], map.getMinZoom(), { animate: false });
+    map.setView([25, 0], map.getMinZoom(), { animate: false });
     return;
   }
   const centers = countryCases().map(entry => entry.location.center);
@@ -159,7 +162,64 @@ function showCountryView() {
   if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8, animate: false });
 }
 
+const resultsPanel = byId('results');
+const toggleCases = byId('toggle-cases');
+const moreCases = byId('more-cases');
+const filterPanel = byId('filter-panel');
+const toggleFilters = byId('toggle-filters');
+const settings = document.querySelector('.settings');
+const legend = document.querySelector('.legend');
+const pageSize = 9;
+let cardOrder = [];
+
+function nextCards() {
+  const offset = cards.childElementCount;
+  const batch = cardOrder.slice(offset, offset + pageSize);
+  cards.append(...batch.map(cardFor));
+  moreCases.hidden = cards.childElementCount >= cardOrder.length;
+}
+
+function displayCards(selected) {
+  cardOrder = selected ? [selected,...displayedCases.filter(c => c !== selected)] : displayedCases;
+  cards.replaceChildren();
+  nextCards();
+  if (!cardOrder.length) cards.append(node('p','Brak spraw pasujących do filtrów.','empty'));
+}
+
+function setList(open) {
+  resultsPanel.hidden = !open;
+  toggleCases.setAttribute('aria-expanded', String(open));
+  toggleCases.querySelector('b').textContent = open ? 'Zwiń listę ↑' : 'Lista spraw ↓';
+  if (open && !cards.childElementCount) displayCards();
+}
+
+toggleCases.onclick = () => setList(resultsPanel.hidden);
+byId('hide-cases').onclick = () => { setList(false); toggleCases.focus(); };
+moreCases.onclick = () => {
+  const index = cards.childElementCount;
+  nextCards();
+  cards.children[index]?.focus({ preventScroll:true });
+};
+toggleFilters.onclick = () => {
+  filterPanel.hidden = !filterPanel.hidden;
+  toggleFilters.setAttribute('aria-expanded', String(!filterPanel.hidden));
+};
+document.addEventListener('click', event => {
+  for (const menu of [settings, legend]) if (!menu.contains(event.target)) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  for (const menu of [settings, legend]) if (menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+    return;
+  }
+  if (!filterPanel.hidden) { toggleFilters.click(); toggleFilters.focus(); }
+});
+
 function selectCase(entry) {
+  displayCards(entry);
+  setList(true);
   const card = byId(entry.id);
   cards.querySelector('.selected')?.classList.remove('selected');
   card.classList.add('selected');
@@ -182,11 +242,13 @@ function groupIcon(cluster) {
   const caseCount = children.reduce((total, marker) => total + marker.options.caseCount, 0);
   const hasEpisode = children.some(marker => marker.options.hasEpisode);
   const recent = children.reduce((mask, marker) => mask | marker.options.recent, 0);
+  const size = caseCount >= 100 ? 50 : caseCount >= 10 ? 42 : 36;
   const badge = markerBadge(caseCount, hasEpisode);
   const label = hasEpisode ? ' · grupa spraw z odcinkiem CSS' : ' · grupa spraw';
   badge.append(node('span', label + ringText[recent] + ' · przybliż mapę', 'group-label'));
   return leaflet.divIcon({
-    className: 'place-group' + ringClass[recent], html: badge, iconSize: [42, 42], iconAnchor: [21, 21],
+    className: 'place-group' + (hasEpisode ? ' has-episode' : '') + ringClass[recent],
+    html: badge, iconSize: [size, size], iconAnchor: [size / 2, size / 2],
   });
 }
 
@@ -293,6 +355,10 @@ function renderMarkers(results) {
 }
 
 let displayedCases = [];
+function plural(n, one, few, many) {
+  if (n === 1) return one;
+  return n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many;
+}
 function render() {
   const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
   const available = countryCases();
@@ -310,9 +376,14 @@ function render() {
       && (!episodeOnly.checked || entry.episode);
   });
   byId('count').textContent = `${results.length} / ${available.length}`;
-  cards.replaceChildren(...results.map(cardFor));
-  if (!results.length) cards.append(node('p', 'Brak spraw pasujących do filtrów.', 'empty'));
   displayedCases = results;
+  const n = results.length, m = new Set(results.map(e => e.location.country)).size;
+  byId('tally').textContent = n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'kraj','kraje','krajów');
+  const active = [country,region,category,year,status].filter(el=>el.value).length
+    + Number(episodeOnly.checked) + Number(recentOnly.checked);
+  toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
+  if (!resultsPanel.hidden) displayCards();
+  else cards.replaceChildren();
   renderMarkers(results);
   map?.fire('casesupdated');
 }
@@ -326,15 +397,22 @@ function fitMinimumZoom() {
 
 if (leaflet) {
   map = leaflet.map('map', {
+    zoomControl: false,
     maxZoom: 19,
     scrollWheelZoom: false,
     zoomSnap: 0,
     maxBounds: worldBounds,
     maxBoundsViscosity: 1,
   });
+  leaflet.control.zoom({position:'bottomright', zoomInTitle:'Przybliż', zoomOutTitle:'Oddal'}).addTo(map);
   map.attributionControl.setPrefix(false);
+  map.attributionControl.setPosition('bottomleft');
   fitMinimumZoom();
-  map.on('resize', fitMinimumZoom);
+  map.on('resize', () => {
+    const world = !country.value && Math.abs(map.getZoom() - map.getMinZoom()) < .01;
+    fitMinimumZoom();
+    if (world) showCountryView();
+  });
   showCountryView();
   const tileLayer = leaflet.tileLayer(tiles.url, tiles.options);
   tileLayer.on('tileerror', () => {
@@ -344,7 +422,7 @@ if (leaflet) {
   tileLayer.on('tileload', () => { mapStatus.hidden = true; });
   markers = (leaflet.markerClusterGroup?.({
     iconCreateFunction: groupIcon,
-    maxClusterRadius: 45,
+    maxClusterRadius: zoom => zoom === 0 ? 54 : zoom <= 3 ? 85 : 55,
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
   language.addEventListener('input', () => renderMarkers(displayedCases));
@@ -383,10 +461,15 @@ function updateCountryView() {
 form.addEventListener('input', event => {
   if (event.target === country) updateCountryView();
   else render();
+  if (event.target !== country) {
+    setList(!map || !!query.value.trim() || [region,category,year,status].some(el=>el.value)
+      || episodeOnly.checked || recentOnly.checked);
+  }
 });
-form.addEventListener('reset', () => setTimeout(updateCountryView, 0));
+form.addEventListener('reset', () => setTimeout(() => { setList(!map); updateCountryView(); }, 0));
 refreshCountryOptions();
 render();
+if (!map) setList(true);
 
 function formatNewsDate(date) {
   return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});

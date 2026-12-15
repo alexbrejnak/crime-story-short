@@ -18,30 +18,40 @@
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link id="map-styles" rel="stylesheet" href="./style.css?v=news-expand-1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&amp;family=DM+Sans:wght@400..800&amp;display=swap">
+  <link id="map-styles" rel="stylesheet" href="./style.css?v=atlas-night-1">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=news-expand-1"></script>
+  <script type="module" src="./app.mjs?v=atlas-night-1"></script>
   <script defer src="../analytics-consent.js"></script>
 </head>
 <body>
   <header class="masthead">
-    <a class="brand" href="https://alexbrejnak.github.io/crime-story-short/"><span aria-hidden="true"></span> Crime Story Short</a>
-    <a href="https://alexbrejnak.github.io/crime-story-short/">CSS Podcast Kryminalny ↗</a>
+    <a class="brand" href="https://alexbrejnak.github.io/crime-story-short/"><svg aria-hidden="true" viewBox="0 0 34 30"><path d="M2 12v6M7 7v16M12 2v26M17 8v14M22 5v20M27 10v10M32 13v4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg> Crime Story Short</a>
+    <a class="podcast" href="https://alexbrejnak.github.io/crime-story-short/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5a2 2 0 0 1-2-2zM21 13h-4v8h2a2 2 0 0 0 2-2z"/></svg> CSS Podcast Kryminalny ↗</a>
   </header>
   <main>
+    <noscript>Włącz JavaScript, aby zobaczyć mapę i listę spraw.</noscript>
     <p id="load-warning" role="alert" hidden>
       <span></span> <button type="button">Spróbuj ponownie</button>
     </p>
-    <div class="intro">
-      <h1>Kryminalna<br>Mapa <em>Świata</em></h1>
-      <p>Odkrywaj sprawy kryminalne z całego świata, w tym historie z odcinków Crime Story Short. Pinezki wskazują miejscowości związane ze sprawami.</p>
-    </div>
     <form id="filters" aria-label="Filtry spraw">
-      <label>Szukaj sprawy<input id="query" type="search" placeholder="Sprawa, miejscowość, region"></label>
+      <div class="intro">
+        <h1>Kryminalna Mapa <em>Świata</em></h1>
+        <div class="toolbar">
+          <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="query" type="search" aria-label="Szukaj sprawy, miejscowości lub regionu" placeholder="Sprawa lub miejsce">
+          </label>
+          <button type="button" id="toggle-filters" aria-expanded="false" aria-controls="filter-panel">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+            <span>Filtry</span>
+          </button>
+        </div>
+      </div>
+      <div id="filter-panel" hidden>
       <label>Kraj<select id="country"><option value="PL">Polska</option><option value="" selected>Wszystkie kraje</option></select></label>
       <label id="region-filter"><span id="region-label">Region</span><select id="region"><option value="">Wszystkie</option></select></label>
       <label>Kategoria<select id="category"><option value="">Wszystkie</option></select></label>
@@ -52,10 +62,20 @@
       <label class="episode-filter"><input id="episode-only" type="checkbox"> Tylko z odcinkiem CSS</label>
       <label class="episode-filter"><input id="recent-only" type="checkbox"> Nowe i zaktualizowane <span>7 dni</span></label>
       </div>
+      </div>
     </form>
     <div class="explorer">
       <section class="map-column" aria-label="Mapa miejscowości">
-        <div class="map-options">
+        <div class="map-stage">
+          <div id="map" aria-label="Interaktywna mapa spraw"></div>
+          <div class="map-views">
+            <button id="world-view" type="button" aria-label="Widok świata" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Świat</button>
+            <button id="poland-view" type="button" aria-label="Widok Polski" disabled>Polska</button>
+            <button id="overview" type="button" disabled hidden>Widok kraju</button>
+          </div>
+          <details class="settings">
+            <summary aria-label="Widok mapy i język nazw" title="Widok mapy i język nazw"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span>Widok i język</span></summary>
+            <div class="map-options">
         <label class="map-language">Widok mapy
           <select id="map-style"><option value="simple">Mapa uproszczona</option><option value="detail">Mapa szczegółowa</option></select>
         </label>
@@ -74,23 +94,30 @@
           </select>
         </label>
         </div>
+          </details>
+        </div>
         <p id="language-message" role="status" hidden></p>
-        <div id="map" aria-label="Interaktywna mapa spraw"></div>
-        <ul class="map-legend" aria-label="Legenda">
-          <li><span class="legend-pin has-episode" aria-hidden="true">▶</span> Z odcinkiem CSS</li>
-          <li><span class="legend-pin" aria-hidden="true">●</span> Opis sprawy</li>
-          <li id="recent-legend"><span class="legend-pin recent" aria-hidden="true">●</span> Nowe <span class="legend-pin recent updated" aria-hidden="true">●</span> Zaktualizowane <span class="legend-pin recent mixed" aria-hidden="true">●</span> Oba typy · 7 dni</li>
-          <li id="group-legend" hidden><span class="legend-pin place-group" aria-hidden="true">2</span> Grupa spraw · ▶ oznacza co najmniej jeden odcinek CSS</li>
-          <li>Liczby oznaczają sprawy pasujące do filtrów.</li>
-        </ul>
         <p id="map-status" role="status" hidden></p>
         <div class="map-footer">
-          <div class="map-views"><button id="overview" type="button" disabled>Widok kraju</button><button id="world-view" type="button" disabled>Widok świata</button><button id="poland-view" type="button" disabled>Widok Polski</button></div><a href="https://www.openstreetmap.org/fixthemap">Zgłoś błąd mapy ↗</a></div>
+          <button type="button" id="toggle-cases" aria-controls="results" aria-expanded="false"><span id="tally">Ładowanie…</span> <b>Lista spraw ↓</b></button>
+          <div class="key">
+            <span><i class="legend-pin has-episode" aria-hidden="true">▶</i> Z odcinkiem CSS</span>
+            <span><i class="legend-pin" aria-hidden="true"></i> Bez odcinka</span>
+            <details class="legend">
+              <summary>Legenda</summary>
+              <div>
+                <p id="group-legend" hidden>Liczba w grupie obejmuje wszystkie sprawy pasujące do filtrów. ▶ oznacza co najmniej jeden odcinek CSS.</p>
+                <p id="recent-legend"><i class="legend-pin recent"></i> Nowe <i class="legend-pin recent updated"></i> Zaktualizowane <i class="legend-pin recent mixed"></i> Oba typy · 7 dni</p>
+                <p>Pinezki wskazują miejscowości związane ze sprawami. <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Zgłoś błąd mapy ↗</a></p>
+              </div>
+            </details>
+          </div>
+        </div>
       </section>
-      <section class="results" aria-labelledby="results-title">
-        <div class="results-heading"><h2 id="results-title">Sprawy</h2><p id="count" role="status">Ładowanie katalogu…</p></div>
+      <section id="results" class="results" aria-labelledby="results-title" hidden>
+        <div class="results-heading"><h2 id="results-title">Sprawy</h2><p id="count" role="status">Ładowanie katalogu…</p><button id="hide-cases" type="button">Zwiń listę ↑</button></div>
         <div id="cards"></div>
-        <noscript>Włącz JavaScript, aby zobaczyć mapę i listę spraw.</noscript>
+        <button id="more-cases" type="button" hidden>Pokaż kolejne sprawy ↓</button>
       </section>
     </div>
     <section class="news" aria-labelledby="news-title">

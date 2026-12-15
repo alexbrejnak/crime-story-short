@@ -259,6 +259,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
     const seen = new Map(), known = [];
     for (const row of priority.concat(atlas[1],nearby(bounds,z))) {
       const [lat,lon,,,,country,rank] = row;
+      if (z < 3 && (!country || rank > 2)) continue;
       if (country ? z > 7 || rank > z+1 : rank > z+1 || z < 3) continue;
       if (!bounds.contains([lat,lon])) continue;
       const pt = map.latLngToLayerPoint([lat,lon]);
@@ -268,7 +269,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       if (!row[9] && !country) known.push([lat,lon]);
       const key = row[2].toLowerCase().split(' (')[0];
       if (seen.get(key)?.some(([a,b])=>Math.abs(a-lat)<.045 && Math.abs(b-lon)<.07)) continue;
-      canvas.font = country ? 'bold 14px system-ui' : important ? 'bold 13px system-ui' : '12px system-ui';
+      canvas.font = country ? '600 13px system-ui' : important ? 'bold 13px system-ui' : '12px system-ui';
       const width = canvas.measureText(name).width + 10;
       const base = map.layerPointToContainerPoint(pt);
       const side = width/2+24;
@@ -284,7 +285,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       occupied.push([x,y,width,19]);
       const el = document.createElement('span');
       el.textContent = name;
-      el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'bold 14px':'12px'} system-ui;color:${country?'#9eb6dc':'#eee'};text-shadow:0 1px 3px #000,0 0 3px #000`;
+      el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'600 13px':'12px'} system-ui;color:${country?'#c0d3e2':'#eee'};text-shadow:0 1px 3px #0f1822`;
       if (row[9]) el.className = 'nearby-town';
       if (important) {
         el.className = 'case-town';
@@ -309,7 +310,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       if (request !== revision) return;
       outlines ??= L.geoJSON(atlas[0],{pane:'atlas',interactive:false,
         attribution:'<a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://www.geonames.org/">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)',
-        style:{color:'#697182',weight:1,fillColor:'#35363e',fillOpacity:1}});
+        style:{color:'#587083',weight:0.85,opacity:1,fillColor:'#304355',fillOpacity:1}});
       outlines.addTo(map);
       labels = L.DomUtil.create('div','leaflet-zoom-hide',atlasPane);
       labels.style.cssText = 'position:absolute;z-index:300;left:0;top:0';
