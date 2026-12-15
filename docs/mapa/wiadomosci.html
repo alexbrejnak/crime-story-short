@@ -1,22 +1,31 @@
 <!doctype html>
 <html lang="pl">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiadomości kryminalne | Crime Story Short</title>
-<link rel="stylesheet" href="./style.css?v=atlas-night-1">
+<link rel="stylesheet" href="./style.css?v=news-archive-sync-20261215">
+</head>
+<body>
 <header class="masthead"><a href="./">← Wróć do mapy</a><strong>Crime Story Short</strong></header>
-<main class="news">
+<main class="news archive-page">
 <div class="news-heading">
   <h1>Archiwum wiadomości kryminalnych</h1>
   <label>Kraj wiadomości
-    <select id="news-country" aria-controls="archive"><option value="">Wszystkie kraje</option></select>
+    <select id="news-country" aria-controls="news-list"><option value="">Wszystkie kraje</option></select>
   </label>
 </div>
-<div id="archive"></div>
+<div class="archive-controls">
+  <span id="archive-count" role="status" aria-live="polite"></span>
+  <button id="archive-reset" type="button">Pokaż wszystkie kraje</button>
+</div>
+<div id="news-list" class="feed" data-news-archive></div>
+<noscript>Włącz JavaScript, aby zobaczyć archiwum wiadomości.</noscript>
 </main>
 <script type="module">
-import {catalog} from './data.mjs?v=archive-20261215-10';
-import {showNews} from './news-feed.mjs?v=4';
+import {catalog} from './data.mjs?v=news-archive-sync-20261215';
+import {showNews} from './news-feed.mjs?v=7';
 showNews(catalog);
 </script>
+</body>
 </html>

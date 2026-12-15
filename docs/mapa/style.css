@@ -295,3 +295,8 @@ button:disabled { opacity:.5; cursor:default }
 @media(max-width:365px) {
   #news-list .news-card-compact .news-visual { flex-basis:96px; width:96px; margin-right:9px; }
 }
+
+/* Archive shares the map's news cards and has an explicit filter reset. */
+.archive-controls { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem 1rem; margin-bottom:1.2rem; color:var(--muted); font-size:.9rem; }
+#archive-reset { min-height:36px; padding:.3rem .7rem; }
+.archive-page { padding-bottom:2rem; }

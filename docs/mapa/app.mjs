@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=atlas-night-1';
-import { catalog } from './data.mjs?v=archive-20261215-10';
+import { catalog } from './data.mjs?v=news-archive-sync-20261215';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
@@ -541,7 +541,7 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   bubble.scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=6';
+import {showNews} from './news-feed.mjs?v=7';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);

@@ -68,7 +68,8 @@ export function showNews(catalog,onCase) {
   const list = document.getElementById('news-list') ?? document.getElementById('archive');
   const filter = document.getElementById('news-country');
   const archiveLink = document.querySelector('.archive-link');
-  const isMapFeed = list.id === 'news-list';
+  const isArchive = list.hasAttribute('data-news-archive');
+  const count = document.getElementById('archive-count');
   const featuredCount = 6;
   const compactCount = 20;
   const cards = [];
@@ -81,24 +82,25 @@ export function showNews(catalog,onCase) {
   for (const report of reports) {
     const item = report.id && catalog.cases.find(e=>e.id===report.id);
     const entry = item && {...item, location:catalog.places[item.place]};
-    if (report.id && !entry) continue;
-    const code = entry?.location.country ?? report.country;
+    const code = entry?.location?.country ?? report.country;
     // Standalone reports can cover countries with no map entry yet.
-    const name = catalog.countries[code]?.pl ?? report.place.split(' · ').pop().trim();
+    const name = catalog.countries[code]?.pl ?? report.place?.split(' · ').pop().trim() ?? 'Nieustalony kraj';
     const country = name === 'USA' ? catalog.countries.US.pl : name;
     countries.add(country);
-    const place = entry ? entry.location.name.pl + ' · ' + country : report.place;
+    const place = entry?.location ? entry.location.name.pl + ' · ' + country : (report.place ?? country);
     const article = node('article');
     const date = node('time',formatNewsDate(report.date));
     date.dateTime = report.date;
     const meta = node('div',null,'news-meta');
     meta.append(date,node('span',report.stage));
-    const source = report.source ?? entry.source;
-    const sourceLink = newTabLink(isMapFeed ? source[0] : 'Źródło',source[1]);
-    sourceLink.title = source[0];
-    sourceLink.setAttribute('aria-label','Źródło: '+source[0]+' (nowa karta)');
+    const source = report.source ?? entry?.source;
+    const sourceLink = source ? newTabLink(source[0],source[1]) : null;
+    if (sourceLink) {
+      sourceLink.title = source[0];
+      sourceLink.setAttribute('aria-label','Źródło: '+source[0]+' (nowa karta)');
+    }
     const actions = node('div',null,'news-actions');
-    if (entry) {
+    if (entry?.location) {
       const action = onCase ? node('button','Pokaż sprawę na mapie') : link('Pokaż sprawę na mapie','./?sprawa='+encodeURIComponent(entry.id));
       if (onCase) {
         action.type='button';
@@ -106,11 +108,11 @@ export function showNews(catalog,onCase) {
       }
       actions.append(action);
     }
-    actions.append(sourceLink);
+    if (sourceLink) actions.append(sourceLink);
     const placeLabel = node('strong',place,'news-place');
     const headline = node('h3',report.title);
     const summary = node('p',report.summary);
-    if (isMapFeed) {
+    {
       const visual = node('div',null,'news-visual');
       const picture = reportPhoto(report);
       const img = node('img',null,'news-photo');
@@ -133,12 +135,9 @@ export function showNews(catalog,onCase) {
       detail.append(node('summary','Czytaj więcej'),summary.cloneNode(true));
       body.append(placeLabel,meta,headline,summary,detail,credit,actions);
       article.append(visual,body);
-    } else {
-      article.append(meta,placeLabel,headline,summary,actions);
     }
     article.dataset.country = country;
     cards.push(article);
-    if (!isMapFeed) list.append(article);
   }
   for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
     filter.add(new Option(country, country));
@@ -147,27 +146,33 @@ export function showNews(catalog,onCase) {
   filter.value = countries.has(selected) ? selected : '';
   function applyFilter() {
     const matches = cards.filter(card => !filter.value || filter.value === card.dataset.country);
-    if (isMapFeed) {
-      const top = matches.slice(0,featuredCount);
-      const rest = matches.slice(featuredCount,featuredCount+compactCount);
-      for (const card of top) card.className = 'news-card news-card-featured';
-      for (const card of rest) card.className = 'news-card news-card-compact';
-      featured.replaceChildren(...top);
-      compact.replaceChildren(...rest);
-      compactHeading.hidden = rest.length === 0;
-      compact.hidden = rest.length === 0;
-      featured.hidden = top.length === 0;
-      empty.hidden = matches.length > 0;
-      list.replaceChildren(featured,compactHeading,compact,empty);
-    } else {
-      for (const card of cards) card.hidden = Boolean(filter.value && filter.value !== card.dataset.country);
+    const top = matches.slice(0,featuredCount);
+    const rest = isArchive ? matches.slice(featuredCount) : matches.slice(featuredCount,featuredCount+compactCount);
+    for (const card of top) card.className = 'news-card news-card-featured';
+    for (const card of rest) card.className = 'news-card news-card-compact';
+    featured.replaceChildren(...top);
+    compact.replaceChildren(...rest);
+    compactHeading.hidden = rest.length === 0;
+    compact.hidden = rest.length === 0;
+    featured.hidden = top.length === 0;
+    empty.hidden = matches.length > 0;
+    list.replaceChildren(featured,compactHeading,compact,empty);
+    if (count) count.textContent = 'Wiadomości: ' + matches.length + ' / ' + cards.length;
+    if (isArchive) {
+      const url = new URL(location.href);
+      if (filter.value) url.searchParams.set('kraj',filter.value);
+      else url.searchParams.delete('kraj');
+      history.replaceState(history.state,'',url.href);
+    } else if (archiveLink) {
+      const url = new URL(archiveLink.href);
+      url.searchParams.delete('kraj');
+      archiveLink.href = url.href;
     }
-    const url = new URL(archiveLink?.href ?? location.href);
-    if (filter.value) url.searchParams.set('kraj', filter.value);
-    else url.searchParams.delete('kraj');
-    if (archiveLink) archiveLink.href = url.href;
-    else history.replaceState(history.state, '', url.href);
   }
+  document.getElementById('archive-reset')?.addEventListener('click',()=>{
+    filter.value = '';
+    applyFilter();
+  });
   filter.addEventListener('change', applyFilter);
   applyFilter();
 }
