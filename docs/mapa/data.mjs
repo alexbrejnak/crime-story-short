@@ -1,3 +1,4 @@
+import { taafCases, taafPlaces } from './cases-taaf.mjs?v=20261215';
 import { libyaCases, libyaPlaces } from './cases-libya.mjs?v=20261215';
 import { italyExtraCases, italyExtraPlaces } from './cases-italy-extra.mjs?v=20261215';
 import { antarcticaExtraCases, antarcticaExtraPlaces } from './cases-antarctica-extra.mjs?v=20261215';
@@ -29,6 +30,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    TF: { pl: 'Francuskie Terytoria Południowe i Antarktyczne' },
     LY: { pl: 'Libia' },
     FK: { pl: 'Falklandy', en: 'Falkland Islands' },
     UY: { pl: 'Urugwaj' },
@@ -158,6 +160,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...taafPlaces,
     ...libyaPlaces,
     ...italyExtraPlaces,
     ...antarcticaExtraPlaces,
@@ -189,6 +192,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...taafCases,
     ...libyaCases,
     ...italyExtraCases,
     ...antarcticaExtraCases,
