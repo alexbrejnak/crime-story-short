@@ -75,7 +75,6 @@ const category = byId('category');
 const year = byId('year');
 const status = byId('status');
 const episodeOnly = byId('episode-only');
-const cards = byId('cards');
 const mapStatus = byId('map-status');
 const leaflet = window.L;
 const polandBounds = [[49.0, 14.1], [54.85, 24.15]];
@@ -162,44 +161,126 @@ function showCountryView() {
   if (bounds.length) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 8, animate: false });
 }
 
-const resultsPanel = byId('results');
+const bubble = byId('case-bubble');
+const content = byId('bubble-content');
+const heading = byId('bubble-title');
+const back = byId('bubble-back');
 const toggleCases = byId('toggle-cases');
-const moreCases = byId('more-cases');
 const filterPanel = byId('filter-panel');
 const toggleFilters = byId('toggle-filters');
 const settings = document.querySelector('.settings');
 const legend = document.querySelector('.legend');
-const pageSize = 9;
-let cardOrder = [];
+let anchor;
+let opener;
 
-function nextCards() {
-  const offset = cards.childElementCount;
-  const batch = cardOrder.slice(offset, offset + pageSize);
-  cards.append(...batch.map(cardFor));
-  moreCases.hidden = cards.childElementCount >= cardOrder.length;
+// Keep the popup inside the map even at the world zoom limit. Moving the
+// document or panning past the map bounds would hide edge markers.
+function positionBubble() {
+  if (bubble.hidden || !map) return;
+  const {x: width, y: height} = map.getSize();
+  const point = anchor && map.latLngToContainerPoint(anchor);
+  if (point && (point.x < 0 || point.x > width || point.y < 0 || point.y > height)) {
+    closeBubble(false);
+    return;
+  }
+  const jump = bubble.querySelector('.source-jump');
+  if (jump) jump.hidden = content.scrollHeight <= content.clientHeight + 1;
+  const w = bubble.offsetWidth, h = bubble.offsetHeight;
+  const clamp = (n, low, high) => Math.max(low, Math.min(n, high));
+  const gap = 30;
+  let left = (width-w)/2, top = (height-h)/2, side = '';
+  if (point) {
+    left = point.x-w/2;
+    top = point.y-h/2;
+    if (point.y - gap - h >= 10) {
+      top = point.y - gap - h;
+      side = 'bottom';
+    } else if (point.y + gap + h <= height-32) {
+      top = point.y + gap;
+      side = 'top';
+    } else if (point.x + gap + w <= width-10) {
+      left = point.x + gap;
+      side = 'left';
+    } else if (point.x - gap - w >= 10) {
+      left = point.x - gap - w;
+      side = 'right';
+    }
+  }
+  left = clamp(left,10,width-w-10);
+  top = clamp(top,10,height-h-32);
+  bubble.style.left = Math.round(left) + 'px';
+  bubble.style.top = Math.round(top) + 'px';
+  bubble.dataset.side = side;
+  if (side) {
+    bubble.style.setProperty('--tip-x', clamp(point.x-left,18,w-18)+'px');
+    bubble.style.setProperty('--tip-y', clamp(point.y-top,18,h-18)+'px');
+  }
 }
 
-function displayCards(selected) {
-  cardOrder = selected ? [selected,...displayedCases.filter(c => c !== selected)] : displayedCases;
-  cards.replaceChildren();
-  nextCards();
-  if (!cardOrder.length) cards.append(node('p','Brak spraw pasujących do filtrów.','empty'));
+function closeBubble(restoreFocus=true) {
+  if (bubble.hidden) return;
+  bubble.hidden = true;
+  anchor = null;
+  toggleCases.setAttribute('aria-expanded','false');
+  if (restoreFocus) (opener?.isConnected ? opener : toggleCases).focus({preventScroll:true});
+  opener = null;
 }
 
-function setList(open) {
-  resultsPanel.hidden = !open;
-  toggleCases.setAttribute('aria-expanded', String(open));
-  toggleCases.querySelector('b').textContent = open ? 'Zwiń listę ↑' : 'Lista spraw ↓';
-  if (open && !cards.childElementCount) displayCards();
+function showBubble(title, body, center, onBack, trigger) {
+  if (trigger || bubble.hidden) opener = trigger || document.activeElement;
+  settings.open = legend.open = false;
+  anchor = center;
+  heading.textContent = title;
+  back.hidden = !onBack;
+  back.onclick = onBack || null;
+  content.replaceChildren(body);
+  bubble.hidden = false;
+  content.scrollTop = 0;
+  toggleCases.setAttribute('aria-expanded', String(opener === toggleCases));
+  positionBubble();
+  heading.focus({preventScroll:true});
 }
 
-toggleCases.onclick = () => setList(resultsPanel.hidden);
-byId('hide-cases').onclick = () => { setList(false); toggleCases.focus(); };
-moreCases.onclick = () => {
-  const index = cards.childElementCount;
-  nextCards();
-  cards.children[index]?.focus({ preventScroll:true });
+function showCase(entry, onBack, trigger) {
+  showBubble(placeLabel(entry.place), cardFor(entry), entry.location.center, onBack, trigger);
+}
+
+function showChoices(entries, place, trigger) {
+  const title = place ? placeLabel(place) : 'Spis spraw';
+  const center = place ? entries[0].location.center : null;
+  const list = node('div',null,'case-choices');
+  if (!entries.length) list.append(node('p','Brak spraw pasujących do filtrów.'));
+  for (const entry of entries) {
+    const button = node('button');
+    button.type = 'button';
+    const meta = [place ? '' : local(entry.location.name), yearLabel(entry.years),
+      entry.episode ? '▶ Odcinek CSS' : ''].filter(Boolean).join(' · ');
+    button.append(node('small',meta),node('span',entry.copy.title));
+    button.onclick = () => {
+      const offset = content.scrollTop;
+      if (!place && map) map.setView(entry.location.center, 10, {animate:false});
+      showCase(entry, () => {
+        showBubble(title, list, center);
+        content.scrollTop = offset;
+        button.focus({preventScroll:true});
+      }, place ? opener : toggleCases);
+    };
+    list.append(button);
+  }
+  showBubble(title, list, center, null, trigger);
+}
+
+function openPin(entries, trigger) {
+  if (entries.length === 1) showCase(entries[0], null, trigger);
+  else showChoices(entries, entries[0].place, trigger);
+}
+
+toggleCases.onclick = () => {
+  if (!bubble.hidden && opener === toggleCases) closeBubble();
+  else showChoices(displayedCases, null, toggleCases);
 };
+byId('bubble-close').onclick = () => closeBubble();
+new ResizeObserver(positionBubble).observe(bubble);
 toggleFilters.onclick = () => {
   filterPanel.hidden = !filterPanel.hidden;
   toggleFilters.setAttribute('aria-expanded', String(!filterPanel.hidden));
@@ -209,6 +290,7 @@ document.addEventListener('click', event => {
 });
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
+  if (!bubble.hidden) { closeBubble(); return; }
   for (const menu of [settings, legend]) if (menu.open) {
     menu.open = false;
     menu.querySelector('summary').focus();
@@ -216,16 +298,6 @@ document.addEventListener('keydown', event => {
   }
   if (!filterPanel.hidden) { toggleFilters.click(); toggleFilters.focus(); }
 });
-
-function selectCase(entry) {
-  displayCards(entry);
-  setList(true);
-  const card = byId(entry.id);
-  cards.querySelector('.selected')?.classList.remove('selected');
-  card.classList.add('selected');
-  card.focus({ preventScroll: true });
-  card.scrollIntoView({ block: 'nearest' });
-}
 
 function markerBadge(caseCount, hasEpisode) {
   const badge = node('span', String(caseCount));
@@ -253,40 +325,23 @@ function groupIcon(cluster) {
 }
 
 function cardFor(entry) {
-  const card = node('article', null, 'card');
-  card.id = entry.id;
-  card.tabIndex = -1;
+  const card = node('article', null, 'bubble-case');
+  card.dataset.caseId = entry.id;
   const title = node('h3', entry.copy.title);
-  const locationDetails = [local(entry.location.name), regionName(entry.location.region), countryName(entry.location.country)];
+  const locationDetails = [regionName(entry.location.region), countryName(entry.location.country)];
   const metadata = node('p', [...locationDetails, yearLabel(entry.years), categoryName(entry.category)].filter(Boolean).join(' · '), 'metadata');
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
-  const actions = node('div', null, 'actions');
+  const actions = node('div', null, 'bubble-actions');
   if (entry.episode) {
     const episode = typeof entry.episode === 'string'
       ? { platform: 'YouTube', url: `https://www.youtube.com/watch?v=${entry.episode}` }
       : entry.episode;
-    actions.append(newTabLink(`Otwórz odcinek na ${episode.platform}`, episode.url, 'episode'));
+    actions.append(newTabLink(`▶ Odcinek na ${episode.platform}`, episode.url, 'episode'));
   }
-  if (map) {
-    const button = node('button', 'Pokaż na mapie');
-    button.type = 'button';
-    button.addEventListener('click', () => {
-      map.setView(entry.location.center, 9);
-      byId('map').scrollIntoView({ block: 'nearest' });
-      const marker = markers.getLayers().find(layer => layer.options.place === entry.place);
-      if (!marker) return;
-      if (markers.zoomToShowLayer) {
-        markers.zoomToShowLayer(marker, () => marker.openPopup());
-      } else {
-        marker.openPopup();
-      }
-    });
-    actions.append(button);
-  }
-  const sources = node('details');
+  const sources = node('section',null,'bubble-sources');
   const reference = node('p');
   reference.append(newTabLink(...entry.source));
-  sources.append(node('summary', 'Źródła'), reference);
+  sources.append(node('h4', 'Źródła'), reference);
   for (const report of catalog.reports.filter(r => r.id === entry.id)) {
     const update = node('p', formatNewsDate(report.date) + ' · ' + report.summary + ' ');
     if (report.source && report.source[1] !== entry.source[1]) update.append(newTabLink(...report.source));
@@ -308,11 +363,21 @@ function cardFor(entry) {
     time.title = 'Dodano na mapę: ' + new Date(added*1000).toLocaleString('pl-PL') + ' · Ostatnia zmiana: ' + new Date(updated*1000).toLocaleString('pl-PL');
     card.append(time);
   }
-  card.append(metadata, title, caseStatus, node('p', entry.copy.summary), actions, sources);
+  card.append(metadata, title, caseStatus, node('p', entry.copy.summary));
+  const jump = node('button','Źródła ↓','source-jump');
+  jump.type = 'button';
+  jump.onclick = () => {
+    const offset = sources.getBoundingClientRect().top - content.getBoundingClientRect().top;
+    content.scrollTop += offset;
+    sources.querySelector('a').focus({preventScroll:true});
+  };
+  actions.append(jump);
+  card.append(sources, actions);
   return card;
 }
 
 function renderMarkers(results) {
+  closeBubble(false);
   if (!markers) return;
   markers.clearLayers();
   const byPlace = new Map();
@@ -323,18 +388,6 @@ function renderMarkers(results) {
   for (const entries of byPlace.values()) {
     const { place, location } = entries[0];
     const name = placeLabel(place);
-    const popup = node('div');
-    popup.append(node('strong', name));
-    for (const entry of entries) {
-      const row = node('p');
-      const anchor = link(entry.episode ? '▶ ' + entry.copy.title : entry.copy.title, `#${entry.id}`);
-      anchor.addEventListener('click', event => {
-        event.preventDefault();
-        selectCase(entry);
-      });
-      row.append(anchor);
-      popup.append(row);
-    }
     const hasEpisode = entries.some(entry => entry.episode);
     const recent = entries.reduce((mask, entry) => mask | changeKind(entry), 0);
     const badge = markerBadge(entries.length, hasEpisode);
@@ -345,10 +398,18 @@ function renderMarkers(results) {
     });
     const marker = leaflet.marker(location.center, {
       icon, title: name, place, caseCount: entries.length, hasEpisode, recent,
-    })
-      .bindPopup(popup, { maxHeight: 250 });
+    });
+    marker.on('click', () => openPin(entries, marker.getElement()));
     marker.on('add', () => {
-      marker.getElement()?.setAttribute('aria-label', name + (hasEpisode ? ' · z odcinkiem CSS' : '') + ringText[recent]);
+      const pin = marker.getElement();
+      pin.setAttribute('aria-haspopup','dialog');
+      pin.onkeydown = event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        event.stopPropagation();
+        openPin(entries, pin);
+      };
+      pin.setAttribute('aria-label', name + ' · ' + entries.length + ' ' + plural(entries.length,'sprawa','sprawy','spraw') + (hasEpisode ? ' · z odcinkiem CSS' : '') + ringText[recent]);
     });
     markers.addLayer(marker);
   }
@@ -375,15 +436,12 @@ function render() {
       && (!recentOnly.checked || isRecent(entry))
       && (!episodeOnly.checked || entry.episode);
   });
-  byId('count').textContent = `${results.length} / ${available.length}`;
   displayedCases = results;
   const n = results.length, m = new Set(results.map(e => e.location.country)).size;
   byId('tally').textContent = n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'kraj','kraje','krajów');
   const active = [country,region,category,year,status].filter(el=>el.value).length
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
-  if (!resultsPanel.hidden) displayCards();
-  else cards.replaceChildren();
   renderMarkers(results);
   map?.fire('casesupdated');
 }
@@ -405,6 +463,8 @@ if (leaflet) {
     maxBoundsViscosity: 1,
   });
   leaflet.control.zoom({position:'bottomright', zoomInTitle:'Przybliż', zoomOutTitle:'Oddal'}).addTo(map);
+  map.on('click zoomstart', () => closeBubble(false));
+  map.on('move resize', positionBubble);
   map.attributionControl.setPrefix(false);
   map.attributionControl.setPosition('bottomleft');
   fitMinimumZoom();
@@ -447,6 +507,7 @@ if (leaflet) {
   }
 } else {
   byId('map').hidden = true;
+  document.querySelector('.map-stage').classList.add('map-unavailable');
   mapStatus.hidden = false;
   mapStatus.textContent = 'Mapa jest chwilowo niedostępna. Skorzystaj z listy spraw.';
 }
@@ -461,15 +522,10 @@ function updateCountryView() {
 form.addEventListener('input', event => {
   if (event.target === country) updateCountryView();
   else render();
-  if (event.target !== country) {
-    setList(!map || !!query.value.trim() || [region,category,year,status].some(el=>el.value)
-      || episodeOnly.checked || recentOnly.checked);
-  }
 });
-form.addEventListener('reset', () => setTimeout(() => { setList(!map); updateCountryView(); }, 0));
+form.addEventListener('reset', () => setTimeout(updateCountryView, 0));
 refreshCountryOptions();
 render();
-if (!map) setList(true);
 
 function formatNewsDate(date) {
   return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
@@ -481,14 +537,9 @@ function openNewsCase(entry) {
   episodeOnly.checked = recentOnly.checked = false;
   refreshCountryOptions();
   render();
-  selectCase(entry);
-  if (!map) return;
-  map.closePopup();
-  map.setView(entry.location.center, 10, {animate:false});
-  const popup = node('div');
-  popup.append(node('strong',placeLabel(entry.place)),node('p',entry.copy.title));
-  leaflet.popup({autoPan:false}).setLatLng(entry.location.center).setContent(popup).openOn(map);
-  byId('map').scrollIntoView({block:'center'});
+  map?.setView(entry.location.center, 10, {animate:false});
+  showCase(entry, null, document.activeElement);
+  bubble.scrollIntoView({block:'center'});
 }
 import {showNews} from './news-feed.mjs?v=4';
 showNews({ ...catalog, cases }, openNewsCase);
