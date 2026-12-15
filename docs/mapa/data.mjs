@@ -1,6 +1,6 @@
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=milomlyn-grunwald-20261215';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=greenland-cases-20261215';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=antarctica-cases-20261215';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
@@ -11,6 +11,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    AQ: { pl: 'Antarktyda' },
     GL: { pl: 'Grenlandia' },
     IE: { pl: "Irlandia" },
     IS: { pl: "Islandia" },
