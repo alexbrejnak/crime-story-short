@@ -52,14 +52,34 @@ let visitorCountry = 'PL';
 let visitorBounds;
 async function detectVisitorCountry() {
   try {
-    const response = await fetch('https://ipapi.co/country/', {credentials:'omit', referrerPolicy:'no-referrer', signal:AbortSignal.timeout(4500)});
-    if (!response.ok) return;
-    const id = (await response.text()).trim().toUpperCase();
-    if (!/^[A-Z]{2}$/.test(id) || id === 'ZZ') return;
+    const button = byId('poland-view');
+    let id;
+    for (const [url, read] of [
+      ['https://api.country.is/', async r => (await r.json()).country],
+      ['https://ipapi.co/country/', async r => await r.text()]
+    ]) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      try {
+        const response = await fetch(url, {cache:'no-store', credentials:'omit', referrerPolicy:'no-referrer', signal:controller.signal});
+        if (!response.ok) continue;
+        const code = String(await read(response)).trim().toUpperCase();
+        if (/^[A-Z]{2}$/.test(code) && !['ZZ','XX'].includes(code)) {
+          id = code;
+          button.dataset.geoSource = new URL(url).hostname;
+          break;
+        }
+      } catch {} finally { clearTimeout(timer); }
+    }
+    if (!id) {
+      button.title = 'Nie udało się rozpoznać kraju IP – widok domyślny: Polska';
+      button.dataset.geoSource = 'fallback';
+      return;
+    }
     visitorCountry = id;
     if (![...country.options].some(o => o.value === id)) country.add(new Option(countryName(id), id));
-    const button = byId('poland-view');
     button.textContent = countryName(id);
+    button.title = 'Kraj rozpoznany na podstawie IP: ' + countryName(id);
     button.setAttribute('aria-label', 'Widok kraju: ' + countryName(id));
     button.setAttribute('aria-pressed', String(country.value === id));
     if (id !== 'PL') {
@@ -70,7 +90,7 @@ async function detectVisitorCountry() {
         const b = data[id]?.[1];
         if (Array.isArray(b) && b.length === 4 && b.every(Number.isFinite)) {
           visitorBounds = [[Math.max(-85,b[1]),b[0]],[Math.min(85,b[3]),b[2]]];
-          if (country.value === id && !countryCases().length) showCountryView();
+          if (country.value === id) showCountryView();
         }
       } catch {}
     }
