@@ -25,6 +25,7 @@ const locationPhoto = (file,author,license,alt) => ({
  credit:author+' / Wikimedia Commons ('+license+')',alt,kind:'illustration'
 });
 const locationPhotos = {
+ 'Warszawa · Polska':locationPhoto('2023 Warszawa Wyjazd, 2.jpg','Cybularny','CC0 1.0','Ulica Wyjazd na osiedlu Marina Mokotów w Warszawie'),
  "ostroleka-rod-bemowo-zabojstwo-2024":locationPhoto("Ratusz miejski ostroleka.jpg","Blamster19","CC0","Ratusz w Ostrołęce"),
  "Londyn · Wielka Brytania":locationPhoto("London - Old Bailey.jpg","Txllxt TxllxT","CC BY-SA 4.0","Old Bailey w Londynie"),
  "czestochowa-ataki-2025":locationPhoto("Częstochowa pl. Biegańskiego, dawny ratusz.jpg","Cytryniasta","CC BY-SA 3.0","Dawny ratusz w Częstochowie"),
