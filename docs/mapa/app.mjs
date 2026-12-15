@@ -538,7 +538,13 @@ function render() {
   const active = [country,region,category,year,status].filter(el=>el.value).length
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
-  renderMarkers(results);
+  try {
+    renderMarkers(results);
+  } catch (error) {
+    console.error('Map markers failed', error);
+    mapStatus.hidden = false;
+    mapStatus.textContent = 'Nie udało się wyświetlić części pinezek: ' + (error?.message || 'błąd mapy');
+  }
   map?.fire('casesupdated');
 }
 
@@ -650,6 +656,15 @@ form.addEventListener('input', event => {
   }
 });
 form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout(updateCountryView, 0); });
+// Render news independently of the heavier world map markers.
+import {showNews} from './news-feed.mjs?v=16';
+try {
+  showNews({ ...catalog, cases }, openNewsCase);
+} catch (error) {
+  console.error('News feed failed', error);
+  const newsList = document.getElementById('news-list');
+  if (newsList) newsList.textContent = 'Nie udało się wyświetlić newsów. Odśwież stronę.';
+}
 refreshCountryOptions();
 render();
 updateMapControls();
@@ -671,8 +686,7 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   bubble.scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=16';
-showNews({ ...catalog, cases }, openNewsCase);
+// News feed is initialized before the first full-world render.
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
 if (selectedNews) openNewsCase(selectedNews);
