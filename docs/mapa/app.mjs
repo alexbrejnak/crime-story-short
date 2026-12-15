@@ -45,6 +45,7 @@ const cases = catalog.cases.map(entry => ({
   location: catalog.places[entry.place],
   copy: local(entry.text),
 }))
+  .filter(entry => entry.location && Array.isArray(entry.location.center) && entry.copy)
   .sort((a, b) => Math.max(...b.years) - Math.max(...a.years));
 const regionName = id => id ? local(catalog.regions[id]) : '';
 const language = document.getElementById('map-language');
@@ -159,7 +160,7 @@ for (const control of [language, document.getElementById('map-style')]) {
     try { localStorage.setItem(key, control.value); } catch {}
   });
 }
-const categoryName = id => local(catalog.categories[id]);
+const categoryName = id => catalog.categories[id] ? local(catalog.categories[id]) : String(id || 'Inne');
 const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
 const byId = id => document.getElementById(id);
 const query = byId('query');
