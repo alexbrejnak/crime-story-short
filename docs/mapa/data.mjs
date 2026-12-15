@@ -1,4 +1,4 @@
-import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-1418';
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=ostroleka-kadzidlo-20261215';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=archive-20261215-10';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
