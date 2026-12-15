@@ -1,4 +1,4 @@
-import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=atlas-night-1';
+import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
 import { catalog } from './data.mjs?v=russia-arctic-20261215';
 
 const locale = document.documentElement.lang;

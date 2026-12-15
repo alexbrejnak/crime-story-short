@@ -1,3 +1,5 @@
+const countryTextColor = '#86d8e6';
+
 const localNames = {
   'at-vienna': 'Wien', 'fr-paris': 'Paris', 'it-rome': 'Roma',
   'gb-muswell-hill': 'London (Muswell Hill)', 'hu-budapest-cinkota': 'Budapest (Cinkota)',
@@ -285,7 +287,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       occupied.push([x,y,width,19]);
       const el = document.createElement('span');
       el.textContent = name;
-      el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'600 13px':'12px'} system-ui;color:${country?'#c0d3e2':'#eee'};text-shadow:0 1px 3px #0f1822`;
+      el.style.cssText = `position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%);white-space:nowrap;font:${country?'600 13px':'12px'} system-ui;color:${country?countryTextColor:'#eee'};text-shadow:0 1px 3px #0f1822`;
       if (row[9]) el.className = 'nearby-town';
       if (important) {
         el.className = 'case-town';
@@ -387,7 +389,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
         if (field && JSON.stringify(field).includes('name')) {
           layer.layout['text-field'] = languageField(language, layer);
           if (layer['source-layer'] === 'place') {
-            layer.paint = { ...layer.paint, 'text-color': '#dedee5',
+            layer.paint = { ...layer.paint, 'text-color': ['match', ['get', 'class'], 'country', countryTextColor, '#dedee5'],
               'text-halo-color': '#15151b', 'text-halo-width': 1.3 };
           }
         }
