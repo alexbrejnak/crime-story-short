@@ -18,29 +18,29 @@ const stock = {
   tape:photo('Crime-scene-do-not-cross.jpg','0/09/Crime-scene-do-not-cross.jpg/960px-Crime-scene-do-not-cross.jpg','Kat Wilcox','Taśma zabezpieczająca miejsce zdarzenia'),
   canada:photo('TorontoPoliceCars.JPG','7/76/TorontoPoliceCars.JPG/960px-TorontoPoliceCars.JPG','Raysonho','Radiowozy w Toronto')
 };
+// Use contextual images only when the place and reuse licence are documented.
+const locationPhoto = (file,author,license,alt) => ({
+ url:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file.replaceAll(' ','_'))+'?width=960',
+ source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replaceAll(' ','_')),
+ credit:author+' / Wikimedia Commons ('+license+')',alt,kind:'illustration'
+});
+const locationPhotos = {
+ 'Tuchola · Polska':locationPhoto('Tuchola Rynek Wolności Square.jpg','Bornholm','CC BY-SA 4.0','Rynek w Tucholi'),
+ 'gryfino-atak-2026':locationPhoto('Gryfino zza Odry.jpg','Albus z Vengerbergu','CC BY-SA 4.0','Widok Gryfina zza Odry'),
+ 'smierc-nastolatki-z-mlawy':locationPhoto('Episcopal palace in Płock (now courthouse).jpg','Mens','CC BY-SA 3.0 PL','Budynek Sądu Okręgowego w Płocku'),
+ 'czeladz-zabojstwo-2017':locationPhoto('Rynek Czeladź.jpg','Michał Sz.','CC BY-SA 4.0','Rynek w Czeladzi'),
+ 'jp-komae-luffy-2023':locationPhoto('Komae City Hall.jpg','Lover of Romance','CC BY-SA 3.0','Ratusz w Komae')
+};
 const selectedPhotos = {
-  'okuninka-smierc-po-wychlodzeniu-2026':'winter',
-  'wroclaw-upadek-lipiec-2026':'tape',
-  'swinoujscie-nieudzielenie-pomocy-2026':'patrol',
-  'gryfino-atak-2026':'patrol',
-  'katowice-dab-smierc-po-pozarze-2026':'court',
-  'smierc-nastolatki-z-mlawy':'court',
-  'czeladz-zabojstwo-2017':'court',
-  'szaflary-smierc-2026':'police',
-  'czestochowa-ataki-2025':'court',
-  'gorczyca-smierc-2026':'court',
-  'jp-komae-luffy-2023':'court',
-  'ca-winnipeg-lyons-2026':'tape',
-  'ca-aurora-xuereb-2026':'canada'
+ 'okuninka-smierc-po-wychlodzeniu-2026':'winter',
+ 'wroclaw-upadek-lipiec-2026':'tape',
+ 'swinoujscie-nieudzielenie-pomocy-2026':'patrol',
+ 'szaflary-smierc-2026':'police',
+ 'ca-aurora-xuereb-2026':'canada'
 };
 function reportPhoto(report) {
-  // Actual case photos require manually verified provenance and publication rights.
-  if (report.photo?.url && report.photo?.source && report.photo?.credit && report.photo?.alt && ['case','illustration'].includes(report.photo.kind)) return report.photo;
-  if (selectedPhotos[report.id]) return stock[selectedPhotos[report.id]];
-  if (/papieros/i.test(report.title)) return stock.cigarettes;
-  if (/Mokotow/i.test(report.title)) return stock.police;
-  if (/wyrok|sąd|proces|oskarżenia|przyznanie/i.test(report.stage)) return stock.court;
-  return stock.tape;
+ if (report.photo?.url && report.photo?.source && report.photo?.credit && report.photo?.alt && ['case','illustration'].includes(report.photo.kind)) return report.photo;
+ return locationPhotos[report.id || report.place] || stock[selectedPhotos[report.id]] || null;
 }
 
 function node(tag, label, className) {
@@ -86,6 +86,7 @@ export function showNews(catalog,onCase) {
   const featuredCount = 6;
   const compactCount = 20;
   const cards = [];
+  const usedPhotos = new Set();
   const countryCodes = new Map();
   const regionNames = () => new Intl.DisplayNames([uiLanguage()],{type:'region'});
   const standaloneCodes = {'Polska':'PL','Wielka Brytania':'GB','USA':'US','Nowa Zelandia':'NZ'};
@@ -147,27 +148,35 @@ export function showNews(catalog,onCase) {
     };
     {
       const visual = node('div',null,'news-visual');
-      const picture = reportPhoto(report);
+      const candidate = reportPhoto(report);
+      const photoKey = candidate && (candidate.source || candidate.url);
+      const picture = candidate && !usedPhotos.has(photoKey) ? candidate : null;
+      if(picture) usedPhotos.add(photoKey);
+      let credit;
+      if(picture) {
       const img = node('img',null,'news-photo');
       img.alt = picture.alt;
       img.loading = 'lazy';
       img.decoding = 'async';
       img.referrerPolicy = 'no-referrer';
       const label = node('span',picture.kind==='case'?'Zdjęcie ze sprawy':'Zdjęcie ilustracyjne','news-photo-label');
-      const credit = newTabLink('Fot. '+picture.credit,picture.source,'news-photo-credit');
+      credit = newTabLink('Fot. '+picture.credit,picture.source,'news-photo-credit');
       credit.title = 'Autor, źródło i warunki wykorzystania fotografii';
       img.addEventListener('error',()=>{
-        img.hidden=true;
-        label.textContent='Zdjęcie niedostępne';
+        visual.hidden=true;
         credit.hidden=true;
       },{once:true});
       visual.append(img,label);
       img.src = picture.url;
+      }
       const body = node('div',null,'news-card-body');
       const detail = node('details',null,'news-detail');
       detail.append(node('summary','Czytaj więcej'),summary.cloneNode(true));
-      body.append(placeLabel,meta,headline,summary,detail,credit,actions);
-      article.append(visual,body);
+      body.append(placeLabel,meta,headline,summary,detail);
+      if(credit) body.append(credit);
+      body.append(actions);
+      if(picture) article.append(visual);
+      article.append(body);
     }
     article.dataset.country = country;
     const kind = report.category ?? entry?.category ?? 'uncategorized';
