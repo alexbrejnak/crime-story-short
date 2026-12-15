@@ -1,3 +1,4 @@
+import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-2019';
 import {worldReports} from './news-world.mjs?v=20261215-linked';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=cape-verde-20261215-1797369775';
@@ -11,6 +12,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    HT: { pl: 'Haiti' },
     CV: { pl: "Republika Zielonego Przylądka" },
     CU: { pl: "Kuba" },
     MG: { pl: "Madagaskar" },
@@ -130,6 +132,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...haitiPlaces,
     ...polishPlaces,
     ...newsPlaces,
     ...internationalPlaces,
@@ -143,6 +146,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...haitiCases,
     ...newsCases,
     ...polishCases,
     ...internationalCases,
