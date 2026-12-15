@@ -1,3 +1,4 @@
+import { paraguayCases, paraguayPlaces } from './cases-paraguay.mjs?v=20261215';
 import { brazilExtraCases, brazilExtraPlaces } from './cases-brazil-extra.mjs?v=20261215';
 import { boliviaCases, boliviaPlaces } from './cases-bolivia.mjs?v=20261215';
 import { peruExtraCases, peruExtraPlaces } from './cases-peru-extra.mjs?v=20261215';
@@ -21,6 +22,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    PY: { pl: 'Paragwaj' },
     BO: { pl: 'Boliwia' },
     TT: { pl: 'Trynidad i Tobago' },
     BB: { pl: 'Barbados' },
@@ -146,6 +148,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...paraguayPlaces,
     ...brazilExtraPlaces,
     ...boliviaPlaces,
     ...peruExtraPlaces,
@@ -169,6 +172,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...paraguayCases,
     ...brazilExtraCases,
     ...boliviaCases,
     ...peruExtraCases,
