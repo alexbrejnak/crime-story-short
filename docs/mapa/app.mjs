@@ -77,6 +77,9 @@ async function detectVisitorCountry() {
       return;
     }
     visitorCountry = id;
+    detectedCountry = id;
+    detectLanguage();
+    if (language.value === 'auto') { renderMarkers(displayedCases); language.dispatchEvent(new Event('change')); }
     if (![...country.options].some(o => o.value === id)) country.add(new Option(countryName(id), id));
     button.textContent = countryName(id);
     button.title = 'Kraj rozpoznany na podstawie IP: ' + countryName(id);
@@ -96,8 +99,15 @@ async function detectVisitorCountry() {
     }
   } catch {}
 }
+let detectedCountry;
+const countryLanguages = {
+  PL:'pl', FR:'fr', MC:'fr', BE:'fr', DE:'de', AT:'de', CH:'de', LI:'de',
+  US:'en', GB:'en', IE:'en', CA:'en', AU:'en', NZ:'en', ZA:'en', SG:'en',
+  ES:'es', MX:'es', AR:'es', BO:'es', CL:'es', CO:'es', CR:'es', CU:'es', DO:'es', EC:'es', GT:'es', HN:'es', NI:'es', PA:'es', PE:'es', PY:'es', SV:'es', UY:'es', VE:'es',
+  JP:'ja', CN:'zh', TW:'zh', RU:'ru', BY:'ru'
+};
 function detectLanguage() {
-  const detected = browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
+  const detected = detectedCountry ? (countryLanguages[detectedCountry] || 'local') : browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
   language.dataset.detected = detected;
   const name = language.querySelector('option[value="' + detected + '"]').textContent.split(' (')[0];
   language.querySelector('option[value="auto"]').textContent = 'Auto · ' + name;
