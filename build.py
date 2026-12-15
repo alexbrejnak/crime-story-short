@@ -5,7 +5,7 @@ ROOT=pathlib.Path(__file__).resolve().parent
 DATA=ROOT/'episodes.json'; DEST=ROOT/'docs'; DEST.mkdir(exist_ok=True)
 PLAYLIST='PLXeYYxp3nFN6i5u8av2TYJJcNNVBDE454'
 BASE='https://crimestoryshort.us.ci' # docelowo; dla podglądu testowego canonical wyłączony
-PREVIEW=os.environ.get('PREVIEW','1')!='0'
+PREVIEW=os.environ.get('PREVIEW','0')!='0'
 API_KEY=os.environ.get('YOUTUBE_API_KEY','')
 def req(ep,params):
  params['key']=API_KEY
@@ -40,11 +40,11 @@ def sync():
 def esc(v):return html.escape(str(v or ''),quote=True)
 PREFIX='/crime-story-short/'
 def head(title,description,path=''):
- canonical='' if PREVIEW else f'<link rel="canonical" href="{BASE}{path}">'
+ canonical='' if PREVIEW else f'<link rel="canonical" href="{BASE}{path or "/"}">'
  robots='<meta name="robots" content="noindex,nofollow">' if PREVIEW else '<meta name="robots" content="index,follow">'
  return f'''<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(description[:160])}">{robots}{canonical}<link rel="icon" href="{PREFIX}favicon-css.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"><link rel="stylesheet" href="{PREFIX}design.css"><link rel="stylesheet" href="{PREFIX}faithful.css"></head><body><div class="blood-background" aria-hidden="true"></div>'''
 def header(home=False):
- map_link = f'<a href="{PREFIX}mapa/">Kryminalna Mapa Polski</a>' if home and PREVIEW else ''
+ map_link = f'<a href="{PREFIX}mapa/">Kryminalna Mapa Polski</a>' if home else ''
  return f'''<div class="masthead"><header class="css-header"><div class="header-tagline eyebrow">Podcast true crime</div><nav><a href="{PREFIX}odcinki/">Odcinki</a><a href="{PREFIX}#o-podcascie">O podcaście</a>{map_link}<a class="yt" target="_blank" rel="noopener" href="https://www.youtube.com/@CrimeStoryShort">YouTube ↗</a></nav></header></div>'''
 def footer():
  return f'''<section class="closing-cta"><div><p class="kicker">ZOSTAŃ NA KOLEJNY ODCINEK</p><h2>NIE PRZEGAP NASTĘPNEJ HISTORII.</h2><p>Subskrybuj Crime Story Short na YouTube.</p></div><a class="button primary" href="https://www.youtube.com/@CrimeStoryShort?sub_confirmation=1">▶ Subskrybuj kanał ↗</a></section><footer class="css-footer"><a href="{PREFIX}" class="footer-logo" aria-label="Crime Story Short, strona główna"><img src="{PREFIX}logo-white.png" alt="CSS, Crime Story Short" loading="lazy"></a><span>© 2026 Crime Story Short. Podcast true crime.</span><div class="social-links"><a href="https://www.instagram.com/crimestoryshort/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/crimestoryshort" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://www.tiktok.com/@crimestoryshort" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://www.youtube.com/@CrimeStoryShort" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://open.spotify.com/show/182RSiGTvilaF1uaTAxZNc" target="_blank" rel="noopener noreferrer">Spotify ↗</a></div></footer>'''
@@ -59,7 +59,7 @@ def main():
  episodes=json.loads(DATA.read_text(encoding='utf-8'))
  unique={e['id']:e for e in episodes}
  episodes=sorted(unique.values(), key=lambda e: e.get('published') or '', reverse=True)
- if not episodes:raise RuntimeError('Brak odcinków')
+ if len(episodes)<20:raise RuntimeError('Niepełny katalog — zachowuję istniejącą stronę')
  for e in episodes:
   vid=e['id'];title=e['title'];p=DEST/'odcinki'/vid;p.mkdir(parents=True,exist_ok=True)
   desc=e.get('description') or 'Posłuchaj odcinka polskiego podcastu kryminalnego Crime Story Short.'
