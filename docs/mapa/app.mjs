@@ -596,6 +596,16 @@ if (leaflet) {
     const button = byId(buttonId);
     button.disabled = false;
     button.addEventListener('click', () => {
+      // Quick navigation must never inherit hidden filters from the previous view.
+      // Otherwise switching back to World can display an apparently empty map.
+      query.value = '';
+      region.value = '';
+      category.value = '';
+      year.value = '';
+      status.value = '';
+      episodeOnly.checked = false;
+      recentOnly.checked = false;
+      clearTimeout(searchZoomTimer);
       country.value = buttonId === 'poland-view' ? visitorCountry : countryId;
       updateCountryView();
     });
@@ -623,6 +633,8 @@ form.addEventListener('submit', event => {
   focusSearchResults();
 });
 function updateCountryView() {
+  // Region selections are scoped to a country; clear them when changing view.
+  region.value = '';
   refreshCountryOptions();
   showCountryView();
   render();
