@@ -1,3 +1,4 @@
+import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
 import { taafCases, taafPlaces } from './cases-taaf.mjs?v=20261215';
 import { libyaCases, libyaPlaces } from './cases-libya.mjs?v=20261215';
@@ -162,6 +163,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...philippinesExtraPlaces,
     ...pngPlaces,
     ...taafPlaces,
     ...libyaPlaces,
@@ -195,6 +197,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...philippinesExtraCases,
     ...pngCases,
     ...taafCases,
     ...libyaCases,
