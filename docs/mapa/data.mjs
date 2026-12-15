@@ -1,3 +1,4 @@
+import { falklandsCases, falklandsPlaces } from './cases-falklands.mjs?v=20261215';
 import { argentinaExtraCases, argentinaExtraPlaces } from './cases-argentina-extra.mjs?v=20261215';
 import { chileExtraCases, chileExtraPlaces } from './cases-chile-extra.mjs?v=20261215';
 import { uruguayCases, uruguayPlaces } from './cases-uruguay.mjs?v=20261215';
@@ -25,6 +26,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    FK: { pl: 'Falklandy', en: 'Falkland Islands' },
     UY: { pl: 'Urugwaj' },
     PY: { pl: 'Paragwaj' },
     BO: { pl: 'Boliwia' },
@@ -152,6 +154,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...falklandsPlaces,
     ...argentinaExtraPlaces,
     ...chileExtraPlaces,
     ...uruguayPlaces,
@@ -179,6 +182,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...falklandsCases,
     ...argentinaExtraCases,
     ...chileExtraCases,
     ...uruguayCases,
