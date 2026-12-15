@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
-import { catalog } from './data.mjs?v=russia-arctic-20261215';
+import { catalog } from './data.mjs?v=middle-east-cases-20261215';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
