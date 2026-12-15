@@ -1,5 +1,5 @@
 import {newsTranslation} from './news-i18n.mjs?v=2';
-import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=2';
+import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=3';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
 import { catalog } from './data.mjs?v=case-search-20261215';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
@@ -658,7 +658,7 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   bubble.scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=11';
+import {showNews} from './news-feed.mjs?v=12';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
