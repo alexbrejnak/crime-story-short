@@ -18,13 +18,13 @@
   <link rel="icon" href="./favicon-css.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
-  <link id="map-styles" rel="stylesheet" href="./style.css?v=map-start-2">
+  <link id="map-styles" rel="stylesheet" href="./style.css?v=news-country-1">
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css">
   <script defer src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
   <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js"></script>
-  <script type="module" src="./app.mjs?v=20261215-linked"></script>
+  <script type="module" src="./app.mjs?v=news-country-1"></script>
   <script defer src="../analytics-consent.js"></script>
 </head>
 <body>
@@ -94,14 +94,15 @@
       </section>
     </div>
     <section class="news" aria-labelledby="news-title">
-      <h2 id="news-title">Wiadomości kryminalne <span>Polska</span></h2>
+      <div class="news-heading">
+        <h2 id="news-title">Wiadomości kryminalne</h2>
+        <label>Kraj wiadomości
+          <select id="news-country" aria-controls="news-list"><option value="">Wszystkie kraje</option></select>
+        </label>
+      </div>
       <div id="news-list" class="feed" role="region" aria-labelledby="news-title" tabindex="0"></div>
     </section>
-    <section class="news" aria-labelledby="world-title">
-      <h2 id="world-title">Wiadomości kryminalne <span>Świat</span></h2>
-      <div id="world-list" class="feed" role="region" aria-labelledby="world-title" tabindex="0"></div>
-    </section>
-    <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Wszystkie wiadomości ↗</a>
+    <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Archiwum wiadomości ↗</a>
   </main>
   <footer><span>Crime Story Short</span><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></footer>
   <script>

@@ -3,16 +3,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wiadomości kryminalne | Crime Story Short</title>
-<link rel="stylesheet" href="./style.css?v=feeds-1">
+<link rel="stylesheet" href="./style.css?v=news-country-1">
 <header class="masthead"><a href="./">← Wróć do mapy</a><strong>Crime Story Short</strong></header>
 <main class="news">
-<h2>Wszystkie wiadomości kryminalne</h2>
-<label>Zasięg<select id="scope"><option value="">Wszystkie</option><option value="pl">Polska</option><option value="world">Świat</option></select></label>
+<div class="news-heading">
+  <h1>Archiwum wiadomości kryminalnych</h1>
+  <label>Kraj wiadomości
+    <select id="news-country" aria-controls="archive"><option value="">Wszystkie kraje</option></select>
+  </label>
+</div>
 <div id="archive"></div>
 </main>
 <script type="module">
 import {catalog} from './data.mjs?v=20261215-linked';
-import {showNews} from './news-feed.mjs?v=2';
+import {showNews} from './news-feed.mjs?v=3';
 showNews(catalog);
 </script>
 </html>

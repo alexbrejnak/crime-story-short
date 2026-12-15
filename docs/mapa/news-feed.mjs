@@ -23,17 +23,21 @@ function formatNewsDate(date) {
 }
 
 export function showNews(catalog,onCase) {
-  const archive = document.getElementById('archive');
+  const list = document.getElementById('news-list') ?? document.getElementById('archive');
+  const filter = document.getElementById('news-country');
+  const archiveLink = document.querySelector('.archive-link');
+  const countries = new Set();
   const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
   for (const report of reports) {
     const item = report.id && catalog.cases.find(e=>e.id===report.id);
     const entry = item && {...item, location:catalog.places[item.place]};
     if (report.id && !entry) continue;
-    const country = entry?.location.country ?? report.country;
-    const scope = country === 'PL' ? 'pl' : 'world';
-    const place = entry
-      ? entry.location.name.pl + ' · ' + catalog.countries[country].pl
-      : report.place;
+    const code = entry?.location.country ?? report.country;
+    // Standalone reports can cover countries with no map entry yet.
+    const name = catalog.countries[code]?.pl ?? report.place.split(' · ').pop().trim();
+    const country = name === 'USA' ? catalog.countries.US.pl : name;
+    countries.add(country);
+    const place = entry ? entry.location.name.pl + ' · ' + country : report.place;
     const article = node('article');
     const date = node('time',formatNewsDate(report.date));
     date.dateTime = report.date;
@@ -55,15 +59,25 @@ export function showNews(catalog,onCase) {
     actions.append(sourceLink);
     article.append(meta,node('strong',place,'news-place'),node('h3',report.title),node('p',report.summary),actions);
 
-    article.dataset.scope = scope;
-    (archive || document.getElementById(scope==='pl'?'news-list':'world-list')).append(article);
+    article.dataset.country = country;
+    list.append(article);
   }
-  if (archive) {
-    const filter = document.getElementById('scope');
-    const apply = () => {
-      for (const card of archive.children) card.hidden = !!filter.value && filter.value!==card.dataset.scope;
-    };
-    filter.addEventListener('change',apply);
-    apply();
+  for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
+    filter.add(new Option(country, country));
   }
+  const selected = new URLSearchParams(location.search).get('kraj');
+  filter.value = countries.has(selected) ? selected : '';
+  function applyFilter() {
+    for (const card of list.children) {
+      card.hidden = Boolean(filter.value) && filter.value !== card.dataset.country;
+    }
+    list.scrollTop = 0;
+    const url = new URL(archiveLink?.href ?? location.href);
+    if (filter.value) url.searchParams.set('kraj', filter.value);
+    else url.searchParams.delete('kraj');
+    if (archiveLink) archiveLink.href = url.href;
+    else history.replaceState(history.state, '', url.href);
+  }
+  filter.addEventListener('change', applyFilter);
+  applyFilter();
 }

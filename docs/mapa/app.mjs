@@ -407,7 +407,7 @@ function openNewsCase(entry) {
   leaflet.popup({autoPan:false}).setLatLng(entry.location.center).setContent(popup).openOn(map);
   byId('map').scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=2';
+import {showNews} from './news-feed.mjs?v=3';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
