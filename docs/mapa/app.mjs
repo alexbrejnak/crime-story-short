@@ -1,3 +1,4 @@
+import {newsTranslation} from './news-i18n.mjs?v=1';
 import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=1';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
 import { catalog } from './data.mjs?v=case-search-20261215';
@@ -122,6 +123,7 @@ function updateMapControls() {
   let lang = effectiveLanguage(language);
   if (lang === 'local') lang = countryLanguages[visitorCountry] || localControlLanguages[visitorCountry] || 'en';
   setUILanguage(lang);
+  document.dispatchEvent(new Event('css-ui-language'));
   const [world, overview] = controlLabels[lang] || controlLabels.en;
   const worldButton = byId('world-view');
   const svg = worldButton.querySelector('svg');
@@ -435,7 +437,7 @@ function cardFor(entry) {
   reference.append(newTabLink(...entry.source));
   sources.append(node('h4', 'Źródła'), reference);
   for (const report of catalog.reports.filter(r => r.id === entry.id)) {
-    const update = node('p', formatNewsDate(report.date) + ' · ' + report.summary + ' ');
+    const update = node('p', formatNewsDate(report.date) + ' · ' + newsTranslation(report,uiLanguage()).summary + ' ');
     if (report.source && report.source[1] !== entry.source[1]) update.append(newTabLink(...report.source));
     sources.append(update);
   }
@@ -656,7 +658,7 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   bubble.scrollIntoView({block:'center'});
 }
-import {showNews} from './news-feed.mjs?v=8';
+import {showNews} from './news-feed.mjs?v=9';
 showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
