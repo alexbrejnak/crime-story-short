@@ -324,3 +324,12 @@ body>footer.map-site-footer { display:grid; grid-template-columns:minmax(0,1fr) 
 .map-site-footer>span { grid-column:2; text-align:center; }
 .map-site-footer>a { grid-column:3; justify-self:end; }
 @media(max-width:480px) { body>footer.map-site-footer { grid-template-columns:1fr; } .map-site-footer>span,.map-site-footer>a { grid-column:1; justify-self:center; } }
+
+/* The consent script appends its settings button inside this footer link group. */
+.map-site-footer>.map-footer-links { grid-column:3; justify-self:end; display:flex; align-items:center; justify-content:flex-end; gap:1rem; white-space:nowrap; }
+.map-site-footer .map-footer-links #css-cookie-settings { font-size:inherit; }
+@media(max-width:760px) {
+  body>footer.map-site-footer { grid-template-columns:minmax(0,1fr); }
+  .map-site-footer>span { grid-column:1; justify-self:center; }
+  .map-site-footer>.map-footer-links { grid-column:1; justify-self:end; }
+}
