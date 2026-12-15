@@ -26,8 +26,14 @@ export function showNews(catalog,onCase) {
   const list = document.getElementById('news-list') ?? document.getElementById('archive');
   const filter = document.getElementById('news-country');
   const archiveLink = document.querySelector('.archive-link');
-  const olderNews = document.getElementById('older-news');
-  const batchSize = 6;
+  const isMapFeed = list.id === 'news-list';
+  const featuredCount = 6;
+  const compactCount = 20;
+  const cards = [];
+  const featured = node('div',null,'news-featured-grid');
+  const compact = node('div',null,'news-compact-grid');
+  const compactHeading = node('h3','Pozostałe wiadomości','news-section-heading');
+  const empty = node('p','Brak wiadomości dla wybranego kraju.','news-empty');
   const countries = new Set();
   const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
   for (const report of reports) {
@@ -46,7 +52,7 @@ export function showNews(catalog,onCase) {
     const meta = node('div',null,'news-meta');
     meta.append(date,node('span',report.stage));
     const source = report.source ?? entry.source;
-    const sourceLink = newTabLink('Źródło',source[1]);
+    const sourceLink = newTabLink(isMapFeed ? source[0] : 'Źródło',source[1]);
     sourceLink.title = source[0];
     sourceLink.setAttribute('aria-label','Źródło: '+source[0]+' (nowa karta)');
     const actions = node('div',null,'news-actions');
@@ -59,38 +65,47 @@ export function showNews(catalog,onCase) {
       actions.append(action);
     }
     actions.append(sourceLink);
-    article.append(meta,node('strong',place,'news-place'),node('h3',report.title),node('p',report.summary),actions);
-
+    const placeLabel = node('strong',place,'news-place');
+    const headline = node('h3',report.title);
+    const summary = node('p',report.summary);
+    if (isMapFeed) {
+      const visual = node('div',null,'news-visual');
+      visual.setAttribute('aria-hidden','true');
+      visual.append(node('span','CSS / NEWS','news-visual-label'),node('span',code || 'WORLD','news-visual-code'));
+      const body = node('div',null,'news-card-body');
+      const detail = node('details',null,'news-detail');
+      detail.append(node('summary','Czytaj więcej'),summary.cloneNode(true));
+      body.append(placeLabel,meta,headline,summary,detail,actions);
+      article.append(visual,body);
+    } else {
+      article.append(meta,placeLabel,headline,summary,actions);
+    }
     article.dataset.country = country;
-    list.append(article);
+    cards.push(article);
+    if (!isMapFeed) list.append(article);
   }
   for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
     filter.add(new Option(country, country));
   }
   const selected = new URLSearchParams(location.search).get('kraj');
   filter.value = countries.has(selected) ? selected : '';
-  let matches = [];
-  let shown = 0;
-  function showNextBatch() {
-    const batch = olderNews ? matches.slice(shown, shown + batchSize) : matches;
-    for (const card of batch) card.hidden = false;
-    shown += batch.length;
-    if (olderNews) olderNews.hidden = shown === matches.length;
-  }
-  olderNews?.addEventListener('click', () => {
-    const firstNewCard = matches[shown];
-    showNextBatch();
-    firstNewCard.tabIndex = -1;
-    firstNewCard.focus({preventScroll:true});
-  });
   function applyFilter() {
-    matches = [];
-    shown = 0;
-    for (const card of list.children) {
-      card.hidden = true;
-      if (!filter.value || filter.value === card.dataset.country) matches.push(card);
+    const matches = cards.filter(card => !filter.value || filter.value === card.dataset.country);
+    if (isMapFeed) {
+      const top = matches.slice(0,featuredCount);
+      const rest = matches.slice(featuredCount,featuredCount+compactCount);
+      for (const card of top) card.className = 'news-card news-card-featured';
+      for (const card of rest) card.className = 'news-card news-card-compact';
+      featured.replaceChildren(...top);
+      compact.replaceChildren(...rest);
+      compactHeading.hidden = rest.length === 0;
+      compact.hidden = rest.length === 0;
+      featured.hidden = top.length === 0;
+      empty.hidden = matches.length > 0;
+      list.replaceChildren(featured,compactHeading,compact,empty);
+    } else {
+      for (const card of cards) card.hidden = Boolean(filter.value && filter.value !== card.dataset.country);
     }
-    showNextBatch();
     const url = new URL(archiveLink?.href ?? location.href);
     if (filter.value) url.searchParams.set('kraj', filter.value);
     else url.searchParams.delete('kraj');
