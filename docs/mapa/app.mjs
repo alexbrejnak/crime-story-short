@@ -408,7 +408,7 @@ function openNewsCase(entry) {
   byId('map').scrollIntoView({block:'center'});
 }
 import {showNews} from './news-feed.mjs?v=1';
-showNews(catalog,openNewsCase);
+showNews({ ...catalog, cases }, openNewsCase);
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
 if (selectedNews) openNewsCase(selectedNews);
