@@ -1,3 +1,4 @@
+import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=1';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
 import { catalog } from './data.mjs?v=case-search-20261215';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
@@ -12,7 +13,7 @@ const statusLabels = {
   ongoing: { pl: 'W toku' },
   unconfirmed: { pl: 'Brak potwierdzenia' },
 };
-const statusName = value => local(statusLabels[value]);
+const statusName = value => translate(local(statusLabels[value]));
 const recentOnly = document.getElementById('recent-only');
 const changes = await fetch('./changes.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>null);
 if (!changes) {
@@ -120,6 +121,7 @@ const localControlLanguages = {TR:'tr',IT:'it',PT:'pt',BR:'pt',NL:'nl',SE:'sv',F
 function updateMapControls() {
   let lang = effectiveLanguage(language);
   if (lang === 'local') lang = countryLanguages[visitorCountry] || localControlLanguages[visitorCountry] || 'en';
+  setUILanguage(lang);
   const [world, overview] = controlLabels[lang] || controlLabels.en;
   const worldButton = byId('world-view');
   const svg = worldButton.querySelector('svg');
@@ -133,6 +135,9 @@ function updateMapControls() {
   button.title = name;
   byId('overview').textContent = overview;
   byId('overview').setAttribute('aria-label', overview);
+  for (const option of country.options) if(option.value) { try { option.textContent = new Intl.DisplayNames([uiLanguage()],{type:'region'}).of(option.value); } catch {} }
+  localize();
+  if (map) render();
 }
 function detectLanguage() {
   const detected = detectedCountry ? (countryLanguages[detectedCountry] || 'local') : browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
@@ -524,7 +529,9 @@ function render() {
   });
   displayedCases = results;
   const n = results.length, m = new Set(results.map(e => e.location.country)).size;
-  byId('tally').textContent = n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'kraj','kraje','krajów');
+  const counts = {en:['cases','countries'],fr:['affaires','pays'],de:['Fälle','Länder'],es:['casos','países'],ru:['дел','стран'],zh:['起案件','个国家'],ja:['件','か国']};
+  const labels = counts[uiLanguage()];
+  byId('tally').textContent = labels ? n+' '+labels[0]+' · '+m+' '+labels[1] : n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'kraj','kraje','krajów');
   const active = [country,region,category,year,status].filter(el=>el.value).length
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
@@ -631,6 +638,7 @@ form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout
 refreshCountryOptions();
 render();
 updateMapControls();
+observeUI();
 language.addEventListener('change', updateMapControls);
 if (map) detectVisitorCountry();
 
