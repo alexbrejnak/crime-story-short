@@ -248,7 +248,7 @@ function refreshCountryOptions() {
 function showCountryView() {
   if (!map) return;
   if (!country.value) {
-    map.setView([25, 0], map.getMinZoom(), { animate: false });
+    map.fitBounds([[-58, -170], [78, 170]], { padding: [12, 12], maxZoom: 2, animate: false });
     return;
   }
   const centers = countryCases().map(entry => entry.location.center);
@@ -662,15 +662,6 @@ form.addEventListener('input', event => {
   }
 });
 form.addEventListener('reset', () => { clearTimeout(searchZoomTimer); setTimeout(updateCountryView, 0); });
-// Render news independently of the heavier world map markers.
-import {showNews} from './news-feed.mjs?v=16';
-try {
-  showNews({ ...catalog, cases }, openNewsCase);
-} catch (error) {
-  console.error('News feed failed', error);
-  const newsList = document.getElementById('news-list');
-  if (newsList) newsList.textContent = 'Nie udało się wyświetlić newsów. Odśwież stronę.';
-}
 refreshCountryOptions();
 render();
 updateMapControls();
