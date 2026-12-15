@@ -1,5 +1,5 @@
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=atlas-night-1';
-import { catalog } from './data.mjs?v=archive-20261215-07';
+import { catalog } from './data.mjs?v=archive-20261215-08';
 
 const locale = document.documentElement.lang;
 const local = translations => translations[locale] ?? translations[catalog.defaultLocale];
