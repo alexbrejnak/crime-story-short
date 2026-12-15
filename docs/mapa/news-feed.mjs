@@ -1,5 +1,5 @@
 import {newsTranslation} from './news-i18n.mjs?v=2';
-import {translate,localize} from './ui-i18n.mjs?v=2';
+import {translate,localize} from './ui-i18n.mjs?v=3';
 const uiLanguage = () => document.documentElement.lang || 'pl';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
 // Each entry links to the original file page for provenance and license.
