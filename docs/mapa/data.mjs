@@ -1,3 +1,4 @@
+import { peruExtraCases, peruExtraPlaces } from './cases-peru-extra.mjs?v=20261215';
 import { ecuadorCases, ecuadorPlaces } from './cases-ecuador.mjs?v=20261215';
 import { colombiaExtraCases, colombiaExtraPlaces } from './cases-colombia-extra.mjs?v=20261215';
 import { venezuelaCases, venezuelaPlaces } from './cases-venezuela.mjs?v=20261215';
@@ -161,6 +162,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...peruExtraCases,
     ...ecuadorCases,
     ...colombiaExtraCases,
     ...venezuelaCases,
