@@ -1,3 +1,4 @@
+import { trinidadTobagoCases, trinidadTobagoPlaces } from './cases-trinidad-tobago.mjs?v=20261215';
 import { barbadosCases, barbadosPlaces } from './cases-barbados.mjs?v=20261215';
 import { puertoRicoCases, puertoRicoPlaces } from './cases-puerto-rico.mjs?v=20261215';
 import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
@@ -14,6 +15,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    TT: { pl: 'Trynidad i Tobago' },
     BB: { pl: 'Barbados' },
     PR: { pl: 'Portoryko' },
     HT: { pl: 'Haiti' },
@@ -136,6 +138,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...trinidadTobagoPlaces,
     ...barbadosPlaces,
     ...puertoRicoPlaces,
     ...haitiPlaces,
@@ -152,6 +155,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...trinidadTobagoCases,
     ...barbadosCases,
     ...puertoRicoCases,
     ...haitiCases,
