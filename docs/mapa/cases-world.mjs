@@ -1,4 +1,5 @@
 export const internationalPlaces = {
+  "us-san-diego": {"country": "US", "name": {"pl": "San Diego"}, "center": [32.72, -117.16]},
   "ru-krasnodar": {"country":"RU","name":{"pl":"Krasnodar","ru":"Краснодар"},"center":[45.04,38.98]},
   "ru-chernyakhovsk": {"country":"RU","name":{"pl":"Czerniachowsk","ru":"Черняховск"},"center":[54.63,21.82]},
   "ru-prokopyevsk": {"country":"RU","name":{"pl":"Prokopjewsk","ru":"Прокопьевск"},"center":[53.91,86.72]},
@@ -275,6 +276,7 @@ export const internationalPlaces = {
 };
 
 export const internationalCases = [
+  {"id": "int-Fvz-8wD8A7Y", "place": "us-san-diego", "category": "kidnapping", "years": [1978], "status": "resolved", "episode": {"platform": "YouTube", "url": "https://www.youtube.com/watch?v=Fvz-8wD8A7Y"}, "text": {"pl": {"title": "Sprawa Mary Vincent", "summary": "W 1978 r. w hrabstwie Stanislaus w Kalifornii Lawrence Singleton uprowadził i ciężko ranił 15-letnią Mary Vincent. Dziewczyna przeżyła. W 1979 r. sąd skazał Singletona m.in. za uprowadzenie i usiłowanie zabójstwa. Pinezka wskazuje San Diego, gdzie sąd wymierzył karę."}}, "source": ["Raport kalifornijski w archiwum Departamentu Sprawiedliwości USA", "https://www.ojp.gov/pdffiles1/Digitization/113523NCJRS.pdf#page=6"], "statusSource": ["Sąd Apelacyjny Kalifornii – McCarthy v. Superior Court", "https://law.justia.com/cases/california/court-of-appeal/3d/191/1023.html"]},
   {"id":"ru-krasnodar-1996","place":"ru-krasnodar","category":"homicide","years":[1996],"status":"resolved","text":{"pl":{"title":"Zabójstwo na zlecenie w Krasnodarze","summary":"1 grudnia zastrzelono 36-letniego mieszkańca miasta. Według ustaleń sądu Giennadij Rybakow zorganizował zabójstwo w związku ze sporem finansowym, a Aleksandr Arakielan je wykonał."}},"source":["Komunikat prokuratury","https://epp.genproc.gov.ru/ru/proc_23/mass-media/news/main/e3164112/"]},
   {"id":"ru-chernyakhovsk-2025","place":"ru-chernyakhovsk","category":"homicide","years":[2025],"status":"resolved","text":{"pl":{"title":"Śmiertelne pobicie dziecka w Czerniachowsku","summary":"Chłopiec zmarł po pobiciu w domu. W 2026 r. sąd wymierzył ojczymowi karę dożywocia, a matce dziecka karę sześciu lat więzienia."}},"source":["Kommersant","https://www.kommersant.ru/doc/8878034"]},
   {"id":"ru-prokopyevsk-2025","place":"ru-prokopyevsk","category":"homicide","years":[2025],"status":"resolved","text":{"pl":{"title":"Zabójstwo kobiety w Prokopjewsku","summary":"1 grudnia w mieszkaniu zabito kobietę. W 2026 r. sąd uznał dwoje nastolatków, w tym córkę ofiary, za winnych zabójstwa."}},"source":["Komunikat prokuratury","https://epp.genproc.gov.ru/ru/proc_42/mass-media/news/main/e8245902/ oraz"]},
