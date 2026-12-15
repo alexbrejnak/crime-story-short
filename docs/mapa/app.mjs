@@ -1,7 +1,7 @@
 import {newsTranslation} from './news-i18n.mjs?v=2';
 import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=3';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
-import { catalog } from './data.mjs?v=barbados-20261215-1';
+import { catalog } from './data.mjs?v=trinidad-tobago-20261215-1';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
 
 const locale = document.documentElement.lang;
