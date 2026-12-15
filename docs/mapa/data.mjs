@@ -1,3 +1,4 @@
+import { libyaCases, libyaPlaces } from './cases-libya.mjs?v=20261215';
 import { italyExtraCases, italyExtraPlaces } from './cases-italy-extra.mjs?v=20261215';
 import { antarcticaExtraCases, antarcticaExtraPlaces } from './cases-antarctica-extra.mjs?v=20261215';
 import { falklandsCases, falklandsPlaces } from './cases-falklands.mjs?v=20261215';
@@ -28,6 +29,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    LY: { pl: 'Libia' },
     FK: { pl: 'Falklandy', en: 'Falkland Islands' },
     UY: { pl: 'Urugwaj' },
     PY: { pl: 'Paragwaj' },
@@ -156,6 +158,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...libyaPlaces,
     ...italyExtraPlaces,
     ...antarcticaExtraPlaces,
     ...falklandsPlaces,
@@ -186,6 +189,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...libyaCases,
     ...italyExtraCases,
     ...antarcticaExtraCases,
     ...falklandsCases,
