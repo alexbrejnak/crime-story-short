@@ -628,3 +628,658 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "by-veronika-cherkasova-2004-city": {
+    "country": "BY",
+    "name": {
+      "pl": "Mińsk (orientacyjnie)"
+    },
+    "center": [
+      53.9,
+      27.56
+    ]
+  },
+  "kz-altynbek-sarsenbaev-2006-city": {
+    "country": "KZ",
+    "name": {
+      "pl": "Okolice Ałmaty (orientacyjnie)"
+    },
+    "center": [
+      43.24,
+      76.92
+    ]
+  },
+  "kg-alisher-saipov-2007-city": {
+    "country": "KG",
+    "name": {
+      "pl": "Osz (orientacyjnie)"
+    },
+    "center": [
+      40.53,
+      72.8
+    ]
+  },
+  "tj-khushvakht-haydarsho-1994-city": {
+    "country": "TJ",
+    "name": {
+      "pl": "Duszanbe (orientacyjnie)"
+    },
+    "center": [
+      38.56,
+      68.78
+    ]
+  },
+  "uz-mark-weil-2007-city": {
+    "country": "UZ",
+    "name": {
+      "pl": "Taszkent (orientacyjnie)"
+    },
+    "center": [
+      41.31,
+      69.28
+    ]
+  },
+  "am-parliament-yerevan-1999-city": {
+    "country": "AM",
+    "name": {
+      "pl": "Erywań (orientacyjnie)"
+    },
+    "center": [
+      40.19,
+      44.51
+    ]
+  },
+  "ni-carlos-guadamuz-2004-city": {
+    "country": "NI",
+    "name": {
+      "pl": "Managua (orientacyjnie)"
+    },
+    "center": [
+      12.12,
+      -86.25
+    ]
+  },
+  "do-orlando-martinez-howley-1975-city": {
+    "country": "DO",
+    "name": {
+      "pl": "Santo Domingo (orientacyjnie)"
+    },
+    "center": [
+      18.46,
+      -69.92
+    ]
+  },
+  "mv-yameen-rasheed-2017-city": {
+    "country": "MV",
+    "name": {
+      "pl": "Malé (orientacyjnie)"
+    },
+    "center": [
+      4.175,
+      73.51
+    ]
+  },
+  "la-sombath-somphone-2012-city": {
+    "country": "LA",
+    "name": {
+      "pl": "Wientian (orientacyjnie)"
+    },
+    "center": [
+      17.97,
+      102.61
+    ]
+  },
+  "rw-andre-kagwa-rwisereka-2010-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Okolice Butare (Huye) (orientacyjnie)"
+    },
+    "center": [
+      -2.6,
+      29.74
+    ]
+  },
+  "bi-ernest-manirumva-2009-city": {
+    "country": "BI",
+    "name": {
+      "pl": "Bużumbura (orientacyjnie)"
+    },
+    "center": [
+      -3.38,
+      29.36
+    ]
+  },
+  "cd-chebeya-bazana-2010-city": {
+    "country": "CD",
+    "name": {
+      "pl": "Kinszasa (orientacyjnie)"
+    },
+    "center": [
+      -4.32,
+      15.31
+    ]
+  },
+  "ss-isaiah-abraham-2012-city": {
+    "country": "SS",
+    "name": {
+      "pl": "Dżuba – Gudele (orientacyjnie)"
+    },
+    "center": [
+      4.86,
+      31.52
+    ]
+  },
+  "ao-alberto-chakussanga-2010-city": {
+    "country": "AO",
+    "name": {
+      "pl": "Luanda – Viana (orientacyjnie)"
+    },
+    "center": [
+      -8.9,
+      13.37
+    ]
+  },
+  "gn-aissatou-boiro-2012-city": {
+    "country": "GN",
+    "name": {
+      "pl": "Konakry (orientacyjnie)"
+    },
+    "center": [
+      9.54,
+      -13.68
+    ]
+  },
+  "lr-tyron-brown-2018-city": {
+    "country": "LR",
+    "name": {
+      "pl": "Paynesville (orientacyjnie)"
+    },
+    "center": [
+      6.29,
+      -10.7
+    ]
+  },
+  "mk-vanja-gjorcevska-2023-city": {
+    "country": "MK",
+    "name": {
+      "pl": "Skopje (orientacyjnie)"
+    },
+    "center": [
+      41.998,
+      21.43
+    ]
+  },
+  "ba-jozo-leutar-1999-city": {
+    "country": "BA",
+    "name": {
+      "pl": "Sarajewo (orientacyjnie)"
+    },
+    "center": [
+      43.86,
+      18.41
+    ]
+  },
+  "bz-henry-jemmott-2021-city": {
+    "country": "BZ",
+    "name": {
+      "pl": "San Pedro (orientacyjnie)"
+    },
+    "center": [
+      17.92,
+      -87.96
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "by-veronika-cherkasova-2004",
+    "place": "by-veronika-cherkasova-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Weroniki Czerkasowej",
+        "summary": "20 października w mieszkaniu w Mińsku zginęła dziennikarka Weronika Czerkasowa (Veronika Cherkasova). Na jej ciele stwierdzono liczne rany kłute."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2004/10/journalist-killed-in-her-apartment/"
+    ],
+    "statusNote": {
+      "pl": "W styczniu 2006 r. CPJ informował o zawieszeniu śledztwa."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2006/01/prosecutors-drop-probe-into-stabbing-death-of-jour/"
+    ]
+  },
+  {
+    "id": "kz-altynbek-sarsenbaev-2006",
+    "place": "kz-altynbek-sarsenbaev-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Ałtynbeka Sarsenbajewa i dwóch współpracowników",
+        "summary": "13 lutego pod Ałmaty odnaleziono ciała opozycyjnego polityka (Altynbek Sarsenbaev), jego kierowcy i ochroniarza. Wszyscy trzej zostali zastrzeleni."
+      }
+    },
+    "source": [
+      "Radio Free Europe/Radio Liberty",
+      "https://www.rferl.org/amp/1065719.html"
+    ],
+    "statusNote": {
+      "pl": "W sierpniu 2006 r. zapadł wyrok skazujący w sprawie potrójnego zabójstwa."
+    },
+    "statusSource": [
+      "Radio Free Europe/Radio Liberty",
+      "https://www.rferl.org/a/1070961.html"
+    ]
+  },
+  {
+    "id": "kg-alisher-saipov-2007",
+    "place": "kg-alisher-saipov-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Aliszera Saipowa",
+        "summary": "24 października w centrum Oszu zastrzelono redaktora uzbeckojęzycznego tygodnika „Siyosat”. Alisher Saipov współpracował też z innymi mediami w regionie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/alisher-saipov/"
+    ]
+  },
+  {
+    "id": "tj-khushvakht-haydarsho-1994",
+    "place": "tj-khushvakht-haydarsho-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dziennikarza „Jumhuriyat”",
+        "summary": "18 maja w pobliżu domu w Duszanbe zastrzelony został Khushvakht Haydarsho, sekretarz redakcji tadżyckiego dziennika „Jumhuriyat”."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2003/08/cpj-requests-information-on-29-murdered-journalist/amp/"
+    ]
+  },
+  {
+    "id": "uz-mark-weil-2007",
+    "place": "uz-mark-weil-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Marka Weila",
+        "summary": "6 września przed swoim domem w Taszkencie został zaatakowany założyciel teatru Ilchom (Ilkhom). Reżyser zmarł następnego dnia."
+      }
+    },
+    "source": [
+      "Radio Free Europe/Radio Liberty",
+      "https://www.rferl.org/amp/1079618.html"
+    ],
+    "statusNote": {
+      "pl": "Za śmierć reżysera skazano trzech mężczyzn."
+    },
+    "statusSource": [
+      "Refugee Review Tribunal, Australia",
+      "https://www.ecoi.net/en/file/local/1127445/1788_1340308635_uzb38621.pdf#page=1"
+    ]
+  },
+  {
+    "id": "am-parliament-yerevan-1999",
+    "place": "am-parliament-yerevan-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na parlament Armenii",
+        "summary": "27 października napastnicy otworzyli ogień w parlamencie w Erywaniu. Wśród ośmiu zabitych byli premier Wazgen Sarkisjan i przewodniczący parlamentu Karen Demirczian. W 2003 r. skazano siedem osób."
+      }
+    },
+    "source": [
+      "Radio Free Europe/Radio Liberty",
+      "https://www.rferl.org/amp/Accomplice_To_Armenian_Parliament_Shootings_Dies_In_Prison/2045151.html"
+    ]
+  },
+  {
+    "id": "ni-carlos-guadamuz-2004",
+    "place": "ni-carlos-guadamuz-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Carlosa José Guadamuza",
+        "summary": "10 lutego w Managui zastrzelono prowadzącego program w telewizji Canal 23. Carlos José Guadamuz właśnie przyjechał do pracy."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/es/2004/02/asesinan-a-periodista-nicarag%C3%BCense-frente-a-instal/"
+    ],
+    "statusNote": {
+      "pl": "Sprawcę skazano na 21 lat więzienia. W 2008 r. CPJ poinformował o jego warunkowym zwolnieniu ze względów zdrowotnych."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2008/03/journalists-murderer-released-on-medical-parole/?noamp=mobile"
+    ]
+  },
+  {
+    "id": "do-orlando-martinez-howley-1975",
+    "place": "do-orlando-martinez-howley-1975-city",
+    "years": [
+      1975
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Orlanda Martíneza Howleya",
+        "summary": "17 marca dziennikarz Orlando Martínez Howley został zastrzelony przy alei José Contreras niedaleko uniwersytetu. W 2007 r. sąd apelacyjny wymierzył sprawcom kary więzienia."
+      }
+    },
+    "source": [
+      "Diario Libre",
+      "https://www.diariolibre.com/actualidad/sucesos/hace-45-anos-que-mataron-a-orlando-martinez-MD17726785"
+    ]
+  },
+  {
+    "id": "mv-yameen-rasheed-2017",
+    "place": "mv-yameen-rasheed-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Yameena Rasheeda",
+        "summary": "23 kwietnia na klatce schodowej domu w Malé zaatakowano blogera Yameena Rasheeda. Zmarł w szpitalu. W styczniu 2022 r. sąd skazał dwóch mężczyzn na dożywocie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/yameen-rasheed/"
+    ]
+  },
+  {
+    "id": "la-sombath-somphone-2012",
+    "place": "la-sombath-somphone-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Sombatha Somphone’a",
+        "summary": "15 grudnia działacz społeczny Sombath Somphone wracał z biura do domu. Kamera zarejestrowała, jak zatrzymano go przy policyjnym punkcie kontrolnym w Wientianie. Do domu nie dotarł."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2013/06/14/laos-end-cover-activists-disappearance"
+    ]
+  },
+  {
+    "id": "rw-andre-kagwa-rwisereka-2010",
+    "place": "rw-andre-kagwa-rwisereka-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć André Kagwy Rwisereki",
+        "summary": "14 lipca pod Butare znaleziono ciało wiceprzewodniczącego opozycyjnej partii Zielonych. Dwa dni wcześniej André Kagwa Rwisereka był widziany wieczorem. Human Rights Watch zaapelowała o niezależną sekcję zwłok."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2010/07/21/rwanda-allow-independent-autopsy-opposition-politician"
+    ]
+  },
+  {
+    "id": "bi-ernest-manirumva-2009",
+    "place": "bi-ernest-manirumva-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Ernesta Manirumvy",
+        "summary": "9 kwietnia napastnicy wtargnęli do domu działacza antykorupcyjnego w Bużumburze. Ernest Manirumva zginął od ciosów nożem. Na miejscu znaleziono porozrzucane dokumenty."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2009/04/16/burundi-find-killers-anti-corruption-activist"
+    ],
+    "statusNote": {
+      "pl": "W 2012 r. sąd skazał 14 osób. Organizacje praw człowieka wskazały, że nie zbadano wszystkich tropów."
+    },
+    "statusSource": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2012/05/23/burundi-verdict-activists-killing-fails-deliver-justice"
+    ]
+  },
+  {
+    "id": "cd-chebeya-bazana-2010",
+    "place": "cd-chebeya-bazana-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Floriberta Chebeyi i Fidèle’a Bazany",
+        "summary": "1 czerwca obrońca praw człowieka Floribert Chebeya pojechał do siedziby policji w Kinszasie. Nazajutrz policja poinformowała o znalezieniu jego ciała w samochodzie. Zginął również kierowca Fidèle Bazana."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2016/12/16/dr-congo-profiles-individuals-sanctioned-eu-and-us"
+    ],
+    "statusNote": {
+      "pl": "W maju 2022 r. sąd wojskowy utrzymał w mocy wyroki skazujące dwóch funkcjonariuszy."
+    },
+    "statusSource": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2022/05/12/first-step-justice-dr-congo"
+    ]
+  },
+  {
+    "id": "ss-isaiah-abraham-2012",
+    "place": "ss-isaiah-abraham-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo publicysty w Gudele",
+        "summary": "5 grudnia w Gudele na przedmieściach Dżuby zastrzelono autora komentarzy politycznych. Isaiah Diing Abraham Chan Awuol współpracował m.in. z portalem „Sudan Tribune”."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2012/12/south-sudan-should-investigate-columnists-murder/"
+    ]
+  },
+  {
+    "id": "ao-alberto-chakussanga-2010",
+    "place": "ao-alberto-chakussanga-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Alberta Gravesa Chakussangi",
+        "summary": "We wrześniu rodzina znalazła w domu w dzielnicy Viana ciało radiowca. Alberto Graves Chakussanga miał ranę postrzałową pleców."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2010/09/angolan-radio-presenter-gunned-down/"
+    ]
+  },
+  {
+    "id": "gn-aissatou-boiro-2012",
+    "place": "gn-aissatou-boiro-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Aïssatou Boiro",
+        "summary": "9 listopada dyrektorka skarbu państwa wracała z pracy w Konakry. Według świadków napastnicy w wojskowych mundurach zastrzelili ją w samochodzie."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2012/11/16/guinea-ensure-justice-treasury-chiefs-death"
+    ],
+    "statusNote": {
+      "pl": "4 lutego 2019 r. sąd w Dixinn ogłosił wyroki w tej sprawie. Wśród orzeczonych kar było dożywocie."
+    },
+    "statusSource": [
+      "Guinéenews",
+      "https://guineenews.org/2019/02/04/justice-de-lourdes-peines-dans-le-proces-sur-lassassinat-de-mme-boiro/"
+    ]
+  },
+  {
+    "id": "lr-tyron-brown-2018",
+    "place": "lr-tyron-brown-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Tyrona Browna",
+        "summary": "16 kwietnia przed domem w Paynesville pod Monrovią znaleziono ciało pracownika Super Communications. Tyron Brown pracował jako operator kamery i montażysta."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2018/04/journalist-found-stabbed-and-killed-in-liberia/"
+    ],
+    "statusNote": {
+      "pl": "W marcu 2020 r. sąd skazał sprawcę na dożywocie."
+    },
+    "statusSource": [
+      "Liberia Public Radio",
+      "https://liberiapublicradio.com/2020/03/28/journalist-killer-jails-for-life/"
+    ]
+  },
+  {
+    "id": "mk-vanja-gjorcevska-2023",
+    "place": "mk-vanja-gjorcevska-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie i zabójstwo Vanji Gjorčevskiej",
+        "summary": "W listopadzie uprowadzono i zabito 14-letnią Vanję Gjorčevską. W tym samym postępowaniu sąd rozpatrywał także zabójstwo Pančego Žežovskiego. Sąd apelacyjny w Skopje utrzymał cztery wyroki dożywocia."
+      }
+    },
+    "source": [
+      "Metla.mk",
+      "https://metla.mk/en/news/vanja-father-appeal-verdict/"
+    ]
+  },
+  {
+    "id": "ba-jozo-leutar-1999",
+    "place": "ba-jozo-leutar-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Joza Leutara w zamachu w Sarajewie",
+        "summary": "16 marca w Sarajewie eksplodował samochód, którym jechał Jozo Leutar, wiceminister spraw wewnętrznych Federacji Bośni i Hercegowiny. Zmarł 28 marca wskutek odniesionych obrażeń."
+      }
+    },
+    "source": [
+      "Biuro Wysokiego Przedstawiciela w Bośni i Hercegowinie",
+      "https://www.ohr.int/ohr_archive/human-rights-report-march-1999/?print=pdf#page=1"
+    ],
+    "statusNote": {
+      "pl": "W 25. rocznicę zamachu agencja Patria informowała, że sprawcy pozostawali bezkarni."
+    },
+    "statusSource": [
+      "Patria",
+      "https://nap.ba/en/post/proslo-je-25-godina-od-atentata-na-jozu-leutara-njegovi-egzekutori-nikada-nisu-procesuirani"
+    ]
+  },
+  {
+    "id": "bz-henry-jemmott-2021",
+    "place": "bz-henry-jemmott-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Henry’ego Jemmotta na pomoście",
+        "summary": "28 maja na pomoście w San Pedro zginął od postrzału policjant Henry Jemmott. W kwietniu 2023 r. Jasmine Hartin przyznała się do nieumyślnego spowodowania jego śmierci."
+      }
+    },
+    "source": [
+      "News 5 Belize",
+      "https://archive.channel5belize.com/archives/251564"
+    ],
+    "statusNote": {
+      "pl": "W 2023 r. sąd w Belize wymierzył jej grzywnę i nakazał wykonanie 300 godzin prac społecznych."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/jun/01/jasmine-hartin-socialite-fined-belize-police-officer-henry-jemmott-manslaughter-by-negligence"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 1431,
+  "count": 1451,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -279,6 +279,19 @@
       ]
     },
     {
+      "id": "am-parliament-yerevan-1999",
+      "place": "am-parliament-yerevan-1999-city",
+      "country": "AM",
+      "years": [
+        1999
+      ],
+      "title": "Atak na parlament Armenii",
+      "source": [
+        "Radio Free Europe/Radio Liberty",
+        "https://www.rferl.org/amp/Accomplice_To_Armenian_Parliament_Shootings_Dies_In_Prison/2045151.html"
+      ]
+    },
+    {
       "id": "amber-gold",
       "place": "pl-gdansk",
       "country": "PL",
@@ -358,6 +371,19 @@
       "source": [
         "ABC News",
         "https://www.abc.net.au/news/2003-11-26/camden-ripper-gets-life-for-london-murders/1515020"
+      ]
+    },
+    {
+      "id": "ao-alberto-chakussanga-2010",
+      "place": "ao-alberto-chakussanga-2010-city",
+      "country": "AO",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Alberta Gravesa Chakussangi",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2010/09/angolan-radio-presenter-gunned-down/"
       ]
     },
     {
@@ -883,6 +909,19 @@
       ]
     },
     {
+      "id": "ba-jozo-leutar-1999",
+      "place": "ba-jozo-leutar-1999-city",
+      "country": "BA",
+      "years": [
+        1999
+      ],
+      "title": "Śmierć Joza Leutara w zamachu w Sarajewie",
+      "source": [
+        "Biuro Wysokiego Przedstawiciela w Bośni i Hercegowinie",
+        "https://www.ohr.int/ohr_archive/human-rights-report-march-1999/?print=pdf#page=1"
+      ]
+    },
+    {
       "id": "bakow-stalowowolski-potrojne-zabojstwo-2023",
       "place": "pl-bakow-stalowowolski",
       "country": "PL",
@@ -1221,6 +1260,19 @@
       "source": [
         "Bahrain Mirror – komunikat sądownictwa wojskowego",
         "https://bahrainmirror.com/en/news/37332.html"
+      ]
+    },
+    {
+      "id": "bi-ernest-manirumva-2009",
+      "place": "bi-ernest-manirumva-2009-city",
+      "country": "BI",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo Ernesta Manirumvy",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2009/04/16/burundi-find-killers-anti-corruption-activist"
       ]
     },
     {
@@ -1653,6 +1705,19 @@
       ]
     },
     {
+      "id": "by-veronika-cherkasova-2004",
+      "place": "by-veronika-cherkasova-2004-city",
+      "country": "BY",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo Weroniki Czerkasowej",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2004/10/journalist-killed-in-her-apartment/"
+      ]
+    },
+    {
       "id": "bytom-zabojstwo-kobiety-2000",
       "place": "pl-bytom",
       "country": "PL",
@@ -1663,6 +1728,19 @@
       "source": [
         "Prokuratura Okręgowa w Katowicach",
         "https://www.gov.pl/web/po-katowice/prawomocny-wyrok-skazujacy-za-zabojstwo-z-2000-roku"
+      ]
+    },
+    {
+      "id": "bz-henry-jemmott-2021",
+      "place": "bz-henry-jemmott-2021-city",
+      "country": "BZ",
+      "years": [
+        2021
+      ],
+      "title": "Śmierć Henry’ego Jemmotta na pomoście",
+      "source": [
+        "News 5 Belize",
+        "https://archive.channel5belize.com/archives/251564"
       ]
     },
     {
@@ -1832,6 +1910,19 @@
       "source": [
         "Studium historyczne, Dialnet",
         "https://dialnet.unirioja.es/descarga/articulo/5166646.pdf#page=7"
+      ]
+    },
+    {
+      "id": "cd-chebeya-bazana-2010",
+      "place": "cd-chebeya-bazana-2010-city",
+      "country": "CD",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Floriberta Chebeyi i Fidèle’a Bazany",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2016/12/16/dr-congo-profiles-individuals-sanctioned-eu-and-us"
       ]
     },
     {
@@ -3332,6 +3423,19 @@
       ]
     },
     {
+      "id": "do-orlando-martinez-howley-1975",
+      "place": "do-orlando-martinez-howley-1975-city",
+      "country": "DO",
+      "years": [
+        1975
+      ],
+      "title": "Zabójstwo Orlanda Martíneza Howleya",
+      "source": [
+        "Diario Libre",
+        "https://www.diariolibre.com/actualidad/sucesos/hace-45-anos-que-mataron-a-orlando-martinez-MD17726785"
+      ]
+    },
+    {
       "id": "donald-harvey",
       "place": "us-cincinnati",
       "country": "US",
@@ -4640,6 +4744,19 @@
       "source": [
         "The Point – okoliczności zamachu w Kanifing",
         "https://thepoint.gm/africa/gambia/article/tribute-deyda-fifteen-years-on-and-still-waiting-for-justice"
+      ]
+    },
+    {
+      "id": "gn-aissatou-boiro-2012",
+      "place": "gn-aissatou-boiro-2012-city",
+      "country": "GN",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo Aïssatou Boiro",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2012/11/16/guinea-ensure-justice-treasury-chiefs-death"
       ]
     },
     {
@@ -7958,6 +8075,19 @@
       ]
     },
     {
+      "id": "kg-alisher-saipov-2007",
+      "place": "kg-alisher-saipov-2007-city",
+      "country": "KG",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Aliszera Saipowa",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/alisher-saipov/"
+      ]
+    },
+    {
       "id": "kh-phnom-penh-kem-ley-2016",
       "place": "kh-phnom-penh",
       "country": "KH",
@@ -8205,6 +8335,32 @@
       ]
     },
     {
+      "id": "kz-altynbek-sarsenbaev-2006",
+      "place": "kz-altynbek-sarsenbaev-2006-city",
+      "country": "KZ",
+      "years": [
+        2006
+      ],
+      "title": "Śmierć Ałtynbeka Sarsenbajewa i dwóch współpracowników",
+      "source": [
+        "Radio Free Europe/Radio Liberty",
+        "https://www.rferl.org/amp/1065719.html"
+      ]
+    },
+    {
+      "id": "la-sombath-somphone-2012",
+      "place": "la-sombath-somphone-2012-city",
+      "country": "LA",
+      "years": [
+        2012
+      ],
+      "title": "Zaginięcie Sombatha Somphone’a",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2013/06/14/laos-end-cover-activists-disappearance"
+      ]
+    },
+    {
       "id": "lam-kor-wan",
       "place": "hk-lam-kor-wan",
       "country": "HK",
@@ -8388,6 +8544,19 @@
       "source": [
         "Prokuratura Okręgowa w Łodzi",
         "https://www.gov.pl/web/po-lodz/kradziez-74-dziel-sztuki-w-lodzi-osmiu-podejrzanych-z-zarzutami-siedmiu-trafilo-do-aresztu"
+      ]
+    },
+    {
+      "id": "lr-tyron-brown-2018",
+      "place": "lr-tyron-brown-2018-city",
+      "country": "LR",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Tyrona Browna",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2018/04/journalist-found-stabbed-and-killed-in-liberia/"
       ]
     },
     {
@@ -9089,6 +9258,19 @@
       ]
     },
     {
+      "id": "mk-vanja-gjorcevska-2023",
+      "place": "mk-vanja-gjorcevska-2023-city",
+      "country": "MK",
+      "years": [
+        2023
+      ],
+      "title": "Porwanie i zabójstwo Vanji Gjorčevskiej",
+      "source": [
+        "Metla.mk",
+        "https://metla.mk/en/news/vanja-father-appeal-verdict/"
+      ]
+    },
+    {
       "id": "ml-ghislaine-dupont-2013",
       "place": "ml-ghislaine-dupont-2013-city",
       "country": "ML",
@@ -9195,6 +9377,19 @@
       "source": [
         "RTÉ – uniewinnienie oskarżonych",
         "https://www.rte.ie/news/2012/0712/328858-michaela-mcareavey-jury-expected-to-retire/"
+      ]
+    },
+    {
+      "id": "mv-yameen-rasheed-2017",
+      "place": "mv-yameen-rasheed-2017-city",
+      "country": "MV",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Yameena Rasheeda",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/yameen-rasheed/"
       ]
     },
     {
@@ -9692,6 +9887,19 @@
       "source": [
         "Amnesty International – relacja po zamachu (PDF)",
         "https://www.amnesty.org/es/wp-content/uploads/2021/06/afr440091996en.pdf#page=1"
+      ]
+    },
+    {
+      "id": "ni-carlos-guadamuz-2004",
+      "place": "ni-carlos-guadamuz-2004-city",
+      "country": "NI",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo Carlosa José Guadamuza",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/es/2004/02/asesinan-a-periodista-nicarag%C3%BCense-frente-a-instal/"
       ]
     },
     {
@@ -13241,6 +13449,19 @@
       ]
     },
     {
+      "id": "rw-andre-kagwa-rwisereka-2010",
+      "place": "rw-andre-kagwa-rwisereka-2010-city",
+      "country": "RW",
+      "years": [
+        2010
+      ],
+      "title": "Śmierć André Kagwy Rwisereki",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2010/07/21/rwanda-allow-independent-autopsy-opposition-politician"
+      ]
+    },
+    {
       "id": "rzeszow-wlamanie-jubiler-2025",
       "place": "pl-rzeszow",
       "country": "PL",
@@ -15037,6 +15258,19 @@
       ]
     },
     {
+      "id": "ss-isaiah-abraham-2012",
+      "place": "ss-isaiah-abraham-2012-city",
+      "country": "SS",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo publicysty w Gudele",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2012/12/south-sudan-should-investigate-columnists-murder/"
+      ]
+    },
+    {
       "id": "stanislaw-pyjas",
       "place": "pl-krakow",
       "country": "PL",
@@ -15330,6 +15564,19 @@
       "source": [
         "Sąd Najwyższy Wirginii, Spencer v. Commonwealth",
         "https://law.justia.com/cases/virginia/supreme-court/1989/890579-1.html"
+      ]
+    },
+    {
+      "id": "tj-khushvakht-haydarsho-1994",
+      "place": "tj-khushvakht-haydarsho-1994-city",
+      "country": "TJ",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo dziennikarza „Jumhuriyat”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2003/08/cpj-requests-information-on-29-murdered-journalist/amp/"
       ]
     },
     {
@@ -16181,6 +16428,19 @@
       "source": [
         "Subrayado",
         "https://www.subrayado.com.uy/asesino-valeria-sosa-fue-condenado-16-anos-carcel-n802944"
+      ]
+    },
+    {
+      "id": "uz-mark-weil-2007",
+      "place": "uz-mark-weil-2007-city",
+      "country": "UZ",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Marka Weila",
+      "source": [
+        "Radio Free Europe/Radio Liberty",
+        "https://www.rferl.org/amp/1079618.html"
       ]
     },
     {
