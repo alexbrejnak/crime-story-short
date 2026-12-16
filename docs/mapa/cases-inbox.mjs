@@ -9072,3 +9072,616 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "gb-birmingham-six-1974-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Birmingham (orientacyjnie)"
+    },
+    "center": [
+      52.48,
+      -1.902
+    ]
+  },
+  "gb-guildford-four-1974-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Guildford (orientacyjnie)"
+    },
+    "center": [
+      51.236,
+      -0.571
+    ]
+  },
+  "gb-sally-clark-1996-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Chester, sąd pierwszej instancji (orientacyjnie)"
+    },
+    "center": [
+      53.19,
+      -2.89
+    ]
+  },
+  "gb-angela-cannings-1991-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Salisbury, miasto zamieszkania (orientacyjnie)"
+    },
+    "center": [
+      51.069,
+      -1.795
+    ]
+  },
+  "gb-stefan-kiszko-lesley-molseed-1975-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Rochdale (orientacyjnie)"
+    },
+    "center": [
+      53.616,
+      -2.156
+    ]
+  },
+  "gb-andrew-malkinson-2003-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Salford (orientacyjnie)"
+    },
+    "center": [
+      53.487,
+      -2.291
+    ]
+  },
+  "au-kathleen-folbigg-1989-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney, sąd apelacyjny (orientacyjnie)"
+    },
+    "center": [
+      -33.87,
+      151.21
+    ]
+  },
+  "au-gordon-wood-caroline-byrne-1995-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney, The Gap (orientacyjnie)"
+    },
+    "center": [
+      -33.842,
+      151.283
+    ]
+  },
+  "au-david-eastman-colin-winchester-1989-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Canberra (orientacyjnie)"
+    },
+    "center": [
+      -35.28,
+      149.13
+    ]
+  },
+  "au-azaria-lindy-chamberlain-1980-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Okolice Uluru (orientacyjnie)"
+    },
+    "center": [
+      -25.34,
+      131.035
+    ]
+  },
+  "nz-alan-hall-arthur-easton-1985-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Papakura (orientacyjnie)"
+    },
+    "center": [
+      -37.064,
+      174.943
+    ]
+  },
+  "ca-steven-truscott-lynne-harper-1959-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Clinton, Ontario (orientacyjnie)"
+    },
+    "center": [
+      43.617,
+      -81.54
+    ]
+  },
+  "ca-david-milgaard-gail-miller-1969-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Saskatoon (orientacyjnie)"
+    },
+    "center": [
+      52.13,
+      -106.67
+    ]
+  },
+  "us-glynn-simmons-carolyn-rogers-1974-city": {
+    "country": "US",
+    "name": {
+      "pl": "Edmond, Oklahoma (orientacyjnie)"
+    },
+    "center": [
+      35.653,
+      -97.478
+    ]
+  },
+  "us-anthony-broadwater-alice-sebold-1981-city": {
+    "country": "US",
+    "name": {
+      "pl": "Syracuse, Nowy Jork (orientacyjnie)"
+    },
+    "center": [
+      43.048,
+      -76.147
+    ]
+  },
+  "us-ronald-cotton-thompson-1984-city": {
+    "country": "US",
+    "name": {
+      "pl": "Burlington, Karolina Północna (orientacyjnie)"
+    },
+    "center": [
+      36.096,
+      -79.438
+    ]
+  },
+  "us-darryl-hunt-deborah-sykes-1984-city": {
+    "country": "US",
+    "name": {
+      "pl": "Winston-Salem (orientacyjnie)"
+    },
+    "center": [
+      36.1,
+      -80.245
+    ]
+  },
+  "us-james-bain-1974-city": {
+    "country": "US",
+    "name": {
+      "pl": "Lake Wales, Floryda (orientacyjnie)"
+    },
+    "center": [
+      27.901,
+      -81.586
+    ]
+  },
+  "us-damon-thibodeaux-crystal-champagne-1996-city": {
+    "country": "US",
+    "name": {
+      "pl": "Marrero, Luizjana (orientacyjnie)"
+    },
+    "center": [
+      29.9,
+      -90.1
+    ]
+  },
+  "us-archie-williams-1982-city": {
+    "country": "US",
+    "name": {
+      "pl": "Baton Rouge, Luizjana (orientacyjnie)"
+    },
+    "center": [
+      30.45,
+      -91.187
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-birmingham-six-1974",
+    "place": "gb-birmingham-six-1974-city",
+    "years": [
+      1974,
+      1991
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Szóstka z Birmingham i zamachy w dwóch pubach",
+        "summary": "21 listopada 1974 r. w dwóch pubach w Birmingham zginęło 21 osób. Sześciu mężczyzn spędziło w więzieniu ponad 16 lat, zanim w 1991 r. sąd uchylił ich wyroki."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2025/oct/30/uk-government-public-inquiry-birmingham-pub-bombings"
+    ]
+  },
+  {
+    "id": "gb-guildford-four-1974",
+    "place": "gb-guildford-four-1974-city",
+    "years": [
+      1974,
+      1989
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Czwórka z Guildford – uchylenie wyroków",
+        "summary": "Carole Richardson, Gerry Conlon, Paddy Armstrong i Paul Hill trafili do więzienia po zamachach na puby w 1974 r. W 1989 r. sąd uchylił wyroki w sprawie eksplozji w Guildford i Woolwich."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2002/jan/16/ukcrime"
+    ]
+  },
+  {
+    "id": "gb-sally-clark-1996",
+    "place": "gb-sally-clark-1996-city",
+    "years": [
+      1996,
+      1998,
+      1999,
+      2003
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Sally Clark i nieujawnione dowody medyczne",
+        "summary": "W 1999 r. sąd w Chester skazał Sally Clark za zabójstwo jej synów, Christophera i Harry’ego. W 2003 r. sąd apelacyjny uchylił wyroki. Uznał, że zatajenie dowodów medycznych pozbawiło ją rzetelnego procesu."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2003/jan/29/1"
+    ]
+  },
+  {
+    "id": "gb-angela-cannings-1991",
+    "place": "gb-angela-cannings-1991-city",
+    "years": [
+      1991,
+      1999,
+      2003
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Angela Cannings – wyrok za śmierć dwóch synów",
+        "summary": "Jason zmarł w 1991 r., a Matthew osiem lat później. Ich matka, Angela Cannings z Salisbury, spędziła ponad 18 miesięcy w więzieniu. W grudniu 2003 r. sąd apelacyjny uchylił wyrok skazujący."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2003/dec/10/1"
+    ]
+  },
+  {
+    "id": "gb-stefan-kiszko-lesley-molseed-1975",
+    "place": "gb-stefan-kiszko-lesley-molseed-1975-city",
+    "years": [
+      1975,
+      1976
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Stefan Kiszko i zabójstwo Lesley Molseed",
+        "summary": "Lesley zaginęła w Rochdale w październiku 1975 r. Rok później za jej uprowadzenie i zabójstwo skazano Stefana Kiszkę. Postępy w badaniach kryminalistycznych pozwoliły uchylić wyrok po ponad 16 latach."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2007/oct/23/ukcrime"
+    ]
+  },
+  {
+    "id": "gb-andrew-malkinson-2003",
+    "place": "gb-andrew-malkinson-2003-city",
+    "years": [
+      2003,
+      2004,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Andrew Malkinson – uchylenie wyroku po badaniach DNA",
+        "summary": "W 2004 r. Andrew Malkinson został skazany za gwałt popełniony rok wcześniej w Salford. W lipcu 2023 r. sąd apelacyjny uchylił wyrok po analizie nowych dowodów genetycznych."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2023/jul/26/appeal-court-overturns-manchester-rape-conviction-of-man-who-spent-17-years-in-jail-andrew-malkinson"
+    ]
+  },
+  {
+    "id": "au-kathleen-folbigg-1989",
+    "place": "au-kathleen-folbigg-1989-city",
+    "years": [
+      1989,
+      1999,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kathleen Folbigg – ponowne badanie śmierci czworga dzieci",
+        "summary": "W latach 1989–1999 zmarło czworo dzieci Kathleen Folbigg. Po ponownym zbadaniu dowodów matka otrzymała ułaskawienie. W grudniu 2023 r. sąd apelacyjny Nowej Południowej Walii uchylił wyroki skazujące."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2023/dec/14/kathleen-folbiggs-convictions-for-killing-her-four-children-quashed-by-nsw-court"
+    ]
+  },
+  {
+    "id": "au-gordon-wood-caroline-byrne-1995",
+    "place": "au-gordon-wood-caroline-byrne-1995-city",
+    "years": [
+      1995,
+      2012
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Caroline Byrne i apelacja Gordona Wooda",
+        "summary": "Caroline Byrne zginęła w czerwcu 1995 r. na klifie The Gap w Sydney. Jej partner Gordon Wood spędził w więzieniu ponad trzy lata. W 2012 r. sąd uchylił wyrok za zabójstwo, krytycznie oceniając dowód z opinii eksperta oskarżenia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2015/jul/10/gordon-wood-sues-sydney-university-for-imputing-he-murdered-caroline-byrne"
+    ]
+  },
+  {
+    "id": "au-david-eastman-colin-winchester-1989",
+    "place": "au-david-eastman-colin-winchester-1989-city",
+    "years": [
+      1989,
+      2018
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "David Eastman uniewinniony w sprawie śmierci Colina Winchestera",
+        "summary": "W 1989 r. w Canberze zastrzelono wysokiego rangą funkcjonariusza policji federalnej. David Eastman spędził w więzieniu 19 lat. W ponownym procesie w 2018 r. ława przysięgłych uznała go za niewinnego."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2018-11-22/david-eastman-found-not-guilty-of-murdering-top-act-cop/10511292"
+    ]
+  },
+  {
+    "id": "au-azaria-lindy-chamberlain-1980",
+    "place": "au-azaria-lindy-chamberlain-1980-city",
+    "years": [
+      1980,
+      2012
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Azarii Chamberlain pod Uluru",
+        "summary": "W 1980 r. dziewięciotygodniowa Azaria zniknęła z namiotu. Jej matka Lindy spędziła trzy lata w więzieniu. Wyroki obojga rodziców uchylono. W 2012 r. koroner potwierdziła, że dziecko zginęło w wyniku ataku dingo."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2012/jun/12/dingo-took-baby-azaria-chamberlain"
+    ]
+  },
+  {
+    "id": "nz-alan-hall-arthur-easton-1985",
+    "place": "nz-alan-hall-arthur-easton-1985-city",
+    "years": [
+      1985,
+      2022
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Alan Hall i zabójstwo Arthura Eastona",
+        "summary": "Arthur Easton zginął we własnym domu w Papakurze w 1985 r. Alan Hall spędził w więzieniu 19 lat. W 2022 r. Sąd Najwyższy uchylił wyrok, wskazując na nieujawnienie kluczowych dowodów podczas procesu."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2022/jun/10/alan-hall-case-new-zealand-begins-unprecedented-inquiry-into-significant-miscarriage-of-justice"
+    ]
+  },
+  {
+    "id": "ca-steven-truscott-lynne-harper-1959",
+    "place": "ca-steven-truscott-lynne-harper-1959-city",
+    "years": [
+      1959,
+      2007
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Steven Truscott – wyrok śmierci dla czternastolatka",
+        "summary": "Za zabójstwo dwunastoletniej Lynne Harper w 1959 r. na karę śmierci skazano czternastoletniego Stevena Truscotta. W 2007 r., po 48 latach od skazania, sąd apelacyjny w Ontario go uniewinnił."
+      }
+    },
+    "source": [
+      "Death Penalty Information Center",
+      "https://deathpenaltyinfo.org/canadian-man-who-once-faced-death-penalty-acquitted-after-48-years"
+    ]
+  },
+  {
+    "id": "ca-david-milgaard-gail-miller-1969",
+    "place": "ca-david-milgaard-gail-miller-1969-city",
+    "years": [
+      1969,
+      1992,
+      1997
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "David Milgaard – 23 lata w więzieniu za śmierć Gail Miller",
+        "summary": "W 1969 r. w Saskatoon zamordowano Gail Miller. Skazany za tę zbrodnię David Milgaard wyszedł na wolność w 1992 r. Pięć lat później został oczyszczony z zarzutów."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/2254656/wrongfully-convicted-still-waiting-for-action-after-public-inquiries/"
+    ]
+  },
+  {
+    "id": "us-glynn-simmons-carolyn-rogers-1974",
+    "place": "us-glynn-simmons-carolyn-rogers-1974-city",
+    "years": [
+      1974,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Glynn Simmons – ponad 48 lat za kratami",
+        "summary": "Podczas napadu na sklep w Edmond w grudniu 1974 r. zginęła Carolyn Sue Rogers. Glynn Simmons spędził w więzieniu ponad 48 lat. W grudniu 2023 r. sąd formalnie potwierdził jego niewinność."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2023/dec/21/glynn-simmons-innocent-longest-wrongful-imprisonment"
+    ]
+  },
+  {
+    "id": "us-anthony-broadwater-alice-sebold-1981",
+    "place": "us-anthony-broadwater-alice-sebold-1981-city",
+    "years": [
+      1981,
+      1982,
+      2021
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Anthony Broadwater i sprawa opisana w książce „Lucky”",
+        "summary": "Alice Sebold opisała w książce gwałt, którego doświadczyła w 1981 r. Anthony Broadwater spędził w więzieniu 16 lat. W 2021 r. na wniosek prokuratury sędzia w Syracuse uchylił wyrok skazujący."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2021/nov/23/alice-sebold-1981-rape-conviction-overturned"
+    ]
+  },
+  {
+    "id": "us-ronald-cotton-thompson-1984",
+    "place": "us-ronald-cotton-thompson-1984-city",
+    "years": [
+      1984,
+      1995
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ronald Cotton – badania DNA po ponad dekadzie w więzieniu",
+        "summary": "W 1984 r. napastnik włamał się do mieszkania Jennifer Thompson i ją zgwałcił. Za ten czyn skazano Ronalda Cottona. Badania DNA wykazały jego niewinność. Oczyszczono go z zarzutów 30 czerwca 1995 r."
+      }
+    },
+    "source": [
+      "Innocence Project",
+      "https://innocenceproject.org/cases/ronald-cotton/"
+    ]
+  },
+  {
+    "id": "us-darryl-hunt-deborah-sykes-1984",
+    "place": "us-darryl-hunt-deborah-sykes-1984-city",
+    "years": [
+      1984,
+      1994,
+      2004
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Darryl Hunt i zabójstwo Deborah Sykes",
+        "summary": "W sierpniu 1984 r. na obrzeżach Winston-Salem zginęła pracownica lokalnej gazety Deborah Sykes. Choć już w 1994 r. wyniki badań DNA przemawiały na korzyść Darryla Hunta, dopiero w 2004 r. oczyszczono go z zarzutów."
+      }
+    },
+    "source": [
+      "Innocence Project",
+      "https://innocenceproject.org/cases/darryl-hunt/"
+    ]
+  },
+  {
+    "id": "us-james-bain-1974",
+    "place": "us-james-bain-1974-city",
+    "years": [
+      1974
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "James Bain – 35 lat w więzieniu za cudzy czyn",
+        "summary": "W 1974 r. James Bain usłyszał wyrok dożywocia za porwanie i gwałt na dziewięcioletnim chłopcu w Lake Wales. Po kilku odmowach uzyskał zgodę na badania DNA. Wyniki wykluczyły jego sprawstwo i Bain odzyskał wolność."
+      }
+    },
+    "source": [
+      "Innocence Project",
+      "https://innocenceproject.org/news/florida-man-is-freed-after-35-years/"
+    ]
+  },
+  {
+    "id": "us-damon-thibodeaux-crystal-champagne-1996",
+    "place": "us-damon-thibodeaux-crystal-champagne-1996-city",
+    "years": [
+      1996,
+      2012
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Damon Thibodeaux – wyrok śmierci w sprawie Crystal Champagne",
+        "summary": "W lipcu 1996 r. czternastoletnia Crystal Champagne wyszła do sklepu w Marrero i nie wróciła. Za jej zabójstwo skazano na śmierć Damona Thibodeaux. Badania DNA wykluczyły jego sprawstwo. W 2012 r. oczyszczono go z zarzutów."
+      }
+    },
+    "source": [
+      "Innocence Project",
+      "https://innocenceproject.org/cases/damon-thibodeaux/"
+    ]
+  },
+  {
+    "id": "us-archie-williams-1982",
+    "place": "us-archie-williams-1982-city",
+    "years": [
+      1982,
+      1983,
+      2019
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Archie Williams – niemal 36 lat w więzieniu",
+        "summary": "Po napaści na kobietę w Baton Rouge w grudniu 1982 r. Archie Williams został skazany na dożywocie bez możliwości zwolnienia warunkowego. W marcu 2019 r. oczyszczono go z zarzutów gwałtu i usiłowania zabójstwa."
+      }
+    },
+    "source": [
+      "Innocence Project",
+      "https://innocenceproject.org/cases/archie-williams/"
+    ]
+  }
+]);

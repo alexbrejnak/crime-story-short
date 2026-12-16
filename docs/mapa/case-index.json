@@ -1,5 +1,5 @@
 {
-  "count": 1758,
+  "count": 1778,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -923,6 +923,20 @@
       ]
     },
     {
+      "id": "au-azaria-lindy-chamberlain-1980",
+      "place": "au-azaria-lindy-chamberlain-1980-city",
+      "country": "AU",
+      "years": [
+        1980,
+        2012
+      ],
+      "title": "Zaginięcie Azarii Chamberlain pod Uluru",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2012/jun/12/dingo-took-baby-azaria-chamberlain"
+      ]
+    },
+    {
       "id": "au-daniel-morcombe-2003",
       "place": "au-daniel-morcombe-2003-city",
       "country": "AU",
@@ -933,6 +947,20 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2015-05-21/brett-peter-cowan-appeal-verdict-on-daniel-morcombe-killing/6484394"
+      ]
+    },
+    {
+      "id": "au-david-eastman-colin-winchester-1989",
+      "place": "au-david-eastman-colin-winchester-1989-city",
+      "country": "AU",
+      "years": [
+        1989,
+        2018
+      ],
+      "title": "David Eastman uniewinniony w sprawie śmierci Colina Winchestera",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2018-11-22/david-eastman-found-not-guilty-of-murdering-top-act-cop/10511292"
       ]
     },
     {
@@ -972,6 +1000,20 @@
       "source": [
         "Victoria Police",
         "https://www.police.vic.gov.au/cold-case-fiona-burns-and-john-lee"
+      ]
+    },
+    {
+      "id": "au-gordon-wood-caroline-byrne-1995",
+      "place": "au-gordon-wood-caroline-byrne-1995-city",
+      "country": "AU",
+      "years": [
+        1995,
+        2012
+      ],
+      "title": "Śmierć Caroline Byrne i apelacja Gordona Wooda",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2015/jul/10/gordon-wood-sues-sydney-university-for-imputing-he-murdered-caroline-byrne"
       ]
     },
     {
@@ -1025,6 +1067,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2013/jun/19/adrian-bayley-jailed-jill-meagher"
+      ]
+    },
+    {
+      "id": "au-kathleen-folbigg-1989",
+      "place": "au-kathleen-folbigg-1989-city",
+      "country": "AU",
+      "years": [
+        1989,
+        1999,
+        2023
+      ],
+      "title": "Kathleen Folbigg – ponowne badanie śmierci czworga dzieci",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2023/dec/14/kathleen-folbiggs-convictions-for-killing-her-four-children-quashed-by-nsw-court"
       ]
     },
     {
@@ -2281,6 +2338,21 @@
       ]
     },
     {
+      "id": "ca-david-milgaard-gail-miller-1969",
+      "place": "ca-david-milgaard-gail-miller-1969-city",
+      "country": "CA",
+      "years": [
+        1969,
+        1992,
+        1997
+      ],
+      "title": "David Milgaard – 23 lata w więzieniu za śmierć Gail Miller",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/2254656/wrongfully-convicted-still-waiting-for-action-after-public-inquiries/"
+      ]
+    },
+    {
       "id": "ca-derek-chen-son-2023",
       "place": "ca-derek-chen-son-2023-city",
       "country": "CA",
@@ -2395,6 +2467,20 @@
       "source": [
         "Ottawa Police Service",
         "https://www.ottawapolice.ca/en/news/posts/two-years-later-investigators-continue-to-seek-answers-in-the-murder-of-quentin-dorsainvil/"
+      ]
+    },
+    {
+      "id": "ca-steven-truscott-lynne-harper-1959",
+      "place": "ca-steven-truscott-lynne-harper-1959-city",
+      "country": "CA",
+      "years": [
+        1959,
+        2007
+      ],
+      "title": "Steven Truscott – wyrok śmierci dla czternastolatka",
+      "source": [
+        "Death Penalty Information Center",
+        "https://deathpenaltyinfo.org/canadian-man-who-once-faced-death-penalty-acquitted-after-48-years"
       ]
     },
     {
@@ -5844,6 +5930,36 @@
       ]
     },
     {
+      "id": "gb-andrew-malkinson-2003",
+      "place": "gb-andrew-malkinson-2003-city",
+      "country": "GB",
+      "years": [
+        2003,
+        2004,
+        2023
+      ],
+      "title": "Andrew Malkinson – uchylenie wyroku po badaniach DNA",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2023/jul/26/appeal-court-overturns-manchester-rape-conviction-of-man-who-spent-17-years-in-jail-andrew-malkinson"
+      ]
+    },
+    {
+      "id": "gb-angela-cannings-1991",
+      "place": "gb-angela-cannings-1991-city",
+      "country": "GB",
+      "years": [
+        1991,
+        1999,
+        2003
+      ],
+      "title": "Angela Cannings – wyrok za śmierć dwóch synów",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2003/dec/10/1"
+      ]
+    },
+    {
       "id": "gb-april-jones-2012",
       "place": "gb-april-jones-2012-city",
       "country": "GB",
@@ -5854,6 +5970,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2013/may/30/mark-bridger-jailed-life-april-jones"
+      ]
+    },
+    {
+      "id": "gb-birmingham-six-1974",
+      "place": "gb-birmingham-six-1974-city",
+      "country": "GB",
+      "years": [
+        1974,
+        1991
+      ],
+      "title": "Szóstka z Birmingham i zamachy w dwóch pubach",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2025/oct/30/uk-government-public-inquiry-birmingham-pub-bombings"
       ]
     },
     {
@@ -5906,6 +6036,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/artanddesign/2012/nov/30/1961-goya-crime-national-gallery"
+      ]
+    },
+    {
+      "id": "gb-guildford-four-1974",
+      "place": "gb-guildford-four-1974-city",
+      "country": "GB",
+      "years": [
+        1974,
+        1989
+      ],
+      "title": "Czwórka z Guildford – uchylenie wyroków",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2002/jan/16/ukcrime"
       ]
     },
     {
@@ -6091,6 +6235,22 @@
       ]
     },
     {
+      "id": "gb-sally-clark-1996",
+      "place": "gb-sally-clark-1996-city",
+      "country": "GB",
+      "years": [
+        1996,
+        1998,
+        1999,
+        2003
+      ],
+      "title": "Sally Clark i nieujawnione dowody medyczne",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2003/jan/29/1"
+      ]
+    },
+    {
       "id": "gb-sarah-everard-2021",
       "place": "gb-sarah-everard-2021-city",
       "country": "GB",
@@ -6153,6 +6313,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/oct/19/taxi-driver-admits-sian-ocallaghan-murder"
+      ]
+    },
+    {
+      "id": "gb-stefan-kiszko-lesley-molseed-1975",
+      "place": "gb-stefan-kiszko-lesley-molseed-1975-city",
+      "country": "GB",
+      "years": [
+        1975,
+        1976
+      ],
+      "title": "Stefan Kiszko i zabójstwo Lesley Molseed",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2007/oct/23/ukcrime"
       ]
     },
     {
@@ -12745,6 +12919,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2014/jun/05/nauru-riot-first-two-asylum-seekers-found-guilty-are-sentenced-to-jail"
+      ]
+    },
+    {
+      "id": "nz-alan-hall-arthur-easton-1985",
+      "place": "nz-alan-hall-arthur-easton-1985-city",
+      "country": "NZ",
+      "years": [
+        1985,
+        2022
+      ],
+      "title": "Alan Hall i zabójstwo Arthura Eastona",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2022/jun/10/alan-hall-case-new-zealand-begins-unprecedented-inquiry-into-significant-miscarriage-of-justice"
       ]
     },
     {
@@ -19700,6 +19888,36 @@
       ]
     },
     {
+      "id": "us-anthony-broadwater-alice-sebold-1981",
+      "place": "us-anthony-broadwater-alice-sebold-1981-city",
+      "country": "US",
+      "years": [
+        1981,
+        1982,
+        2021
+      ],
+      "title": "Anthony Broadwater i sprawa opisana w książce „Lucky”",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/us-news/2021/nov/23/alice-sebold-1981-rape-conviction-overturned"
+      ]
+    },
+    {
+      "id": "us-archie-williams-1982",
+      "place": "us-archie-williams-1982-city",
+      "country": "US",
+      "years": [
+        1982,
+        1983,
+        2019
+      ],
+      "title": "Archie Williams – niemal 36 lat w więzieniu",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/archie-williams/"
+      ]
+    },
+    {
       "id": "us-asha-degree-2000",
       "place": "us-asha-degree-2000-city",
       "country": "US",
@@ -19736,6 +19954,35 @@
       "source": [
         "Archiwa Narodowe USA – zamach w Dallas",
         "https://www.archives.gov/publications/prologue/2017/fall/jfk-records"
+      ]
+    },
+    {
+      "id": "us-damon-thibodeaux-crystal-champagne-1996",
+      "place": "us-damon-thibodeaux-crystal-champagne-1996-city",
+      "country": "US",
+      "years": [
+        1996,
+        2012
+      ],
+      "title": "Damon Thibodeaux – wyrok śmierci w sprawie Crystal Champagne",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/damon-thibodeaux/"
+      ]
+    },
+    {
+      "id": "us-darryl-hunt-deborah-sykes-1984",
+      "place": "us-darryl-hunt-deborah-sykes-1984-city",
+      "country": "US",
+      "years": [
+        1984,
+        1994,
+        2004
+      ],
+      "title": "Darryl Hunt i zabójstwo Deborah Sykes",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/darryl-hunt/"
       ]
     },
     {
@@ -19801,6 +20048,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-nd/pr/minnesota-man-sentenced-theft-ruby-slippers-classic-1939-film-wizard-oz"
+      ]
+    },
+    {
+      "id": "us-glynn-simmons-carolyn-rogers-1974",
+      "place": "us-glynn-simmons-carolyn-rogers-1974-city",
+      "country": "US",
+      "years": [
+        1974,
+        2023
+      ],
+      "title": "Glynn Simmons – ponad 48 lat za kratami",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/us-news/2023/dec/21/glynn-simmons-innocent-longest-wrongful-imprisonment"
       ]
     },
     {
@@ -19934,6 +20195,19 @@
       ]
     },
     {
+      "id": "us-james-bain-1974",
+      "place": "us-james-bain-1974-city",
+      "country": "US",
+      "years": [
+        1974
+      ],
+      "title": "James Bain – 35 lat w więzieniu za cudzy czyn",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/news/florida-man-is-freed-after-35-years/"
+      ]
+    },
+    {
       "id": "us-jeff-german-2022",
       "place": "us-jeff-german-2022-city",
       "country": "US",
@@ -20009,6 +20283,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/massachusetts-man-sentenced-over-seven-years-prison-interstate-transportation-stolen-property"
+      ]
+    },
+    {
+      "id": "us-ronald-cotton-thompson-1984",
+      "place": "us-ronald-cotton-thompson-1984-city",
+      "country": "US",
+      "years": [
+        1984,
+        1995
+      ],
+      "title": "Ronald Cotton – badania DNA po ponad dekadzie w więzieniu",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/ronald-cotton/"
       ]
     },
     {
