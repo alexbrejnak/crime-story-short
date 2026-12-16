@@ -1,5 +1,5 @@
 {
-  "count": 1407,
+  "count": 1411,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15947,6 +15947,60 @@
       "source": [
         "Subrayado",
         "https://www.subrayado.com.uy/asesino-valeria-sosa-fue-condenado-16-anos-carcel-n802944"
+      ]
+    },
+    {
+      "id": "va-becciu-2023",
+      "place": "va-court",
+      "country": "VA",
+      "years": [
+        2023,
+        2026
+      ],
+      "title": "Proces finansowy kardynała Angelo Becciu",
+      "source": [
+        "Vatican News",
+        "https://www.vaticannews.va/en/vatican-city/news/2026-03/holy-see-partial-mistrial-financial-management-court-appeals.html"
+      ]
+    },
+    {
+      "id": "va-capella-2018",
+      "place": "va-court",
+      "country": "VA",
+      "years": [
+        2018
+      ],
+      "title": "Proces Carla Alberta Capelli",
+      "source": [
+        "Biuro Prasowe Stolicy Apostolskiej",
+        "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2018/06/23/0478/01037.html"
+      ]
+    },
+    {
+      "id": "va-estermann-1998",
+      "place": "va-guard",
+      "country": "VA",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo Aloisa Estermanna i Gladys Meza Romero",
+      "source": [
+        "Gwardia Szwajcarska – raport śledztwa",
+        "https://schweizergarde.ch/fileadmin/files/Paepstliche_Schweizergarde/Literatur/untersuchungsbericht-zum-attentat-auf-oberst-j.pdf"
+      ]
+    },
+    {
+      "id": "va-martinelli-2008",
+      "place": "va-preseminary",
+      "country": "VA",
+      "years": [
+        2008,
+        2009
+      ],
+      "title": "Sprawa Gabriele Martinellego",
+      "source": [
+        "Vatican News",
+        "https://www.vaticannews.va/en/vatican-city/news/2024-01/vatican-court-of-appeal-condemns-priest-for-corruption-of-minor.html"
       ]
     },
     {
