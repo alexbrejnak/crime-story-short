@@ -1,5 +1,5 @@
 {
-  "count": 1550,
+  "count": 1552,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -14345,6 +14345,32 @@
       "source": [
         "Human Rights Watch",
         "https://www.hrw.org/news/2010/07/21/rwanda-allow-independent-autopsy-opposition-politician"
+      ]
+    },
+    {
+      "id": "rw-kazungu-2023",
+      "place": "rw-kazungu-2023-place",
+      "country": "RW",
+      "years": [
+        2023
+      ],
+      "title": "Sprawa seryjnego mordercy Denisa Kazungu",
+      "source": [
+        "The New Times",
+        "https://www.newtimes.co.rw/article/27989/news/crime/high-court-upholds-life-sentence-for-serial-killer-kazungu/amp"
+      ]
+    },
+    {
+      "id": "rw-mihigo-2020",
+      "place": "rw-mihigo-2020-place",
+      "country": "RW",
+      "years": [
+        2020
+      ],
+      "title": "Tajemnicza śmierć Kizito Mihigo",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/world-report/2021/country-chapters/rwanda"
       ]
     },
     {
