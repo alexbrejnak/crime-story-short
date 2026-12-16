@@ -1,5 +1,5 @@
 {
-  "count": 1545,
+  "count": 1547,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1377,6 +1377,32 @@
       "source": [
         "ABC News",
         "https://www.abc.net.au/news/2026-02-13/catherine-birnie-sentenced-to-life-in-prison/106338252"
+      ]
+    },
+    {
+      "id": "bj-dangnivo-2010",
+      "place": "bj-dangnivo-place",
+      "country": "BJ",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Pierre’a Urbaina Dangnivo",
+      "source": [
+        "African Press Agency",
+        "https://apanews.net/alofa-codjo-convict-in-high-profile-benin-murder-case-dies/"
+      ]
+    },
+    {
+      "id": "bj-dantokpa-2022",
+      "place": "bj-dantokpa-place",
+      "country": "BJ",
+      "years": [
+        2022
+      ],
+      "title": "Śmiertelne postrzelenie na targu Dantokpa",
+      "source": [
+        "Banouto",
+        "https://www.banouto.bj/article/securite-humaine/20230502-cotonou-un-militaire-juge-pour-homicide-involontaire-a-dantokpa"
       ]
     },
     {
