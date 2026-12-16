@@ -1,5 +1,5 @@
 {
-  "count": 1508,
+  "count": 1513,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -12301,6 +12301,32 @@
       ]
     },
     {
+      "id": "ro-anca-1977",
+      "place": "ro-anca-1977-place",
+      "country": "RO",
+      "years": [
+        1977
+      ],
+      "title": "Zabójstwo Anki B.",
+      "source": [
+        "Flacăra, 2 listopada 1978",
+        "https://www.bibliotecadeva.ro/periodice/flacara/1978/11/flacara_1978_11_44.pdf#page=19"
+      ]
+    },
+    {
+      "id": "ro-bota-2019",
+      "place": "ro-bota-2019-place",
+      "country": "RO",
+      "years": [
+        2019
+      ],
+      "title": "Sprawa planowanego zabójstwa dziennikarza Dragoșa Boțy",
+      "source": [
+        "ActiveWatch",
+        "https://activewatch.ro/documents/251/freeex_digest_1_eng_rT75Bir.pdf#page=9"
+      ]
+    },
+    {
       "id": "ro-caracal-2019",
       "place": "ro-caracal-2019-city",
       "country": "RO",
@@ -12311,6 +12337,46 @@
       "source": [
         "AGERPRES",
         "https://agerpres.ro/justitie/2023/05/30/cazul-caracal-curtea-de-apel-craiova-dinca-condamnat-definitiv-la-30-de-ani-de-inchisoare-iar-risipi--1116772"
+      ]
+    },
+    {
+      "id": "ro-mangalia-2023",
+      "place": "ro-mangalia-2023-place",
+      "country": "RO",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo 18-letniej kobiety w Mangalii",
+      "source": [
+        "AGERPRES",
+        "https://agerpres.ro/justitie/2024/03/26/constanta-incepe-judecata-pe-fond-in-dosarul-crimei-de-la-mangalia--1270379"
+      ]
+    },
+    {
+      "id": "ro-rimaru-1970",
+      "place": "ro-rimaru-1970-place",
+      "country": "RO",
+      "years": [
+        1970,
+        1971
+      ],
+      "title": "Sprawa Iona Rîmaru",
+      "source": [
+        "ProFusion – Rîmaru, Butcher of Bucharest",
+        "https://www.profusion.org.uk/images/image/PDF/Rimaru-sample.pdf#page=4"
+      ]
+    },
+    {
+      "id": "ro-sector2-2018",
+      "place": "ro-sector2-2018-place",
+      "country": "RO",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo w mieszkaniu w sektorze 2",
+      "source": [
+        "AGERPRES",
+        "https://agerpres.ro/justitie/2021/03/31/suspectul-unei-crime-din-2018-identificat-si-retinut-de-procurori--688754"
       ]
     },
     {
