@@ -1,5 +1,5 @@
 {
-  "count": 1678,
+  "count": 1698,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -209,6 +209,20 @@
       "source": [
         "ITV News",
         "https://www.itv.com/news/wales/update/2014-06-20/mullany-murderers-were-given-life-sentences-in-2011/"
+      ]
+    },
+    {
+      "id": "ag-stanford-bank-1990",
+      "place": "ag-stanford-bank-1990-city",
+      "country": "AG",
+      "years": [
+        1990,
+        2008
+      ],
+      "title": "Certyfikaty depozytowe Allena Stanforda",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
       ]
     },
     {
@@ -935,6 +949,20 @@
       ]
     },
     {
+      "id": "au-hamish-mclaren-2017",
+      "place": "au-hamish-mclaren-2017-city",
+      "country": "AU",
+      "years": [
+        2017,
+        2019
+      ],
+      "title": "Fałszywe inwestycje Hamisha McLarena",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2019/jun/20/conman-hamish-mclaren-jailed-for-up-to-16-years-after-swindling-76m-from-victims"
+      ]
+    },
+    {
       "id": "au-hannah-clarke-2020",
       "place": "au-hannah-clarke-2020-city",
       "country": "AU",
@@ -1442,6 +1470,19 @@
       "source": [
         "BNT",
         "https://bnt.bg/news/30-years-of-imprisonment-for-the-murderer-of-tv-presenter-viktoria-marinova-225916news.html"
+      ]
+    },
+    {
+      "id": "bg-onecoin-greenwood-2014",
+      "place": "bg-onecoin-greenwood-2014-city",
+      "country": "BG",
+      "years": [
+        2014
+      ],
+      "title": "OneCoin. Piramida finansowa z siedzibą w Sofii",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison"
       ]
     },
     {
@@ -2001,6 +2042,33 @@
       "source": [
         "The Tribune",
         "https://www.tribune242.com/news/2026/dec/10/murder-accused-acquitted-as-witness-evidence-falls-short/"
+      ]
+    },
+    {
+      "id": "bs-ftx-bankman-fried-2019",
+      "place": "bs-ftx-bankman-fried-2019-city",
+      "country": "BS",
+      "years": [
+        2019,
+        2022
+      ],
+      "title": "Pieniądze klientów FTX i sprawa Sama Bankmana-Frieda",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes"
+      ]
+    },
+    {
+      "id": "bs-fyre-billy-mcfarland-2017",
+      "place": "bs-fyre-billy-mcfarland-2017-city",
+      "country": "BS",
+      "years": [
+        2017
+      ],
+      "title": "Fyre Festival na Bahamach i oszustwa Billy’ego McFarlanda",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/us-news/2018/oct/11/fyre-festival-billy-mcfarland-sentenced-prison-fraud"
       ]
     },
     {
@@ -5325,6 +5393,19 @@
       ]
     },
     {
+      "id": "fr-jerome-kerviel-2010",
+      "place": "fr-jerome-kerviel-2010-city",
+      "country": "FR",
+      "years": [
+        2010
+      ],
+      "title": "Proces Jérôme’a Kerviela po stratach Société Générale",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/business/2010/oct/05/jerome-kerviel-jail-sentence"
+      ]
+    },
+    {
       "id": "fr-paris-mona-lisa-1911",
       "place": "fr-paris",
       "country": "FR",
@@ -5581,6 +5662,19 @@
       ]
     },
     {
+      "id": "gb-ingram-whittock-2001",
+      "place": "gb-ingram-whittock-2001-city",
+      "country": "GB",
+      "years": [
+        2001
+      ],
+      "title": "Kaszel w studiu brytyjskich „Milionerów”",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/media/2003/apr/07/broadcasting.uknews"
+      ]
+    },
+    {
       "id": "gb-james-bulger-1993",
       "place": "gb-james-bulger-1993-city",
       "country": "GB",
@@ -5591,6 +5685,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/1999/dec/16/bulger2"
+      ]
+    },
+    {
+      "id": "gb-john-anne-darwin-2002",
+      "place": "gb-john-anne-darwin-2002-city",
+      "country": "GB",
+      "years": [
+        2002
+      ],
+      "title": "Kajak Johna Darwina i upozorowana śmierć",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2008/jul/23/ukcrime"
       ]
     },
     {
@@ -5633,6 +5740,19 @@
       ]
     },
     {
+      "id": "gb-securitas-tonbridge-2006",
+      "place": "gb-securitas-tonbridge-2006-city",
+      "country": "GB",
+      "years": [
+        2006
+      ],
+      "title": "Napad na magazyn gotówki Securitas w Tonbridge",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2010/nov/25/securitas-gang-members-lose-appeal"
+      ]
+    },
+    {
       "id": "gb-shakilus-townsend-2008",
       "place": "gb-shakilus-townsend-2008-city",
       "country": "GB",
@@ -5656,6 +5776,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+      ]
+    },
+    {
+      "id": "gb-ubs-kweku-adoboli-2008",
+      "place": "gb-ubs-kweku-adoboli-2008-city",
+      "country": "GB",
+      "years": [
+        2008,
+        2011
+      ],
+      "title": "Nieautoryzowane transakcje Kweku Adoboliego w UBS",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2012/nov/20/ubs-trader-kweku-adoboli-jailed-fraud"
       ]
     },
     {
@@ -6800,6 +6934,20 @@
       "source": [
         "The Indian Express – odzyskanie zabytków w Hajdarabadzie",
         "https://indianexpress.com/article/india/hyderabad-nizams-museum-theft-artefacts-recovered-two-arrested-5350633/"
+      ]
+    },
+    {
+      "id": "in-satyam-ramalinga-raju-2009",
+      "place": "in-satyam-ramalinga-raju-2009-city",
+      "country": "IN",
+      "years": [
+        2009,
+        2015
+      ],
+      "title": "Fałszowanie wyników Satyam Computer Services",
+      "source": [
+        "The Indian Express",
+        "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
       ]
     },
     {
@@ -8138,6 +8286,20 @@
       "source": [
         "The Art Newspaper",
         "https://www.theartnewspaper.com/2019/10/08/its-50-years-since-caravaggios-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
+      ]
+    },
+    {
+      "id": "it-parmalat-calisto-tanzi-2003",
+      "place": "it-parmalat-calisto-tanzi-2003-city",
+      "country": "IT",
+      "years": [
+        2003,
+        2008
+      ],
+      "title": "Załamanie Parmalatu i proces Calista Tanziego",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/business/2008/dec/19/parmalat-italy-market"
       ]
     },
     {
@@ -16002,6 +16164,20 @@
       ]
     },
     {
+      "id": "sg-barings-nick-leeson-1992",
+      "place": "sg-barings-nick-leeson-1992-city",
+      "country": "SG",
+      "years": [
+        1992,
+        1995
+      ],
+      "title": "Konto 88888 i upadek banku Barings",
+      "source": [
+        "The Straits Times",
+        "https://www.straitstimes.com/singapore/courts-crime/guilty-as-charged-rogue-trader-nick-leeson-brought-down-britains-oldest"
+      ]
+    },
+    {
       "id": "sg-cui-yajie-2016",
       "place": "sg-cui-yajie-2016-city",
       "country": "SG",
@@ -16051,6 +16227,20 @@
       "source": [
         "The Straits Times – wyrok w sprawie Lee Sze Yonga",
         "https://www.straitstimes.com/singapore/courts-crime/sheng-siong-kidnapper-jailed-after-plea-for-death-rejected"
+      ]
+    },
+    {
+      "id": "sg-terraform-do-kwon-2018",
+      "place": "sg-terraform-do-kwon-2018-city",
+      "country": "SG",
+      "years": [
+        2018,
+        2022
+      ],
+      "title": "Do Kwon i oszustwa wokół TerraUSD i LUNA",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud"
       ]
     },
     {
@@ -18808,6 +18998,19 @@
       ]
     },
     {
+      "id": "us-anna-sorokin-delvey-2019",
+      "place": "us-anna-sorokin-delvey-2019-city",
+      "country": "US",
+      "years": [
+        2019
+      ],
+      "title": "Proces Anny Sorokin, znanej jako Anna Delvey",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/us-news/2019/may/09/anna-sorokin-sentence-fake-heiress-scammer-delvey-jail-time-latest-news-new-york-trial"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -18818,6 +19021,32 @@
       "source": [
         "Archiwa Narodowe USA – zamach w Dallas",
         "https://www.archives.gov/publications/prologue/2017/fall/jfk-records"
+      ]
+    },
+    {
+      "id": "us-elie-floradin-ppp-2023",
+      "place": "us-elie-floradin-ppp-2023-city",
+      "country": "US",
+      "years": [
+        2023
+      ],
+      "title": "Wyrok za wyłudzenie pomocy dla fikcyjnych firm w Miami",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdfl/pr/miami-church-pastor-sentenced-48-months-federal-prison-defrauding-paycheck-protection"
+      ]
+    },
+    {
+      "id": "us-enron-jeffrey-skilling-2001",
+      "place": "us-enron-jeffrey-skilling-2001-city",
+      "country": "US",
+      "years": [
+        2001
+      ],
+      "title": "Upadłość Enronu i proces Jeffreya Skillinga",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges"
       ]
     },
     {
@@ -18977,6 +19206,19 @@
       ]
     },
     {
+      "id": "us-launchbyte-tanmaya-kabra-2021",
+      "place": "us-launchbyte-tanmaya-kabra-2021-city",
+      "country": "US",
+      "years": [
+        2021
+      ],
+      "title": "Wyrok w sprawie inwestycji LaunchByte w Bostonie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ma/pr/boston-man-sentenced-investment-fraud-scheme"
+      ]
+    },
+    {
       "id": "us-lennon-1980",
       "place": "us-new-york",
       "country": "US",
@@ -19052,6 +19294,20 @@
       "source": [
         "Policja Santa Cruz",
         "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases"
+      ]
+    },
+    {
+      "id": "us-scott-rothstein-2005",
+      "place": "us-scott-rothstein-2005-city",
+      "country": "US",
+      "years": [
+        2005,
+        2009
+      ],
+      "title": "Fikcyjne ugody w kancelarii Scotta Rothsteina",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/fls/PressReleases/2010/100609-01.html"
       ]
     },
     {
@@ -20034,6 +20290,19 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2018-06-07/herni-van-breda-sentenced-to-life-in-prison-for-family-murder/9837806"
+      ]
+    },
+    {
+      "id": "za-joshlin-smith-2024",
+      "place": "za-joshlin-smith-2024-city",
+      "country": "ZA",
+      "years": [
+        2024
+      ],
+      "title": "Uprowadzenie sześcioletniej Joshlin Smith",
+      "source": [
+        "Ministerstwo Sprawiedliwości RPA",
+        "https://www.justice.gov.za/m_statements/2025/20250529-JSmith-Case.html"
       ]
     },
     {

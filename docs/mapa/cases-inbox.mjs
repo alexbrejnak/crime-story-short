@@ -6499,3 +6499,653 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "ag-stanford-bank-1990-city": {
+    "country": "AG",
+    "name": {
+      "pl": "Antigua, wyspa (orientacyjnie)"
+    },
+    "center": [
+      17.08,
+      -61.8
+    ]
+  },
+  "bs-ftx-bankman-fried-2019-city": {
+    "country": "BS",
+    "name": {
+      "pl": "Nassau, miejsce posiedzenia sądu (orientacyjnie)"
+    },
+    "center": [
+      25.077,
+      -77.345
+    ]
+  },
+  "us-scott-rothstein-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Fort Lauderdale, Floryda (orientacyjnie)"
+    },
+    "center": [
+      26.122,
+      -80.143
+    ]
+  },
+  "bg-onecoin-greenwood-2014-city": {
+    "country": "BG",
+    "name": {
+      "pl": "Sofia (orientacyjnie)"
+    },
+    "center": [
+      42.698,
+      23.322
+    ]
+  },
+  "fr-jerome-kerviel-2010-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Paryż, miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      48.856,
+      2.345
+    ]
+  },
+  "gb-john-anne-darwin-2002-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Seaton Carew (orientacyjnie)"
+    },
+    "center": [
+      54.661,
+      -1.188
+    ]
+  },
+  "gb-ingram-whittock-2001-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Borehamwood, Elstree Studios (orientacyjnie)"
+    },
+    "center": [
+      51.657,
+      -0.27
+    ]
+  },
+  "us-anna-sorokin-delvey-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork, Manhattan (orientacyjnie)"
+    },
+    "center": [
+      40.753,
+      -73.983
+    ]
+  },
+  "gb-securitas-tonbridge-2006-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Tonbridge, Kent (orientacyjnie)"
+    },
+    "center": [
+      51.195,
+      0.275
+    ]
+  },
+  "sg-barings-nick-leeson-1992-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur (orientacyjnie)"
+    },
+    "center": [
+      1.284,
+      103.85
+    ]
+  },
+  "gb-ubs-kweku-adoboli-2008-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, City (orientacyjnie)"
+    },
+    "center": [
+      51.515,
+      -0.09
+    ]
+  },
+  "in-satyam-ramalinga-raju-2009-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Hajdarabad (orientacyjnie)"
+    },
+    "center": [
+      17.385,
+      78.487
+    ]
+  },
+  "us-enron-jeffrey-skilling-2001-city": {
+    "country": "US",
+    "name": {
+      "pl": "Houston, Teksas (orientacyjnie)"
+    },
+    "center": [
+      29.76,
+      -95.37
+    ]
+  },
+  "bs-fyre-billy-mcfarland-2017-city": {
+    "country": "BS",
+    "name": {
+      "pl": "Exuma, miejsce festiwalu (orientacyjnie)"
+    },
+    "center": [
+      23.51,
+      -75.78
+    ]
+  },
+  "au-hamish-mclaren-2017-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney, Bondi (orientacyjnie)"
+    },
+    "center": [
+      -33.893,
+      151.264
+    ]
+  },
+  "it-parmalat-calisto-tanzi-2003-city": {
+    "country": "IT",
+    "name": {
+      "pl": "Parma, siedziba firmy (orientacyjnie)"
+    },
+    "center": [
+      44.802,
+      10.328
+    ]
+  },
+  "sg-terraform-do-kwon-2018-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur, siedziba Terraform Labs (orientacyjnie)"
+    },
+    "center": [
+      1.296,
+      103.854
+    ]
+  },
+  "us-elie-floradin-ppp-2023-city": {
+    "country": "US",
+    "name": {
+      "pl": "Miami, Floryda (orientacyjnie)"
+    },
+    "center": [
+      25.762,
+      -80.192
+    ]
+  },
+  "za-joshlin-smith-2024-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Saldanha Bay (orientacyjnie)"
+    },
+    "center": [
+      -33.011,
+      17.945
+    ]
+  },
+  "us-launchbyte-tanmaya-kabra-2021-city": {
+    "country": "US",
+    "name": {
+      "pl": "Boston, Massachusetts (orientacyjnie)"
+    },
+    "center": [
+      42.36,
+      -71.058
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ag-stanford-bank-1990",
+    "place": "ag-stanford-bank-1990-city",
+    "years": [
+      1990,
+      2008
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Certyfikaty depozytowe Allena Stanforda",
+        "summary": "Bank z siedzibą na Antigui zapewniał klientów, że ich pieniądze trafiają w bezpieczne, łatwe do sprzedaży aktywa. W 2012 r. sąd w Houston skazał Stanforda na 110 lat więzienia za oszustwo na 7 mld dolarów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
+    ],
+    "statusNote": {
+      "pl": "Dyrektor finansowy James Davis przyznał się do udziału w procederze. Według dokumentów sądowych fałszowanie ksiąg rozpoczęło się w 1990 r."
+    },
+    "statusSource": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/stanford-financial-group-cfo-pleads-guilty-charges-related-7-billion-scheme-defraud-investors"
+    ]
+  },
+  {
+    "id": "bs-ftx-bankman-fried-2019",
+    "place": "bs-ftx-bankman-fried-2019-city",
+    "years": [
+      2019,
+      2022
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pieniądze klientów FTX i sprawa Sama Bankmana-Frieda",
+        "summary": "W latach 2019–2022 założyciel giełdy FTX przywłaszczył miliardy dolarów klientów. Oszukał też inwestorów i wierzycieli Alameda Research. W marcu 2024 r. amerykański sąd skazał go na 25 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes"
+    ],
+    "statusNote": {
+      "pl": "Po zatrzymaniu na Bahamach w grudniu 2022 r. Bankman-Fried stanął przed sądem w Nassau."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/business/2022/dec/15/ftx-warned-before-sam-bankman-fried-arrest"
+    ]
+  },
+  {
+    "id": "us-scott-rothstein-2005",
+    "place": "us-scott-rothstein-2005-city",
+    "years": [
+      2005,
+      2009
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fikcyjne ugody w kancelarii Scotta Rothsteina",
+        "summary": "Prawnik oferował inwestorom udział w wypłatach z rzekomych poufnych ugód. Pozyskiwał też pieniądze na pożyczki dla nieistniejących klientów. W 2010 r. przyznał się do winy i usłyszał wyrok 50 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/fls/PressReleases/2010/100609-01.html"
+    ]
+  },
+  {
+    "id": "bg-onecoin-greenwood-2014",
+    "place": "bg-onecoin-greenwood-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "OneCoin. Piramida finansowa z siedzibą w Sofii",
+        "summary": "Ruja Ignatova i Karl Sebastian Greenwood założyli w 2014 r. firmę OneCoin. Pod pozorem sprzedaży kryptowaluty stworzyli piramidę finansową. W 2023 r. sąd w USA skazał Greenwooda na 20 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison"
+    ]
+  },
+  {
+    "id": "fr-jerome-kerviel-2010",
+    "place": "fr-jerome-kerviel-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Proces Jérôme’a Kerviela po stratach Société Générale",
+        "summary": "W 2010 r. paryski sąd uznał byłego pracownika banku za winnego m.in. nadużycia zaufania i fałszerstwa. Z pięciu lat więzienia dwa zawiesił."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/business/2010/oct/05/jerome-kerviel-jail-sentence"
+    ],
+    "statusNote": {
+      "pl": "W 2014 r. francuski sąd kasacyjny utrzymał karę więzienia i uchylił nakaz zapłaty 4,9 mld euro odszkodowania."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/business/2014/mar/19/french-rogue-trader-jerome-kerviele-prison-societe-generale"
+    ]
+  },
+  {
+    "id": "gb-john-anne-darwin-2002",
+    "place": "gb-john-anne-darwin-2002-city",
+    "years": [
+      2002
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kajak Johna Darwina i upozorowana śmierć",
+        "summary": "John Darwin upozorował własną śmierć na morzu. Jego żona Anne pomagała mu ukrywać prawdę przed synami i ubezpieczycielami. W 2008 r. skazano go na sześć lat i trzy miesiące więzienia, ją na sześć i pół roku."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2008/jul/23/ukcrime"
+    ],
+    "statusNote": {
+      "pl": "Darwin upozorował wypadek w marcu 2002 r. w Seaton Carew."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2008/jul/18/ukcrime"
+    ]
+  },
+  {
+    "id": "gb-ingram-whittock-2001",
+    "place": "gb-ingram-whittock-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kaszel w studiu brytyjskich „Milionerów”",
+        "summary": "Podczas nagrania teleturnieju kaszel podpowiadał Charlesowi Ingramowi poprawne odpowiedzi. W 2003 r. ława przysięgłych uznała go, jego żonę Dianę i Tecwena Whittocka za winnych oszustwa. Cała trójka otrzymała kary w zawieszeniu."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/media/2003/apr/07/broadcasting.uknews"
+    ],
+    "statusNote": {
+      "pl": "Odcinek z pytaniem za milion funtów nagrywano we wrześniu 2001 r."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/media/2003/mar/11/broadcasting.uknews2"
+    ]
+  },
+  {
+    "id": "us-anna-sorokin-delvey-2019",
+    "place": "us-anna-sorokin-delvey-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Proces Anny Sorokin, znanej jako Anna Delvey",
+        "summary": "Podając się za niemiecką dziedziczkę, Sorokin oszukiwała m.in. hotele i banki. Posługiwała się sfałszowanymi dokumentami finansowymi. W maju 2019 r. nowojorski sąd wymierzył jej karę od czterech do dwunastu lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2019/may/09/anna-sorokin-sentence-fake-heiress-scammer-delvey-jail-time-latest-news-new-york-trial"
+    ]
+  },
+  {
+    "id": "gb-securitas-tonbridge-2006",
+    "place": "gb-securitas-tonbridge-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Napad na magazyn gotówki Securitas w Tonbridge",
+        "summary": "W 2006 r. sprawcy zabrali z magazynu 53 mln funtów. Lea Rusha i Jetmir Bucpapa, skazani w 2008 r. za udział w napadzie, bezskutecznie ubiegali się o zgodę na apelację od wyroków skazujących."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2010/nov/25/securitas-gang-members-lose-appeal"
+    ]
+  },
+  {
+    "id": "sg-barings-nick-leeson-1992",
+    "place": "sg-barings-nick-leeson-1992-city",
+    "years": [
+      1992,
+      1995
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Konto 88888 i upadek banku Barings",
+        "summary": "Nick Leeson ukrywał straty z transakcji na rachunku przeznaczonym do rozliczania pomyłek. W 1995 r. bank Barings upadł. W Singapurze Leeson przyznał się do dwóch zarzutów i został skazany na sześć i pół roku więzienia."
+      }
+    },
+    "source": [
+      "The Straits Times",
+      "https://www.straitstimes.com/singapore/courts-crime/guilty-as-charged-rogue-trader-nick-leeson-brought-down-britains-oldest"
+    ]
+  },
+  {
+    "id": "gb-ubs-kweku-adoboli-2008",
+    "place": "gb-ubs-kweku-adoboli-2008-city",
+    "years": [
+      2008,
+      2011
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Nieautoryzowane transakcje Kweku Adoboliego w UBS",
+        "summary": "Od 2008 r. pracownik londyńskiego oddziału UBS zawierał niedozwolone transakcje. Latem 2011 r. próbował odrobić straty coraz większymi operacjami. W 2012 r. sąd skazał go za oszustwo na siedem lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2012/nov/20/ubs-trader-kweku-adoboli-jailed-fraud"
+    ]
+  },
+  {
+    "id": "in-satyam-ramalinga-raju-2009",
+    "place": "in-satyam-ramalinga-raju-2009-city",
+    "years": [
+      2009,
+      2015
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fałszowanie wyników Satyam Computer Services",
+        "summary": "Spółka zawyżała m.in. stan gotówki w księgach. W 2015 r. sąd skazał założyciela B. Ramalingę Raju i dziewięć innych osób na siedem lat więzienia. W maju 2015 r. sąd w Hajdarabadzie wstrzymał wykonanie kar i zezwolił na zwolnienie za kaucją."
+      }
+    },
+    "source": [
+      "The Indian Express",
+      "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
+    ],
+    "statusNote": {
+      "pl": "W styczniu 2009 r. ujawniono skalę rozbieżności w księgach firmy."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/technology/2009/jan/15/satyam-computer-services"
+    ]
+  },
+  {
+    "id": "us-enron-jeffrey-skilling-2001",
+    "place": "us-enron-jeffrey-skilling-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Upadłość Enronu i proces Jeffreya Skillinga",
+        "summary": "Manipulacje wynikami sztucznie podtrzymywały cenę akcji Enronu. W grudniu 2001 r. spółka ogłosiła upadłość. W 2006 r. ława przysięgłych w Houston uznała byłego prezesa za winnego. W 2013 r. sąd ponownie wymierzył mu karę, tym razem 14 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges"
+    ]
+  },
+  {
+    "id": "bs-fyre-billy-mcfarland-2017",
+    "place": "bs-fyre-billy-mcfarland-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fyre Festival na Bahamach i oszustwa Billy’ego McFarlanda",
+        "summary": "Organizatorzy reklamowali luksusowy festiwal na wyspie Exuma. Impreza w 2017 r. zakończyła się fiaskiem. Billy McFarland przyznał się do oszustw i w 2018 r. usłyszał wyrok sześciu lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2018/oct/11/fyre-festival-billy-mcfarland-sentenced-prison-fraud"
+    ],
+    "statusNote": {
+      "pl": "Festiwal planowano na dwa weekendy w kwietniu i maju."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2022/may/19/billy-mcfarland-prison-release-fyre-festival-new-entertainment-ventures"
+    ]
+  },
+  {
+    "id": "au-hamish-mclaren-2017",
+    "place": "au-hamish-mclaren-2017-city",
+    "years": [
+      2017,
+      2019
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fałszywe inwestycje Hamisha McLarena",
+        "summary": "Hamish McLaren, używający też nazwisk Watson i Maxwell, zachęcał do inwestowania m.in. w kopalnię złota. W grudniu 2017 r. zatrzymano go w domu w Bondi. W 2019 r. sąd w Sydney wymierzył mu karę 16 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2019/jun/20/conman-hamish-mclaren-jailed-for-up-to-16-years-after-swindling-76m-from-victims"
+    ]
+  },
+  {
+    "id": "it-parmalat-calisto-tanzi-2003",
+    "place": "it-parmalat-calisto-tanzi-2003-city",
+    "years": [
+      2003,
+      2008
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Załamanie Parmalatu i proces Calista Tanziego",
+        "summary": "Po upadku grupy w 2003 r. okazało się, że jej długi sięgały 14 mld euro. W grudniu 2008 r. sąd skazał założyciela firmy m.in. za manipulacje rynkowe i fałszowanie ksiąg. W tym procesie orzekł dziesięć lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/business/2008/dec/19/parmalat-italy-market"
+    ]
+  },
+  {
+    "id": "sg-terraform-do-kwon-2018",
+    "place": "sg-terraform-do-kwon-2018-city",
+    "years": [
+      2018,
+      2022
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Do Kwon i oszustwa wokół TerraUSD i LUNA",
+        "summary": "Współzałożyciel Terraform Labs wprowadzał inwestorów w błąd m.in. w sprawie mechanizmu utrzymującego wartość TerraUSD. W 2025 r. przyznał się do winy w USA. Sąd skazał go na 15 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/crypto-enabled-fraudster-sentenced-orchestrating-40-billion-fraud"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje siedzibę Terraform Labs w Singapurze."
+    },
+    "statusSource": [
+      "Reuters",
+      "https://www.reuters.com/legal/terraform-labs-do-kwon-agree-settle-sec-fraud-case-2024-05-30/"
+    ]
+  },
+  {
+    "id": "us-elie-floradin-ppp-2023",
+    "place": "us-elie-floradin-ppp-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Wyrok za wyłudzenie pomocy dla fikcyjnych firm w Miami",
+        "summary": "Elie Floradin składał przez pośrednika wnioski o pomoc pandemiczną m.in. dla nieistniejącej agencji zatrudnienia. Otrzymał łącznie ponad pół miliona dolarów. W maju 2023 r. został skazany na cztery lata więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdfl/pr/miami-church-pastor-sentenced-48-months-federal-prison-defrauding-paycheck-protection"
+    ]
+  },
+  {
+    "id": "za-joshlin-smith-2024",
+    "place": "za-joshlin-smith-2024-city",
+    "years": [
+      2024
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie sześcioletniej Joshlin Smith",
+        "summary": "Dziewczynka zaginęła w lutym 2024 r. Sąd prowincji Przylądkowej Zachodniej skazał trzy osoby, w tym matkę dziewczynki Kelly Smith, za uprowadzenie i handel ludźmi. Cała trójka otrzymała kary dożywocia."
+      }
+    },
+    "source": [
+      "Ministerstwo Sprawiedliwości RPA",
+      "https://www.justice.gov.za/m_statements/2025/20250529-JSmith-Case.html"
+    ]
+  },
+  {
+    "id": "us-launchbyte-tanmaya-kabra-2021",
+    "place": "us-launchbyte-tanmaya-kabra-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Wyrok w sprawie inwestycji LaunchByte w Bostonie",
+        "summary": "Tanmaya Kabra obiecywał inwestorom, że ich pieniądze pomogą w rozwoju młodych firm. W rzeczywistości spłacał wcześniejszych inwestorów i pokrywał własne wydatki. W 2021 r. sąd wymierzył mu 21 miesięcy więzienia i nakazał zwrot ponad 1,8 mln dolarów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ma/pr/boston-man-sentenced-investment-fraud-scheme"
+    ]
+  }
+]);
