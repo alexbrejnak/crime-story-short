@@ -1,5 +1,5 @@
 {
-  "count": 1398,
+  "count": 1400,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -13180,6 +13180,32 @@
       "source": [
         "The Straits Times – wyrok w sprawie Lee Sze Yonga",
         "https://www.straitstimes.com/singapore/courts-crime/sheng-siong-kidnapper-jailed-after-plea-for-death-rejected"
+      ]
+    },
+    {
+      "id": "si-ana-jug-2014",
+      "place": "si-maribor",
+      "country": "SI",
+      "years": [
+        2014
+      ],
+      "title": "Zabójstwo Any Jug",
+      "source": [
+        "24ur",
+        "https://www.24ur.com/novice/crna-kronika/kronologija-kazniva-dejanja-za-katere-so-storilci-v-sloveniji-dobili-najdaljse-kazni.html"
+      ]
+    },
+    {
+      "id": "si-ulcar-2006",
+      "place": "si-jance",
+      "country": "SI",
+      "years": [
+        2006
+      ],
+      "title": "Zabójstwo Ljubicy Ulčar – Silvo Plut",
+      "source": [
+        "Policja Słowenii",
+        "https://www.policija.si/medijsko-sredisce/sporocila-za-javnost/sporocila-za-javnost-gpue/3653-umor-tk-februar-2006"
       ]
     },
     {
