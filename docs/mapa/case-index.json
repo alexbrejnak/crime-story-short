@@ -1,5 +1,5 @@
 {
-  "count": 1522,
+  "count": 1527,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4645,6 +4645,19 @@
       ]
     },
     {
+      "id": "fr-corsica-sollacaro-2012",
+      "place": "fr-corsica-sollacaro-2012-place",
+      "country": "FR",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo Antoine’a Sollacaro",
+      "source": [
+        "Le Monde",
+        "https://www.lemonde.fr/societe/article/2013/04/05/les-assassins-presumes-de-me-antoine-sollacaro-mis-en-examen-et-ecroues_3154734_3224.html"
+      ]
+    },
+    {
       "id": "fr-paris-mona-lisa-1911",
       "place": "fr-paris",
       "country": "FR",
@@ -6961,6 +6974,59 @@
       "source": [
         "La Repubblica – retrospektywa",
         "https://www.repubblica.it/venerdi/2023/01/04/news/garlasco_avetrana_paesi_delitti_italiani-380944769/"
+      ]
+    },
+    {
+      "id": "it-sardinia-de-andre-1979",
+      "place": "it-sardinia-de-andre-1979-place",
+      "country": "IT",
+      "years": [
+        1979
+      ],
+      "title": "Porwanie Fabrizia De André i Dori Ghezzi",
+      "source": [
+        "La Nazione",
+        "https://www.lanazione.it/cronaca/sequestro-de-andre-ac0484b1"
+      ]
+    },
+    {
+      "id": "it-sardinia-dore-2008",
+      "place": "it-sardinia-dore-2008-place",
+      "country": "IT",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo Diny Dore",
+      "source": [
+        "ANSA",
+        "https://www.ansa.it/sardegna/notizie/2021/03/26/uccisa-da-maritofiori-per-dina-dore-in-13esimo-anniversario_b2d3662b-2df9-4500-aa43-5df558508c0a.html"
+      ]
+    },
+    {
+      "id": "it-sicily-di-matteo-1993",
+      "place": "it-sicily-di-matteo-1993-place",
+      "country": "IT",
+      "years": [
+        1993,
+        1996
+      ],
+      "title": "Porwanie i zabójstwo Giuseppe Di Matteo",
+      "source": [
+        "Direzione Investigativa Antimafia",
+        "https://direzioneinvestigativaantimafia.interno.gov.it/pannello16/"
+      ]
+    },
+    {
+      "id": "it-sicily-impastato-1978",
+      "place": "it-sicily-impastato-1978-place",
+      "country": "IT",
+      "years": [
+        1978
+      ],
+      "title": "Zabójstwo Peppino Impastato",
+      "source": [
+        "Centro Impastato",
+        "https://www.centroimpastato.com/giuseppe-impastato-lattivita-il-delitto-linchiesta-e-il-depistaggio-le-condanne-dei-mandanti/"
       ]
     },
     {
