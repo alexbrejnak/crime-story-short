@@ -1,5 +1,5 @@
 {
-  "count": 1552,
+  "count": 1554,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -12428,6 +12428,19 @@
       ]
     },
     {
+      "id": "pw-remeliik-1985",
+      "place": "pw-remeliik-1985-city",
+      "country": "PW",
+      "years": [
+        1985
+      ],
+      "title": "Zabójstwo Haruo Remeliika",
+      "source": [
+        "Sąd Najwyższy Palau",
+        "https://palaucourts.gov.pw/doc/ROP_Reporters/5ROP/5%20ROP%20Intrm%20159.pdf"
+      ]
+    },
+    {
       "id": "py-arlan-fick-2014",
       "place": "py-place-arlan-fick-2014",
       "country": "PY",
@@ -18227,6 +18240,19 @@
       "source": [
         "Prokuratura Okręgowa we Wrocławiu",
         "https://www.gov.pl/web/po-wroclaw/zarzuty-zabojstwa-i-gwaltu-ze-szczegolnym-okrucienstwem-w-glosnej-sprawie-z-lipca-2026-r"
+      ]
+    },
+    {
+      "id": "ws-kamu-1999",
+      "place": "ws-kamu-1999-city",
+      "country": "WS",
+      "years": [
+        1999
+      ],
+      "title": "Zabójstwo Luagalau Levaula Kamu",
+      "source": [
+        "Journal of Pacific History",
+        "https://www.sadil.ws/bitstream/handle/123456789/682/Samoa%E2%80%99s%20Price%20for%2025%20Years%20of%20Political%20Stability.pdf?isAllowed=y&sequence=1"
       ]
     },
     {
