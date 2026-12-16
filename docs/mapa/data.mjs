@@ -1,4 +1,4 @@
-import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261216-formentera';
+import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261216-palau-samoa';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
