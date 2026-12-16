@@ -1,4 +1,5 @@
 export const worldReports = [
+  {"date":"2026-12-15","place":"Auckland · Nowa Zelandia","stage":"Wznowione śledztwo","title":"Policja wraca do sprawy usiłowania zabójstwa z 1986 roku","summary":"Policja Waitematā ponownie bada sprawę ataku na 18-letnią kobietę w Massey i apeluje o informacje.","source":["Policja Nowej Zelandii","https://www.police.govt.nz/news/release/operation-eaglecrest-police-reinvestigating-1986-attempted-murder"]},
   {
     date:'2026-12-14', id:'jp-komae-luffy-2023', stage:'Wyrok I instancji',
     title:'Wyrok w sprawie serii napadów grupy „Luffy”',
