@@ -1,4 +1,4 @@
-import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261216-si';
+import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261216-rs';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
@@ -34,6 +34,7 @@ export const catalog = {
   schemaVersion: 1,
   defaultLocale: 'pl',
   countries: {
+    RS: { pl: 'Serbia', en: 'Serbia' },
     SI: { pl: 'Słowenia', en: 'Slovenia' },
     PG: { pl: 'Papua-Nowa Gwinea' },
     TF: { pl: 'Francuskie Terytoria Południowe i Antarktyczne' },
