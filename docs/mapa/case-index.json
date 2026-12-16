@@ -1,5 +1,5 @@
 {
-  "count": 1577,
+  "count": 1597,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -935,6 +935,19 @@
       ]
     },
     {
+      "id": "az-rafiq-tagi-2011",
+      "place": "az-rafiq-tagi-2011-city",
+      "country": "AZ",
+      "years": [
+        2011
+      ],
+      "title": "Śmierć pisarza Rafiqa Tagiego",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/rafiq-tagi/"
+      ]
+    },
+    {
       "id": "ba-jozo-leutar-1999",
       "place": "ba-jozo-leutar-1999-city",
       "country": "BA",
@@ -1207,6 +1220,19 @@
       "source": [
         "Al Jazeera i Reuters – siedziba banku i droga pieniędzy",
         "https://www.aljazeera.com/amp/news/2018/2/7/bangladesh-to-sue-manila-bank-over-massive-cyber-heist"
+      ]
+    },
+    {
+      "id": "bd-manik-saha-2004",
+      "place": "bd-manik-saha-2004-city",
+      "country": "BD",
+      "years": [
+        2004
+      ],
+      "title": "Zamach na Manika Sahę w Khulnie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/manik-saha/"
       ]
     },
     {
@@ -2082,6 +2108,19 @@
       ]
     },
     {
+      "id": "cd-serge-maheshe-2007",
+      "place": "cd-serge-maheshe-2007-city",
+      "country": "CD",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Serge’a Maheshe z Radia Okapi",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/serge-maheshe/"
+      ]
+    },
+    {
       "id": "cedric-maake",
       "place": "za-cedric-maake",
       "country": "ZA",
@@ -2726,6 +2765,19 @@
       "source": [
         "Parole Board Anglii i Walii",
         "https://assets.publishing.service.gov.uk/media/669fa567fc8e12ac3edb0253/Application_for_a_Public_Hearing_in_the_case_of_C_Pitchfork_2024_PBPH_13__23_July_2024_.pdf#page=3"
+      ]
+    },
+    {
+      "id": "cr-parmenio-medina-2001",
+      "place": "cr-parmenio-medina-2001-city",
+      "country": "CR",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Parmenio Mediny Péreza",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/parmenio-medina-perez/"
       ]
     },
     {
@@ -3641,6 +3693,19 @@
       "source": [
         "Dominica News Online",
         "https://dominicanewsonline.com/news/homepage/special-prosecutor-to-help-with-murder-case-of-langlois-and-marchand/"
+      ]
+    },
+    {
+      "id": "do-jose-silvestre-2011",
+      "place": "do-jose-silvestre-2011-city",
+      "country": "DO",
+      "years": [
+        2011
+      ],
+      "title": "Porwanie i zabójstwo José Agustína Silvestre de los Santos",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jose-agustin-silvestre-de-los-santos/"
       ]
     },
     {
@@ -5540,6 +5605,19 @@
       ]
     },
     {
+      "id": "gt-danilo-lopez-federico-salazar-2015",
+      "place": "gt-danilo-lopez-federico-salazar-2015-city",
+      "country": "GT",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo Danila Lópeza i Federica Salazara",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/danilo-lopez/"
+      ]
+    },
+    {
       "id": "gt-guatemala-gerardi-1998",
       "place": "gt-guatemala-city",
       "country": "GT",
@@ -5691,6 +5769,19 @@
       ]
     },
     {
+      "id": "hn-alfredo-villatoro-2012",
+      "place": "hn-alfredo-villatoro-2012-city",
+      "country": "HN",
+      "years": [
+        2012
+      ],
+      "title": "Porwanie prezentera Ángela Alfreda Villatoro",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/angel-alfredo-villatoro/"
+      ]
+    },
+    {
       "id": "hn-la-esperanza-caceres-2016",
       "place": "hn-la-esperanza",
       "country": "HN",
@@ -5779,6 +5870,19 @@
       "source": [
         "Rada Bezpieczeństwa ONZ – Viv Ansanm",
         "https://main.un.org/securitycouncil/fr/content/viv-ansanm"
+      ]
+    },
+    {
+      "id": "ht-jean-dominique-louissaint-2000",
+      "place": "ht-jean-dominique-louissaint-2000-city",
+      "country": "HT",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo Jeana Dominique’a i strażnika Radio Haïti Inter",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jean-leopold-dominique/"
       ]
     },
     {
@@ -8830,6 +8934,19 @@
       ]
     },
     {
+      "id": "kh-hang-serei-odom-2012",
+      "place": "kh-hang-serei-odom-2012-city",
+      "country": "KH",
+      "years": [
+        2012
+      ],
+      "title": "Śmierć reportera Hang Serei Odoma",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/hang-serei-odom/"
+      ]
+    },
+    {
       "id": "kh-phnom-penh-kem-ley-2016",
       "place": "kh-phnom-penh",
       "country": "KH",
@@ -9143,6 +9260,19 @@
       ]
     },
     {
+      "id": "kz-gennady-pavlyuk-2009",
+      "place": "kz-gennady-pavlyuk-2009-city",
+      "country": "KZ",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo Giennadija Pawluka w Ałmaty",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/gennady-pavlyuk-ibragim-rustambek/"
+      ]
+    },
+    {
       "id": "la-sombath-somphone-2012",
       "place": "la-sombath-somphone-2012-city",
       "country": "LA",
@@ -9180,6 +9310,19 @@
       "source": [
         "Brytyjskie MSZ – ostateczny wyrok",
         "https://www.gov.uk/government/news/statement-on-final-verdict-in-murder-case-of-becky-dykes"
+      ]
+    },
+    {
+      "id": "lb-samir-kassir-2005",
+      "place": "lb-samir-kassir-2005-city",
+      "country": "LB",
+      "years": [
+        2005
+      ],
+      "title": "Zamach na Samira Kassira w Bejrucie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/samir-qassir/"
       ]
     },
     {
@@ -9326,6 +9469,19 @@
       "source": [
         "Prokuratura Okręgowa w Tarnowie",
         "https://www.gov.pl/web/po-tarnow/komunikat-o-wyroku-skazujacym-sprawce-oszustwa-metoda-na-wnuczka"
+      ]
+    },
+    {
+      "id": "lk-dharmeratnam-sivaram-2005",
+      "place": "lk-dharmeratnam-sivaram-2005-city",
+      "country": "LK",
+      "years": [
+        2005
+      ],
+      "title": "Uprowadzenie Dharmeratnama Sivarama w Kolombo",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2005/04/cpj-condemns-murder-of-veteran-tamil-journalist/"
       ]
     },
     {
@@ -10646,6 +10802,19 @@
       ]
     },
     {
+      "id": "mz-paulo-machava-2015",
+      "place": "mz-paulo-machava-2015-city",
+      "country": "MZ",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo Paula Machavy w Maputo",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2015/08/journalist-shot-dead-in-mozambique/"
+      ]
+    },
+    {
       "id": "na-windhoek-magdalena-stoffels-2010",
       "place": "na-windhoek",
       "country": "NA",
@@ -10995,6 +11164,19 @@
       "source": [
         "Prokuratura Okręgowa w Zielonej Górze",
         "https://www.gov.pl/web/po-zielona-gora/zatrzymany-47-latek-uslyszal-zarzut-zabojstwa-mieszkanki-nowogrodu-bobrzanskiego"
+      ]
+    },
+    {
+      "id": "np-uma-singh-2009",
+      "place": "np-uma-singh-2009-city",
+      "country": "NP",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo reporterki Umy Singh",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/uma-singh/"
       ]
     },
     {
@@ -14955,6 +15137,19 @@
       ]
     },
     {
+      "id": "sk-jan-kuciak-martina-kusnirova-2018",
+      "place": "sk-jan-kuciak-martina-kusnirova-2018-city",
+      "country": "SK",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Jána Kuciaka i Martiny Kušnírovej",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jan-kuciak/"
+      ]
+    },
+    {
       "id": "skawina-smierc-rodziny-2026",
       "place": "pl-skawina",
       "country": "PL",
@@ -15720,6 +15915,19 @@
       "source": [
         "Australian Broadcasting Corporation",
         "https://www.abc.net.au/news/2007-05-07/final-snowtown-murder-charge-dropped/2541822"
+      ]
+    },
+    {
+      "id": "so-ali-sharmarke-2007",
+      "place": "so-ali-sharmarke-2007-city",
+      "country": "SO",
+      "years": [
+        2007
+      ],
+      "title": "Zamach na Alego Sharmarke z radia HornAfrik",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/ali-sharmarke/"
       ]
     },
     {
@@ -16659,6 +16867,19 @@
       ]
     },
     {
+      "id": "sv-christian-poveda-2009",
+      "place": "sv-christian-poveda-2009-city",
+      "country": "SV",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo twórcy filmu „La Vida Loca”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2011/03/in-el-salvador-11-sentenced-in-filmmakers-2009-sla/"
+      ]
+    },
+    {
       "id": "sv-oscar-romero-1980",
       "place": "sv-oscar-romero-1980-city",
       "country": "SV",
@@ -17121,6 +17342,19 @@
       ]
     },
     {
+      "id": "tr-naji-jerf-2015",
+      "place": "tr-naji-jerf-2015-city",
+      "country": "TR",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo dokumentalisty Najiego Jerfa",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/naji-jerf/"
+      ]
+    },
+    {
       "id": "tr-tarsus-aslan-2015",
       "place": "tr-tarsus",
       "country": "TR",
@@ -17500,6 +17734,19 @@
       ]
     },
     {
+      "id": "tz-daudi-mwangosi-2012",
+      "place": "tz-daudi-mwangosi-2012-city",
+      "country": "TZ",
+      "years": [
+        2012
+      ],
+      "title": "Śmierć Daudiego Mwangosiego podczas demonstracji",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/daudi-mwangosi/"
+      ]
+    },
+    {
       "id": "ug-kampala-kagezi-2015",
       "place": "ug-kampala",
       "country": "UG",
@@ -17510,6 +17757,19 @@
       "source": [
         "Daily Monitor – okoliczności zabójstwa i pierwszy wyrok",
         "https://www.monitor.co.ug/uganda/news/national/updf-deserter-sentenced-to-35-years-in-prison-over-joan-kagezi-murder--5047454"
+      ]
+    },
+    {
+      "id": "ug-paul-kiggundu-2010",
+      "place": "ug-paul-kiggundu-2010-city",
+      "country": "UG",
+      "years": [
+        2010
+      ],
+      "title": "Śmiertelne pobicie Paula Kiggundu",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/paul-kiggundu/"
       ]
     },
     {

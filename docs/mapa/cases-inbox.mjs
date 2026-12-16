@@ -3310,3 +3310,609 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "az-rafiq-tagi-2011-city": {
+    "country": "AZ",
+    "name": {
+      "pl": "Baku (orientacyjnie)"
+    },
+    "center": [
+      40.4,
+      49.86
+    ]
+  },
+  "cd-serge-maheshe-2007-city": {
+    "country": "CD",
+    "name": {
+      "pl": "Bukavu (orientacyjnie)"
+    },
+    "center": [
+      -2.51,
+      28.86
+    ]
+  },
+  "do-jose-silvestre-2011-city": {
+    "country": "DO",
+    "name": {
+      "pl": "La Romana (orientacyjnie)"
+    },
+    "center": [
+      18.43,
+      -68.97
+    ]
+  },
+  "kz-gennady-pavlyuk-2009-city": {
+    "country": "KZ",
+    "name": {
+      "pl": "Ałmaty (orientacyjnie)"
+    },
+    "center": [
+      43.24,
+      76.89
+    ]
+  },
+  "so-ali-sharmarke-2007-city": {
+    "country": "SO",
+    "name": {
+      "pl": "Mogadiszu (orientacyjnie)"
+    },
+    "center": [
+      2.04,
+      45.34
+    ]
+  },
+  "lk-dharmeratnam-sivaram-2005-city": {
+    "country": "LK",
+    "name": {
+      "pl": "Kolombo, Bambalapitiya (orientacyjnie)"
+    },
+    "center": [
+      6.89,
+      79.86
+    ]
+  },
+  "tr-naji-jerf-2015-city": {
+    "country": "TR",
+    "name": {
+      "pl": "Gaziantep (orientacyjnie)"
+    },
+    "center": [
+      37.06,
+      37.38
+    ]
+  },
+  "kh-hang-serei-odom-2012-city": {
+    "country": "KH",
+    "name": {
+      "pl": "Dystrykt Ou Chum (orientacyjnie)"
+    },
+    "center": [
+      13.84,
+      107.03
+    ]
+  },
+  "gt-danilo-lopez-federico-salazar-2015-city": {
+    "country": "GT",
+    "name": {
+      "pl": "Mazatenango (orientacyjnie)"
+    },
+    "center": [
+      14.53,
+      -91.5
+    ]
+  },
+  "hn-alfredo-villatoro-2012-city": {
+    "country": "HN",
+    "name": {
+      "pl": "Tegucigalpa (orientacyjnie)"
+    },
+    "center": [
+      14.08,
+      -87.2
+    ]
+  },
+  "cr-parmenio-medina-2001-city": {
+    "country": "CR",
+    "name": {
+      "pl": "San Miguel, Santo Domingo de Heredia (orientacyjnie)"
+    },
+    "center": [
+      9.985,
+      -84.049
+    ]
+  },
+  "bd-manik-saha-2004-city": {
+    "country": "BD",
+    "name": {
+      "pl": "Khulna (orientacyjnie)"
+    },
+    "center": [
+      22.82,
+      89.55
+    ]
+  },
+  "np-uma-singh-2009-city": {
+    "country": "NP",
+    "name": {
+      "pl": "Janakpur (orientacyjnie)"
+    },
+    "center": [
+      26.73,
+      85.93
+    ]
+  },
+  "tz-daudi-mwangosi-2012-city": {
+    "country": "TZ",
+    "name": {
+      "pl": "Nyololo (orientacyjnie)"
+    },
+    "center": [
+      -8.509,
+      35.056
+    ]
+  },
+  "lb-samir-kassir-2005-city": {
+    "country": "LB",
+    "name": {
+      "pl": "Bejrut, Aszrafijja (orientacyjnie)"
+    },
+    "center": [
+      33.888,
+      35.52
+    ]
+  },
+  "ug-paul-kiggundu-2010-city": {
+    "country": "UG",
+    "name": {
+      "pl": "Okolice Kalisizo (orientacyjnie)"
+    },
+    "center": [
+      -0.37,
+      31.41
+    ]
+  },
+  "mz-paulo-machava-2015-city": {
+    "country": "MZ",
+    "name": {
+      "pl": "Maputo (orientacyjnie)"
+    },
+    "center": [
+      -25.97,
+      32.58
+    ]
+  },
+  "sv-christian-poveda-2009-city": {
+    "country": "SV",
+    "name": {
+      "pl": "Tonacatepeque (orientacyjnie)"
+    },
+    "center": [
+      13.78,
+      -89.118
+    ]
+  },
+  "sk-jan-kuciak-martina-kusnirova-2018-city": {
+    "country": "SK",
+    "name": {
+      "pl": "Veľká Mača (orientacyjnie)"
+    },
+    "center": [
+      48.241,
+      17.69
+    ]
+  },
+  "ht-jean-dominique-louissaint-2000-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Port-au-Prince (orientacyjnie)"
+    },
+    "center": [
+      18.54,
+      -72.32
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "az-rafiq-tagi-2011",
+    "place": "az-rafiq-tagi-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć pisarza Rafiqa Tagiego",
+        "summary": "19 listopada Rafiq Tagi wracał do domu w Baku, gdy zaatakował go nieznajomy. W szpitalu pisarz zdążył opowiedzieć o napaści dziennikarzom Radia Wolna Europa. Zmarł 23 listopada po operacji. Motywu ataku nie ustalono jednoznacznie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/rafiq-tagi/"
+    ]
+  },
+  {
+    "id": "cd-serge-maheshe-2007",
+    "place": "cd-serge-maheshe-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Serge’a Maheshe z Radia Okapi",
+        "summary": "W czerwcu w Bukavu napastnicy zastrzelili reportera, gdy wraz z dwoma znajomymi miał wsiąść do samochodu ONZ. W 2008 r. sąd wojskowy po ponownym procesie skazał trzy osoby i uchylił wyroki skazujące obu towarzyszy dziennikarza."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/serge-maheshe/"
+    ]
+  },
+  {
+    "id": "do-jose-silvestre-2011",
+    "place": "do-jose-silvestre-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie i zabójstwo José Agustína Silvestre de los Santos",
+        "summary": "Czterej mężczyźni uprowadzili prezentera sprzed hotelu w La Romana. Jego ciało znaleziono przy drodze za miastem. W 2015 r. sąd skazał dwóch wykonawców zabójstwa na 30 lat więzienia. W 2018 r. zapadł kolejny wyrok za współudział."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jose-agustin-silvestre-de-los-santos/"
+    ]
+  },
+  {
+    "id": "kz-gennady-pavlyuk-2009",
+    "place": "kz-gennady-pavlyuk-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Giennadija Pawluka w Ałmaty",
+        "summary": "16 grudnia na daszku nad wejściem do budynku znaleziono nieprzytomnego kirgiskiego dziennikarza. Miał związane ręce i nogi. Gennady Pavlyuk, piszący jako Ibragim Rustambek, zmarł sześć dni później. Sąd w Ałmaty skazał trzy osoby."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/gennady-pavlyuk-ibragim-rustambek/"
+    ]
+  },
+  {
+    "id": "so-ali-sharmarke-2007",
+    "place": "so-ali-sharmarke-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na Alego Sharmarke z radia HornAfrik",
+        "summary": "W sierpniu Ali Sharmarke wracał z pogrzebu kolegi z redakcji, gdy pod jego samochodem eksplodowała mina. W 2016 r. sąd wojskowy w Mogadiszu uznał byłego dziennikarza za winnego udziału w zabójstwach obu mężczyzn i trzech innych dziennikarzy."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/ali-sharmarke/"
+    ]
+  },
+  {
+    "id": "lk-dharmeratnam-sivaram-2005",
+    "place": "lk-dharmeratnam-sivaram-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Dharmeratnama Sivarama w Kolombo",
+        "summary": "Wieczorem 28 kwietnia czterej mężczyźni wciągnęli współtwórcę serwisu TamilNet do samochodu przed restauracją naprzeciwko komisariatu. Następnego ranka pod Kolombo odnaleziono ciało dziennikarza z ranami postrzałowymi."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2005/04/cpj-condemns-murder-of-veteran-tamil-journalist/"
+    ]
+  },
+  {
+    "id": "tr-naji-jerf-2015",
+    "place": "tr-naji-jerf-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dokumentalisty Najiego Jerfa",
+        "summary": "27 grudnia w centrum Gaziantepu zastrzelono syryjskiego filmowca i redaktora miesięcznika „Hentah”. W 2017 r. turecki sąd skazał jednego oskarżonego za zabójstwo. Trzech pozostałych uniewinnił z braku dowodów."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/naji-jerf/"
+    ]
+  },
+  {
+    "id": "kh-hang-serei-odom-2012",
+    "place": "kh-hang-serei-odom-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć reportera Hang Serei Odoma",
+        "summary": "Reporter opisywał nielegalną wycinkę drzew w prowincji Ratanakiri. Dwa dni po jego zaginięciu na plantacji nerkowców odnaleziono samochód z ciałem dziennikarza w bagażniku. W 2013 r. sąd uniewinnił dwoje oskarżonych."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/hang-serei-odom/"
+    ],
+    "statusNote": {
+      "pl": "W relacjach z procesu nazwisko reportera występuje też w pisowni Hang Serei Oudom."
+    },
+    "statusSource": [
+      "Radio Free Asia",
+      "https://www.rfa.org/english/news/cambodia/acquits-08282013145944.html"
+    ]
+  },
+  {
+    "id": "gt-danilo-lopez-federico-salazar-2015",
+    "place": "gt-danilo-lopez-federico-salazar-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Danila Lópeza i Federica Salazara",
+        "summary": "10 marca w parku w Mazatenango zastrzelono dwóch reporterów. Trzeci, Marvin Túnchez, został ranny. W 2017 r. kierowca motocykla, którym jechał strzelec, usłyszał wyrok 30 lat więzienia za zabójstwo Lópeza."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/danilo-lopez/"
+    ]
+  },
+  {
+    "id": "hn-alfredo-villatoro-2012",
+    "place": "hn-alfredo-villatoro-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie prezentera Ángela Alfreda Villatoro",
+        "summary": "9 maja z samochodu uprowadzono dziennikarza radia HRN. Sześć dni później na chodniku w stolicy Hondurasu odnaleziono jego ciało w policyjnym mundurze. W 2014 r. sąd skazał trzy osoby na dożywocie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/angel-alfredo-villatoro/"
+    ]
+  },
+  {
+    "id": "cr-parmenio-medina-2001",
+    "place": "cr-parmenio-medina-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Parmenio Mediny Péreza",
+        "summary": "7 lipca w pobliżu domu zastrzelono prowadzącego audycję „La Patada”. W programie piętnował korupcję i wcześniej otrzymywał pogróżki. W grudniu 2007 r. sąd w San José skazał zleceniodawcę i wykonawcę zabójstwa."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/parmenio-medina-perez/"
+    ],
+    "statusNote": {
+      "pl": "Do ataku doszło w San Miguel w kantonie Santo Domingo."
+    },
+    "statusSource": [
+      "La Nación",
+      "https://www.nacion.com/el-pais/asesinado-parmenio-medina/RBKZEE7LVFBPLDN3LFBET445FI/story/"
+    ]
+  },
+  {
+    "id": "bd-manik-saha-2004",
+    "place": "bd-manik-saha-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na Manika Sahę w Khulnie",
+        "summary": "15 stycznia reporter wracał rikszą z klubu prasowego. Napastnicy zatrzymali pojazd i rzucili w dziennikarza bombę. W listopadzie 2016 r. sąd w Khulnie skazał dziewięć osób na dożywocie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/manik-saha/"
+    ],
+    "statusNote": {
+      "pl": "Wyrok ogłoszono 30 listopada 2016 r."
+    },
+    "statusSource": [
+      "The Daily Star",
+      "https://www.thedailystar.net/country/9-jailed-life-manik-saha-murder-case-1322887"
+    ]
+  },
+  {
+    "id": "np-uma-singh-2009",
+    "place": "np-uma-singh-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reporterki Umy Singh",
+        "summary": "11 stycznia napastnicy zaatakowali dziennikarkę w jej domu w Janakpur. Zmarła w drodze do kolejnego szpitala. W 2011 r. dwie osoby usłyszały wyroki dożywocia. W 2015 r. taką samą karę sąd wymierzył zleceniodawcy."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/uma-singh/"
+    ]
+  },
+  {
+    "id": "tz-daudi-mwangosi-2012",
+    "place": "tz-daudi-mwangosi-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Daudiego Mwangosiego podczas demonstracji",
+        "summary": "Reporter stacji Channel Ten relacjonował protest w Nyololo. Gdy interweniował w sprawie zatrzymania innego dziennikarza, trafił go pocisk z gazem łzawiącym. W lipcu 2016 r. sąd skazał policjanta na 15 lat więzienia za spowodowanie śmierci reportera."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/daudi-mwangosi/"
+    ]
+  },
+  {
+    "id": "lb-samir-kassir-2005",
+    "place": "lb-samir-kassir-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na Samira Kassira w Bejrucie",
+        "summary": "2 czerwca przed domem publicysty eksplodował ładunek umieszczony pod siedzeniem kierowcy jego samochodu. Śmierć dziennikarza, którego nazwisko zapisywano także jako Samir Qassir, wywołała masowe protesty w Bejrucie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/samir-qassir/"
+    ]
+  },
+  {
+    "id": "ug-paul-kiggundu-2010",
+    "place": "ug-paul-kiggundu-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmiertelne pobicie Paula Kiggundu",
+        "summary": "We wrześniu reporter filmował grupę kierowców motocyklowych taksówek rozbierających dom innego kierowcy. Według relacji zebranych przez CPJ uczestnicy zajścia pobili dziennikarza. Zmarł wskutek krwotoku wewnętrznego. W 2012 r. lokalne media informowały o zwolnieniu siedmiu zatrzymanych. Brak potwierdzenia późniejszego wyroku."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/paul-kiggundu/"
+    ]
+  },
+  {
+    "id": "mz-paulo-machava-2015",
+    "place": "mz-paulo-machava-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Paula Machavy w Maputo",
+        "summary": "28 sierpnia podczas porannego biegu w stolicy Mozambiku zastrzelono wydawcę serwisu „Diario de Noticias”. Paulo Machava wcześniej pracował w publicznym radiu i tygodniku „Savana”. W pierwszych doniesieniach nie ustalono motywu napaści."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2015/08/journalist-shot-dead-in-mozambique/"
+    ]
+  },
+  {
+    "id": "sv-christian-poveda-2009",
+    "place": "sv-christian-poveda-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo twórcy filmu „La Vida Loca”",
+        "summary": "2 września policja znalazła ciało francuskiego dokumentalisty Christiana Povedy obok samochodu na bocznej drodze w Tonacatepeque. Filmowiec przez lata dokumentował działalność gangów. W marcu 2011 r. sąd skazał 11 osób, a 20 uniewinnił."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2011/03/in-el-salvador-11-sentenced-in-filmmakers-2009-sla/"
+    ]
+  },
+  {
+    "id": "sk-jan-kuciak-martina-kusnirova-2018",
+    "place": "sk-jan-kuciak-martina-kusnirova-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jána Kuciaka i Martiny Kušnírovej",
+        "summary": "21 lutego dziennikarz śledczy i jego narzeczona zostali zastrzeleni we własnym domu. Ich ciała odkryto cztery dni później. W sprawie skazano trzy osoby. W styczniu 2026 r. rozpoczął się ponowny proces dotyczący domniemanego zlecenia zabójstwa."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jan-kuciak/"
+    ]
+  },
+  {
+    "id": "ht-jean-dominique-louissaint-2000",
+    "place": "ht-jean-dominique-louissaint-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jeana Dominique’a i strażnika Radio Haïti Inter",
+        "summary": "3 kwietnia Jean Dominique przyjechał do rozgłośni, by poprowadzić poranny serwis. Na terenie stacji napastnik zastrzelił dyrektora radia i pracownika ochrony Jeana Claude’a Louissainta, który wcześniej wpuścił dyrektora na teren stacji."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jean-leopold-dominique/"
+    ]
+  }
+]);
