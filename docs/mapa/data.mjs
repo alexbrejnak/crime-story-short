@@ -1,3 +1,4 @@
+import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261216-1';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
@@ -21,7 +22,7 @@ import { barbadosCases, barbadosPlaces } from './cases-barbados.mjs?v=20261215';
 import { puertoRicoCases, puertoRicoPlaces } from './cases-puerto-rico.mjs?v=20261215';
 import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-2019';
-import {worldReports} from './news-world.mjs?v=20261215-linked';
+import {worldReports} from './news-world.mjs?v=20261216-1';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=cape-verde-20261215-1797369775';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
@@ -164,6 +165,7 @@ export const catalog = {
     missing: { pl: 'Zaginięcie' },
   },
   places: {
+    ...inboxPlaces,
     ...greenlandExtraPlaces,
     ...philippinesExtraPlaces,
     ...pngPlaces,
@@ -199,6 +201,7 @@ export const catalog = {
     'pl-katowice': { country: 'PL', region: 'PL-24', name: { pl: 'Katowice' }, center: [50.26, 19.02] },
   },
   cases: [
+    ...inboxCases,
     ...greenlandExtraCases,
     ...philippinesExtraCases,
     ...pngCases,
