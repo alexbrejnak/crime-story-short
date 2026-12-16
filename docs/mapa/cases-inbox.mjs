@@ -7769,3 +7769,679 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "mx-javier-valdez-cardenas-2017-city": {
+    "country": "MX",
+    "name": {
+      "pl": "Culiacán (orientacyjnie)"
+    },
+    "center": [
+      24.809,
+      -107.394
+    ]
+  },
+  "mx-miroslava-breach-velducea-2017-city": {
+    "country": "MX",
+    "name": {
+      "pl": "Chihuahua (orientacyjnie)"
+    },
+    "center": [
+      28.636,
+      -106.076
+    ]
+  },
+  "mx-lourdes-maldonado-lopez-2022-city": {
+    "country": "MX",
+    "name": {
+      "pl": "Tijuana, Santa Fe (orientacyjnie)"
+    },
+    "center": [
+      32.447,
+      -117.036
+    ]
+  },
+  "ru-paul-klebnikov-2004-city": {
+    "country": "RU",
+    "name": {
+      "pl": "Moskwa (orientacyjnie)"
+    },
+    "center": [
+      55.755,
+      37.617
+    ]
+  },
+  "ru-natalya-estemirova-2009-city": {
+    "country": "RU",
+    "name": {
+      "pl": "Grozny, miejsce porwania (orientacyjnie)"
+    },
+    "center": [
+      43.318,
+      45.698
+    ]
+  },
+  "tr-hrant-dink-2007-city": {
+    "country": "TR",
+    "name": {
+      "pl": "Stambuł (orientacyjnie)"
+    },
+    "center": [
+      41.055,
+      28.987
+    ]
+  },
+  "in-gauri-lankesh-2017-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Bengaluru (orientacyjnie)"
+    },
+    "center": [
+      12.972,
+      77.595
+    ]
+  },
+  "in-shujaat-bukhari-2018-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Śrinagar, Kaszmir (orientacyjnie)"
+    },
+    "center": [
+      34.075,
+      74.817
+    ]
+  },
+  "tr-jamal-khashoggi-2018-city": {
+    "country": "TR",
+    "name": {
+      "pl": "Stambuł, dzielnica Beşiktaş (orientacyjnie)"
+    },
+    "center": [
+      41.084,
+      29.014
+    ]
+  },
+  "br-tim-lopes-2002-city": {
+    "country": "BR",
+    "name": {
+      "pl": "Rio de Janeiro (orientacyjnie)"
+    },
+    "center": [
+      -22.88,
+      -43.26
+    ]
+  },
+  "br-dom-phillips-bruno-pereira-2022-city": {
+    "country": "BR",
+    "name": {
+      "pl": "Okolice Atalaia do Norte, Amazonas (orientacyjnie)"
+    },
+    "center": [
+      -4.37,
+      -70.19
+    ]
+  },
+  "co-guzman-quintero-torres-1999-city": {
+    "country": "CO",
+    "name": {
+      "pl": "Valledupar (orientacyjnie)"
+    },
+    "center": [
+      10.464,
+      -73.254
+    ]
+  },
+  "co-jaime-garzon-1999-city": {
+    "country": "CO",
+    "name": {
+      "pl": "Bogota (orientacyjnie)"
+    },
+    "center": [
+      4.649,
+      -74.095
+    ]
+  },
+  "co-nelson-carvajal-1998-city": {
+    "country": "CO",
+    "name": {
+      "pl": "Pitalito, Huila (orientacyjnie)"
+    },
+    "center": [
+      1.854,
+      -76.052
+    ]
+  },
+  "ie-veronica-guerin-1996-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Okolice Dublina (orientacyjnie)"
+    },
+    "center": [
+      53.294,
+      -6.447
+    ]
+  },
+  "us-jeff-german-2022-city": {
+    "country": "US",
+    "name": {
+      "pl": "Las Vegas, Nevada (orientacyjnie)"
+    },
+    "center": [
+      36.17,
+      -115.14
+    ]
+  },
+  "ua-pavel-sheremet-2016-city": {
+    "country": "UA",
+    "name": {
+      "pl": "Kijów (orientacyjnie)"
+    },
+    "center": [
+      50.451,
+      30.508
+    ]
+  },
+  "ua-georgy-gongadze-2000-city": {
+    "country": "UA",
+    "name": {
+      "pl": "Kijów, miejsce zaginięcia (orientacyjnie)"
+    },
+    "center": [
+      50.437,
+      30.519
+    ]
+  },
+  "gb-martin-ohagan-2001-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Lurgan, Irlandia Północna (orientacyjnie)"
+    },
+    "center": [
+      54.465,
+      -6.335
+    ]
+  },
+  "gr-sokratis-giolias-2010-city": {
+    "country": "GR",
+    "name": {
+      "pl": "Południowe przedmieścia Aten (orientacyjnie)"
+    },
+    "center": [
+      37.933,
+      23.74
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "mx-javier-valdez-cardenas-2017",
+    "place": "mx-javier-valdez-cardenas-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Javiera Valdeza Cárdenasa",
+        "summary": "15 maja 50-letni reporter zginął niedaleko redakcji tygodnika „Ríodoce”, który współtworzył. Za udział w zabójstwie sąd skazał w 2020 r. jednego z oskarżonych na 14 lat i osiem miesięcy więzienia. W 2021 r. drugi usłyszał wyrok 32 lat."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/javier-valdez-cardenas/"
+    ]
+  },
+  {
+    "id": "mx-miroslava-breach-velducea-2017",
+    "place": "mx-miroslava-breach-velducea-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Miroslavy Breach w Chihuahua",
+        "summary": "23 marca rano zginęła korespondentka dziennika „La Jornada”. Za udział w zabójstwie sąd skazał Juana Carlosa Moreno Ochoę na 50 lat więzienia. W 2021 r. były burmistrz Chínipas Hugo Ahmed Schultz otrzymał karę ośmiu lat więzienia."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/miroslava-breach-velducea/"
+    ]
+  },
+  {
+    "id": "mx-lourdes-maldonado-lopez-2022",
+    "place": "mx-lourdes-maldonado-lopez-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lourdes Maldonado López",
+        "summary": "23 stycznia dziennikarka została zastrzelona w swoim samochodzie w dzielnicy Santa Fe. W październiku tego samego roku trzej mężczyźni usłyszeli wyroki za udział w zabójstwie. Jeden dostał 24 lata więzienia, dwaj pozostali po 20 lat."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/maria-guadalupe-lourdes-maldonado-lopez/"
+    ]
+  },
+  {
+    "id": "ru-paul-klebnikov-2004",
+    "place": "ru-paul-klebnikov-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Paula Klebnikova, redaktora rosyjskiego „Forbesa”",
+        "summary": "9 lipca wieczorem Paul Klebnikov, znany też jako Paweł Chlebnikow, został zastrzelony po wyjściu z moskiewskiej redakcji. Dziennikarz badał powiązania biznesu, polityki i przestępczości zorganizowanej."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/paul-klebnikov/"
+    ],
+    "statusNote": {
+      "pl": "Rosyjski Sąd Najwyższy uchylił wyrok uniewinniający dwóch oskarżonych. W marcu 2007 r. ponowny proces odroczono po zniknięciu jednego z nich."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2009/06/cpj-testimony-focuses-on-russian-impunity/"
+    ]
+  },
+  {
+    "id": "ru-natalya-estemirova-2009",
+    "place": "ru-natalya-estemirova-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo Natalii Estemirowej",
+        "summary": "15 lipca w drodze do pracy współpracowniczka „Nowej Gaziety” i Memoriału została siłą wciągnięta do samochodu. Tego samego dnia w sąsiedniej Inguszetii odnaleziono jej ciało. Zginęła od strzałów."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/natalya-estemirova/"
+    ],
+    "statusNote": {
+      "pl": "W rocznicowym raporcie CPJ z 2012 r. sprawa nadal figurowała jako niewyjaśniona."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2012/07/three-years-on-natalya-estemirovas-murder-unsolved/amp/"
+    ]
+  },
+  {
+    "id": "tr-hrant-dink-2007",
+    "place": "tr-hrant-dink-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Hranta Dinka przed redakcją „Agos”",
+        "summary": "19 stycznia przed siedzibą turecko-ormiańskiego tygodnika zginął jego 52-letni redaktor. W 2011 r. sąd skazał Ogüna Samasta za zabójstwo. W listopadzie 2023 r. Samast wyszedł z więzienia po 16 latach i 10 miesiącach."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/hrant-dink/"
+    ]
+  },
+  {
+    "id": "in-gauri-lankesh-2017",
+    "place": "in-gauri-lankesh-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Gauri Lankesh przed domem w Bengaluru",
+        "summary": "5 września dziennikarka wracała z pracy, gdy napastnicy otworzyli do niej ogień przed jej domem. Proces w sprawie zabójstwa rozpoczął się w lipcu 2022 r."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/gauri-lankesh/"
+    ],
+    "statusNote": {
+      "pl": "W 2026 r. sprawę przejął ósmy sędzia. Po przerwie w procesie wyznaczano kolejne terminy rozpraw."
+    },
+    "statusSource": [
+      "The Indian Express",
+      "https://indianexpress.com/article/cities/bangalore/gauri-lankesh-murder-trial-eighth-judge-nine-years-10913637/"
+    ]
+  },
+  {
+    "id": "in-shujaat-bukhari-2018",
+    "place": "in-shujaat-bukhari-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo redaktora „Rising Kashmir” i dwóch policjantów",
+        "summary": "14 czerwca Shujaat Bukhari wychodził z biura w Press Colony na wieczorny posiłek podczas ramadanu. W ataku zginęli także dwaj chroniący go policjanci. Po ataku policja opublikowała zdjęcia trzech podejrzanych."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/shujaat-bukhari/"
+    ],
+    "statusNote": {
+      "pl": "Komitet Ochrony Dziennikarzy zaapelował o dokładne i wiarygodne śledztwo."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2018/06/indian-authorities-must-bring-killers-of-shujaat-b/"
+    ]
+  },
+  {
+    "id": "tr-jamal-khashoggi-2018",
+    "place": "tr-jamal-khashoggi-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Dżamala Chaszukdżiego w konsulacie",
+        "summary": "W październiku Jamal Khashoggi, publicysta „The Washington Post”, wszedł do saudyjskiego konsulatu po dokument potrzebny do ślubu. Został tam zabity. W 2022 r. Turcja wstrzymała własny proces i przekazała sprawę Arabii Saudyjskiej."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jamal-khashoggi/"
+    ],
+    "statusNote": {
+      "pl": "W 2020 r. saudyjski sąd zastąpił pięć kar śmierci karami więzienia. Ośmiu oskarżonym wymierzono od siedmiu do 20 lat pozbawienia wolności."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/sep/07/jamal-khashoggi-saudi-court-overturns-five-death-sentences"
+    ]
+  },
+  {
+    "id": "br-tim-lopes-2002",
+    "place": "br-tim-lopes-2002-city",
+    "years": [
+      2002
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reportera telewizyjnego Tima Lopesa",
+        "summary": "W czerwcu dziennikarz TV Globo zaginął podczas zbierania materiału w jednej z faweli Rio de Janeiro. Przygotowywał reportaż o wykorzystywaniu nieletnich i handlu narkotykami."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/tim-lopes/"
+    ],
+    "statusNote": {
+      "pl": "W maju 2005 r. za zabójstwo reportera skazano Eliasa Pereirę da Silvę na 28 lat i sześć miesięcy więzienia."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2005/05/brazilian-jury-convicts-suspected-drug-lord-in-lop/"
+    ]
+  },
+  {
+    "id": "br-dom-phillips-bruno-pereira-2022",
+    "place": "br-dom-phillips-bruno-pereira-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Doma Phillipsa i Bruna Pereiry w Amazonii",
+        "summary": "5 czerwca brytyjski dziennikarz Dominic „Dom” Phillips i brazylijski ekspert do spraw ludności rdzennej Bruno Pereira nie dotarli do Atalaia do Norte. Wracali z wyprawy w rejon doliny Javari. Ich szczątki odnaleziono po dziesięciu dniach."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/dom-phillips/"
+    ],
+    "statusNote": {
+      "pl": "W czerwcu 2026 r. sąd zdecydował, że mężczyzna oskarżony o zlecenie i finansowanie zbrodni stanie przed ławą przysięgłych."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2026/jun/09/alleged-mastermind-murders-dom-phillips-bruno-pereira-stand-trial"
+    ]
+  },
+  {
+    "id": "co-guzman-quintero-torres-1999",
+    "place": "co-guzman-quintero-torres-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Guzmána Quintero Torresa w Valledupar",
+        "summary": "16 września redaktor dziennika „El Pilón” spotkał się z kolegami w lokalu Los Cardones. Około godziny 22 został tam zastrzelony. Napastnicy przyjechali motocyklem."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/guzman-quintero-torres/"
+    ],
+    "statusNote": {
+      "pl": "W 2023 r. redakcja poinformowała o trzech wyrokach skazujących. Rodzina nadal zabiegała o ustalenie wszystkich osób odpowiedzialnych za zbrodnię."
+    },
+    "statusSource": [
+      "El Pilón",
+      "https://elpilon.com.co/judicial/24-anos-del-crimen-de-guzman-quintero-quienes-y-por-que-asesinaron-al-periodista"
+    ]
+  },
+  {
+    "id": "co-jaime-garzon-1999",
+    "place": "co-jaime-garzon-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo satyryka Jaimego Garzóna",
+        "summary": "13 sierpnia około szóstej rano prowadzący poranny program stacji Radionet jechał do pracy. Dwaj napastnicy zaatakowali go w samochodzie w zachodniej części Bogoty."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jaime-garzon/"
+    ],
+    "statusNote": {
+      "pl": "Sąd Najwyższy Kolumbii utrzymał wyrok 26 lat więzienia dla José Miguela Narváeza za nakłanianie do zabójstwa."
+    },
+    "statusSource": [
+      "El Espectador",
+      "https://www.elespectador.com/judicial/jose-miguel-narvaez-tendra-que-pagar-26-anos-de-prision-por-crimen-de-jaime-garzon-article/"
+    ]
+  },
+  {
+    "id": "co-nelson-carvajal-1998",
+    "place": "co-nelson-carvajal-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Nelsona Carvajala przed szkołą",
+        "summary": "16 kwietnia zastrzelono dziennikarza radiowego i nauczyciela przed szkołą, w której pracował. Carvajal opisywał m.in. korupcję w samorządzie. W 2001 r. sąd uniewinnił trzech oskarżonych."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/nelson-carvajal-carvajal/"
+    ],
+    "statusNote": {
+      "pl": "W 2018 r. Międzyamerykański Trybunał Praw Człowieka nakazał Kolumbii przeprowadzenie skutecznego śledztwa."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2018/06/inter-american-court-of-human-rights-orders-colomb/"
+    ]
+  },
+  {
+    "id": "ie-veronica-guerin-1996",
+    "place": "ie-veronica-guerin-1996-city",
+    "years": [
+      1996
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reporterki kryminalnej Veroniki Guerin",
+        "summary": "W czerwcu dziennikarka „Sunday Independent” zatrzymała się na światłach. Napastnicy na motocyklu zastrzelili ją w samochodzie. Wcześniej otrzymywała groźby śmierci. W 2002 r. uchylono wyrok skazujący Paula Warda za to zabójstwo."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/veronica-guerin/"
+    ],
+    "statusNote": {
+      "pl": "W 1999 r. sąd w Dublinie skazał Briana Meehana za zabójstwo Guerin na dożywocie."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/1999/jul/30/ameliagentleman"
+    ]
+  },
+  {
+    "id": "us-jeff-german-2022",
+    "place": "us-jeff-german-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jeffa Germana w Las Vegas",
+        "summary": "3 września przed domem znaleziono ciało reportera „Las Vegas Review-Journal”. German opisywał m.in. działania urzędnika Roberta Tellesa. W sierpniu 2024 r. ława przysięgłych uznała Tellesa za winnego zabójstwa."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/jeff-german/"
+    ],
+    "statusNote": {
+      "pl": "W październiku 2024 r. sąd ustalił, że skazany na dożywocie Telles musi spędzić w więzieniu co najmniej 28 lat."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2024/oct/16/robert-telles-las-vegas-sentence"
+    ]
+  },
+  {
+    "id": "ua-pavel-sheremet-2016",
+    "place": "ua-pavel-sheremet-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć Pawła Szeremeta w Kijowie",
+        "summary": "20 lipca w wyniku eksplozji w samochodzie zginął 44-letni dziennikarz Pavel Sheremet. Po zmianie składu ławy przysięgłych w 2023 r. proces rozpoczął się od nowa. W styczniu 2024 r. sąd zawiesił postępowanie ze względu na służbę wojskową jednej z oskarżonych."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/pavel-sheremet/"
+    ]
+  },
+  {
+    "id": "ua-georgy-gongadze-2000",
+    "place": "ua-georgy-gongadze-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo Georgija Gongadzego",
+        "summary": "16 września w Kijowie zaginął redaktor portalu „Ukraińska Prawda”. W 2013 r. za zabójstwo dziennikarza sąd skazał Ołeksija Pukacza na dożywocie. W 2016 r. sąd apelacyjny w Kijowie oddalił jego odwołanie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/georgy-gongadze/"
+    ]
+  },
+  {
+    "id": "gb-martin-ohagan-2001",
+    "place": "gb-martin-ohagan-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Martina O’Hagana w Lurgan",
+        "summary": "28 września przed domem zastrzelono 51-letniego reportera śledczego „Sunday World”. W 2010 r. prokuratura wycofała zarzuty zabójstwa wobec czterech mężczyzn z powodu wątpliwości co do wiarygodności świadka."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/martin-ohagan/"
+    ],
+    "statusNote": {
+      "pl": "28 września 2026 r. CPJ i Amnesty International zaapelowały o nowe śledztwo."
+    },
+    "statusSource": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2026/09/northern-ireland-25-years-after-journalist-martin-ohagan-was-murdered-cpj-and-amnesty-call-for-new-investigation/amp/"
+    ]
+  },
+  {
+    "id": "gr-sokratis-giolias-2010",
+    "place": "gr-sokratis-giolias-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Sokratisa Gioliasa pod Atenami",
+        "summary": "19 lipca nad ranem mężczyźni w policyjnych mundurach zadzwonili do drzwi budynku, w którym mieszkał dyrektor Thema Radio i założyciel portalu Troktiko. Dziennikarz został zastrzelony. Według CPJ do października 2023 r. nikomu nie postawiono zarzutów."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/sokratis-giolias/"
+    ]
+  }
+]);

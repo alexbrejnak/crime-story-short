@@ -1,5 +1,5 @@
 {
-  "count": 1718,
+  "count": 1738,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1863,6 +1863,19 @@
       ]
     },
     {
+      "id": "br-dom-phillips-bruno-pereira-2022",
+      "place": "br-dom-phillips-bruno-pereira-2022-city",
+      "country": "BR",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Doma Phillipsa i Bruna Pereiry w Amazonii",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/dom-phillips/"
+      ]
+    },
+    {
       "id": "br-extra-acari-1990",
       "place": "br-extra-place-acari-1990",
       "country": "BR",
@@ -2068,6 +2081,19 @@
       "source": [
         "Memória Globo – przebieg kradzieży i wyroki",
         "https://memoriaglobo.globo.com/jornalismo/jornalismo-e-telejornais/linha-direta-justica/noticia/o-roubo-da-taca-jules-rimet.ghtml"
+      ]
+    },
+    {
+      "id": "br-tim-lopes-2002",
+      "place": "br-tim-lopes-2002-city",
+      "country": "BR",
+      "years": [
+        2002
+      ],
+      "title": "Zabójstwo reportera telewizyjnego Tima Lopesa",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/tim-lopes/"
       ]
     },
     {
@@ -3055,6 +3081,32 @@
       ]
     },
     {
+      "id": "co-guzman-quintero-torres-1999",
+      "place": "co-guzman-quintero-torres-1999-city",
+      "country": "CO",
+      "years": [
+        1999
+      ],
+      "title": "Zabójstwo Guzmána Quintero Torresa w Valledupar",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/guzman-quintero-torres/"
+      ]
+    },
+    {
+      "id": "co-jaime-garzon-1999",
+      "place": "co-jaime-garzon-1999-city",
+      "country": "CO",
+      "years": [
+        1999
+      ],
+      "title": "Zabójstwo satyryka Jaimego Garzóna",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jaime-garzon/"
+      ]
+    },
+    {
       "id": "co-jaime-pardo-leal-1987",
       "place": "co-bogota-centro",
       "country": "CO",
@@ -3104,6 +3156,19 @@
       "source": [
         "Sąd Konstytucyjny Kolumbii – SU-257/2021",
         "https://www.corteconstitucional.gov.co/relatoria/2021/SU257-21.htm"
+      ]
+    },
+    {
+      "id": "co-nelson-carvajal-1998",
+      "place": "co-nelson-carvajal-1998-city",
+      "country": "CO",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo Nelsona Carvajala przed szkołą",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/nelson-carvajal-carvajal/"
       ]
     },
     {
@@ -5818,6 +5883,19 @@
       ]
     },
     {
+      "id": "gb-martin-ohagan-2001",
+      "place": "gb-martin-ohagan-2001-city",
+      "country": "GB",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Martina O’Hagana w Lurgan",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/martin-ohagan/"
+      ]
+    },
+    {
       "id": "gb-melanie-hall-1996",
       "place": "gb-melanie-hall-1996-city",
       "country": "GB",
@@ -6445,6 +6523,19 @@
       ]
     },
     {
+      "id": "gr-sokratis-giolias-2010",
+      "place": "gr-sokratis-giolias-2010-city",
+      "country": "GR",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Sokratisa Gioliasa pod Atenami",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/sokratis-giolias/"
+      ]
+    },
+    {
       "id": "gr-zakynthos-henderson-2017",
       "place": "gr-zakynthos-henderson-2017-place",
       "country": "GR",
@@ -7051,6 +7142,19 @@
       ]
     },
     {
+      "id": "ie-veronica-guerin-1996",
+      "place": "ie-veronica-guerin-1996-city",
+      "country": "IE",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo reporterki kryminalnej Veroniki Guerin",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/veronica-guerin/"
+      ]
+    },
+    {
       "id": "il-yitzhak-rabin-1995",
       "place": "il-yitzhak-rabin-1995-city",
       "country": "IL",
@@ -7093,6 +7197,19 @@
       ]
     },
     {
+      "id": "in-gauri-lankesh-2017",
+      "place": "in-gauri-lankesh-2017-city",
+      "country": "IN",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Gauri Lankesh przed domem w Bengaluru",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/gauri-lankesh/"
+      ]
+    },
+    {
       "id": "in-hyderabad-nizam-2018",
       "place": "in-hyderabad",
       "country": "IN",
@@ -7130,6 +7247,19 @@
       "source": [
         "The Indian Express",
         "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
+      ]
+    },
+    {
+      "id": "in-shujaat-bukhari-2018",
+      "place": "in-shujaat-bukhari-2018-city",
+      "country": "IN",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo redaktora „Rising Kashmir” i dwóch policjantów",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/shujaat-bukhari/"
       ]
     },
     {
@@ -11613,6 +11743,32 @@
       ]
     },
     {
+      "id": "mx-javier-valdez-cardenas-2017",
+      "place": "mx-javier-valdez-cardenas-2017-city",
+      "country": "MX",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Javiera Valdeza Cárdenasa",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/javier-valdez-cardenas/"
+      ]
+    },
+    {
+      "id": "mx-lourdes-maldonado-lopez-2022",
+      "place": "mx-lourdes-maldonado-lopez-2022-city",
+      "country": "MX",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Lourdes Maldonado López",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/maria-guadalupe-lourdes-maldonado-lopez/"
+      ]
+    },
+    {
       "id": "mx-mexico-city-buendia-1984",
       "place": "mx-juana-barraza",
       "country": "MX",
@@ -11623,6 +11779,19 @@
       "source": [
         "El País – zabójstwo dziennikarza w stolicy Meksyku",
         "https://elpais.com/internacional/2013/09/11/actualidad/1378905118_729750.html"
+      ]
+    },
+    {
+      "id": "mx-miroslava-breach-velducea-2017",
+      "place": "mx-miroslava-breach-velducea-2017-city",
+      "country": "MX",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Miroslavy Breach w Chihuahua",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/miroslava-breach-velducea/"
       ]
     },
     {
@@ -15421,6 +15590,19 @@
       ]
     },
     {
+      "id": "ru-natalya-estemirova-2009",
+      "place": "ru-natalya-estemirova-2009-city",
+      "country": "RU",
+      "years": [
+        2009
+      ],
+      "title": "Uprowadzenie i zabójstwo Natalii Estemirowej",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/natalya-estemirova/"
+      ]
+    },
+    {
       "id": "ru-nemtsov",
       "place": "ru-moscow",
       "country": "RU",
@@ -15549,6 +15731,19 @@
       "source": [
         "Komunikat prokuratury",
         "https://epp.genproc.gov.ru/ru/proc_43/mass-media/news/archive/e5974525/"
+      ]
+    },
+    {
+      "id": "ru-paul-klebnikov-2004",
+      "place": "ru-paul-klebnikov-2004-city",
+      "country": "RU",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo Paula Klebnikova, redaktora rosyjskiego „Forbesa”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/paul-klebnikov/"
       ]
     },
     {
@@ -18736,6 +18931,19 @@
       ]
     },
     {
+      "id": "tr-hrant-dink-2007",
+      "place": "tr-hrant-dink-2007-city",
+      "country": "TR",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Hranta Dinka przed redakcją „Agos”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/hrant-dink/"
+      ]
+    },
+    {
       "id": "tr-istanbul-karabulut-2009",
       "place": "tr-istanbul",
       "country": "TR",
@@ -18746,6 +18954,19 @@
       "source": [
         "Anadolu Ajansı – komunikat prokuratury",
         "https://www.aa.com.tr/tr/gundem/silivri-cumhuriyet-bassavciligindan-cem-garipoglunun-dna-eslesmesine-iliskin-aciklama/3355013"
+      ]
+    },
+    {
+      "id": "tr-jamal-khashoggi-2018",
+      "place": "tr-jamal-khashoggi-2018-city",
+      "country": "TR",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Dżamala Chaszukdżiego w konsulacie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jamal-khashoggi/"
       ]
     },
     {
@@ -19154,6 +19375,32 @@
       ]
     },
     {
+      "id": "ua-georgy-gongadze-2000",
+      "place": "ua-georgy-gongadze-2000-city",
+      "country": "UA",
+      "years": [
+        2000
+      ],
+      "title": "Uprowadzenie i zabójstwo Georgija Gongadzego",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/georgy-gongadze/"
+      ]
+    },
+    {
+      "id": "ua-pavel-sheremet-2016",
+      "place": "ua-pavel-sheremet-2016-city",
+      "country": "UA",
+      "years": [
+        2016
+      ],
+      "title": "Śmierć Pawła Szeremeta w Kijowie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/pavel-sheremet/"
+      ]
+    },
+    {
       "id": "ug-kampala-kagezi-2015",
       "place": "ug-kampala",
       "country": "UG",
@@ -19437,6 +19684,19 @@
       "source": [
         "Honolulu Police Department",
         "https://www.honolulupd.org/information/cold-cases/page/4/"
+      ]
+    },
+    {
+      "id": "us-jeff-german-2022",
+      "place": "us-jeff-german-2022-city",
+      "country": "US",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Jeffa Germana w Las Vegas",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/jeff-german/"
       ]
     },
     {
