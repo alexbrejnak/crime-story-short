@@ -1,5 +1,5 @@
 {
-  "count": 1637,
+  "count": 1658,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -893,6 +893,45 @@
       "source": [
         "Prokuratura Okręgowa w Gdańsku",
         "https://www.gov.pl/web/po-gdansk/wyrok-sadu-okregowego-w-gdansku-w-sprawie-piotra-j-oskarzonego-o-zabojstwo-i-usilowanie-zabojstwa-ze-szczegolnym-okrucienstwem-osob-bezdomnych"
+      ]
+    },
+    {
+      "id": "au-daniel-morcombe-2003",
+      "place": "au-daniel-morcombe-2003-city",
+      "country": "AU",
+      "years": [
+        2003
+      ],
+      "title": "Uprowadzenie Daniela Morcombe’a",
+      "source": [
+        "ABC Australia",
+        "https://www.abc.net.au/news/2015-05-21/brett-peter-cowan-appeal-verdict-on-daniel-morcombe-killing/6484394"
+      ]
+    },
+    {
+      "id": "au-hannah-clarke-2020",
+      "place": "au-hannah-clarke-2020-city",
+      "country": "AU",
+      "years": [
+        2020
+      ],
+      "title": "Śmierć Hannah Clarke i jej trojga dzieci",
+      "source": [
+        "ABC Australia",
+        "https://www.abc.net.au/news/2022-06-29/hannah-clarke-brisbane-queensland-coroners-court/101192536"
+      ]
+    },
+    {
+      "id": "au-jill-meagher-2012",
+      "place": "au-jill-meagher-2012-city",
+      "country": "AU",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo Jill Meagher w Brunswick",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2013/jun/19/adrian-bayley-jailed-jill-meagher"
       ]
     },
     {
@@ -2148,6 +2187,19 @@
       ]
     },
     {
+      "id": "ca-toronto-alek-minassian-2018",
+      "place": "ca-toronto-alek-minassian-2018-city",
+      "country": "CA",
+      "years": [
+        2018
+      ],
+      "title": "Atak furgonetką na pieszych w Toronto",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/12140631/alek-minassian-convicted-in-deadly-2018-toronto-van-attack-drops-appeal/"
+      ]
+    },
+    {
       "id": "ca-toronto-sherman-2017",
       "place": "ca-bruce-mcarthur",
       "country": "CA",
@@ -2171,6 +2223,19 @@
       "source": [
         "Victoria Police Department",
         "https://engagement.vicpd.ca/keep-the-hope-alive-5k-walk-run-to-honour-missing-child-michael-dunahee-expect-road-closures/"
+      ]
+    },
+    {
+      "id": "ca-victoria-tori-stafford-2009",
+      "place": "ca-victoria-tori-stafford-2009-city",
+      "country": "CA",
+      "years": [
+        2009
+      ],
+      "title": "Uprowadzenie Victorii „Tori” Stafford",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/245272/judge-describes-rafferty-as-a-monster-in-handing-down-life-sentence/"
       ]
     },
     {
@@ -3457,6 +3522,21 @@
       "source": [
         "Cyprus Mail",
         "https://archive.cyprus-mail.com/2013/06/13/life-imprisonment-for-defendants-in-andis-murder/"
+      ]
+    },
+    {
+      "id": "cy-nikos-metaxas-2016",
+      "place": "cy-nikos-metaxas-2016-city",
+      "country": "CY",
+      "years": [
+        2016,
+        2017,
+        2018
+      ],
+      "title": "Siedem ofiar Nikosa Metaxasa",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2019/jun/24/cypriot-army-captain-police-officials-search-for-possible-bodies-of-victims-of-the-suspected-serial-killer-nikos-metaxas-metaxas-pleads-guilty-to-killing-five-women-and-two-girls"
       ]
     },
     {
@@ -5293,6 +5373,19 @@
       ]
     },
     {
+      "id": "gb-brianna-ghey-2023",
+      "place": "gb-brianna-ghey-2023-city",
+      "country": "GB",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Brianny Ghey w parku w Culcheth",
+      "source": [
+        "Sąd Apelacyjny Anglii i Walii",
+        "https://www.judiciary.uk/wp-content/uploads/2024/12/Rex-v-Eddie-Ratcliffe-judgment.pdf#page=3"
+      ]
+    },
+    {
       "id": "gb-goya-bunton-1961",
       "place": "gb-goya-bunton-1961-city",
       "country": "GB",
@@ -5316,6 +5409,45 @@
       "source": [
         "The Guardian – wyrok w sprawie Michaela Seeda",
         "https://www.theguardian.com/uk-news/2019/mar/15/hatton-garden-heist-ringleader-basil-michael-seed-found-guilty"
+      ]
+    },
+    {
+      "id": "gb-james-bulger-1993",
+      "place": "gb-james-bulger-1993-city",
+      "country": "GB",
+      "years": [
+        1993
+      ],
+      "title": "Uprowadzenie i zabójstwo Jamesa Bulgera",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/1999/dec/16/bulger2"
+      ]
+    },
+    {
+      "id": "gb-sarah-everard-2021",
+      "place": "gb-sarah-everard-2021-city",
+      "country": "GB",
+      "years": [
+        2021
+      ],
+      "title": "Uprowadzenie i zabójstwo Sarah Everard",
+      "source": [
+        "Sąd Koronny w Londynie",
+        "https://www.judiciary.uk/wp-content/uploads/2021/09/Wayne-Couzens-Sentencing-Remarks.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-stephen-lawrence-1993",
+      "place": "gb-stephen-lawrence-1993-city",
+      "country": "GB",
+      "years": [
+        1993
+      ],
+      "title": "Rasistowski atak na Stephena Lawrence’a",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
       ]
     },
     {
@@ -6314,6 +6446,19 @@
       "source": [
         "ABC News – odnalezienie walizki w Nusa Dua",
         "https://www.abc.net.au/news/2014-08-13/us-tourist-sheila-von-wiese-mack-body-found-in-suitcase-on-bali/5668728"
+      ]
+    },
+    {
+      "id": "ie-ashling-murphy-2022",
+      "place": "ie-ashling-murphy-2022-city",
+      "country": "IE",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Ashling Murphy nad kanałem",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/nov/09/jozef-puska-found-guilty-murdering-ashling-murphy-primary-school-teacher-ireland"
       ]
     },
     {
@@ -8525,6 +8670,19 @@
       "source": [
         "Sąd Okręgowy w Kioto – wyrok",
         "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93013.pdf"
+      ]
+    },
+    {
+      "id": "jp-lucie-blackman-2000",
+      "place": "jp-lucie-blackman-2000-city",
+      "country": "JP",
+      "years": [
+        2000
+      ],
+      "title": "Uprowadzenie Lucie Blackman",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2008/dec/16/lucie-blackman-obara-convicted"
       ]
     },
     {
@@ -11440,6 +11598,19 @@
       ]
     },
     {
+      "id": "nl-peter-r-de-vries-2021",
+      "place": "nl-peter-r-de-vries-2021-city",
+      "country": "NL",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo dziennikarza Petera R. de Vriesa",
+      "source": [
+        "Gerechtshof Amsterdam",
+        "https://www.rechtspraak.nl/bekende-rechtszaken/peterrdevries"
+      ]
+    },
+    {
       "id": "nl-singer-laren-van-gogh-2020",
       "place": "nl-singer-laren-van-gogh-2020-city",
       "country": "NL",
@@ -11450,6 +11621,19 @@
       "source": [
         "Rechtbank Midden-Nederland",
         "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-midden-nederland/nieuws/2021/09/8-jaar-cel-voor-kunstroof-schilderijen-van-gogh-en-frans-hals"
+      ]
+    },
+    {
+      "id": "nl-theo-van-gogh-2004",
+      "place": "nl-theo-van-gogh-2004-city",
+      "country": "NL",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo reżysera Theo van Gogha",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2005/jul/27/film.filmnews"
       ]
     },
     {
@@ -11710,6 +11894,19 @@
       "source": [
         "Muzeum Policji Nowej Zelandii",
         "https://www.police.govt.nz/index.php/about-us/history-and-museum/museum/exhibitions/curators-casefile/riccarton-hotel-unsolved-murder"
+      ]
+    },
+    {
+      "id": "nz-grace-millane-2018",
+      "place": "nz-grace-millane-2018-city",
+      "country": "NZ",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Grace Millane w Auckland",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2020/dec/18/grace-millane-murderer-loses-appeal-against-conviction-and-sentence"
       ]
     },
     {
@@ -15385,6 +15582,19 @@
       ]
     },
     {
+      "id": "se-anna-lindh-2003",
+      "place": "se-anna-lindh-2003-city",
+      "country": "SE",
+      "years": [
+        2003
+      ],
+      "title": "Zabójstwo szwedzkiej minister Anny Lindh",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2004/mar/23/2"
+      ]
+    },
+    {
       "id": "se-nationalmuseum-renoir-rembrandt-2000",
       "place": "se-nationalmuseum-renoir-rembrandt-2000-city",
       "country": "SE",
@@ -15545,6 +15755,19 @@
       ]
     },
     {
+      "id": "sg-cui-yajie-2016",
+      "place": "sg-cui-yajie-2016-city",
+      "country": "SG",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo Cui Yajie w Gardens by the Bay",
+      "source": [
+        "CNA",
+        "https://www.channelnewsasia.com/singapore/gardens-by-the-bay-murder-leslie-khoo-sentenced-jail-cui-yajie-866166"
+      ]
+    },
+    {
       "id": "sg-kovan-iskandar-rahmat-2013",
       "place": "sg-kovan-iskandar-rahmat-2013-city",
       "country": "SG",
@@ -15558,6 +15781,19 @@
       ]
     },
     {
+      "id": "sg-orchard-towers-gobidass-2019",
+      "place": "sg-orchard-towers-gobidass-2019-city",
+      "country": "SG",
+      "years": [
+        2019
+      ],
+      "title": "Śmierć Satheesha Noela Gobidassa w Orchard Towers",
+      "source": [
+        "CNA",
+        "https://www.channelnewsasia.com/singapore/orchard-towers-fight-murderer-appeal-dismissed-court-5131496"
+      ]
+    },
+    {
       "id": "sg-sheng-siong-2014",
       "place": "sg-singapore",
       "country": "SG",
@@ -15568,6 +15804,19 @@
       "source": [
         "The Straits Times – wyrok w sprawie Lee Sze Yonga",
         "https://www.straitstimes.com/singapore/courts-crime/sheng-siong-kidnapper-jailed-after-plea-for-death-rejected"
+      ]
+    },
+    {
+      "id": "sg-woodlands-teo-ghim-heng-2017",
+      "place": "sg-woodlands-teo-ghim-heng-2017-city",
+      "country": "SG",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo matki i córki w Woodlands",
+      "source": [
+        "Sąd Apelacyjny Singapuru",
+        "https://www.elitigation.sg/gd/gd/2022_SGCA_10/pdf#page=2"
       ]
     },
     {
@@ -17576,6 +17825,19 @@
       ]
     },
     {
+      "id": "th-edwin-arrieta-daniel-sancho-2023",
+      "place": "th-edwin-arrieta-daniel-sancho-2023-city",
+      "country": "TH",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Edwina Arriety na wyspie Ko Phangan",
+      "source": [
+        "El País",
+        "https://english.elpais.com/international/2026-09-25/thailand-rejects-daniel-sancho-appeals-and-upholds-life-sentence-for-murder-of-colombian-plastic-surgeon.html"
+      ]
+    },
+    {
       "id": "thomas-rung",
       "place": "de-thomas-rung",
       "country": "DE",
@@ -19499,6 +19761,19 @@
       "source": [
         "Daily Maverick – wydarzenia w dzielnicy Claremont",
         "https://www.dailymaverick.co.za/article/2021-08-25-claremont-community-in-cape-town-commemorates-uyinene-mrwetyanas-death/"
+      ]
+    },
+    {
+      "id": "za-henri-van-breda-2015",
+      "place": "za-henri-van-breda-2015-city",
+      "country": "ZA",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo trojga członków rodziny van Breda",
+      "source": [
+        "ABC Australia",
+        "https://www.abc.net.au/news/2018-06-07/herni-van-breda-sentenced-to-life-in-prison-for-family-murder/9837806"
       ]
     },
     {

@@ -5151,3 +5151,703 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "cy-nikos-metaxas-2016-city": {
+    "country": "CY",
+    "name": {
+      "pl": "Mitsero, okolice dawnej kopalni (orientacyjnie)"
+    },
+    "center": [
+      35.04,
+      33.12
+    ]
+  },
+  "th-edwin-arrieta-daniel-sancho-2023-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Ko Phangan (orientacyjnie)"
+    },
+    "center": [
+      9.73,
+      100.01
+    ]
+  },
+  "nz-grace-millane-2018-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland, centrum (orientacyjnie)"
+    },
+    "center": [
+      -36.85,
+      174.764
+    ]
+  },
+  "za-henri-van-breda-2015-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Stellenbosch (orientacyjnie)"
+    },
+    "center": [
+      -33.936,
+      18.86
+    ]
+  },
+  "ie-ashling-murphy-2022-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Okolice Tullamore (orientacyjnie)"
+    },
+    "center": [
+      53.275,
+      -7.482
+    ]
+  },
+  "gb-james-bulger-1993-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Bootle, centrum handlowe Strand (orientacyjnie)"
+    },
+    "center": [
+      53.453,
+      -2.995
+    ]
+  },
+  "au-jill-meagher-2012-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, Brunswick (orientacyjnie)"
+    },
+    "center": [
+      -37.767,
+      144.962
+    ]
+  },
+  "au-daniel-morcombe-2003-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Woombye, Sunshine Coast (orientacyjnie)"
+    },
+    "center": [
+      -26.66,
+      152.966
+    ]
+  },
+  "au-hannah-clarke-2020-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Brisbane, Camp Hill (orientacyjnie)"
+    },
+    "center": [
+      -27.493,
+      153.076
+    ]
+  },
+  "ca-victoria-tori-stafford-2009-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Woodstock, Ontario (orientacyjnie)"
+    },
+    "center": [
+      43.13,
+      -80.75
+    ]
+  },
+  "sg-woodlands-teo-ghim-heng-2017-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur, Woodlands (orientacyjnie)"
+    },
+    "center": [
+      1.436,
+      103.786
+    ]
+  },
+  "ca-toronto-alek-minassian-2018-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Toronto, północna część Yonge Street (orientacyjnie)"
+    },
+    "center": [
+      43.765,
+      -79.413
+    ]
+  },
+  "jp-lucie-blackman-2000-city": {
+    "country": "JP",
+    "name": {
+      "pl": "Tokio, Roppongi (orientacyjnie)"
+    },
+    "center": [
+      35.663,
+      139.731
+    ]
+  },
+  "sg-orchard-towers-gobidass-2019-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur, Orchard Towers (orientacyjnie)"
+    },
+    "center": [
+      1.307,
+      103.829
+    ]
+  },
+  "gb-brianna-ghey-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Culcheth, Linear Park (orientacyjnie)"
+    },
+    "center": [
+      53.45,
+      -2.531
+    ]
+  },
+  "gb-sarah-everard-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, okolice Clapham (orientacyjnie)"
+    },
+    "center": [
+      51.462,
+      -0.138
+    ]
+  },
+  "gb-stephen-lawrence-1993-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Eltham (orientacyjnie)"
+    },
+    "center": [
+      51.452,
+      0.055
+    ]
+  },
+  "sg-cui-yajie-2016-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur, Gardens by the Bay (orientacyjnie)"
+    },
+    "center": [
+      1.284,
+      103.868
+    ]
+  },
+  "se-anna-lindh-2003-city": {
+    "country": "SE",
+    "name": {
+      "pl": "Sztokholm, dom towarowy NK (orientacyjnie)"
+    },
+    "center": [
+      59.333,
+      18.069
+    ]
+  },
+  "nl-theo-van-gogh-2004-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Amsterdam (orientacyjnie)"
+    },
+    "center": [
+      52.357,
+      4.929
+    ]
+  },
+  "nl-peter-r-de-vries-2021-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Amsterdam, Lange Leidsedwarsstraat (orientacyjnie)"
+    },
+    "center": [
+      52.364,
+      4.885
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "cy-nikos-metaxas-2016",
+    "place": "cy-nikos-metaxas-2016-city",
+    "years": [
+      2016,
+      2017,
+      2018
+    ],
+    "category": "serial-killer",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Siedem ofiar Nikosa Metaxasa",
+        "summary": "W kwietniu 2019 r. w nieczynnym szybie odkryto ciało jednej z zaginionych kobiet. Oficer cypryjskiej Gwardii Narodowej przyznał się do zabójstw pięciu kobiet i dwóch dziewczynek w latach 2016–2018. Sąd wymierzył mu siedem kar dożywocia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2019/jun/24/cypriot-army-captain-police-officials-search-for-possible-bodies-of-victims-of-the-suspected-serial-killer-nikos-metaxas-metaxas-pleads-guilty-to-killing-five-women-and-two-girls"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje rejon poszukiwań w Mitsero. W anglojęzycznych relacjach pojawia się też pisownia Nicos Metaxas."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2019/may/12/its-hard-to-take-in-how-cyprus-serial-killings-left-country-reeling"
+    ]
+  },
+  {
+    "id": "th-edwin-arrieta-daniel-sancho-2023",
+    "place": "th-edwin-arrieta-daniel-sancho-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Edwina Arriety na wyspie Ko Phangan",
+        "summary": "2 sierpnia na tajskiej wyspie zginął kolumbijski chirurg Edwin Arrieta. Sąd skazał Daniela Sancha na dożywocie za zabójstwo z premedytacją. We wrześniu 2026 r. sąd apelacyjny w Phuket utrzymał wyrok i odrzucił wniosek obrony o ponowny proces."
+      }
+    },
+    "source": [
+      "El País",
+      "https://english.elpais.com/international/2026-09-25/thailand-rejects-daniel-sancho-appeals-and-upholds-life-sentence-for-murder-of-colombian-plastic-surgeon.html"
+    ]
+  },
+  {
+    "id": "nz-grace-millane-2018",
+    "place": "nz-grace-millane-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Grace Millane w Auckland",
+        "summary": "1 grudnia, w przeddzień swoich 22. urodzin, Brytyjka spotkała się z mężczyzną poznanym przez aplikację randkową. Zginęła w hotelu. Jej ciało znaleziono w walizce poza miastem. Sąd apelacyjny utrzymał wyrok dożywocia z możliwością ubiegania się o zwolnienie najwcześniej po 17 latach."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/dec/18/grace-millane-murderer-loses-appeal-against-conviction-and-sentence"
+    ],
+    "statusNote": {
+      "pl": "Po uchyleniu przez sąd zakazu publikacji nazwiska ujawniono, że skazanym jest Jesse Kempson."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/dec/22/grace-millane-murderer-raped-another-british-tourist-months-earlier"
+    ]
+  },
+  {
+    "id": "za-henri-van-breda-2015",
+    "place": "za-henri-van-breda-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo trojga członków rodziny van Breda",
+        "summary": "W rodzinnym domu w Stellenbosch zginęli rodzice i brat Henriego van Bredy. Jego siostra Marli przeżyła atak. W 2018 r. sąd wymierzył van Bredzie trzy kary dożywocia za zabójstwa i 15 lat więzienia za usiłowanie zabójstwa siostry."
+      }
+    },
+    "source": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2018-06-07/herni-van-breda-sentenced-to-life-in-prison-for-family-murder/9837806"
+    ]
+  },
+  {
+    "id": "ie-ashling-murphy-2022",
+    "place": "ie-ashling-murphy-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Ashling Murphy nad kanałem",
+        "summary": "W styczniu na ścieżce nad kanałem w hrabstwie Offaly zginęła 23-letnia nauczycielka i muzyczka. W listopadzie 2023 r. ława przysięgłych w Dublinie jednogłośnie uznała Jozefa Puskę za winnego zabójstwa."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/nov/09/jozef-puska-found-guilty-murdering-ashling-murphy-primary-school-teacher-ireland"
+    ],
+    "statusNote": {
+      "pl": "W lipcu 2026 r. sąd odrzucił wniosek Puski, by początek odbywania kary dożywocia liczyć od chwili zatrzymania."
+    },
+    "statusSource": [
+      "The Irish Times",
+      "https://www.irishtimes.com/crime-law/courts/2026/07/16/jozef-puska-loses-appeal-against-backdating-life-sentence-for-murder-of-aisling-murphy/"
+    ]
+  },
+  {
+    "id": "gb-james-bulger-1993",
+    "place": "gb-james-bulger-1993-city",
+    "years": [
+      1993
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo Jamesa Bulgera",
+        "summary": "12 lutego kamera w centrum handlowym zarejestrowała, jak dwaj dziesięciolatkowie wyprowadzają dwuletniego Jamesa. Robert Thompson i Jon Venables zabrali go w okolice torów kolejowych, gdzie go zabili. W listopadzie obaj zostali uznani za winnych."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/1999/dec/16/bulger2"
+    ]
+  },
+  {
+    "id": "au-jill-meagher-2012",
+    "place": "au-jill-meagher-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jill Meagher w Brunswick",
+        "summary": "22 września pracownica australijskiego nadawcy ABC zginęła w pobliżu Sydney Road. W czerwcu 2013 r. sąd skazał Adriana Bayleya za gwałt i zabójstwo na dożywocie. Wyznaczył 35 lat jako minimalny okres przed możliwością ubiegania się o zwolnienie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2013/jun/19/adrian-bayley-jailed-jill-meagher"
+    ],
+    "statusNote": {
+      "pl": "Sąd odrzucił apelację Bayleya o skrócenie tego okresu."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2013/sep/26/jill-meagher-killer-loses-parole-appeal"
+    ]
+  },
+  {
+    "id": "au-daniel-morcombe-2003",
+    "place": "au-daniel-morcombe-2003-city",
+    "years": [
+      2003
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Daniela Morcombe’a",
+        "summary": "13-letni Daniel czekał na autobus, którym zamierzał pojechać na świąteczne zakupy. W 2014 r. Brett Peter Cowan został skazany za jego zabójstwo na dożywocie z możliwością ubiegania się o zwolnienie po 20 latach. Rok później przegrał apelację."
+      }
+    },
+    "source": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2015-05-21/brett-peter-cowan-appeal-verdict-on-daniel-morcombe-killing/6484394"
+    ],
+    "statusNote": {
+      "pl": "Daniel zaginął 7 grudnia pod wiaduktem Kiel Mountain Road w Woombye."
+    },
+    "statusSource": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2014-02-10/timeline-daniel-morcombe-case/5239358"
+    ]
+  },
+  {
+    "id": "au-hannah-clarke-2020",
+    "place": "au-hannah-clarke-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Hannah Clarke i jej trojga dzieci",
+        "summary": "W lutym w Camp Hill Rowan Baxter podpalił samochód, w którym znajdowali się jego żona Hannah oraz dzieci Aaliyah, Laianah i Trey. Cała czwórka zginęła. W 2022 r. sąd koronera w Queensland przedstawił ustalenia dotyczące śmierci rodziny i wcześniejszych interwencji w sprawie przemocy domowej."
+      }
+    },
+    "source": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2022-06-29/hannah-clarke-brisbane-queensland-coroners-court/101192536"
+    ],
+    "statusNote": {
+      "pl": "Baxter odebrał sobie życie na miejscu zdarzenia."
+    },
+    "statusSource": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2022-03-26/qld-hannah-clarke-inquest-murder-domestic-violence/100932094"
+    ]
+  },
+  {
+    "id": "ca-victoria-tori-stafford-2009",
+    "place": "ca-victoria-tori-stafford-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Victorii „Tori” Stafford",
+        "summary": "8 kwietnia ośmioletnia Tori została uprowadzona w drodze ze szkoły w Woodstock i wywieziona w okolice Mount Forest. W maju 2012 r. Michael Rafferty został skazany za jej zabójstwo na dożywocie bez możliwości ubiegania się o zwolnienie przez 25 lat."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/245272/judge-describes-rafferty-as-a-monster-in-handing-down-life-sentence/"
+    ]
+  },
+  {
+    "id": "sg-woodlands-teo-ghim-heng-2017",
+    "place": "sg-woodlands-teo-ghim-heng-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo matki i córki w Woodlands",
+        "summary": "W mieszkaniu w Woodlands zginęły Choong Pei Shan i jej czteroletnia córka Teo Zi Ning. Mąż kobiety, Teo Ghim Heng, został uznany za winnego obu zabójstw. W lutym 2022 r. pięcioosobowy skład sądu apelacyjnego oddalił apelację i utrzymał karę śmierci."
+      }
+    },
+    "source": [
+      "Sąd Apelacyjny Singapuru",
+      "https://www.elitigation.sg/gd/gd/2022_SGCA_10/pdf#page=2"
+    ],
+    "statusNote": {
+      "pl": "Sąd ogłosił rozstrzygnięcie 23 lutego 2022 r."
+    },
+    "statusSource": [
+      "CNA",
+      "https://www.channelnewsasia.com/singapore/teo-ghim-heng-choong-pei-shan-woodlands-double-murder-man-loses-appeal-death-sentence-killing-pregnant-wife-daughter-2514141"
+    ]
+  },
+  {
+    "id": "ca-toronto-alek-minassian-2018",
+    "place": "ca-toronto-alek-minassian-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak furgonetką na pieszych w Toronto",
+        "summary": "23 kwietnia Alek Minassian wjechał na zatłoczony chodnik. Zginęło dziesięć osób, a kolejna zmarła w 2021 r. w następstwie obrażeń. Minassian został skazany na dożywocie. W listopadzie 2026 r. sąd w Ontario poinformował, że skazany wycofał apelację."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/12140631/alek-minassian-convicted-in-deadly-2018-toronto-van-attack-drops-appeal/"
+    ],
+    "statusNote": {
+      "pl": "Wyrok przewiduje co najmniej 25 lat więzienia przed możliwością ubiegania się o zwolnienie."
+    },
+    "statusSource": [
+      "Global News",
+      "https://globalnews.ca/news/8915900/toronto-van-attack-sentencing-hearing/"
+    ]
+  },
+  {
+    "id": "jp-lucie-blackman-2000",
+    "place": "jp-lucie-blackman-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Lucie Blackman",
+        "summary": "Brytyjka pracowała w klubie w tokijskiej dzielnicy Roppongi. Zaginęła w lipcu po umówieniu się na wyjazd z Jōjim Obarą. W 2008 r. sąd w Tokio uznał Obarę za winnego uprowadzenia i czynów dotyczących zwłok. Sąd nie znalazł dowodów wystarczających do przypisania mu spowodowania śmierci Lucie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2008/dec/16/lucie-blackman-obara-convicted"
+    ]
+  },
+  {
+    "id": "sg-orchard-towers-gobidass-2019",
+    "place": "sg-orchard-towers-gobidass-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Satheesha Noela Gobidassa w Orchard Towers",
+        "summary": "W lipcu podczas bójki w kompleksie Orchard Towers śmiertelnie raniono 31-letniego mężczyznę. W 2024 r. Tan Sen Yang został skazany za zabójstwo na dożywocie i 12 uderzeń rózgą. W maju 2025 r. sąd apelacyjny utrzymał skazanie."
+      }
+    },
+    "source": [
+      "CNA",
+      "https://www.channelnewsasia.com/singapore/orchard-towers-fight-murderer-appeal-dismissed-court-5131496"
+    ]
+  },
+  {
+    "id": "gb-brianna-ghey-2023",
+    "place": "gb-brianna-ghey-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Brianny Ghey w parku w Culcheth",
+        "summary": "11 lutego 16-letnia Brianna spotkała się z dwojgiem nastolatków. Wspólnie poszli do parku, gdzie została zabita. W lutym 2024 r. sąd wyznaczył minimalne okresy pozbawienia wolności dla Scarlett Jenkinson i Eddiego Ratcliffe’a. Wyniosły odpowiednio 22 i 20 lat."
+      }
+    },
+    "source": [
+      "Sąd Apelacyjny Anglii i Walii",
+      "https://www.judiciary.uk/wp-content/uploads/2024/12/Rex-v-Eddie-Ratcliffe-judgment.pdf#page=3"
+    ],
+    "statusNote": {
+      "pl": "Ratcliffe bezskutecznie ubiegał się o skrócenie minimalnego okresu kary."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2024/dec/05/brianna-ghey-killer-eddie-ratcliffe-tries-to-have-sentence-reduced"
+    ]
+  },
+  {
+    "id": "gb-sarah-everard-2021",
+    "place": "gb-sarah-everard-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo Sarah Everard",
+        "summary": "3 marca 33-letnia Sarah wracała pieszo ze spotkania w południowym Londynie. Wayne Couzens wykorzystał stanowisko policjanta, by pod fałszywym pretekstem zmusić ją do wejścia do auta. Za gwałt i zabójstwo sąd skazał go na dożywocie bez możliwości warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "Sąd Koronny w Londynie",
+      "https://www.judiciary.uk/wp-content/uploads/2021/09/Wayne-Couzens-Sentencing-Remarks.pdf#page=1"
+    ],
+    "statusNote": {
+      "pl": "W lipcu 2022 r. sąd apelacyjny odmówił złagodzenia kary."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2022/jul/29/wayne-couzens-loses-appeal-against-whole-life-sentence"
+    ]
+  },
+  {
+    "id": "gb-stephen-lawrence-1993",
+    "place": "gb-stephen-lawrence-1993-city",
+    "years": [
+      1993
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Rasistowski atak na Stephena Lawrence’a",
+        "summary": "22 kwietnia Stephen i jego przyjaciel Duwayne Brooks czekali na autobus w Eltham. Grupa napastników zaatakowała Stephena, który zmarł w wyniku odniesionych obrażeń. W styczniu 2012 r. Gary Dobson i David Norris zostali skazani na dożywocie za zabójstwo."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+    ],
+    "statusNote": {
+      "pl": "Od ataku do wyroków skazujących minęło niemal 19 lat."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2018/apr/19/stephen-lawrence-timeline-of-key-events"
+    ]
+  },
+  {
+    "id": "sg-cui-yajie-2016",
+    "place": "sg-cui-yajie-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Cui Yajie w Gardens by the Bay",
+        "summary": "12 lipca Leslie Khoo Kwee Hock zabił 31-letnią Cui Yajie w samochodzie. Jej ciała nie odnaleziono. Była to druga w historii Singapuru sprawa zakończona skazaniem za zabójstwo bez odnalezienia zwłok. W sierpniu 2019 r. sąd wymierzył Khoo karę dożywocia."
+      }
+    },
+    "source": [
+      "CNA",
+      "https://www.channelnewsasia.com/singapore/gardens-by-the-bay-murder-leslie-khoo-sentenced-jail-cui-yajie-866166"
+    ]
+  },
+  {
+    "id": "se-anna-lindh-2003",
+    "place": "se-anna-lindh-2003-city",
+    "years": [
+      2003
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo szwedzkiej minister Anny Lindh",
+        "summary": "10 września podczas zakupów w centrum Sztokholmu minister spraw zagranicznych została zaatakowana przez Mijaila Mijailovicia. W marcu 2004 r. sąd w Sztokholmie skazał go za zabójstwo na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2004/mar/23/2"
+    ],
+    "statusNote": {
+      "pl": "W grudniu 2004 r. szwedzki Sąd Najwyższy potwierdził karę dożywocia."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2004/dec/03/1"
+    ]
+  },
+  {
+    "id": "nl-theo-van-gogh-2004",
+    "place": "nl-theo-van-gogh-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reżysera Theo van Gogha",
+        "summary": "W listopadzie holenderski reżyser i publicysta jechał rowerem do pracy, kiedy na ulicy w Amsterdamie zaatakował go Mohammed Bouyeri. Sprawca przyznał się do zabójstwa. W lipcu 2005 r. sąd w Amsterdamie wymierzył mu karę dożywotniego więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2005/jul/27/film.filmnews"
+    ]
+  },
+  {
+    "id": "nl-peter-r-de-vries-2021",
+    "place": "nl-peter-r-de-vries-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dziennikarza Petera R. de Vriesa",
+        "summary": "6 lipca na ulicy w centrum Amsterdamu postrzelono dziennikarza kryminalnego. Zmarł dziewięć dni później. 11 grudnia 2025 r. sąd apelacyjny wymierzył kary ośmiu z dziewięciu oskarżonych. Dwóch z nich skazał na 27 i pół roku więzienia każdego."
+      }
+    },
+    "source": [
+      "Gerechtshof Amsterdam",
+      "https://www.rechtspraak.nl/bekende-rechtszaken/peterrdevries"
+    ]
+  }
+]);
