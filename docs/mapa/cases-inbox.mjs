@@ -5851,3 +5851,651 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "fr-samuel-paty-2020-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Conflans-Sainte-Honorine (orientacyjnie)"
+    },
+    "center": [
+      48.997,
+      2.098
+    ]
+  },
+  "fr-ilan-halimi-2006-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Bagneux (orientacyjnie)"
+    },
+    "center": [
+      48.798,
+      2.31
+    ]
+  },
+  "it-giulia-cecchettin-2023-city": {
+    "country": "IT",
+    "name": {
+      "pl": "Fossò (orientacyjnie)"
+    },
+    "center": [
+      45.386,
+      12.047
+    ]
+  },
+  "gr-caroline-crouch-2021-city": {
+    "country": "GR",
+    "name": {
+      "pl": "Ateny i okolice (orientacyjnie)"
+    },
+    "center": [
+      38,
+      23.76
+    ]
+  },
+  "au-eurydice-dixon-2018-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, Princes Park (orientacyjnie)"
+    },
+    "center": [
+      -37.787,
+      144.96
+    ]
+  },
+  "es-diana-quer-2016-city": {
+    "country": "ES",
+    "name": {
+      "pl": "A Pobra do Caramiñal (orientacyjnie)"
+    },
+    "center": [
+      42.607,
+      -8.938
+    ]
+  },
+  "es-asunta-basterra-2013-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Teo (orientacyjnie)"
+    },
+    "center": [
+      42.803,
+      -8.55
+    ]
+  },
+  "es-gabriel-cruz-2018-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Rodalquilar (orientacyjnie)"
+    },
+    "center": [
+      36.847,
+      -2.044
+    ]
+  },
+  "es-ruth-jose-breton-2011-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Kordoba (orientacyjnie)"
+    },
+    "center": [
+      37.89,
+      -4.78
+    ]
+  },
+  "cl-nibaldo-villegas-2018-city": {
+    "country": "CL",
+    "name": {
+      "pl": "Villa Alemana (orientacyjnie)"
+    },
+    "center": [
+      -33.043,
+      -71.373
+    ]
+  },
+  "es-marta-del-castillo-2009-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Sewilla (orientacyjnie)"
+    },
+    "center": [
+      37.39,
+      -5.99
+    ]
+  },
+  "es-laura-luelmo-2018-city": {
+    "country": "ES",
+    "name": {
+      "pl": "El Campillo, Huelva (orientacyjnie)"
+    },
+    "center": [
+      37.693,
+      -6.631
+    ]
+  },
+  "es-miguel-angel-blanco-1997-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Eibar (orientacyjnie)"
+    },
+    "center": [
+      43.184,
+      -2.47
+    ]
+  },
+  "au-masa-vukotic-2015-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, Doncaster (orientacyjnie)"
+    },
+    "center": [
+      -37.786,
+      145.125
+    ]
+  },
+  "au-aiia-maasarwe-2019-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, Bundoora (orientacyjnie)"
+    },
+    "center": [
+      -37.7,
+      145.06
+    ]
+  },
+  "us-yingying-zhang-2017-city": {
+    "country": "US",
+    "name": {
+      "pl": "Champaign–Urbana, Illinois (orientacyjnie)"
+    },
+    "center": [
+      40.116,
+      -88.224
+    ]
+  },
+  "gb-shakilus-townsend-2008-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Thornton Heath (orientacyjnie)"
+    },
+    "center": [
+      51.398,
+      -0.1
+    ]
+  },
+  "gb-sabina-nessa-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Kidbrooke (orientacyjnie)"
+    },
+    "center": [
+      51.463,
+      0.027
+    ]
+  },
+  "gb-zara-aleena-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Ilford (orientacyjnie)"
+    },
+    "center": [
+      51.559,
+      0.074
+    ]
+  },
+  "gb-olivia-pratt-korbel-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Liverpool (orientacyjnie)"
+    },
+    "center": [
+      53.41,
+      -2.98
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "fr-samuel-paty-2020",
+    "place": "fr-samuel-paty-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo nauczyciela Samuela Paty’ego",
+        "summary": "Po lekcji o wolności słowa w sieci pojawiły się oskarżenia pod adresem nauczyciela. Abdoullakh Anzorov zabił go w pobliżu szkoły. Policja zastrzeliła napastnika. W 2023 r. sąd skazał sześcioro nastolatków za ich udział w sprawie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/dec/08/six-teenagers-convicted-france-samuel-paty-teacher-beheading-2020"
+    ]
+  },
+  {
+    "id": "fr-ilan-halimi-2006",
+    "place": "fr-ilan-halimi-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie i śmierć Ilana Halimiego",
+        "summary": "Porywacze przez trzy tygodnie przetrzymywali 23-latka i żądali okupu. Odnaleziony przy torach Halimi zmarł w drodze do szpitala. Przywódca grupy Youssouf Fofana usłyszał wyrok dożywocia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2009/jul/10/france-youssouf-fofana-life-sentence"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje miejscowość, w której przetrzymywano porwanego."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2009/apr/29/torture-murder-anti-semitism-trial-france"
+    ]
+  },
+  {
+    "id": "it-giulia-cecchettin-2023",
+    "place": "it-giulia-cecchettin-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Giulii Cecchettin",
+        "summary": "11 listopada w Fossò zginęła studentka Giulia Cecchettin. Sąd w Wenecji skazał jej byłego partnera Filippa Turettę na dożywocie."
+      }
+    },
+    "source": [
+      "ANSA",
+      "https://www.ansa.it/sito/notizie/cronaca/2024/12/03/ergastolo-a-turetta-per-il-femminicidio-di-giulia-cecchettin_91dddeeb-7e37-4896-8d2b-8d0fa7cea212.html"
+    ],
+    "statusNote": {
+      "pl": "Turettę zatrzymano w Niemczech dzień po odnalezieniu ciała studentki."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2024/dec/03/man-jailed-for-life-for-of-university-student-giulia-cecchettin-that-horrified-italy"
+    ]
+  },
+  {
+    "id": "gr-caroline-crouch-2021",
+    "place": "gr-caroline-crouch-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Upozorowany napad po zabójstwie Caroline Crouch",
+        "summary": "Przez blisko sześć tygodni Babis Anagnostopoulos utrzymywał, że jego żona zginęła podczas włamania. Sąd w Atenach uznał go za winnego zaplanowanego zabójstwa i skazał na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2022/may/16/greek-helicopter-pilot-who-killed-british-wife-caroline-crouch-guilty"
+    ]
+  },
+  {
+    "id": "au-eurydice-dixon-2018",
+    "place": "au-eurydice-dixon-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Eurydice Dixon w Princes Park",
+        "summary": "22-latka wracała pieszo do domu. Jaymes Todd śledził ją przez ponad godzinę, po czym zaatakował w parku. Za gwałt i zabójstwo został skazany na dożywocie. Bezskutecznie próbował podważyć wymiar kary."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2020/mar/12/eurydice-dixon-killer-to-spend-life-behind-bars-after-failing-in-appeal-bid"
+    ]
+  },
+  {
+    "id": "es-diana-quer-2016",
+    "place": "es-diana-quer-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Diany Quer w Galicji",
+        "summary": "José Enrique Abuín Gey, znany jako El Chicle, zabił Dianę Quer, by ukryć napaść seksualną. Hiszpański Sąd Najwyższy utrzymał karę dożywocia podlegającą okresowej kontroli."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/sociedad/2020-11-26/el-supremo-confirma-la-prision-permanente-para-el-chicle-por-el-asesinato-de-diana-quer.html?outputType=amp"
+    ]
+  },
+  {
+    "id": "es-asunta-basterra-2013",
+    "place": "es-asunta-basterra-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć dwunastoletniej Asunty Basterry",
+        "summary": "Za zabójstwo dziewczynki sąd skazał jej rodziców, Rosario Porto i Alfonsa Basterrę, na 18 lat więzienia każde. Sąd wyższej instancji w Galicji utrzymał obie kary."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/politica/2016/03/16/actualidad/1458128289_146625.html"
+    ],
+    "statusNote": {
+      "pl": "Do zabójstwa doszło 21 września w gminie Teo."
+    },
+    "statusSource": [
+      "El País",
+      "https://elpais.com/ccaa/2013/12/12/galicia/1386876962_873426.html?comments_container=true"
+    ]
+  },
+  {
+    "id": "es-gabriel-cruz-2018",
+    "place": "es-gabriel-cruz-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo ośmioletniego Gabriela Cruza",
+        "summary": "Ana Julia Quezada zabrała syna swojego partnera do domu w Rodalquilar pod pretekstem prac malarskich. Tam zabiła chłopca. Sąd Najwyższy utrzymał karę dożywocia z możliwością ponownej oceny."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/sociedad/2020-12-16/el-supremo-confirma-la-prision-permanente-revisable-para-ana-julia-quezada-la-asesina-del-nino-gabriel-cruz.html"
+    ]
+  },
+  {
+    "id": "es-ruth-jose-breton-2011",
+    "place": "es-ruth-jose-breton-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fałszywe zgłoszenie zaginięcia Ruth i José",
+        "summary": "José Bretón zgłosił policji, że stracił dzieci z oczu. Sąd ustalił, że wcześniej zabił sześcioletnią Ruth i dwuletniego José. Sąd Najwyższy utrzymał wyrok 40 lat więzienia."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/politica/2014/07/09/actualidad/1404903900_060036.html"
+    ]
+  },
+  {
+    "id": "cl-nibaldo-villegas-2018",
+    "place": "cl-nibaldo-villegas-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo nauczyciela Nibalda Villegasa",
+        "summary": "W sierpniu zginął nauczyciel z Villa Alemana. Sąd w Viña del Mar uznał Johannę Hernández i Francisca Silvę za winnych jego zabójstwa. Wobec każdego z nich zastosował inną kwalifikację prawną."
+      }
+    },
+    "source": [
+      "BioBioChile",
+      "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2019/05/08/amp/caso-nibaldo-villegas-dan-a-conocer-el-veredicto-contra-johanna-hernandez-y-francisco-silva.shtml"
+    ],
+    "statusNote": {
+      "pl": "Prokuratura wskazała dom nauczyciela jako miejsce zbrodni."
+    },
+    "statusSource": [
+      "BioBioChile",
+      "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2018/08/22/drogado-asesinado-y-descuartizado-la-hipotesis-de-la-pdi-por-crimen-de-profesor.shtml"
+    ]
+  },
+  {
+    "id": "es-marta-del-castillo-2009",
+    "place": "es-marta-del-castillo-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie i zabójstwo Marty del Castillo",
+        "summary": "24 stycznia siedemnastolatka wyszła z domu z byłym chłopakiem i już nie wróciła. W 2012 r. sąd w Sewilli skazał Miguela Carcaño za jej zabójstwo."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/diario/2012/01/14/sociedad/1326495603_850215.html"
+    ]
+  },
+  {
+    "id": "es-laura-luelmo-2018",
+    "place": "es-laura-luelmo-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo nauczycielki Laury Luelmo",
+        "summary": "W grudniu w El Campillo zginęła Laura Luelmo. Sąd w Huelvie skazał Bernarda Montoyę za napaść seksualną i zabójstwo. Orzekł dożywocie z możliwością ponownej oceny kary."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/sociedad/2021-12-10/prision-permanente-revisable-para-bernardo-montoya-por-la-violacion-y-asesinato-de-laura-luelmo.html?outputType=amp"
+    ]
+  },
+  {
+    "id": "es-miguel-angel-blanco-1997",
+    "place": "es-miguel-angel-blanco-1997-city",
+    "years": [
+      1997
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie i zabójstwo radnego Miguela Ángela Blanco",
+        "summary": "Radnego z Ermuy uprowadzono po przyjeździe pociągiem do Eibaru. Za porwanie i zabójstwo sąd skazał Javiera Garcíę Gaztelu, znanego jako Txapote, i Irantzu Gallastegui na 50 lat więzienia każde."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/elpais/2006/06/30/actualidad/1151655421_850215.html"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje miasto, w którym według śledczych doszło do porwania."
+    },
+    "statusSource": [
+      "El País",
+      "https://elpais.com/diario/1997/07/14/espana/868831218_850215.html"
+    ]
+  },
+  {
+    "id": "au-masa-vukotic-2015",
+    "place": "au-masa-vukotic-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Masy Vukotic w Doncaster",
+        "summary": "Siedemnastoletnia uczennica wyszła na spacer do parku niedaleko domu. W marcu zabił ją tam Sean Price. Sąd wymierzył mu dożywocie i wyznaczył 38 lat jako minimalny okres przed możliwością zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2016/mar/18/sean-price-jailed-for-38-years-for-murdering-melbourne-teenager-masa-vukotic"
+    ],
+    "statusNote": {
+      "pl": "Rodzina spotkała się w parku, by uczcić pamięć nastolatki."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2015/jun/15/family-hold-vigil-for-killed-teenager-masa-vukotic-ahead-of-sean-price-trial"
+    ]
+  },
+  {
+    "id": "au-aiia-maasarwe-2019",
+    "place": "au-aiia-maasarwe-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Aiia Maasarwe w Bundoora",
+        "summary": "W styczniu w Melbourne zginęła 21-letnia Aiia Maasarwe. Codey Herrmann przyznał się do ataku. Sąd wymierzył mu 36 lat więzienia, w tym co najmniej 30 bez możliwości warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2019/oct/29/codey-herrmann-killer-of-aiia-maasarwe-jailed-for-at-least-30-years-in-melbourne"
+    ],
+    "statusNote": {
+      "pl": "Do ataku doszło w Bundoora na przedmieściach Melbourne."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2019/jan/19/aiia-maasarwe-20-year-old-melbourne-man-charged-over-bundoora-killing"
+    ]
+  },
+  {
+    "id": "us-yingying-zhang-2017",
+    "place": "us-yingying-zhang-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo badaczki Yingying Zhang",
+        "summary": "9 czerwca Brendt Christensen podał się za funkcjonariusza i zwabił badaczkę do samochodu. Ława przysięgłych uznała go za winnego. Brak jednomyślności w sprawie kary śmierci oznaczał dożywocie bez możliwości zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2019/jul/19/yingying-zhang-killing-us-man-jailed-for-life-for-and-of-chinese-scholar"
+    ],
+    "statusNote": {
+      "pl": "Kamera zarejestrowała, jak Zhang wsiada do czarnego saturna przy skrzyżowaniu Clark i Goodwin."
+    },
+    "statusSource": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-cdil/pr/grand-jury-indicts-champaign-man-charge-kidnapping"
+    ]
+  },
+  {
+    "id": "gb-shakilus-townsend-2008",
+    "place": "gb-shakilus-townsend-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Shakilusa Townsenda w Thornton Heath",
+        "summary": "W lipcu grupa zamaskowanych napastników zaatakowała szesnastolatka w południowym Londynie. Chłopak zmarł wskutek utraty krwi. W 2009 r. sąd skazał siedem osób za zabójstwo."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2009/sep/04/shakilus-townsend-honeytrap-murder-sentence"
+    ]
+  },
+  {
+    "id": "gb-sabina-nessa-2021",
+    "place": "gb-sabina-nessa-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo nauczycielki Sabiny Nessy",
+        "summary": "Sabina Nessa szła przez park w południowo-wschodnim Londynie. Za jej zabójstwo sąd skazał Kociego Selamaja na dożywocie. O warunkowe zwolnienie może się ubiegać najwcześniej po 36 latach."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2022/apr/08/koci-selamaj-jailed-sabina-nessa-murder"
+    ],
+    "statusNote": {
+      "pl": "Ciało nauczycielki odnaleziono 18 września w Cator Park."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2021/sep/27/sabina-nessa-man-charged-murder-london-schoolteacher"
+    ]
+  },
+  {
+    "id": "gb-zara-aleena-2022",
+    "place": "gb-zara-aleena-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Zary Aleeny w Ilford",
+        "summary": "W czerwcu 35-letnia Zara Aleena wracała pieszo do domu, gdy zaatakował ją Jordan McSweeney. W grudniu sąd skazał go za zabójstwo na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2022/dec/14/zara-aleena-murder-jordan-mcsweeney-sentenced-life-in-prison"
+    ]
+  },
+  {
+    "id": "gb-olivia-pratt-korbel-2022",
+    "place": "gb-olivia-pratt-korbel-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć dziewięcioletniej Olivii Pratt-Korbel",
+        "summary": "Joseph Nee, uciekając przed Thomasem Cashmanem, schronił się w domu rodziny dziewczynki. Cashman otworzył ogień i śmiertelnie ranił Olivię, która stała za matką. Za zabójstwo sąd skazał go na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/live/2023/apr/03/olivia-pratt-korbel-killer-thomas-cashman-sentencing-latest-updates"
+    ]
+  }
+]);

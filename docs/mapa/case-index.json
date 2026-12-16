@@ -1,5 +1,5 @@
 {
-  "count": 1658,
+  "count": 1678,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -896,6 +896,19 @@
       ]
     },
     {
+      "id": "au-aiia-maasarwe-2019",
+      "place": "au-aiia-maasarwe-2019-city",
+      "country": "AU",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo Aiia Maasarwe w Bundoora",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2019/oct/29/codey-herrmann-killer-of-aiia-maasarwe-jailed-for-at-least-30-years-in-melbourne"
+      ]
+    },
+    {
       "id": "au-daniel-morcombe-2003",
       "place": "au-daniel-morcombe-2003-city",
       "country": "AU",
@@ -906,6 +919,19 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2015-05-21/brett-peter-cowan-appeal-verdict-on-daniel-morcombe-killing/6484394"
+      ]
+    },
+    {
+      "id": "au-eurydice-dixon-2018",
+      "place": "au-eurydice-dixon-2018-city",
+      "country": "AU",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Eurydice Dixon w Princes Park",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2020/mar/12/eurydice-dixon-killer-to-spend-life-behind-bars-after-failing-in-appeal-bid"
       ]
     },
     {
@@ -945,6 +971,19 @@
       "source": [
         "Queensland Police Service",
         "https://www.police.qld.gov.au/sites/default/files/2026-11/Reward%20Poster%20v.03%2012NOV26.pdf#page=1"
+      ]
+    },
+    {
+      "id": "au-masa-vukotic-2015",
+      "place": "au-masa-vukotic-2015-city",
+      "country": "AU",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo Masy Vukotic w Doncaster",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2016/mar/18/sean-price-jailed-for-38-years-for-murdering-melbourne-teenager-masa-vukotic"
       ]
     },
     {
@@ -2658,6 +2697,19 @@
       "source": [
         "Fiscalía de Chile",
         "https://www.fiscaliadechile.cl/actualidad/noticias/nacionales/caso-zamudio-fiscalia-centro-norte-presenta-evidencia-clave-en"
+      ]
+    },
+    {
+      "id": "cl-nibaldo-villegas-2018",
+      "place": "cl-nibaldo-villegas-2018-city",
+      "country": "CL",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo nauczyciela Nibalda Villegasa",
+      "source": [
+        "BioBioChile",
+        "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2019/05/08/amp/caso-nibaldo-villegas-dan-a-conocer-el-veredicto-contra-johanna-hernandez-y-francisco-silva.shtml"
       ]
     },
     {
@@ -4582,6 +4634,19 @@
       ]
     },
     {
+      "id": "es-asunta-basterra-2013",
+      "place": "es-asunta-basterra-2013-city",
+      "country": "ES",
+      "years": [
+        2013
+      ],
+      "title": "Śmierć dwunastoletniej Asunty Basterry",
+      "source": [
+        "El País",
+        "https://elpais.com/politica/2016/03/16/actualidad/1458128289_146625.html"
+      ]
+    },
+    {
       "id": "es-candelaria-anna-olivia-2021",
       "place": "es-candelaria",
       "country": "ES",
@@ -4621,6 +4686,19 @@
       ]
     },
     {
+      "id": "es-diana-quer-2016",
+      "place": "es-diana-quer-2016-city",
+      "country": "ES",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo Diany Quer w Galicji",
+      "source": [
+        "El País",
+        "https://elpais.com/sociedad/2020-11-26/el-supremo-confirma-la-prision-permanente-para-el-chicle-por-el-asesinato-de-diana-quer.html?outputType=amp"
+      ]
+    },
+    {
       "id": "es-formentera-es-pujols-2026",
       "place": "es-formentera-es-pujols-2026-place",
       "country": "ES",
@@ -4657,6 +4735,19 @@
       "source": [
         "Diario de Avisos – wyrok",
         "https://diariodeavisos.elespanol.com/2018/05/condenados-a-20-anos-de-prision-por-asesinar-a-candidito-vecino-fuencaliente-con-machete/amp/"
+      ]
+    },
+    {
+      "id": "es-gabriel-cruz-2018",
+      "place": "es-gabriel-cruz-2018-city",
+      "country": "ES",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo ośmioletniego Gabriela Cruza",
+      "source": [
+        "El País",
+        "https://elpais.com/sociedad/2020-12-16/el-supremo-confirma-la-prision-permanente-revisable-para-ana-julia-quezada-la-asesina-del-nino-gabriel-cruz.html"
       ]
     },
     {
@@ -4765,6 +4856,19 @@
       ]
     },
     {
+      "id": "es-laura-luelmo-2018",
+      "place": "es-laura-luelmo-2018-city",
+      "country": "ES",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo nauczycielki Laury Luelmo",
+      "source": [
+        "El País",
+        "https://elpais.com/sociedad/2021-12-10/prision-permanente-revisable-para-bernardo-montoya-por-la-violacion-y-asesinato-de-laura-luelmo.html?outputType=amp"
+      ]
+    },
+    {
       "id": "es-mallorca-cotoner-2016",
       "place": "es-mallorca-cotoner-2016-place",
       "country": "ES",
@@ -4817,6 +4921,19 @@
       ]
     },
     {
+      "id": "es-marta-del-castillo-2009",
+      "place": "es-marta-del-castillo-2009-city",
+      "country": "ES",
+      "years": [
+        2009
+      ],
+      "title": "Zaginięcie i zabójstwo Marty del Castillo",
+      "source": [
+        "El País",
+        "https://elpais.com/diario/2012/01/14/sociedad/1326495603_850215.html"
+      ]
+    },
+    {
       "id": "es-menorca-cesar-2008",
       "place": "es-menorca-cesar-2008-place",
       "country": "ES",
@@ -4843,6 +4960,19 @@
       ]
     },
     {
+      "id": "es-miguel-angel-blanco-1997",
+      "place": "es-miguel-angel-blanco-1997-city",
+      "country": "ES",
+      "years": [
+        1997
+      ],
+      "title": "Porwanie i zabójstwo radnego Miguela Ángela Blanco",
+      "source": [
+        "El País",
+        "https://elpais.com/elpais/2006/06/30/actualidad/1151655421_850215.html"
+      ]
+    },
+    {
       "id": "es-puerto-del-carmen-homicidio-2023",
       "place": "es-puerto-del-carmen",
       "country": "ES",
@@ -4866,6 +4996,19 @@
       "source": [
         "Diario de Canarias – werdykt",
         "https://www.diariodecanarias.es/noticia/henry-danny-garc%C3%ADa-culpable-del-asesinato-de-su-pareja-en-puerto-del-rosario"
+      ]
+    },
+    {
+      "id": "es-ruth-jose-breton-2011",
+      "place": "es-ruth-jose-breton-2011-city",
+      "country": "ES",
+      "years": [
+        2011
+      ],
+      "title": "Fałszywe zgłoszenie zaginięcia Ruth i José",
+      "source": [
+        "El País",
+        "https://elpais.com/politica/2014/07/09/actualidad/1404903900_060036.html"
       ]
     },
     {
@@ -5169,6 +5312,19 @@
       ]
     },
     {
+      "id": "fr-ilan-halimi-2006",
+      "place": "fr-ilan-halimi-2006-city",
+      "country": "FR",
+      "years": [
+        2006
+      ],
+      "title": "Porwanie i śmierć Ilana Halimiego",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2009/jul/10/france-youssouf-fofana-life-sentence"
+      ]
+    },
+    {
       "id": "fr-paris-mona-lisa-1911",
       "place": "fr-paris",
       "country": "FR",
@@ -5179,6 +5335,19 @@
       "source": [
         "Luwr – zaginięcie i odzyskanie „Mony Lisy”",
         "https://musee.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+      ]
+    },
+    {
+      "id": "fr-samuel-paty-2020",
+      "place": "fr-samuel-paty-2020-city",
+      "country": "FR",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo nauczyciela Samuela Paty’ego",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/dec/08/six-teenagers-convicted-france-samuel-paty-teacher-beheading-2020"
       ]
     },
     {
@@ -5425,6 +5594,32 @@
       ]
     },
     {
+      "id": "gb-olivia-pratt-korbel-2022",
+      "place": "gb-olivia-pratt-korbel-2022-city",
+      "country": "GB",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć dziewięcioletniej Olivii Pratt-Korbel",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/live/2023/apr/03/olivia-pratt-korbel-killer-thomas-cashman-sentencing-latest-updates"
+      ]
+    },
+    {
+      "id": "gb-sabina-nessa-2021",
+      "place": "gb-sabina-nessa-2021-city",
+      "country": "GB",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo nauczycielki Sabiny Nessy",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2022/apr/08/koci-selamaj-jailed-sabina-nessa-murder"
+      ]
+    },
+    {
       "id": "gb-sarah-everard-2021",
       "place": "gb-sarah-everard-2021-city",
       "country": "GB",
@@ -5438,6 +5633,19 @@
       ]
     },
     {
+      "id": "gb-shakilus-townsend-2008",
+      "place": "gb-shakilus-townsend-2008-city",
+      "country": "GB",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo Shakilusa Townsenda w Thornton Heath",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2009/sep/04/shakilus-townsend-honeytrap-murder-sentence"
+      ]
+    },
+    {
       "id": "gb-stephen-lawrence-1993",
       "place": "gb-stephen-lawrence-1993-city",
       "country": "GB",
@@ -5448,6 +5656,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+      ]
+    },
+    {
+      "id": "gb-zara-aleena-2022",
+      "place": "gb-zara-aleena-2022-city",
+      "country": "GB",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Zary Aleeny w Ilford",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2022/dec/14/zara-aleena-murder-jordan-mcsweeney-sentenced-life-in-prison"
       ]
     },
     {
@@ -5827,6 +6048,19 @@
       "source": [
         "Associated Press",
         "https://apnews.com/article/44a2307443df40aee9e30cede17f3c9f"
+      ]
+    },
+    {
+      "id": "gr-caroline-crouch-2021",
+      "place": "gr-caroline-crouch-2021-city",
+      "country": "GR",
+      "years": [
+        2021
+      ],
+      "title": "Upozorowany napad po zabójstwie Caroline Crouch",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2022/may/16/greek-helicopter-pilot-who-killed-british-wife-caroline-crouch-guilty"
       ]
     },
     {
@@ -7878,6 +8112,19 @@
       "source": [
         "La Repubblica – retrospektywa",
         "https://www.repubblica.it/venerdi/2023/01/04/news/garlasco_avetrana_paesi_delitti_italiani-380944769/"
+      ]
+    },
+    {
+      "id": "it-giulia-cecchettin-2023",
+      "place": "it-giulia-cecchettin-2023-city",
+      "country": "IT",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Giulii Cecchettin",
+      "source": [
+        "ANSA",
+        "https://www.ansa.it/sito/notizie/cronaca/2024/12/03/ergastolo-a-turetta-per-il-femminicidio-di-giulia-cecchettin_91dddeeb-7e37-4896-8d2b-8d0fa7cea212.html"
       ]
     },
     {
@@ -18805,6 +19052,19 @@
       "source": [
         "Policja Santa Cruz",
         "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases"
+      ]
+    },
+    {
+      "id": "us-yingying-zhang-2017",
+      "place": "us-yingying-zhang-2017-city",
+      "country": "US",
+      "years": [
+        2017
+      ],
+      "title": "Uprowadzenie i zabójstwo badaczki Yingying Zhang",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/us-news/2019/jul/19/yingying-zhang-killing-us-man-jailed-for-life-for-and-of-chinese-scholar"
       ]
     },
     {
