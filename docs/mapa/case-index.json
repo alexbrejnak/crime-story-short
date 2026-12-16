@@ -1,5 +1,5 @@
 {
-  "count": 1517,
+  "count": 1519,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4303,6 +4303,32 @@
       "source": [
         "Cadena SER",
         "https://cadenaser.com/baleares/2025/03/27/condenado-a-18-anos-de-carcel-por-asesinar-a-punaladas-a-un-hombre-en-playa-de-palma-radio-mallorca/"
+      ]
+    },
+    {
+      "id": "es-menorca-cesar-2008",
+      "place": "es-menorca-cesar-2008-place",
+      "country": "ES",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo dziewięcioletniego Césara",
+      "source": [
+        "Menorca.info",
+        "https://www.menorca.info/menorca/sucesos/2025/12/16/2532467/menorca-criminal-trece-homicidios-estremecieron-islenos-ultimos-200-anos.html"
+      ]
+    },
+    {
+      "id": "es-menorca-pimentel-2018",
+      "place": "es-menorca-pimentel-2018-place",
+      "country": "ES",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Elizabeth Pimentel",
+      "source": [
+        "Menorca.info",
+        "https://www.menorca.info/menorca/sucesos/2025/12/16/2532467/menorca-criminal-trece-homicidios-estremecieron-islenos-ultimos-200-anos.html"
       ]
     },
     {
