@@ -1,5 +1,5 @@
 {
-  "count": 1527,
+  "count": 1529,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4159,6 +4159,32 @@
       "source": [
         "El País – werdykt ławy przysięgłych",
         "https://elpais.com/sociedad/2023-06-06/el-jurado-declara-culpable-por-unanimidad-al-autor-del-asesinato-de-romina-celeste.html?outputType=amp"
+      ]
+    },
+    {
+      "id": "es-formentera-es-pujols-2026",
+      "place": "es-formentera-es-pujols-2026-place",
+      "country": "ES",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć 37-letniego mężczyzny w Es Pujols",
+      "source": [
+        "Periódico de Ibiza",
+        "https://www.periodicodeibiza.es/cronica-negra/local/2026/10/16/2730185/arrestan-formentera-presunto-agresor-por-muerte-hombre-tras-golpe-cabeza.html"
+      ]
+    },
+    {
+      "id": "es-formentera-porto-saler-1995",
+      "place": "es-formentera-porto-saler-1995-place",
+      "country": "ES",
+      "years": [
+        1995
+      ],
+      "title": "Śmierć kobiety w Porto Saler",
+      "source": [
+        "Periódico de Ibiza",
+        "https://www.periodicodeibiza.es/sucesos/ultimas/2000/09/07/894397/la-audiencia-juzga-al-aleman-acusado-de-matar-a-su-suegra-en-formentera.html"
       ]
     },
     {
