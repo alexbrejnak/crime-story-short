@@ -1,5 +1,5 @@
 {
-  "count": 1554,
+  "count": 1577,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1406,6 +1406,19 @@
       ]
     },
     {
+      "id": "bn-abdullah-haji-hamid-2012",
+      "place": "bn-abdullah-haji-hamid-2012-city",
+      "country": "BN",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo emeryta w Kampong Rimba",
+      "source": [
+        "The Borneo Post",
+        "https://www.theborneopost.com/2012/08/16/suspect-named-in-senior-citizens-death/"
+      ]
+    },
+    {
       "id": "bo-blanca-rubi-2013",
       "place": "bo-el-alto-ballivian",
       "country": "BO",
@@ -1809,6 +1822,19 @@
       ]
     },
     {
+      "id": "bt-namgay-dolkar-2023",
+      "place": "bt-namgay-dolkar-2023-city",
+      "country": "BT",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Namgay Dolkar",
+      "source": [
+        "Bhutan Broadcasting Service",
+        "https://www.bbs.bt/238916/"
+      ]
+    },
+    {
       "id": "bukowno-atak-w-lesie-2026",
       "place": "pl-bukowno-olkuski",
       "country": "PL",
@@ -2092,6 +2118,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/orkhan-dzhemal/"
+      ]
+    },
+    {
+      "id": "cg-disparus-du-beach-1999",
+      "place": "cg-disparus-du-beach-1999-city",
+      "country": "CG",
+      "years": [
+        1999
+      ],
+      "title": "Zaginięcia w porcie w Brazzaville",
+      "source": [
+        "Międzynarodowa Federacja Praw Człowieka (FIDH)",
+        "https://www.fidh.org/IMG/pdf/recap_gaj2005.pdf#page=7"
       ]
     },
     {
@@ -3540,6 +3579,19 @@
       ]
     },
     {
+      "id": "dj-bernard-borrel-1995",
+      "place": "dj-bernard-borrel-1995-city",
+      "country": "DJ",
+      "years": [
+        1995
+      ],
+      "title": "Niewyjaśniona śmierć sędziego Bernarda Borrela",
+      "source": [
+        "Le Monde",
+        "https://www.lemonde.fr/archives/article/1997/06/08/le-deces-a-djibouti-du-juge-borrel-demeure-mysterieux_3759528_1819218.html"
+      ]
+    },
+    {
       "id": "dk-copenhagen-kim-wall-2017",
       "place": "dk-copenhagen",
       "country": "DK",
@@ -3576,6 +3628,19 @@
       "source": [
         "Lex – duńska encyklopedia narodowa",
         "https://lex.dk/Peter_Lundin"
+      ]
+    },
+    {
+      "id": "dm-daniel-langlois-dominique-marchand-2023",
+      "place": "dm-daniel-langlois-dominique-marchand-2023-city",
+      "country": "DM",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Daniela Langlois i Dominique Marchand",
+      "source": [
+        "Dominica News Online",
+        "https://dominicanewsonline.com/news/homepage/special-prosecutor-to-help-with-murder-case-of-langlois-and-marchand/"
       ]
     },
     {
@@ -4123,6 +4188,19 @@
       ]
     },
     {
+      "id": "er-dawit-isaak-2001",
+      "place": "er-dawit-isaak-2001-city",
+      "country": "ER",
+      "years": [
+        2001
+      ],
+      "title": "Zaginięcie dziennikarza Dawita Isaaka po zatrzymaniu",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/dawit-isaak/"
+      ]
+    },
+    {
       "id": "eric-edgar-cooke",
       "place": "au-eric-edgar-cooke",
       "country": "AU",
@@ -4645,6 +4723,19 @@
       ]
     },
     {
+      "id": "fj-john-scott-greg-scrivener-2001",
+      "place": "fj-john-scott-greg-scrivener-2001-city",
+      "country": "FJ",
+      "years": [
+        2001
+      ],
+      "title": "Śmierć Johna Scotta i Grega Scrivenera",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2003-08-06/fijian-double-murder-trial-ends-with-insanity/1460580"
+      ]
+    },
+    {
       "id": "fk-alan-addis-1980",
       "place": "fk-north-arm",
       "country": "FK",
@@ -4681,6 +4772,19 @@
       "source": [
         "Espacio Angular, reportaż oparty na archiwum Penguin News",
         "https://espacioangular.org/historias-de-criminales-y-detectives-en-malvinas/"
+      ]
+    },
+    {
+      "id": "fm-rachelle-bergeron-2019",
+      "place": "fm-rachelle-bergeron-2019-city",
+      "country": "FM",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo Rachelle Bergeron na Yap",
+      "source": [
+        "Rada Adwokatur i Stowarzyszeń Prawniczych Europy",
+        "https://www.ccbe.eu/fileadmin/speciality_distribution/public/documents/HUMAN_RIGHTS_LETTERS/Micronesia_-_Micronesie/2019/EN_HRL_20191107_Micronesia_Murder-of-lawyer-Rachelle-Bergeron.pdf#page=1"
       ]
     },
     {
@@ -5241,6 +5345,19 @@
       ]
     },
     {
+      "id": "gq-julio-obama-mefuman-2023",
+      "place": "gq-julio-obama-mefuman-2023-city",
+      "country": "GQ",
+      "years": [
+        2023
+      ],
+      "title": "Śmierć opozycjonisty w więzieniu Oveng Azem",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/news/2023/1/17/prominent-equatorial-guinea-dissident-dies-in-prison"
+      ]
+    },
+    {
       "id": "gr-athens-ross-2026",
       "place": "gr-athens-ross-2026-place",
       "country": "GR",
@@ -5462,6 +5579,19 @@
       "source": [
         "France Télévisions",
         "https://www.francetelevisions.fr/et-vous/notre-tele/les-programmes-a-ne-pas-rater/au-bout-de-lenquete-la-fin-du-crime-parfait-affaire-guy-georges-33319"
+      ]
+    },
+    {
+      "id": "gw-joao-bernardo-vieira-2009",
+      "place": "gw-joao-bernardo-vieira-2009-city",
+      "country": "GW",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo prezydenta Gwinei Bissau",
+      "source": [
+        "Le Monde",
+        "https://www.lemonde.fr/afrique/article/2009/03/06/a-bissau-l-armee-controle-l-enquete-sur-le-meurtre-du-president-vieira_1164009_3212.html"
       ]
     },
     {
@@ -8713,6 +8843,19 @@
       ]
     },
     {
+      "id": "ki-sarah-jack-moses-2017",
+      "place": "ki-sarah-jack-moses-2017-city",
+      "country": "KI",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Sarah Moses i jej syna Jacka",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2017-12-14/sarah-moses-tasmania-woman-and-son-stabbed-in-kiribati/9258500"
+      ]
+    },
+    {
       "id": "kielce-smierc-mezczyzny-lipiec-2025",
       "place": "pl-kielce",
       "country": "PL",
@@ -8788,6 +8931,20 @@
       "source": [
         "ČTK",
         "https://www.ceskenoviny.cz/zpravy/2154584"
+      ]
+    },
+    {
+      "id": "kp-otto-warmbier-2016",
+      "place": "kp-otto-warmbier-2016-city",
+      "country": "KP",
+      "years": [
+        2016,
+        2017
+      ],
+      "title": "Zatrzymanie Ottona Warmbiera w Pjongjangu",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2017/06/20/death-otto-warmbier-highlights-north-korea-rights-abuses"
       ]
     },
     {
@@ -9866,6 +10023,19 @@
       ]
     },
     {
+      "id": "mh-chinmei-wang-2016",
+      "place": "mh-chinmei-wang-2016-city",
+      "country": "MH",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo Chinmei Wang w Majuro",
+      "source": [
+        "The Marshall Islands Journal",
+        "https://marshallislandsjournal.com/murder-in-uliga/"
+      ]
+    },
+    {
       "id": "michael-lupo",
       "place": "gb-john-sweeney",
       "country": "GB",
@@ -10054,6 +10224,19 @@
       "source": [
         "Prokuratura Okręgowa w Przemyślu",
         "https://www.gov.pl/web/po-przemysl/zabil-swoja-tesciowa"
+      ]
+    },
+    {
+      "id": "mr-aleg-touristes-2007",
+      "place": "mr-aleg-touristes-2007-city",
+      "country": "MR",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo czterech turystów pod Aleg",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/features/2026/6/14/after-battling-armed-attacks-mauritania-attempts-to-revive-tourism"
       ]
     },
     {
@@ -10815,6 +10998,19 @@
       ]
     },
     {
+      "id": "nr-nauru-centre-riot-2013",
+      "place": "nr-nauru-centre-riot-2013-city",
+      "country": "NR",
+      "years": [
+        2013
+      ],
+      "title": "Podpalenia w ośrodku na Nauru",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2014/jun/05/nauru-riot-first-two-asylum-seekers-found-guilty-are-sentenced-to-jail"
+      ]
+    },
+    {
       "id": "nz-ashburton-kirsty-bentley-1998",
       "place": "nz-ashburton",
       "country": "NZ",
@@ -10916,6 +11112,19 @@
       "source": [
         "Prokuratura Okręgowa w Lublinie",
         "https://www.gov.pl/web/po-lublin/prokuratura-rejonowa-we-wlodawie-przedstawila-zarzut-mezczyznie-podejrzanemu-o-nieudzielenie-pomocy-zonie-i-nieumyslne-spowodowanie-jej-smierci"
+      ]
+    },
+    {
+      "id": "om-wadi-al-kabir-2024",
+      "place": "om-wadi-al-kabir-2024-city",
+      "country": "OM",
+      "years": [
+        2024
+      ],
+      "title": "Atak na meczet w Maskacie",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/news/2024/7/16/four-shot-dead-near-mosque-in-oman"
       ]
     },
     {
@@ -14494,6 +14703,32 @@
       ]
     },
     {
+      "id": "sb-augustine-geve-2002",
+      "place": "sb-augustine-geve-2002-city",
+      "country": "SB",
+      "years": [
+        2002
+      ],
+      "title": "Zabójstwo księdza i parlamentarzysty na Guadalcanalu",
+      "source": [
+        "Komisja Prawdy i Pojednania Wysp Salomona",
+        "https://truthcommissions.humanities.mcmaster.ca/wp-content/uploads/2021/02/Solomon-Islands-Truth-and-Reconciliation-Commission_TRC_Final-Report_Vol1.pdf#page=117"
+      ]
+    },
+    {
+      "id": "sc-rosie-anne-bistoquet-2023",
+      "place": "sc-rosie-anne-bistoquet-2023-city",
+      "country": "SC",
+      "years": [
+        2023
+      ],
+      "title": "Śmierć posłanki Rosie Anne Bistoquet",
+      "source": [
+        "Sąd Najwyższy Seszeli",
+        "https://www.judiciary.sc/wp-content/uploads/2026/07/11122025-co04_2024-the-republic-v-rachel-dogley_sentence.pdf#page=2"
+      ]
+    },
+    {
       "id": "sd-mohammed-taha-2006",
       "place": "sd-mohammed-taha-2006-city",
       "country": "SD",
@@ -14782,6 +15017,19 @@
       "source": [
         "Prokuratura Okręgowa w Słupsku",
         "https://www.gov.pl/web/po-slupsk/komunikat-nr-6326---dotyczy-wniesienia-do-sadu-aktu-oskarzenia-p-ko-alanowi-g"
+      ]
+    },
+    {
+      "id": "sm-conto-mazzini-2014",
+      "place": "sm-conto-mazzini-2014-city",
+      "country": "SM",
+      "years": [
+        2014
+      ],
+      "title": "Conto Mazzini – śledztwo finansowe w San Marino",
+      "source": [
+        "Il Resto del Carlino",
+        "https://www.ilrestodelcarlino.it/rimini/cronaca/conto-mazzini-i-politici-assolti-in-appello-2c6f0235"
       ]
     },
     {
@@ -16248,6 +16496,19 @@
       ]
     },
     {
+      "id": "st-sao-tome-bairro-militar-2022",
+      "place": "st-sao-tome-bairro-militar-2022-city",
+      "country": "ST",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć czterech zatrzymanych w São Tomé",
+      "source": [
+        "ONZ – specjalne procedury Rady Praw Człowieka",
+        "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=27977#page=1"
+      ]
+    },
+    {
       "id": "stanislaw-pyjas",
       "place": "pl-krakow",
       "country": "PL",
@@ -17200,6 +17461,19 @@
       ]
     },
     {
+      "id": "tv-apisai-ielemia-2016",
+      "place": "tv-apisai-ielemia-2016-city",
+      "country": "TV",
+      "years": [
+        2016
+      ],
+      "title": "Proces byłego premiera Tuvalu",
+      "source": [
+        "Islands Business",
+        "https://islandsbusiness.com/2016/2016-june/tuvalu-court-jails-former-pm/"
+      ]
+    },
+    {
       "id": "tworog-zabojstwo-2024",
       "place": "pl-tworog",
       "country": "PL",
@@ -17826,6 +18100,19 @@
       ]
     },
     {
+      "id": "vc-bertram-wright-2026",
+      "place": "vc-bertram-wright-2026-city",
+      "country": "VC",
+      "years": [
+        2026
+      ],
+      "title": "Śmiertelne pobicie Bertrama Wrighta",
+      "source": [
+        "Searchlight",
+        "https://www.searchlight.vc/news/2026/03/06/man-beaten-death-kingstown/"
+      ]
+    },
+    {
       "id": "ve-el-amparo-1988",
       "place": "ve-el-amparo",
       "country": "VE",
@@ -18042,6 +18329,19 @@
       "source": [
         "VnExpress – przepływ pieniędzy i siedziba grupy w Ho Chi Minh",
         "https://e.vnexpress.net/news/business/companies/how-van-thinh-phat-scb-fraud-moved-44b-4689625.html"
+      ]
+    },
+    {
+      "id": "vu-may-stalin-wotlenaq-2021",
+      "place": "vu-may-stalin-wotlenaq-2021-city",
+      "country": "VU",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo May Stalin Wotlenaq",
+      "source": [
+        "Sąd Najwyższy Vanuatu",
+        "https://courts.gov.vu/court-activity/judgments/1570"
       ]
     },
     {

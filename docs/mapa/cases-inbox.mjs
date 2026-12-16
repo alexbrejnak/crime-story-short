@@ -2560,3 +2560,753 @@ inboxCases.push(...[{"id":"rw-kazungu-2023","place":"rw-kazungu-2023-place","yea
 
 Object.assign(inboxPlaces, {"pw-remeliik-1985-city":{"country":"PW","name":{"pl":"Koror (orientacyjnie)"},"center":[7.34,134.48]},"ws-kamu-1999-city":{"country":"WS","name":{"pl":"Apia (orientacyjnie)"},"center":[-13.83,-171.76]}});
 inboxCases.push(...[{"id":"pw-remeliik-1985","place":"pw-remeliik-1985-city","years":[1985],"category":"homicide","status":"resolved","text":{"pl":{"title":"Zabójstwo Haruo Remeliika","summary":"30 czerwca 1985 r. zamordowano pierwszego prezydenta Palau. W 1996 r. sąd apelacyjny utrzymał wyroki skazujące dwoje oskarżonych."}},"source":["Sąd Najwyższy Palau","https://palaucourts.gov.pw/doc/ROP_Reporters/5ROP/5%20ROP%20Intrm%20159.pdf"]},{"id":"ws-kamu-1999","place":"ws-kamu-1999-city","years":[1999],"category":"homicide","status":"resolved","text":{"pl":{"title":"Zabójstwo Luagalau Levaula Kamu","summary":"16 lipca 1999 r. zamordowano ministra robót publicznych Samoa. Za udział w spisku skazano dwóch polityków."}},"source":["Journal of Pacific History","https://www.sadil.ws/bitstream/handle/123456789/682/Samoa%E2%80%99s%20Price%20for%2025%20Years%20of%20Political%20Stability.pdf?isAllowed=y&sequence=1"]}]);
+
+Object.assign(inboxPlaces, {
+  "bt-namgay-dolkar-2023-city": {
+    "country": "BT",
+    "name": {
+      "pl": "Thimphu – okolice mostu Khariphu (orientacyjnie)"
+    },
+    "center": [
+      27.4,
+      89.65
+    ]
+  },
+  "bn-abdullah-haji-hamid-2012-city": {
+    "country": "BN",
+    "name": {
+      "pl": "Kampong Rimba (orientacyjnie)"
+    },
+    "center": [
+      4.96,
+      114.91
+    ]
+  },
+  "cg-disparus-du-beach-1999-city": {
+    "country": "CG",
+    "name": {
+      "pl": "Brazzaville – port rzeczny (orientacyjnie)"
+    },
+    "center": [
+      -4.277,
+      15.296
+    ]
+  },
+  "dj-bernard-borrel-1995-city": {
+    "country": "DJ",
+    "name": {
+      "pl": "Okolice zatoki Ghoubbet (orientacyjnie)"
+    },
+    "center": [
+      11.55,
+      42.6
+    ]
+  },
+  "dm-daniel-langlois-dominique-marchand-2023-city": {
+    "country": "DM",
+    "name": {
+      "pl": "Gallion – miejsce odnalezienia samochodu (orientacyjnie)"
+    },
+    "center": [
+      15.235,
+      -61.36
+    ]
+  },
+  "gq-julio-obama-mefuman-2023-city": {
+    "country": "GQ",
+    "name": {
+      "pl": "Mongomo – więzienie Oveng Azem (orientacyjnie)"
+    },
+    "center": [
+      1.63,
+      11.31
+    ]
+  },
+  "er-dawit-isaak-2001-city": {
+    "country": "ER",
+    "name": {
+      "pl": "Asmara – miejsce zatrzymania dziennikarzy (orientacyjnie)"
+    },
+    "center": [
+      15.33,
+      38.93
+    ]
+  },
+  "fj-john-scott-greg-scrivener-2001-city": {
+    "country": "FJ",
+    "name": {
+      "pl": "Suva (orientacyjnie)"
+    },
+    "center": [
+      -18.14,
+      178.44
+    ]
+  },
+  "gw-joao-bernardo-vieira-2009-city": {
+    "country": "GW",
+    "name": {
+      "pl": "Bissau (orientacyjnie)"
+    },
+    "center": [
+      11.86,
+      -15.58
+    ]
+  },
+  "ki-sarah-jack-moses-2017-city": {
+    "country": "KI",
+    "name": {
+      "pl": "Betio – Tarawa Południowa (orientacyjnie)"
+    },
+    "center": [
+      1.36,
+      172.93
+    ]
+  },
+  "kp-otto-warmbier-2016-city": {
+    "country": "KP",
+    "name": {
+      "pl": "Pjongjang – lotnisko Sunan (orientacyjnie)"
+    },
+    "center": [
+      39.22,
+      125.67
+    ]
+  },
+  "mh-chinmei-wang-2016-city": {
+    "country": "MH",
+    "name": {
+      "pl": "Majuro – Uliga (orientacyjnie)"
+    },
+    "center": [
+      7.1,
+      171.38
+    ]
+  },
+  "mr-aleg-touristes-2007-city": {
+    "country": "MR",
+    "name": {
+      "pl": "Okolice Aleg (orientacyjnie)"
+    },
+    "center": [
+      17.05,
+      -13.91
+    ]
+  },
+  "fm-rachelle-bergeron-2019-city": {
+    "country": "FM",
+    "name": {
+      "pl": "Wyspa Yap (orientacyjnie)"
+    },
+    "center": [
+      9.53,
+      138.12
+    ]
+  },
+  "nr-nauru-centre-riot-2013-city": {
+    "country": "NR",
+    "name": {
+      "pl": "Nauru – ośrodek dla osób ubiegających się o azyl (orientacyjnie)"
+    },
+    "center": [
+      -0.542,
+      166.94
+    ]
+  },
+  "om-wadi-al-kabir-2024-city": {
+    "country": "OM",
+    "name": {
+      "pl": "Maskat – Wadi al-Kabir (orientacyjnie)"
+    },
+    "center": [
+      23.58,
+      58.56
+    ]
+  },
+  "vc-bertram-wright-2026-city": {
+    "country": "VC",
+    "name": {
+      "pl": "Kingstown (orientacyjnie)"
+    },
+    "center": [
+      13.157,
+      -61.225
+    ]
+  },
+  "sm-conto-mazzini-2014-city": {
+    "country": "SM",
+    "name": {
+      "pl": "San Marino – miejsce postępowania (orientacyjnie)"
+    },
+    "center": [
+      43.936,
+      12.447
+    ]
+  },
+  "st-sao-tome-bairro-militar-2022-city": {
+    "country": "ST",
+    "name": {
+      "pl": "São Tomé – Bairro Militar (orientacyjnie)"
+    },
+    "center": [
+      0.337,
+      6.73
+    ]
+  },
+  "sc-rosie-anne-bistoquet-2023-city": {
+    "country": "SC",
+    "name": {
+      "pl": "Pointe Larue – Mahé (orientacyjnie)"
+    },
+    "center": [
+      -4.674,
+      55.52
+    ]
+  },
+  "sb-augustine-geve-2002-city": {
+    "country": "SB",
+    "name": {
+      "pl": "Guadalcanal – Weather Coast (orientacyjnie)"
+    },
+    "center": [
+      -9.82,
+      160.07
+    ]
+  },
+  "tv-apisai-ielemia-2016-city": {
+    "country": "TV",
+    "name": {
+      "pl": "Funafuti – miejsce postępowania (orientacyjnie)"
+    },
+    "center": [
+      -8.52,
+      179.197
+    ]
+  },
+  "vu-may-stalin-wotlenaq-2021-city": {
+    "country": "VU",
+    "name": {
+      "pl": "Port Vila – Tassiriki (orientacyjnie)"
+    },
+    "center": [
+      -17.735,
+      168.33
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "bt-namgay-dolkar-2023",
+    "place": "bt-namgay-dolkar-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Namgay Dolkar",
+        "summary": "14 sierpnia w rzece, około pół kilometra poniżej mostu Khariphu, znaleziono ciało 24-letniej Namgay Dolkar. Śledczy odtworzyli jej ostatnią podróż dzięki nagraniom z kamer. Sąd Najwyższy utrzymał karę dożywocia dla Sonama Norbu."
+      }
+    },
+    "source": [
+      "Bhutan Broadcasting Service",
+      "https://www.bbs.bt/238916/"
+    ]
+  },
+  {
+    "id": "bn-abdullah-haji-hamid-2012",
+    "place": "bn-abdullah-haji-hamid-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo emeryta w Kampong Rimba",
+        "summary": "W sierpniu w domu w Rimbie znaleziono ciało 61-letniego emeryta (Abdullah bin Haji Hamid). W związku ze śmiercią mężczyzny przed sądem stanął Cyrile Navarro Tagapan."
+      }
+    },
+    "source": [
+      "The Borneo Post",
+      "https://www.theborneopost.com/2012/08/16/suspect-named-in-senior-citizens-death/"
+    ],
+    "statusNote": {
+      "pl": "W maju 2016 r. sąd oddalił apelację od wyroku skazującego za zabójstwo."
+    },
+    "statusSource": [
+      "Sąd Apelacyjny Brunei",
+      "https://www.judiciary.gov.bn/Judiciary_Judgments/COA%20May%202016/COACM-14of2015.pdf#page=1"
+    ]
+  },
+  {
+    "id": "cg-disparus-du-beach-1999",
+    "place": "cg-disparus-du-beach-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcia w porcie w Brazzaville",
+        "summary": "W maju uchodźcy wracali z Kinszasy przez rzekę Kongo do Brazzaville. Po przejściu przez port część z nich zaginęła. Rodziny zebrały relacje świadków. Sprawa jest znana jako „Les disparus du Beach”."
+      }
+    },
+    "source": [
+      "Międzynarodowa Federacja Praw Człowieka (FIDH)",
+      "https://www.fidh.org/IMG/pdf/recap_gaj2005.pdf#page=7"
+    ]
+  },
+  {
+    "id": "dj-bernard-borrel-1995",
+    "place": "dj-bernard-borrel-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "violence",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Niewyjaśniona śmierć sędziego Bernarda Borrela",
+        "summary": "19 października u podnóża urwiska w rejonie zatoki Ghoubbet znaleziono częściowo spalone ciało francuskiego sędziego."
+      }
+    },
+    "source": [
+      "Le Monde",
+      "https://www.lemonde.fr/archives/article/1997/06/08/le-deces-a-djibouti-du-juge-borrel-demeure-mysterieux_3759528_1819218.html"
+    ],
+    "statusNote": {
+      "pl": "W kwietniu 2026 r. dziennik opisywał wciąż niewyjaśnione okoliczności śmierci sędziego."
+    },
+    "statusSource": [
+      "Le Monde",
+      "https://www.lemonde.fr/en/le-monde-africa/article/2026/04/10/a-french-judge-was-found-burned-at-a-cliff-in-djibouti-in-1995-how-and-why-he-died-remains-a-mystery_6752298_124.html"
+    ]
+  },
+  {
+    "id": "dm-daniel-langlois-dominique-marchand-2023",
+    "place": "dm-daniel-langlois-dominique-marchand-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Daniela Langlois i Dominique Marchand",
+        "summary": "1 grudnia w spalonym samochodzie w Gallion znaleziono ciała kanadyjskiej pary. Daniel Langlois i Dominique Marchand prowadzili na Dominice ośrodek Coulibri Ridge."
+      }
+    },
+    "source": [
+      "Dominica News Online",
+      "https://dominicanewsonline.com/news/homepage/special-prosecutor-to-help-with-murder-case-of-langlois-and-marchand/"
+    ],
+    "statusNote": {
+      "pl": "W listopadzie 2026 r. sąd skazał dwóch Amerykanów na dożywocie za zabójstwo pary."
+    },
+    "statusSource": [
+      "Caribbean Broadcasting Corporation / CMC",
+      "https://www.cbc.bb/news/regional-news/dominica-judge-sentences-two-us-nationals-to-life-imprisonment-for-double-murder/"
+    ]
+  },
+  {
+    "id": "gq-julio-obama-mefuman-2023",
+    "place": "gq-julio-obama-mefuman-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "violence",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć opozycjonisty w więzieniu Oveng Azem",
+        "summary": "W styczniu w więzieniu w Mongomo zmarł Julio Obama Mefuman, działacz opozycji i obywatel Hiszpanii. W 2019 r. wywieziono go z Sudanu Południowego. Pojawiły się podejrzenia, że został uprowadzony."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2023/1/17/prominent-equatorial-guinea-dissident-dies-in-prison"
+    ],
+    "statusNote": {
+      "pl": "W 2025 r. organizacja apelowała o niezależne zbadanie okoliczności jego śmierci."
+    },
+    "statusSource": [
+      "Amnesty International",
+      "https://www.amnesty.org/fr/wp-content/uploads/2025/04/IOR4092612025ENGLISH.pdf#page=1"
+    ]
+  },
+  {
+    "id": "er-dawit-isaak-2001",
+    "place": "er-dawit-isaak-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie dziennikarza Dawita Isaaka po zatrzymaniu",
+        "summary": "23 września zatrzymano Dawita Isaaka, współwłaściciela gazety „Setit”. Dziennikarzy przetrzymywano początkowo na komisariacie w Asmarze. Po przeniesieniu Isaaka władze nie podały wiarygodnych informacji o miejscu jego pobytu."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/dawit-isaak/"
+    ]
+  },
+  {
+    "id": "fj-john-scott-greg-scrivener-2001",
+    "place": "fj-john-scott-greg-scrivener-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Johna Scotta i Grega Scrivenera",
+        "summary": "1 lipca w domu w Suvie zginęli dyrektor Czerwonego Krzyża na Fidżi John Scott i jego partner Greg Scrivener. W 2003 r. sąd uznał, że sprawca działał w stanie niepoczytalności. Zamiast kary więzienia orzekł umieszczenie go w szpitalu psychiatrycznym."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2003-08-06/fijian-double-murder-trial-ends-with-insanity/1460580"
+    ],
+    "statusNote": {
+      "pl": "Nowozelandzki organ ds. mediów rozpatrywał później skargę dotyczącą programu telewizyjnego o życiu obu mężczyzn."
+    },
+    "statusSource": [
+      "Broadcasting Standards Authority, Nowa Zelandia",
+      "https://www.bsa.govt.nz/decisions/all-decisions/giles-and-television-new-zealand-ltd-2002-073/"
+    ]
+  },
+  {
+    "id": "gw-joao-bernardo-vieira-2009",
+    "place": "gw-joao-bernardo-vieira-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo prezydenta Gwinei Bissau",
+        "summary": "Rankiem 2 marca napastnicy wtargnęli do domu prezydenta João Bernardo Vieiry w Bissau. Polityk znany jako „Nino” zginął. Kilka godzin wcześniej w eksplozji zginął szef sztabu armii."
+      }
+    },
+    "source": [
+      "Le Monde",
+      "https://www.lemonde.fr/afrique/article/2009/03/06/a-bissau-l-armee-controle-l-enquete-sur-le-meurtre-du-president-vieira_1164009_3212.html"
+    ]
+  },
+  {
+    "id": "ki-sarah-jack-moses-2017",
+    "place": "ki-sarah-jack-moses-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Sarah Moses i jej syna Jacka",
+        "summary": "W grudniu w domu na Tarawie Południowej zginęli pochodząca z Tasmanii Sarah Moses i jej trzyletni syn Jack. Policja poinformowała o zatrzymaniu członka dalszej rodziny."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2017-12-14/sarah-moses-tasmania-woman-and-son-stabbed-in-kiribati/9258500"
+    ],
+    "statusNote": {
+      "pl": "Według „Island Times” do zdarzenia doszło w Betio na zachodnim krańcu Tarawy Południowej."
+    },
+    "statusSource": [
+      "Island Times",
+      "https://islandtimes.org/australian-mother-and-son-stabbed-to-death-in-kiribati/"
+    ]
+  },
+  {
+    "id": "kp-otto-warmbier-2016",
+    "place": "kp-otto-warmbier-2016-city",
+    "years": [
+      2016,
+      2017
+    ],
+    "category": "justice",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zatrzymanie Ottona Warmbiera w Pjongjangu",
+        "summary": "2 stycznia funkcjonariusze zatrzymali amerykańskiego studenta na lotnisku w Pjongjangu. Sąd skazał go na 15 lat pracy przymusowej. W czerwcu 2017 r. Otto Warmbier zmarł po przewiezieniu do USA."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2017/06/20/death-otto-warmbier-highlights-north-korea-rights-abuses"
+    ],
+    "statusNote": {
+      "pl": "W 2018 r. amerykański sąd w postępowaniu cywilnym wydał wyrok zaoczny przeciwko Korei Północnej i zasądził odszkodowanie dla rodziny."
+    },
+    "statusSource": [
+      "Sąd federalny dla Dystryktu Kolumbii",
+      "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_18-cv-00977/pdf/USCOURTS-dcd-1_18-cv-00977-0.pdf#page=46"
+    ]
+  },
+  {
+    "id": "mh-chinmei-wang-2016",
+    "place": "mh-chinmei-wang-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Chinmei Wang w Majuro",
+        "summary": "We wrześniu znajomi znaleźli 44-letnią Chinmei Wang w budynku w Uliga, gdzie mieszkała i prowadziła z mężem sklep z elektroniką. W szpitalu w Majuro stwierdzono jej zgon. Policja wszczęła śledztwo."
+      }
+    },
+    "source": [
+      "The Marshall Islands Journal",
+      "https://marshallislandsjournal.com/murder-in-uliga/"
+    ]
+  },
+  {
+    "id": "mr-aleg-touristes-2007",
+    "place": "mr-aleg-touristes-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo czterech turystów pod Aleg",
+        "summary": "24 grudnia grupa francuskich turystów zatrzymała się na posiłek przy drodze w pobliżu Aleg. W wyniku ataku zginęły cztery osoby."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/features/2026/6/14/after-battling-armed-attacks-mauritania-attempts-to-revive-tourism"
+    ],
+    "statusNote": {
+      "pl": "W maju 2010 r. sąd w Nawakszucie skazał trzech mężczyzn na karę śmierci."
+    },
+    "statusSource": [
+      "Independent Online",
+      "https://iol.co.za/news/africa/2010-05-25-three-sentenced-to-death-for-tourist-murder/"
+    ]
+  },
+  {
+    "id": "fm-rachelle-bergeron-2019",
+    "place": "fm-rachelle-bergeron-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Rachelle Bergeron na Yap",
+        "summary": "14 października Rachelle Bergeron wracała do domu po treningu biegowym. Została postrzelona i zmarła. Pełniła obowiązki prokuratora generalnego stanu Yap."
+      }
+    },
+    "source": [
+      "Rada Adwokatur i Stowarzyszeń Prawniczych Europy",
+      "https://www.ccbe.eu/fileadmin/speciality_distribution/public/documents/HUMAN_RIGHTS_LETTERS/Micronesia_-_Micronesie/2019/EN_HRL_20191107_Micronesia_Murder-of-lawyer-Rachelle-Bergeron.pdf#page=1"
+    ],
+    "statusNote": {
+      "pl": "W styczniu 2023 r. sąd uznał za winnego organizatora zabójstwa. Wcześniej w osobnym procesie skazano wykonawcę."
+    },
+    "statusSource": [
+      "Pacific Island Times",
+      "https://www.pacificislandtimes.com/post/mastermind-behind-bergeron-murder-found-guilty"
+    ]
+  },
+  {
+    "id": "nr-nauru-centre-riot-2013",
+    "place": "nr-nauru-centre-riot-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Podpalenia w ośrodku na Nauru",
+        "summary": "W lipcu podczas zamieszek w ośrodku dla osób ubiegających się o azyl podpalono zabudowania. W czerwcu 2014 r. dwaj pierwsi skazani za udział w zamieszkach usłyszeli wyroki więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2014/jun/05/nauru-riot-first-two-asylum-seekers-found-guilty-are-sentenced-to-jail"
+    ]
+  },
+  {
+    "id": "om-wadi-al-kabir-2024",
+    "place": "om-wadi-al-kabir-2024-city",
+    "years": [
+      2024
+    ],
+    "category": "terrorism",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Atak na meczet w Maskacie",
+        "summary": "W lipcu w dzielnicy Wadi al-Kabir zaatakowano uczestników uroczystości religijnej. Zginęło co najmniej sześć osób. Omańska policja poinformowała, że zginęli również trzej napastnicy. Do ataku przyznało się Państwo Islamskie."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2024/7/16/four-shot-dead-near-mosque-in-oman"
+    ]
+  },
+  {
+    "id": "vc-bertram-wright-2026",
+    "place": "vc-bertram-wright-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmiertelne pobicie Bertrama Wrighta",
+        "summary": "28 lutego w Kingstown znaleziono nieprzytomnego 63-letniego Bertrama Wrighta, znanego jako „Boy Blue” lub „Black”. Według wyników sekcji przyczyną śmierci były obrażenia głowy i tułowia."
+      }
+    },
+    "source": [
+      "Searchlight",
+      "https://www.searchlight.vc/news/2026/03/06/man-beaten-death-kingstown/"
+    ]
+  },
+  {
+    "id": "sm-conto-mazzini-2014",
+    "place": "sm-conto-mazzini-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Conto Mazzini – śledztwo finansowe w San Marino",
+        "summary": "W 2014 r. rozpoczęło się śledztwo dotyczące powiązań biznesmenów, bankowców i polityków. W apelacji w 2022 r. sąd uniewinnił wielu oskarżonych, w tym byłych członków rządu. Dwóm oskarżonym obniżył kary więzienia."
+      }
+    },
+    "source": [
+      "Il Resto del Carlino",
+      "https://www.ilrestodelcarlino.it/rimini/cronaca/conto-mazzini-i-politici-assolti-in-appello-2c6f0235"
+    ]
+  },
+  {
+    "id": "st-sao-tome-bairro-militar-2022",
+    "place": "st-sao-tome-bairro-militar-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "violence",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć czterech zatrzymanych w São Tomé",
+        "summary": "Po wydarzeniach w koszarach w nocy z 24 na 25 listopada zatrzymano grupę cywilów. Eksperci ONZ zwrócili się do władz o wyjaśnienie doniesień o torturach i śmierci czterech osób w czasie zatrzymania."
+      }
+    },
+    "source": [
+      "ONZ – specjalne procedury Rady Praw Człowieka",
+      "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=27977#page=1"
+    ]
+  },
+  {
+    "id": "sc-rosie-anne-bistoquet-2023",
+    "place": "sc-rosie-anne-bistoquet-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć posłanki Rosie Anne Bistoquet",
+        "summary": "21 grudnia w Pointe Larue zginęła 62-letnia posłanka Rosie Anne Bistoquet. Jej córka przyznała się do spowodowania śmierci matki. W grudniu 2025 r. Sąd Najwyższy Seszeli wymierzył jej karę dziesięciu lat więzienia."
+      }
+    },
+    "source": [
+      "Sąd Najwyższy Seszeli",
+      "https://www.judiciary.sc/wp-content/uploads/2026/07/11122025-co04_2024-the-republic-v-rachel-dogley_sentence.pdf#page=2"
+    ]
+  },
+  {
+    "id": "sb-augustine-geve-2002",
+    "place": "sb-augustine-geve-2002-city",
+    "years": [
+      2002
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo księdza i parlamentarzysty na Guadalcanalu",
+        "summary": "W sierpniu ksiądz Augustine Geve pojechał na południowe wybrzeże Guadalcanalu. Miał tam pośredniczyć w pojednaniu. Zmuszono go do napisania rezygnacji z mandatu. 20 sierpnia został zabity."
+      }
+    },
+    "source": [
+      "Komisja Prawdy i Pojednania Wysp Salomona",
+      "https://truthcommissions.humanities.mcmaster.ca/wp-content/uploads/2021/02/Solomon-Islands-Truth-and-Reconciliation-Commission_TRC_Final-Report_Vol1.pdf#page=117"
+    ],
+    "statusNote": {
+      "pl": "W marcu 2005 r. sąd skazał trzech mężczyzn na dożywocie za zabójstwo Gevego."
+    },
+    "statusSource": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2005-03-18/solomons-rebel-keke-jailed-for-life/1535916"
+    ]
+  },
+  {
+    "id": "tv-apisai-ielemia-2016",
+    "place": "tv-apisai-ielemia-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "justice",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Proces byłego premiera Tuvalu",
+        "summary": "W maju 2016 r. sąd pierwszej instancji skazał byłego premiera (Apisai Ielemia) za cztery przypadki nadużycia stanowiska. Polityk odwołał się od wyroku."
+      }
+    },
+    "source": [
+      "Islands Business",
+      "https://islandsbusiness.com/2016/2016-june/tuvalu-court-jails-former-pm/"
+    ],
+    "statusNote": {
+      "pl": "Po uchyleniu skazania przez High Court sprawa trafiła do sądu apelacyjnego. W 2017 r. nakazał on ponowne rozpoznanie sprawy."
+    },
+    "statusSource": [
+      "Komisja śledcza Fidżi – omówienie sprawy Crown v Ielemia",
+      "https://www.fiji.gov.fj/getattachment/6d4af9ea-39ff-4b52-ab04-42e54cce02fc/Commission-of-Inquiry-Report-%281%29.aspx#page=199"
+    ]
+  },
+  {
+    "id": "vu-may-stalin-wotlenaq-2021",
+    "place": "vu-may-stalin-wotlenaq-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo May Stalin Wotlenaq",
+        "summary": "13 marca w dzielnicy Tassiriki w Port Vila zginęła 54-letnia May Stalin Wotlenaq. Oskarżony przyznał się do zaplanowanego zabójstwa. W lipcu 2021 r. sąd skazał go na 18 lat więzienia."
+      }
+    },
+    "source": [
+      "Sąd Najwyższy Vanuatu",
+      "https://courts.gov.vu/court-activity/judgments/1570"
+    ]
+  }
+]);
