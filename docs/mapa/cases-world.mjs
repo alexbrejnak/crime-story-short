@@ -1358,12 +1358,12 @@ export const internationalCases = [
     source: ["Najwyższy Sąd Massachusetts – Commonwealth v. LaPlante", "https://law.justia.com/cases/massachusetts/supreme-court/1993/416-mass-433-3.html"],
   },
   {
-    id: "int-mWWZF1iOs-4", place: "it-rome", category: "missing", years: [1983],
+    id: "int-mWWZF1iOs-4", place: "it-rome", relatedCountries: ["VA"], category: "missing", years: [1983],
     status: "ongoing",
     episode: { platform: 'YouTube', url: "https://www.youtube.com/watch?v=mWWZF1iOs-4" },
     text: { pl: {
       title: "Zaginięcie Emanueli Orlandi",
-      summary: "Emanuela Orlandi zaginęła po lekcji muzyki w Rzymie. W listopadzie 2026 r. śledczy poinformowali o nowym tropie.",
+      summary: "Emanuela Orlandi, obywatelka Watykanu, zaginęła po lekcji muzyki w Rzymie. W listopadzie 2026 r. śledczy poinformowali o nowym tropie.",
     } },
     source: ["ANSA – miejsce zaginięcia i nowe ustalenia", "https://www.ansa.it/english/news/general_news/2026/11/24/new-lead-in-case-of-1983-disappearance-of-vatican-girl-emanuela-orlandi_9dbfe3d2-fa82-41ab-9e71-7e14a4c2770e.html"],
   },
