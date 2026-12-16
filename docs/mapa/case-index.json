@@ -1,5 +1,5 @@
 {
-  "count": 1531,
+  "count": 1537,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -5150,6 +5150,45 @@
       ]
     },
     {
+      "id": "gr-athens-ross-2026",
+      "place": "gr-athens-ross-2026-place",
+      "country": "GR",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć Elisabeth Jane Ross",
+      "source": [
+        "Associated Press",
+        "https://apnews.com/article/44a2307443df40aee9e30cede17f3c9f"
+      ]
+    },
+    {
+      "id": "gr-crete-eaton-2019",
+      "place": "gr-crete-eaton-2019-place",
+      "country": "GR",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo Suzanne Eaton",
+      "source": [
+        "Kathimerini",
+        "https://www.ekathimerini.com/news/1251225/"
+      ]
+    },
+    {
+      "id": "gr-folegandros-psarrakou-2021",
+      "place": "gr-folegandros-psarrakou-2021-place",
+      "country": "GR",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo Garyfallii Psarrakou",
+      "source": [
+        "Kathimerini",
+        "https://www.ekathimerini.com/NEWS/1289460/COURT-UPHOLDS-LIFE-SENTENCE-FOR-2021-FOLEGANDROS-FEMICIDE/"
+      ]
+    },
+    {
       "id": "gr-heraklion-hanlon-2009",
       "place": "gr-heraklion-hanlon-2009-place",
       "country": "GR",
@@ -5186,6 +5225,45 @@
       "source": [
         "CPJ",
         "https://cpj.org/2025/04/cpj-partners-demand-justice-on-4th-anniversary-of-greek-journalist-giorgos-karaivazs-murder/"
+      ]
+    },
+    {
+      "id": "gr-kos-needham-1991",
+      "place": "gr-kos-needham-1991-place",
+      "country": "GR",
+      "years": [
+        1991
+      ],
+      "title": "Zaginięcie Bena Needhama",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/heartbroken-mother-of-ben-needham-says-police-have-stopped-investigating-why-toddler-went-missing-13545382"
+      ]
+    },
+    {
+      "id": "gr-rhodes-topaloudi-2018",
+      "place": "gr-rhodes-topaloudi-2018-place",
+      "country": "GR",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Eleni Topaloudi",
+      "source": [
+        "Kathimerini",
+        "https://www.ekathimerini.com/news/1184861/"
+      ]
+    },
+    {
+      "id": "gr-zakynthos-henderson-2017",
+      "place": "gr-zakynthos-henderson-2017-place",
+      "country": "GR",
+      "years": [
+        2017
+      ],
+      "title": "Śmierć Bakari Hendersona",
+      "source": [
+        "Kathimerini",
+        "https://www.ekathimerini.com/news/1187059/six-found-guilty-in-retrial-for-killing-of-bakari-henderson/"
       ]
     },
     {
