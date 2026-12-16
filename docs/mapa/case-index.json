@@ -1,5 +1,5 @@
 {
-  "count": 1402,
+  "count": 1407,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -170,6 +170,19 @@
       "source": [
         "Japan Case Database",
         "https://jiken-db.com/en/cases/akira-nishiguchi-case/"
+      ]
+    },
+    {
+      "id": "al-hafizi-2017",
+      "place": "al-hafizi-2017-city",
+      "country": "AL",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo sędzi Fildeze Hafizi",
+      "source": [
+        "BIRN / Kallxo",
+        "https://kallxo.com/shkurt/vrasja-e-gjyqtares-prokuroria-ngre-tri-akuza-ndaj-ish-burrit/"
       ]
     },
     {
@@ -1117,6 +1130,19 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Bezpieczna_Kasa_Oszcz%C4%99dno%C5%9Bci"
+      ]
+    },
+    {
+      "id": "bg-marinova-2018",
+      "place": "bg-marinova-2018-city",
+      "country": "BG",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Viktorii Marinovej",
+      "source": [
+        "BNT",
+        "https://bnt.bg/news/30-years-of-imprisonment-for-the-murderer-of-tv-presenter-viktoria-marinova-225916news.html"
       ]
     },
     {
@@ -4578,6 +4604,19 @@
       ]
     },
     {
+      "id": "gr-karaivaz-2021",
+      "place": "gr-karaivaz-2021-city",
+      "country": "GR",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo Giorgosa Karaivaza",
+      "source": [
+        "CPJ",
+        "https://cpj.org/2025/04/cpj-partners-demand-justice-on-4th-anniversary-of-greek-journalist-giorgos-karaivazs-murder/"
+      ]
+    },
+    {
       "id": "grodzisk-wielkopolski-smierc-2025",
       "place": "pl-grodzisk-wielkopolski",
       "country": "PL",
@@ -4778,6 +4817,19 @@
       "source": [
         "Międzyamerykańska Komisja Praw Człowieka – miejsce i przebieg ataku (PDF)",
         "https://www.oas.org/en/iachr/decisions/mc/2021/res_88-21_mc_405-09_112-16_hn_en.pdf#page=4"
+      ]
+    },
+    {
+      "id": "hr-pukanic-2008",
+      "place": "hr-pukanic-2008-city",
+      "country": "HR",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo Iva Pukanicia i Nika Franjicia",
+      "source": [
+        "CPJ",
+        "https://cpj.org/data/people/ivo-pukanic/"
       ]
     },
     {
@@ -11401,6 +11453,19 @@
       "source": [
         "Prokuratura hrabstwa Nassau",
         "https://www.nassauda.org/m/newsflash/home/detail/1464"
+      ]
+    },
+    {
+      "id": "ro-caracal-2019",
+      "place": "ro-caracal-2019-city",
+      "country": "RO",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwa Alexandry Măceșanu i Luizy Melencu",
+      "source": [
+        "AGERPRES",
+        "https://agerpres.ro/justitie/2023/05/30/cazul-caracal-curtea-de-apel-craiova-dinca-condamnat-definitiv-la-30-de-ani-de-inchisoare-iar-risipi--1116772"
       ]
     },
     {
