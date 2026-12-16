@@ -1,5 +1,5 @@
 {
-  "count": 1491,
+  "count": 1508,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1468,6 +1468,45 @@
       "source": [
         "Międzyamerykańska Komisja Praw Człowieka",
         "https://www.oas.org/es/cidh/prensa/comunicados/2019/321.asp"
+      ]
+    },
+    {
+      "id": "bo-sc-callapino-2011",
+      "place": "bo-sc-callapino-2011-place",
+      "country": "BO",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo Hugo Callapino Quispe",
+      "source": [
+        "Prokuratura Boliwii",
+        "https://www.fiscalia.gob.bo/comunicacion/noticias/fiscalia-de-santa-cruz-concreta-sentencia-de-30-anos-de-carcel-para-dos-autores-de-asesinato"
+      ]
+    },
+    {
+      "id": "bo-sc-los-lotes-2024",
+      "place": "bo-sc-los-lotes-2024-place",
+      "country": "BO",
+      "years": [
+        2024
+      ],
+      "title": "Zabójstwo 12-letniej dziewczynki",
+      "source": [
+        "Unitel",
+        "https://unitel.bo/noticias/seguridad/fiscalia-adolescente-que-mato-a-su-hermana-por-sus-notas-del-colegio-recibio-sentencia-atenuada-GG14307881"
+      ]
+    },
+    {
+      "id": "bo-sc-paola-2022",
+      "place": "bo-sc-paola-2022-place",
+      "country": "BO",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Paoli E. L. V.",
+      "source": [
+        "Prokuratura Boliwii",
+        "https://www.fiscalia.gob.bo/comunicacion/noticias/santa-cruz-30-anos-de-carcel-para-sujeto-que-mato-a-su-pareja-a-golpes"
       ]
     },
     {
@@ -4277,6 +4316,19 @@
       "source": [
         "El País – relacja z 1984 r.",
         "https://elpais.com/diario/1984/12/18/espana/472172430_850215.html?outputType=amp"
+      ]
+    },
+    {
+      "id": "es-sc-tenerife-2019-aunt",
+      "place": "es-sc-tenerife-2019-aunt-place",
+      "country": "ES",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo 60-letniej kobiety przez siostrzeńca",
+      "source": [
+        "Orzeczenie Sądu Najwyższego Hiszpanii (Iberley)",
+        "https://www.iberley.es/jurisprudencia/sentencia-penal-n-320-2021-ts-sala-penal-sec-1-rec-10521-2020-21-04-2021-48350443"
       ]
     },
     {
@@ -16652,6 +16704,123 @@
       ]
     },
     {
+      "id": "us-hi-anderson-1972",
+      "place": "us-hi-anderson-1972-place",
+      "country": "US",
+      "years": [
+        1972
+      ],
+      "title": "Sprawa Nancy Anderson",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/cold-case/nancy-anderson/"
+      ]
+    },
+    {
+      "id": "us-hi-au-1982",
+      "place": "us-hi-au-1982-place",
+      "country": "US",
+      "years": [
+        1982
+      ],
+      "title": "Sprawa Lisa Au",
+      "source": [
+        "Raport władz Hawajów",
+        "https://humanservices.hawaii.gov/wp-content/uploads/2024/08/MMNHWG-Report-Web.pdf#page=15"
+      ]
+    },
+    {
+      "id": "us-hi-fracassi-1994",
+      "place": "us-hi-fracassi-1994-place",
+      "country": "US",
+      "years": [
+        1994
+      ],
+      "title": "Sprawa Lisa Fracassi",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/cold-case/lisa-fracassi/"
+      ]
+    },
+    {
+      "id": "us-hi-isaac-1986",
+      "place": "us-hi-isaac-1986-place",
+      "country": "US",
+      "years": [
+        1986
+      ],
+      "title": "Sprawa Harriet Isaac",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/"
+      ]
+    },
+    {
+      "id": "us-hi-javinar-1989",
+      "place": "us-hi-javinar-1989-place",
+      "country": "US",
+      "years": [
+        1989
+      ],
+      "title": "Sprawa Theodoro Javinar",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/"
+      ]
+    },
+    {
+      "id": "us-hi-lum-1999",
+      "place": "us-hi-lum-1999-place",
+      "country": "US",
+      "years": [
+        1999
+      ],
+      "title": "Sprawa Jubilee Lum",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/"
+      ]
+    },
+    {
+      "id": "us-hi-nakao-1997",
+      "place": "us-hi-nakao-1997-place",
+      "country": "US",
+      "years": [
+        1997
+      ],
+      "title": "Sprawa Myron Nakao",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/"
+      ]
+    },
+    {
+      "id": "us-hi-nguyen-2015",
+      "place": "us-hi-nguyen-2015-place",
+      "country": "US",
+      "years": [
+        2015
+      ],
+      "title": "Sprawa Hoang Van Nguyen",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/page/5/"
+      ]
+    },
+    {
+      "id": "us-hi-thomas-1994",
+      "place": "us-hi-thomas-1994-place",
+      "country": "US",
+      "years": [
+        1994
+      ],
+      "title": "Sprawa Jo Lynn Thomas",
+      "source": [
+        "Honolulu Police Department",
+        "https://www.honolulupd.org/information/cold-cases/page/4/"
+      ]
+    },
+    {
       "id": "us-lennon-1980",
       "place": "us-new-york",
       "country": "US",
@@ -16662,6 +16831,58 @@
       "source": [
         "HISTORY – zabójstwo Johna Lennona i wyrok",
         "https://www.history.com/this-day-in-history/August-24/john-lennons-killer-sentenced"
+      ]
+    },
+    {
+      "id": "us-sc-lamaster-1994",
+      "place": "us-sc-lamaster-1994-place",
+      "country": "US",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo Kori Joanne Lamaster",
+      "source": [
+        "Policja Santa Cruz",
+        "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases?lang_update=639297316949638072"
+      ]
+    },
+    {
+      "id": "us-sc-marroquin-2017",
+      "place": "us-sc-marroquin-2017-place",
+      "country": "US",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Samuela Isaiasa Marroquina",
+      "source": [
+        "Policja Santa Cruz",
+        "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases"
+      ]
+    },
+    {
+      "id": "us-sc-martinez-1998",
+      "place": "us-sc-martinez-1998-place",
+      "country": "US",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo Valdemara Victora Martineza",
+      "source": [
+        "Policja Santa Cruz",
+        "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases"
+      ]
+    },
+    {
+      "id": "us-sc-mendoza-2002",
+      "place": "us-sc-mendoza-2002-place",
+      "country": "US",
+      "years": [
+        2002
+      ],
+      "title": "Zabójstwo Miguela Delgado Mendozy",
+      "source": [
+        "Policja Santa Cruz",
+        "https://www.santacruzca.gov/Government/City-Departments/Police/Crime-Information/Cold-Cases"
       ]
     },
     {
