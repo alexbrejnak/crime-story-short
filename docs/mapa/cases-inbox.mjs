@@ -4544,3 +4544,610 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "ch-buhrle-zurich-2008-city": {
+    "country": "CH",
+    "name": {
+      "pl": "Zurych, kolekcja Bührlego (orientacyjnie)"
+    },
+    "center": [
+      47.353,
+      8.562
+    ]
+  },
+  "se-nationalmuseum-renoir-rembrandt-2000-city": {
+    "country": "SE",
+    "name": {
+      "pl": "Sztokholm, Nationalmuseum (orientacyjnie)"
+    },
+    "center": [
+      59.329,
+      18.078
+    ]
+  },
+  "nl-amsterdam-van-gogh-2002-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Amsterdam, Muzeum Van Gogha (orientacyjnie)"
+    },
+    "center": [
+      52.358,
+      4.881
+    ]
+  },
+  "fr-vjeran-tomic-2010-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Paryż, Musée d’Art Moderne (orientacyjnie)"
+    },
+    "center": [
+      48.864,
+      2.297
+    ]
+  },
+  "nl-kunsthal-dogaru-2012-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Rotterdam, Kunsthal (orientacyjnie)"
+    },
+    "center": [
+      51.911,
+      4.473
+    ]
+  },
+  "eg-khalil-poppy-flowers-2010-city": {
+    "country": "EG",
+    "name": {
+      "pl": "Giza, Muzeum Mahmuda Chalila (orientacyjnie)"
+    },
+    "center": [
+      30.036,
+      31.22
+    ]
+  },
+  "br-masp-picasso-portinari-2007-city": {
+    "country": "BR",
+    "name": {
+      "pl": "São Paulo, MASP (orientacyjnie)"
+    },
+    "center": [
+      -23.561,
+      -46.656
+    ]
+  },
+  "au-weeping-woman-picasso-1986-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, National Gallery of Victoria (orientacyjnie)"
+    },
+    "center": [
+      -37.822,
+      144.969
+    ]
+  },
+  "it-palermo-caravaggio-1969-city": {
+    "country": "IT",
+    "name": {
+      "pl": "Palermo, oratorium San Lorenzo (orientacyjnie)"
+    },
+    "center": [
+      38.116,
+      13.367
+    ]
+  },
+  "mx-antropologia-perches-1985-city": {
+    "country": "MX",
+    "name": {
+      "pl": "Meksyk, Narodowe Muzeum Antropologii (orientacyjnie)"
+    },
+    "center": [
+      19.426,
+      -99.186
+    ]
+  },
+  "ie-russborough-rose-dugdale-1974-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Russborough House, hrabstwo Wicklow (orientacyjnie)"
+    },
+    "center": [
+      53.142,
+      -6.57
+    ]
+  },
+  "gb-goya-bunton-1961-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, National Gallery (orientacyjnie)"
+    },
+    "center": [
+      51.509,
+      -0.128
+    ]
+  },
+  "us-portland-wyeth-estrella-2013-city": {
+    "country": "US",
+    "name": {
+      "pl": "Portland, Maine (orientacyjnie)"
+    },
+    "center": [
+      43.66,
+      -70.256
+    ]
+  },
+  "us-everhart-thomas-trotta-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Scranton, Everhart Museum (orientacyjnie)"
+    },
+    "center": [
+      41.401,
+      -75.644
+    ]
+  },
+  "nl-singer-laren-van-gogh-2020-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Laren, Singer Museum (orientacyjnie)"
+    },
+    "center": [
+      52.259,
+      5.222
+    ]
+  },
+  "gb-blenheim-cattelan-2019-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Woodstock, Blenheim Palace (orientacyjnie)"
+    },
+    "center": [
+      51.842,
+      -1.362
+    ]
+  },
+  "hk-kowloon-mao-scroll-2020-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Hongkong, Koulun (orientacyjnie)"
+    },
+    "center": [
+      22.316,
+      114.17
+    ]
+  },
+  "ca-churchill-jeffrey-wood-2021-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Ottawa, Château Laurier (orientacyjnie)"
+    },
+    "center": [
+      45.425,
+      -75.695
+    ]
+  },
+  "us-garland-ruby-slippers-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Grand Rapids, Minnesota (orientacyjnie)"
+    },
+    "center": [
+      47.206,
+      -93.53
+    ]
+  },
+  "us-harvard-square-ford-2008-city": {
+    "country": "US",
+    "name": {
+      "pl": "Cambridge, Harvard Square (orientacyjnie)"
+    },
+    "center": [
+      42.373,
+      -71.119
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ch-buhrle-zurich-2008",
+    "place": "ch-buhrle-zurich-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "robbery",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Napad na kolekcję Bührlego w Zurychu",
+        "summary": "10 lutego napastnicy zabrali obrazy Cézanne’a, Degasa, Moneta i van Gogha. Dwa dzieła znaleziono w porzuconym samochodzie. W kwietniu 2012 r. władze Zurychu potwierdziły, że odzyskano wszystkie cztery obrazy, a w Serbii aresztowano czterech podejrzanych."
+      }
+    },
+    "source": [
+      "Kanton Zurych",
+      "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2012/04/27042012.html"
+    ]
+  },
+  {
+    "id": "se-nationalmuseum-renoir-rembrandt-2000",
+    "place": "se-nationalmuseum-renoir-rembrandt-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ucieczka łodzią po napadzie na Nationalmuseum",
+        "summary": "22 grudnia, tuż przed zamknięciem muzeum, trzej napastnicy zabrali dwa obrazy Renoira i jeden Rembrandta. Uciekli czekającą na nich łodzią. W 2001 r. sąd apelacyjny podwyższył karę jednego z głównych sprawców z sześciu i pół roku do ośmiu lat więzienia."
+      }
+    },
+    "source": [
+      "Sveriges Radio",
+      "https://www.sverigesradio.se/artikel/26125"
+    ]
+  },
+  {
+    "id": "nl-amsterdam-van-gogh-2002",
+    "place": "nl-amsterdam-van-gogh-2002-city",
+    "years": [
+      2002
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Dwa obrazy van Gogha odnalezione we Włoszech",
+        "summary": "W grudniu z muzeum w Amsterdamie zniknęły widok morza w Scheveningen i scena przed kościołem w Nuenen. W 2004 r. dwóch mężczyzn skazano za kradzież. Obrazy odnalazła włoska policja w 2016 r. W marcu 2017 r. muzeum ponownie pokazało je w Amsterdamie."
+      }
+    },
+    "source": [
+      "NOS",
+      "https://nos.nl/artikel/2164263-14-jaar-na-klassieke-roof-zijn-schilderijen-van-gogh-weer-thuis"
+    ]
+  },
+  {
+    "id": "fr-vjeran-tomic-2010",
+    "place": "fr-vjeran-tomic-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "„Spider-Man” i pięć obrazów z paryskiego muzeum",
+        "summary": "Z muzeum zniknęły prace Picassa, Matisse’a, Braque’a, Légera i Modiglianiego. Vjeran Tomic przyznał się do kradzieży. W 2017 r. paryski sąd skazał go na osiem lat więzienia. Dwie inne osoby usłyszały wyroki siedmiu i sześciu lat."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/artanddesign/2017/feb/20/spider-man-burglar-jailed-musee-dart-moderne-heist-vjeran-tomic-theft-paris"
+    ]
+  },
+  {
+    "id": "nl-kunsthal-dogaru-2012",
+    "place": "nl-kunsthal-dogaru-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Siedem obrazów z Kunsthal w Rotterdamie",
+        "summary": "Wśród dzieł skradzionych z galerii były obrazy Picassa i Matisse’a. Radu Dogaru i Eugen Darie zostali skazani w Rumunii. Po apelacji w 2014 r. karę pierwszego obniżono do sześciu lat więzienia, a drugiego do pięciu lat i czterech miesięcy."
+      }
+    },
+    "source": [
+      "NOS",
+      "https://nos.nl/artikel/617084-lagere-straf-voor-dieven-kunsthal"
+    ]
+  },
+  {
+    "id": "eg-khalil-poppy-flowers-2010",
+    "place": "eg-khalil-poppy-flowers-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "robbery",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zniknięcie „Maków” van Gogha w Egipcie",
+        "summary": "W sierpniu z muzeum w aglomeracji Kairu skradziono obraz znany jako „Poppy Flowers” lub „Vase with Viscaria”. W kwietniu 2011 r. sąd skazał pięć osób odpowiedzialnych za zaniedbania. Wyroki dotyczyły okoliczności, które umożliwiły kradzież. Tożsamość złodzieja pozostaje niepotwierdzona."
+      }
+    },
+    "source": [
+      "Reuters / Ahram Online",
+      "https://english.ahram.org.eg/NewsPrint/10541.aspx"
+    ],
+    "statusNote": {
+      "pl": "Po kradzieży egipskie władze wycofały informację o odnalezieniu obrazu."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/artanddesign/2010/aug/22/stolen-van-gogh-still-missing"
+    ]
+  },
+  {
+    "id": "br-masp-picasso-portinari-2007",
+    "place": "br-masp-picasso-portinari-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kradzież obrazów Picassa i Portinariego z MASP",
+        "summary": "Po dwóch nieudanych próbach 20 grudnia sprawcy wynieśli z muzeum portret Suzanne Bloch pędzla Picassa i obraz Cândida Portinariego przedstawiający pracownika plantacji kawy. Policja odzyskała oba płótna. Federalny sąd odwoławczy utrzymał wyroki skazujące za kradzież."
+      }
+    },
+    "source": [
+      "Tribunal Regional Federal da 3ª Região",
+      "https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/334917-trf3-mantem-condenacao-a-prisao-de-furtadores-de-obras"
+    ]
+  },
+  {
+    "id": "au-weeping-woman-picasso-1986",
+    "place": "au-weeping-woman-picasso-1986-city",
+    "years": [
+      1986
+    ],
+    "category": "robbery",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "„Płacząca kobieta” Picassa w skrytce bagażowej",
+        "summary": "Po zniknięciu obrazu w galerii pozostała kartka sugerująca, że dzieło zabrano do konserwacji. Podpisano ją inicjałami grupy Australian Cultural Terrorists. Anonimowy telefon doprowadził do skrytki nr 227 na dworcu Spencer Street. Obraz odzyskano, sprawców nie ustalono."
+      }
+    },
+    "source": [
+      "ABC Australia",
+      "https://www.abc.net.au/news/2019-09-14/retrofocus-picasso-weeping-woman-famous-unsolved-art-heist/11498936"
+    ]
+  },
+  {
+    "id": "it-palermo-caravaggio-1969",
+    "place": "it-palermo-caravaggio-1969-city",
+    "years": [
+      1969
+    ],
+    "category": "robbery",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginione „Boże Narodzenie” Caravaggia",
+        "summary": "12 października wierni widzieli jeszcze obraz podczas mszy. Sześć dni później opiekunki oratorium odkryły, że zniknął. Dokładnego dnia kradzieży nie udało się ustalić. W miejscu oryginału zawisła reprodukcja."
+      }
+    },
+    "source": [
+      "The Art Newspaper",
+      "https://www.theartnewspaper.com/2019/10/08/its-50-years-since-caravaggios-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
+    ]
+  },
+  {
+    "id": "mx-antropologia-perches-1985",
+    "place": "mx-antropologia-perches-1985-city",
+    "years": [
+      1985
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Świąteczna kradzież 124 zabytków w Meksyku",
+        "summary": "Nad ranem 25 grudnia dwaj studenci weterynarii wynieśli z muzeum 124 zabytki. W czerwcu 1989 r. policja odnalazła 111 z nich w Ciudad Satélite. Carlos Perches został skazany na 22 lata więzienia za kradzież i przestępstwa związane z narkotykami."
+      }
+    },
+    "source": [
+      "El País",
+      "https://elpais.com/mexico/2025-10-20/el-robo-del-siglo-en-mexico-como-dos-estudiantes-hurtaron-124-piezas-del-museo-nacional-de-antropologia-en-1985.html?outputType=amp"
+    ]
+  },
+  {
+    "id": "ie-russborough-rose-dugdale-1974",
+    "place": "ie-russborough-rose-dugdale-1974-city",
+    "years": [
+      1974
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Rose Dugdale i napad na Russborough House",
+        "summary": "26 kwietnia grupa kierowana przez Rose Dugdale zrabowała 19 obrazów z kolekcji Alfreda Beita. Policjanci odnaleźli płótna w wynajętym domu w Glandore. Dugdale usłyszała łączny wyrok dziewięciu lat więzienia za napad i uprowadzenie śmigłowca w Strabane."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2024/mar/18/rose-dugdale-obituary"
+    ]
+  },
+  {
+    "id": "gb-goya-bunton-1961",
+    "place": "gb-goya-bunton-1961-city",
+    "years": [
+      1961
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Portret księcia Wellingtona i wyrok za kradzież ramy",
+        "summary": "Portret pędzla Goi zaginął w londyńskiej National Gallery. Odnaleziono go w przechowalni bagażu w Birmingham. Sąd uniewinnił Kemptona Buntona od zarzutu kradzieży obrazu, ale za ramę skazał go na trzy miesiące więzienia. W 1969 r. jego syn John przyznał policji, że to on wyniósł płótno. Nie stanął za to przed sądem."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/artanddesign/2012/nov/30/1961-goya-crime-national-gallery"
+    ]
+  },
+  {
+    "id": "us-portland-wyeth-estrella-2013",
+    "place": "us-portland-wyeth-estrella-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Przewóz skradzionych dzieł N.C. Wyetha do Kalifornii",
+        "summary": "W maju z prywatnego domu w Portland skradziono sześć obrazów. Lawrence Estrella przewiózł cztery z nich do Kalifornii, gdzie w grudniu 2014 r. odnalazły je służby. W 2015 r. sąd skazał go na 92 miesiące więzienia za przewóz skradzionych dzieł między stanami."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/massachusetts-man-sentenced-over-seven-years-prison-interstate-transportation-stolen-property"
+    ]
+  },
+  {
+    "id": "us-everhart-thomas-trotta-2005",
+    "place": "us-everhart-thomas-trotta-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kradzież prac Warhola i Pollocka w Scranton",
+        "summary": "Z Everhart Museum zniknęły prace Andy’ego Warhola i Jacksona Pollocka. Thomas Trotta przyznał się do ich kradzieży oraz do innych włamań, w tym do muzeum baseballisty Yogiego Berry. W marcu 2025 r. sąd federalny skazał go na osiem lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-mdpa/pr/lackawanna-county-man-sentenced-96-months-imprisonment-theft-major-artwork"
+    ]
+  },
+  {
+    "id": "nl-singer-laren-van-gogh-2020",
+    "place": "nl-singer-laren-van-gogh-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Wiosenny ogród van Gogha skradziony w Laren",
+        "summary": "30 marca z muzeum Singer Laren zniknął obraz przedstawiający ogród plebanii w Nuenen. Na fragmentach ramy znaleziono DNA. Ten sam ślad połączył sprawę z kradzieżą obrazu Fransa Halsa w Leerdam. W 2021 r. sąd w Lelystadzie wymierzył osiem lat więzienia za oba włamania i inne przestępstwa."
+      }
+    },
+    "source": [
+      "Rechtbank Midden-Nederland",
+      "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-midden-nederland/nieuws/2021/09/8-jaar-cel-voor-kunstroof-schilderijen-van-gogh-en-frans-hals"
+    ],
+    "statusNote": {
+      "pl": "Po trzech i pół roku obraz van Gogha przekazano detektywowi Arthurowi Brandowi w niebieskiej torbie z Ikei."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/artanddesign/2024/feb/07/stolen-van-gogh-on-display-first-time-since-return-art-sleuth"
+    ]
+  },
+  {
+    "id": "gb-blenheim-cattelan-2019",
+    "place": "gb-blenheim-cattelan-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Złota toaleta Maurizia Cattelana zniknęła z pałacu",
+        "summary": "We wrześniu włamywacze wynieśli z wystawy działającą toaletę z 18-karatowego złota. Po jej odłączeniu woda zalała część pałacu. W czerwcu 2025 r. sąd w Oksfordzie wymierzył Jamesowi Sheenowi cztery lata więzienia, a Michaelowi Jonesowi 27 miesięcy."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2025/jun/13/two-men-jailed-over-theft-of-gold-toilet-from-blenheim-palace"
+    ]
+  },
+  {
+    "id": "hk-kowloon-mao-scroll-2020",
+    "place": "hk-kowloon-mao-scroll-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zwój z kaligrafią Mao przecięty na pół",
+        "summary": "We wrześniu z mieszkania kolekcjonera Fu Chunxiao skradziono m.in. dwumetrowy zwój z tekstem Mao Zedonga. Kiedy policja go odzyskała, był już przecięty na dwie części. W 2022 r. dwóch mężczyzn skazano za włamanie na 30 miesięcy więzienia każdego. Trzeci dostał 28 miesięcy za obrót mieniem pochodzącym z przestępstwa."
+      }
+    },
+    "source": [
+      "The Standard, Hongkong",
+      "https://www.thestandard.com.hk/news/article/190136/Trio-jailed-for-Hong-Kongs-priciest-art-heist"
+    ]
+  },
+  {
+    "id": "ca-churchill-jeffrey-wood-2021",
+    "place": "ca-churchill-jeffrey-wood-2021-city",
+    "years": [
+      2021,
+      2022
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Podmieniony portret Churchilla w Château Laurier",
+        "summary": "Na przełomie 2021 i 2022 r. z hotelu zniknęła fotografia „The Roaring Lion” autorstwa Yousufa Karsha. Podmianę odkryto w sierpniu 2022 r., gdy pracownik zauważył krzywo wiszącą ramę. Oryginał odnaleziono w Genui. Jeffrey Wood przyznał się do kradzieży i fałszerstwa. Sąd wymierzył mu dwa lata więzienia bez jednego dnia."
+      }
+    },
+    "source": [
+      "The Canadian Press / CityNews",
+      "https://toronto.citynews.ca/2025/05/27/winston-churchill-portrait-stolen-man-sentenced/"
+    ],
+    "statusNote": {
+      "pl": "Jeffrey Wood przyznał się do podmiany fotografii „The Roaring Lion” na kopię."
+    },
+    "statusSource": [
+      "Global News",
+      "https://globalnews.ca/news/11081950/winston-churchill-portrait-guilty-plea/"
+    ]
+  },
+  {
+    "id": "us-garland-ruby-slippers-2005",
+    "place": "us-garland-ruby-slippers-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kradzież rubinowych pantofelków Judy Garland",
+        "summary": "Z muzeum w Grand Rapids zniknęła para pantofelków, w których Judy Garland wystąpiła w „Czarnoksiężniku z Oz”. FBI i miejscowa policja odzyskały je w lipcu 2018 r. W 2024 r. sąd zaliczył Terry’emu Jonowi Martinowi dotychczasowy czas pozbawienia wolności na poczet kary i nakazał zapłacić muzeum 23 500 dolarów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-nd/pr/minnesota-man-sentenced-theft-ruby-slippers-classic-1939-film-wizard-oz"
+    ]
+  },
+  {
+    "id": "us-harvard-square-ford-2008",
+    "place": "us-harvard-square-ford-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Cudza tożsamość przy sprzedaży dziennika z 1652 roku",
+        "summary": "Do księgarni przy Harvard Square trafił dziennik skradziony z Old South Church w Bostonie. Księgarnia zapłaciła 750 dolarów, po czym sprzedała rękopis za 40 tysięcy. Gdy wyszło na jaw jego pochodzenie, odkupiła go i zwróciła. Michael Ford został skazany za użycie cudzej tożsamości przy realizacji czeku."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ma/pr/former-cambridge-man-sentenced-theft-old-south-church-diary"
+    ]
+  }
+]);

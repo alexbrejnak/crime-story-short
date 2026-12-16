@@ -1,5 +1,5 @@
 {
-  "count": 1617,
+  "count": 1637,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -961,6 +961,19 @@
       ]
     },
     {
+      "id": "au-weeping-woman-picasso-1986",
+      "place": "au-weeping-woman-picasso-1986-city",
+      "country": "AU",
+      "years": [
+        1986
+      ],
+      "title": "„Płacząca kobieta” Picassa w skrytce bagażowej",
+      "source": [
+        "ABC Australia",
+        "https://www.abc.net.au/news/2019-09-14/retrofocus-picasso-weeping-woman-famous-unsolved-art-heist/11498936"
+      ]
+    },
+    {
       "id": "az-elmar-huseynov-2005",
       "place": "az-elmar-huseynov-2005-city",
       "country": "AZ",
@@ -1861,6 +1874,19 @@
       ]
     },
     {
+      "id": "br-masp-picasso-portinari-2007",
+      "place": "br-masp-picasso-portinari-2007-city",
+      "country": "BR",
+      "years": [
+        2007
+      ],
+      "title": "Kradzież obrazów Picassa i Portinariego z MASP",
+      "source": [
+        "Tribunal Regional Federal da 3ª Região",
+        "https://web.trf3.jus.br/noticias/Noticiar/ExibirNoticia/334917-trf3-mantem-condenacao-a-prisao-de-furtadores-de-obras"
+      ]
+    },
+    {
       "id": "br-rio-jules-rimet-1983",
       "place": "br-rio-de-janeiro",
       "country": "BR",
@@ -1988,6 +2014,20 @@
       "source": [
         "York Regional Police",
         "https://www.yrp.ca/news/man-charged-aurora-homicide"
+      ]
+    },
+    {
+      "id": "ca-churchill-jeffrey-wood-2021",
+      "place": "ca-churchill-jeffrey-wood-2021-city",
+      "country": "CA",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Podmieniony portret Churchilla w Château Laurier",
+      "source": [
+        "The Canadian Press / CityNews",
+        "https://toronto.citynews.ca/2025/05/27/winston-churchill-portrait-stolen-man-sentenced/"
       ]
     },
     {
@@ -2288,6 +2328,19 @@
       "source": [
         "Międzynarodowa Federacja Praw Człowieka (FIDH)",
         "https://www.fidh.org/IMG/pdf/recap_gaj2005.pdf#page=7"
+      ]
+    },
+    {
+      "id": "ch-buhrle-zurich-2008",
+      "place": "ch-buhrle-zurich-2008-city",
+      "country": "CH",
+      "years": [
+        2008
+      ],
+      "title": "Napad na kolekcję Bührlego w Zurychu",
+      "source": [
+        "Kanton Zurych",
+        "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2012/04/27042012.html"
       ]
     },
     {
@@ -4316,6 +4369,19 @@
       ]
     },
     {
+      "id": "eg-khalil-poppy-flowers-2010",
+      "place": "eg-khalil-poppy-flowers-2010-city",
+      "country": "EG",
+      "years": [
+        2010
+      ],
+      "title": "Zniknięcie „Maków” van Gogha w Egipcie",
+      "source": [
+        "Reuters / Ahram Online",
+        "https://english.ahram.org.eg/NewsPrint/10541.aspx"
+      ]
+    },
+    {
       "id": "eg-mansura-naira-ashraf-2022",
       "place": "eg-mansura",
       "country": "EG",
@@ -5036,6 +5102,19 @@
       ]
     },
     {
+      "id": "fr-vjeran-tomic-2010",
+      "place": "fr-vjeran-tomic-2010-city",
+      "country": "FR",
+      "years": [
+        2010
+      ],
+      "title": "„Spider-Man” i pięć obrazów z paryskiego muzeum",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/artanddesign/2017/feb/20/spider-man-burglar-jailed-musee-dart-moderne-heist-vjeran-tomic-theft-paris"
+      ]
+    },
+    {
       "id": "francis-heaulme",
       "place": "fr-francis-heaulme",
       "country": "FR",
@@ -5198,6 +5277,32 @@
       "source": [
         "Xinhua",
         "https://www.xinhuanet.com/english/2018-03/30/c_137077092.htm"
+      ]
+    },
+    {
+      "id": "gb-blenheim-cattelan-2019",
+      "place": "gb-blenheim-cattelan-2019-city",
+      "country": "GB",
+      "years": [
+        2019
+      ],
+      "title": "Złota toaleta Maurizia Cattelana zniknęła z pałacu",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2025/jun/13/two-men-jailed-over-theft-of-gold-toilet-from-blenheim-palace"
+      ]
+    },
+    {
+      "id": "gb-goya-bunton-1961",
+      "place": "gb-goya-bunton-1961-city",
+      "country": "GB",
+      "years": [
+        1961
+      ],
+      "title": "Portret księcia Wellingtona i wyrok za kradzież ramy",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/artanddesign/2012/nov/30/1961-goya-crime-national-gallery"
       ]
     },
     {
@@ -5926,6 +6031,19 @@
       ]
     },
     {
+      "id": "hk-kowloon-mao-scroll-2020",
+      "place": "hk-kowloon-mao-scroll-2020-city",
+      "country": "HK",
+      "years": [
+        2020
+      ],
+      "title": "Zwój z kaligrafią Mao przecięty na pół",
+      "source": [
+        "The Standard, Hongkong",
+        "https://www.thestandard.com.hk/news/article/190136/Trio-jailed-for-Hong-Kongs-priciest-art-heist"
+      ]
+    },
+    {
       "id": "hn-alfredo-villatoro-2012",
       "place": "hn-alfredo-villatoro-2012-city",
       "country": "HN",
@@ -6222,6 +6340,19 @@
       "source": [
         "Garda Síochána",
         "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2024/july/renewed-appeal-to-the-public-for-information-on-the-disappearance-and-murder-of-deirdre-jacob-28th-july-2024.html"
+      ]
+    },
+    {
+      "id": "ie-russborough-rose-dugdale-1974",
+      "place": "ie-russborough-rose-dugdale-1974-city",
+      "country": "IE",
+      "years": [
+        1974
+      ],
+      "title": "Rose Dugdale i napad na Russborough House",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2024/mar/18/rose-dugdale-obituary"
       ]
     },
     {
@@ -7602,6 +7733,19 @@
       "source": [
         "La Repubblica – retrospektywa",
         "https://www.repubblica.it/venerdi/2023/01/04/news/garlasco_avetrana_paesi_delitti_italiani-380944769/"
+      ]
+    },
+    {
+      "id": "it-palermo-caravaggio-1969",
+      "place": "it-palermo-caravaggio-1969-city",
+      "country": "IT",
+      "years": [
+        1969
+      ],
+      "title": "Zaginione „Boże Narodzenie” Caravaggia",
+      "source": [
+        "The Art Newspaper",
+        "https://www.theartnewspaper.com/2019/10/08/its-50-years-since-caravaggios-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
       ]
     },
     {
@@ -10707,6 +10851,19 @@
       ]
     },
     {
+      "id": "mx-antropologia-perches-1985",
+      "place": "mx-antropologia-perches-1985-city",
+      "country": "MX",
+      "years": [
+        1985
+      ],
+      "title": "Świąteczna kradzież 124 zabytków w Meksyku",
+      "source": [
+        "El País",
+        "https://elpais.com/mexico/2025-10-20/el-robo-del-siglo-en-mexico-como-dos-estudiantes-hurtaron-124-piezas-del-museo-nacional-de-antropologia-en-1985.html?outputType=amp"
+      ]
+    },
+    {
       "id": "mx-mexico-city-buendia-1984",
       "place": "mx-juana-barraza",
       "country": "MX",
@@ -11254,6 +11411,45 @@
       "source": [
         "Deutsches Ärzteblatt",
         "https://www.aerzteblatt.de/news/urteil-gegen-patientenmoerder-hoegel-rechtskraeftig-04db4fb2-9bf6-4e8e-9388-b1d92fabc267"
+      ]
+    },
+    {
+      "id": "nl-amsterdam-van-gogh-2002",
+      "place": "nl-amsterdam-van-gogh-2002-city",
+      "country": "NL",
+      "years": [
+        2002
+      ],
+      "title": "Dwa obrazy van Gogha odnalezione we Włoszech",
+      "source": [
+        "NOS",
+        "https://nos.nl/artikel/2164263-14-jaar-na-klassieke-roof-zijn-schilderijen-van-gogh-weer-thuis"
+      ]
+    },
+    {
+      "id": "nl-kunsthal-dogaru-2012",
+      "place": "nl-kunsthal-dogaru-2012-city",
+      "country": "NL",
+      "years": [
+        2012
+      ],
+      "title": "Siedem obrazów z Kunsthal w Rotterdamie",
+      "source": [
+        "NOS",
+        "https://nos.nl/artikel/617084-lagere-straf-voor-dieven-kunsthal"
+      ]
+    },
+    {
+      "id": "nl-singer-laren-van-gogh-2020",
+      "place": "nl-singer-laren-van-gogh-2020-city",
+      "country": "NL",
+      "years": [
+        2020
+      ],
+      "title": "Wiosenny ogród van Gogha skradziony w Laren",
+      "source": [
+        "Rechtbank Midden-Nederland",
+        "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-midden-nederland/nieuws/2021/09/8-jaar-cel-voor-kunstroof-schilderijen-van-gogh-en-frans-hals"
       ]
     },
     {
@@ -15189,6 +15385,19 @@
       ]
     },
     {
+      "id": "se-nationalmuseum-renoir-rembrandt-2000",
+      "place": "se-nationalmuseum-renoir-rembrandt-2000-city",
+      "country": "SE",
+      "years": [
+        2000
+      ],
+      "title": "Ucieczka łodzią po napadzie na Nationalmuseum",
+      "source": [
+        "Sveriges Radio",
+        "https://www.sverigesradio.se/artikel/26125"
+      ]
+    },
+    {
       "id": "se-stockholm-norrmalmstorg-1973",
       "place": "se-stockholm",
       "country": "SE",
@@ -18103,6 +18312,45 @@
       ]
     },
     {
+      "id": "us-everhart-thomas-trotta-2005",
+      "place": "us-everhart-thomas-trotta-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Kradzież prac Warhola i Pollocka w Scranton",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-mdpa/pr/lackawanna-county-man-sentenced-96-months-imprisonment-theft-major-artwork"
+      ]
+    },
+    {
+      "id": "us-garland-ruby-slippers-2005",
+      "place": "us-garland-ruby-slippers-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Kradzież rubinowych pantofelków Judy Garland",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-nd/pr/minnesota-man-sentenced-theft-ruby-slippers-classic-1939-film-wizard-oz"
+      ]
+    },
+    {
+      "id": "us-harvard-square-ford-2008",
+      "place": "us-harvard-square-ford-2008-city",
+      "country": "US",
+      "years": [
+        2008
+      ],
+      "title": "Cudza tożsamość przy sprzedaży dziennika z 1652 roku",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ma/pr/former-cambridge-man-sentenced-theft-old-south-church-diary"
+      ]
+    },
+    {
       "id": "us-hi-anderson-1972",
       "place": "us-hi-anderson-1972-place",
       "country": "US",
@@ -18230,6 +18478,19 @@
       "source": [
         "HISTORY – zabójstwo Johna Lennona i wyrok",
         "https://www.history.com/this-day-in-history/August-24/john-lennons-killer-sentenced"
+      ]
+    },
+    {
+      "id": "us-portland-wyeth-estrella-2013",
+      "place": "us-portland-wyeth-estrella-2013-city",
+      "country": "US",
+      "years": [
+        2013
+      ],
+      "title": "Przewóz skradzionych dzieł N.C. Wyetha do Kalifornii",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/massachusetts-man-sentenced-over-seven-years-prison-interstate-transportation-stolen-property"
       ]
     },
     {
