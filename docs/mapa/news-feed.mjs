@@ -80,8 +80,8 @@ function newTabLink(label, url, className) {
   return element;
 }
 
-function formatNewsDate(date) {
-  return new Date(date+'T12:00:00Z').toLocaleDateString(uiLanguage(),{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
+function formatNewsDate(date,month='short') {
+  return new Date(date+'T12:00:00Z').toLocaleDateString(uiLanguage(),{day:'numeric',month,year:'numeric',timeZone:'Europe/Warsaw'});
 }
 
 export function showNews(catalog,onCase) {
@@ -109,8 +109,7 @@ export function showNews(catalog,onCase) {
   const standaloneCodes = {'Polska':'PL','Wielka Brytania':'GB','USA':'US','Nowa Zelandia':'NZ'};
   const pageSize = featuredCount + compactCount;
   const featured = node('div',null,'news-featured-grid');
-  const compact = node('div',null,'news-compact-grid');
-  const compactHeading = node('h3','Pozostałe wiadomości','news-section-heading');
+  const compact = node('div',null,'news-journal');
   const empty = node('p','Brak wiadomości dla wybranego kraju.','news-empty');
   const countries = new Set();
   const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
@@ -148,35 +147,33 @@ export function showNews(catalog,onCase) {
     }
     if (sourceLink) actions.append(sourceLink);
     const placeLabel = node('strong',place,'news-place');
-    const headline = node('h3',report.title);
+    const headline = node('h3');
+    const title = document.createTextNode(report.title);
     const summary = node('p',report.summary);
     const localized = () => {
       const copy = newsTranslation(report,uiLanguage());
-      headline.textContent = copy.title;
+      title.data = copy.title;
       summary.textContent = copy.summary;
       stage.textContent = copy.stage;
       date.textContent = formatNewsDate(report.date);
       article.lang = copy.translated ? uiLanguage() : 'pl';
-      const extra = article.querySelector('.news-detail p');
-      if(extra) extra.textContent = copy.summary;
       const displayCountry = regionCode ? regionNames().of(regionCode) : country;
       placeLabel.textContent = place.includes(' · ') ? place.slice(0,place.lastIndexOf(' · '))+' · '+displayCountry : displayCountry;
       return normalize([report.title,report.summary,copy.title,copy.summary,place,placeLabel.textContent,copy.stage,report.stage,source?.[0]].join(' '));
     };
-    {
-      const visual = node('div',null,'news-visual');
-      const candidate = reportPhoto(report, regionCode);
-      const photoKey = candidate && (candidate.source || candidate.url);
-      const picture = candidate && !usedPhotos.has(photoKey) ? candidate : null;
-      if(picture) usedPhotos.add(photoKey);
-      let credit;
-      if(picture) {
+    const visual = node('div',null,'news-visual');
+    const candidate = reportPhoto(report, regionCode);
+    const photoKey = candidate && (candidate.source || candidate.url);
+    const picture = candidate && !usedPhotos.has(photoKey) ? candidate : null;
+    if(picture) usedPhotos.add(photoKey);
+    let credit;
+    if(picture) {
       const img = node('img',null,'news-photo');
       img.alt = picture.alt;
       img.loading = 'lazy';
       img.decoding = 'async';
       img.referrerPolicy = 'no-referrer';
-      // Contextual photos have no overlay; their caption identifies the actual subject.
+      // Keep attribution available both on the thumbnail and in the expanded story.
       const label = picture.kind==='case' ? node('span','Zdjęcie ze sprawy','news-photo-label') : null;
       credit = newTabLink((picture.kind==='case'?'':picture.alt+' · ')+'Fot. '+picture.credit,picture.source,'news-photo-credit');
       credit.title = 'Autor, źródło i warunki wykorzystania fotografii';
@@ -186,23 +183,57 @@ export function showNews(catalog,onCase) {
       },{once:true});
       visual.append(img);
       if(label) visual.append(label);
+      const info = credit.cloneNode(true);
+      info.className = 'news-photo-info';
+      info.title = credit.textContent;
+      visual.append(info);
       img.src = picture.url;
-      }
-      const body = node('div',null,'news-card-body');
-      const detail = node('details',null,'news-detail');
-      detail.append(node('summary','Czytaj więcej'),summary.cloneNode(true));
-      body.append(placeLabel,meta,headline,summary,detail);
-      if(credit) body.append(credit);
-      body.append(actions);
-      if(picture) article.append(visual);
-      article.append(body);
     }
+    const body = node('div',null,'news-card-body');
+    const detail = node('div',null,'news-detail');
+    detail.id = 'news-detail-'+cards.length;
+    const toggle = node('button',null,'news-toggle');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-controls',detail.id);
+    const expand = open => {
+      detail.hidden = !open;
+      toggle.setAttribute('aria-expanded',String(open));
+    };
+    toggle.addEventListener('click',()=>expand(detail.hidden));
+    if(picture) article.append(visual);
+    article.append(body);
+    // Filtering can move a story between the lead grid and the daily list.
+    const setLayout = featured => {
+      const layout = featured ? 'news-card-featured' : 'news-card-compact';
+      if (article.classList.contains(layout)) return;
+      article.className = 'news-card '+layout;
+      if (featured) {
+        detail.remove();
+        headline.replaceChildren(title);
+        meta.replaceChildren(date,stage);
+        if (sourceLink) actions.append(sourceLink);
+        body.replaceChildren(placeLabel,meta,headline,summary);
+        if (credit) body.append(credit);
+        body.append(actions);
+      } else {
+        toggle.replaceChildren(title);
+        headline.replaceChildren(toggle);
+        meta.replaceChildren(stage);
+        if (sourceLink) meta.append(sourceLink);
+        body.replaceChildren(placeLabel,headline,meta);
+        detail.replaceChildren(summary);
+        if (credit) detail.append(credit);
+        if (actions.childElementCount) detail.append(actions);
+        expand(false);
+        article.append(detail);
+      }
+    };
     article.dataset.country = country;
     const kind = report.category ?? entry?.category ?? 'uncategorized';
     const kindName = catalog.categories?.[kind]?.pl ?? (kind === 'uncategorized' ? 'Bez kategorii' : kind);
     years.add(report.date.slice(0,4));
     categories.set(kind,kindName);
-    cards.push({article,country,date:report.date,kind,localized,search:localized()+' '+normalize(kindName)});
+    cards.push({article,country,date:report.date,kind,localized,setLayout,search:localized()+' '+normalize(kindName)});
   }
   for (const country of [...countries].sort((a,b) => a.localeCompare(b, 'pl'))) {
     filter.add(new Option(countryCodes.has(country)?regionNames().of(countryCodes.get(country)):country, country));
@@ -275,19 +306,32 @@ export function showNews(catalog,onCase) {
     const total = Math.max(1,Math.ceil(matches.length/pageSize));
     page = Math.max(1,Math.min(page,total));
     const offset = isArchive ? (page-1)*pageSize : 0;
-    const visible = matches.slice(offset,offset+pageSize).map(card=>card.article);
+    const visible = matches.slice(offset,offset+pageSize);
     const top = visible.slice(0,featuredCount);
     const rest = visible.slice(featuredCount);
-    for (const card of top) card.className = 'news-card news-card-featured';
-    for (const card of rest) card.className = 'news-card news-card-compact';
-    featured.replaceChildren(...top);
-    compact.replaceChildren(...rest);
-    compactHeading.hidden = rest.length === 0;
+    for (const card of top) card.setLayout(true);
+    featured.replaceChildren(...top.map(card=>card.article));
+    const rows = document.createDocumentFragment();
+    let lastDate;
+    for (const card of rest) {
+      if (card.date !== lastDate) {
+        const heading = node('div',null,'news-section-heading');
+        if (!lastDate) heading.append(node('h3','Pozostałe wiadomości'));
+        const day = node('time',formatNewsDate(card.date,'long'));
+        day.dateTime = card.date;
+        heading.append(day);
+        rows.append(heading);
+        lastDate = card.date;
+      }
+      card.setLayout(false);
+      rows.append(card.article);
+    }
+    compact.replaceChildren(rows);
     compact.hidden = rest.length === 0;
     featured.hidden = top.length === 0;
     empty.hidden = matches.length > 0;
     empty.textContent = 'Nie znaleziono wiadomości spełniających wybrane kryteria.';
-    list.replaceChildren(featured,compactHeading,compact,empty);
+    list.replaceChildren(featured,compact,empty);
     if (count) count.textContent = matches.length ? 'Wiadomości '+(offset+1)+'–'+(offset+visible.length)+' z '+matches.length+' (łącznie w archiwum: '+cards.length+')' : 'Brak wyników (łącznie w archiwum: '+cards.length+')';
     if (isArchive) {
       const url = pageUrl(page);
