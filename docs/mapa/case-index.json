@@ -1,5 +1,5 @@
 {
-  "count": 1698,
+  "count": 1718,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -949,6 +949,32 @@
       ]
     },
     {
+      "id": "au-evelyn-greenup-1990",
+      "place": "au-evelyn-greenup-1990-city",
+      "country": "AU",
+      "years": [
+        1990
+      ],
+      "title": "Zabójstwo czteroletniej Evelyn Greenup",
+      "source": [
+        "NSW Police Force",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/reward_increased_to_$1_million_for_information_over_bowraville_murder_of_evelyn_greenup"
+      ]
+    },
+    {
+      "id": "au-fiona-burns-john-lee-1990",
+      "place": "au-fiona-burns-john-lee-1990-city",
+      "country": "AU",
+      "years": [
+        1990
+      ],
+      "title": "Zabójstwo Fiony Burns i Johna Lee",
+      "source": [
+        "Victoria Police",
+        "https://www.police.vic.gov.au/cold-case-fiona-burns-and-john-lee"
+      ]
+    },
+    {
       "id": "au-hamish-mclaren-2017",
       "place": "au-hamish-mclaren-2017-city",
       "country": "AU",
@@ -973,6 +999,19 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2022-06-29/hannah-clarke-brisbane-queensland-coroners-court/101192536"
+      ]
+    },
+    {
+      "id": "au-janine-vaughan-2001",
+      "place": "au-janine-vaughan-2001-city",
+      "country": "AU",
+      "years": [
+        2001
+      ],
+      "title": "Czerwony samochód i zaginięcie Janine Vaughan",
+      "source": [
+        "NSW Police Force",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1,000,000_reward_to_help_solve_disappearance_of_bathurst_woman"
       ]
     },
     {
@@ -1064,6 +1103,19 @@
       "source": [
         "Victoria Police",
         "https://www.police.vic.gov.au/media/12773"
+      ]
+    },
+    {
+      "id": "au-trudie-adams-1978",
+      "place": "au-trudie-adams-1978-city",
+      "country": "AU",
+      "years": [
+        1978
+      ],
+      "title": "Zaginięcie Trudie Adams po zabawie w Newport",
+      "source": [
+        "NSW Police Force",
+        "https://www.police.nsw.gov.au/can_you_help_us?a=138617"
       ]
     },
     {
@@ -2187,6 +2239,19 @@
       "source": [
         "Royal Newfoundland Constabulary",
         "https://www.rnc.gov.nl.ca/news/victim-identified-in-decades-old-cold-case/"
+      ]
+    },
+    {
+      "id": "ca-derek-chen-son-2023",
+      "place": "ca-derek-chen-son-2023-city",
+      "country": "CA",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Dereka Chena i jego syna w Richmond",
+      "source": [
+        "RCMP / IHIT",
+        "https://rcmp.ca/en/bc/ihit/news/2026/12/4359269"
       ]
     },
     {
@@ -5610,6 +5675,19 @@
       ]
     },
     {
+      "id": "gb-april-jones-2012",
+      "place": "gb-april-jones-2012-city",
+      "country": "GB",
+      "years": [
+        2012
+      ],
+      "title": "Uprowadzenie i zabójstwo April Jones",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2013/may/30/mark-bridger-jailed-life-april-jones"
+      ]
+    },
+    {
       "id": "gb-blenheim-cattelan-2019",
       "place": "gb-blenheim-cattelan-2019-city",
       "country": "GB",
@@ -5701,6 +5779,58 @@
       ]
     },
     {
+      "id": "gb-julie-finley-1994",
+      "place": "gb-julie-finley-1994-city",
+      "country": "GB",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo Julie Finley",
+      "source": [
+        "Merseyside Police",
+        "https://www.merseyside.police.uk/news/merseyside/news/2026/october-2026/crimewatch-live-appeal-to-help-catch-killer-of-julie-finley-in-1994/"
+      ]
+    },
+    {
+      "id": "gb-libby-squire-2019",
+      "place": "gb-libby-squire-2019-city",
+      "country": "GB",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo studentki Libby Squire",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2021/feb/12/libby-squire-murderer-jailed-pawel-relowicz"
+      ]
+    },
+    {
+      "id": "gb-linda-lyn-bryant-1998",
+      "place": "gb-linda-lyn-bryant-1998-city",
+      "country": "GB",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo Lindy „Lyn” Bryant w Kornwalii",
+      "source": [
+        "Devon and Cornwall Police",
+        "https://news.devon-cornwall.police.uk/murder-appeal-catch-linda-lyn-bryant-killer/"
+      ]
+    },
+    {
+      "id": "gb-melanie-hall-1996",
+      "place": "gb-melanie-hall-1996-city",
+      "country": "GB",
+      "years": [
+        1996
+      ],
+      "title": "Zaginięcie i zabójstwo Melanie Hall",
+      "source": [
+        "Avon and Somerset Police",
+        "https://www.avonandsomerset.police.uk/news/melanie-hall-appeal/"
+      ]
+    },
+    {
       "id": "gb-olivia-pratt-korbel-2022",
       "place": "gb-olivia-pratt-korbel-2022-city",
       "country": "GB",
@@ -5763,6 +5893,32 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2009/sep/04/shakilus-townsend-honeytrap-murder-sentence"
+      ]
+    },
+    {
+      "id": "gb-shani-warren-1987",
+      "place": "gb-shani-warren-1987-city",
+      "country": "GB",
+      "years": [
+        1987
+      ],
+      "title": "Zabójstwo Shani Warren nad jeziorem Taplow",
+      "source": [
+        "Thames Valley Police",
+        "https://www.thamesvalley.police.uk/news/thames-valley/news/2022/may/16-05-2022/statement-from-rape-victim-of-donald-robertson--slough/"
+      ]
+    },
+    {
+      "id": "gb-sian-ocallaghan-2011",
+      "place": "gb-sian-ocallaghan-2011-city",
+      "country": "GB",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo Sian O’Callaghan po wyjściu z klubu",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2012/oct/19/taxi-driver-admits-sian-ocallaghan-murder"
       ]
     },
     {
@@ -6830,6 +6986,19 @@
       ]
     },
     {
+      "id": "ie-fiona-pender-1996",
+      "place": "ie-fiona-pender-1996-city",
+      "country": "IE",
+      "years": [
+        1996
+      ],
+      "title": "Zaginięcie Fiony Pender w Tullamore",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2026/august/21-08-2026-30th-anniversary-of-the-disappearance-and-murder-of-fiona-pender-23rd-august-1996.html"
+      ]
+    },
+    {
       "id": "ie-glenageary-murray-1999",
       "place": "ie-glenageary",
       "country": "IE",
@@ -6934,6 +7103,19 @@
       "source": [
         "The Indian Express – odzyskanie zabytków w Hajdarabadzie",
         "https://indianexpress.com/article/india/hyderabad-nizams-museum-theft-artefacts-recovered-two-arrested-5350633/"
+      ]
+    },
+    {
+      "id": "in-priyadarshini-mattoo-1996",
+      "place": "in-priyadarshini-mattoo-1996-city",
+      "country": "IN",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo studentki prawa Priyadarshini Mattoo",
+      "source": [
+        "The Indian Express",
+        "https://indianexpress.com/article/india/crime/priyadarshini-mattoo-killer-escapes-death-gets-life/"
       ]
     },
     {
@@ -12202,6 +12384,19 @@
       ]
     },
     {
+      "id": "nz-alicia-oreilly-1980",
+      "place": "nz-alicia-oreilly-1980-city",
+      "country": "NZ",
+      "years": [
+        1980
+      ],
+      "title": "Zabójstwo sześcioletniej Alicii O’Reilly",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/stolenwanted/coldcase/2021/alicia-oreilly-1980"
+      ]
+    },
+    {
       "id": "nz-angela-blackmoore-1995",
       "place": "nz-angela-blackmoore-1995-city",
       "country": "NZ",
@@ -12316,6 +12511,32 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2020/dec/18/grace-millane-murderer-loses-appeal-against-conviction-and-sentence"
+      ]
+    },
+    {
+      "id": "nz-kayo-matsuzawa-1998",
+      "place": "nz-kayo-matsuzawa-1998-city",
+      "country": "NZ",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo Kayo Matsuzawy w centrum Auckland",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/stolenwanted/coldcase/2019/kayo-matsuzawa-1998"
+      ]
+    },
+    {
+      "id": "nz-kirsa-jensen-1983",
+      "place": "nz-kirsa-jensen-1983-city",
+      "country": "NZ",
+      "years": [
+        1983
+      ],
+      "title": "Zaginięcie Kirsy Jensen podczas konnej przejażdżki",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
       ]
     },
     {
@@ -19011,6 +19232,19 @@
       ]
     },
     {
+      "id": "us-asha-degree-2000",
+      "place": "us-asha-degree-2000-city",
+      "country": "US",
+      "years": [
+        2000
+      ],
+      "title": "Zaginięcie Ashy Jaquilli Degree",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/kidnap/asha-jaquilla-degree/download.pdf#page=1"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -19203,6 +19437,19 @@
       "source": [
         "Honolulu Police Department",
         "https://www.honolulupd.org/information/cold-cases/page/4/"
+      ]
+    },
+    {
+      "id": "us-kyron-horman-2010",
+      "place": "us-kyron-horman-2010-city",
+      "country": "US",
+      "years": [
+        2010
+      ],
+      "title": "Zaginięcie Kyrona Hormana po szkolnym pokazie",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/kidnap/kyron-richard-horman/"
       ]
     },
     {
@@ -20316,6 +20563,19 @@
       "source": [
         "The Guardian – śmierć Reevy Steenkamp i orzeczenia sądów",
         "https://www.theguardian.com/world/2023/nov/24/oscar-pistorius-parole-hearing-decision-november-2023-killing-reeva-steenkamp"
+      ]
+    },
+    {
+      "id": "za-tshegofatso-pule-2020",
+      "place": "za-tshegofatso-pule-2020-city",
+      "country": "ZA",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo Tshegofatso Pule",
+      "source": [
+        "Rząd Republiki Południowej Afryki",
+        "https://www.gov.za/news/media-statements/government-welcomes-ntuthuko-shoba%E2%80%99s-sentencing-murdering-his-girlfriend-29"
       ]
     },
     {

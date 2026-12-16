@@ -7149,3 +7149,623 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "ie-fiona-pender-1996-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Tullamore (orientacyjnie)"
+    },
+    "center": [
+      53.275,
+      -7.489
+    ]
+  },
+  "au-fiona-burns-john-lee-1990-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Okolice Kanivy, Wiktoria (orientacyjnie)"
+    },
+    "center": [
+      -36.378,
+      141.24
+    ]
+  },
+  "au-trudie-adams-1978-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Newport, Sydney (orientacyjnie)"
+    },
+    "center": [
+      -33.655,
+      151.32
+    ]
+  },
+  "au-janine-vaughan-2001-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Bathurst, Nowa Południowa Walia (orientacyjnie)"
+    },
+    "center": [
+      -33.42,
+      149.58
+    ]
+  },
+  "au-evelyn-greenup-1990-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Bowraville (orientacyjnie)"
+    },
+    "center": [
+      -30.649,
+      152.853
+    ]
+  },
+  "nz-alicia-oreilly-1980-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Avondale, Auckland (orientacyjnie)"
+    },
+    "center": [
+      -36.898,
+      174.697
+    ]
+  },
+  "nz-kayo-matsuzawa-1998-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland, Queen Street (orientacyjnie)"
+    },
+    "center": [
+      -36.847,
+      174.765
+    ]
+  },
+  "nz-kirsa-jensen-1983-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Awatoto, Napier (orientacyjnie)"
+    },
+    "center": [
+      -39.54,
+      176.919
+    ]
+  },
+  "ca-derek-chen-son-2023-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Richmond, Kolumbia Brytyjska (orientacyjnie)"
+    },
+    "center": [
+      49.166,
+      -123.138
+    ]
+  },
+  "gb-melanie-hall-1996-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Bath, ostatnie potwierdzone miejsce pobytu (orientacyjnie)"
+    },
+    "center": [
+      51.386,
+      -2.359
+    ]
+  },
+  "gb-linda-lyn-bryant-1998-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Ruan High Lanes, Kornwalia (orientacyjnie)"
+    },
+    "center": [
+      50.234,
+      -4.956
+    ]
+  },
+  "gb-julie-finley-1994-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Rainford, miejsce odnalezienia ciała (orientacyjnie)"
+    },
+    "center": [
+      53.503,
+      -2.79
+    ]
+  },
+  "gb-shani-warren-1987-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Taplow Lake (orientacyjnie)"
+    },
+    "center": [
+      51.517,
+      -0.691
+    ]
+  },
+  "gb-libby-squire-2019-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Kingston upon Hull (orientacyjnie)"
+    },
+    "center": [
+      53.764,
+      -0.335
+    ]
+  },
+  "gb-april-jones-2012-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Machynlleth, Walia (orientacyjnie)"
+    },
+    "center": [
+      52.59,
+      -3.854
+    ]
+  },
+  "gb-sian-ocallaghan-2011-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Swindon (orientacyjnie)"
+    },
+    "center": [
+      51.558,
+      -1.782
+    ]
+  },
+  "us-asha-degree-2000-city": {
+    "country": "US",
+    "name": {
+      "pl": "Shelby, Karolina Północna (orientacyjnie)"
+    },
+    "center": [
+      35.292,
+      -81.536
+    ]
+  },
+  "us-kyron-horman-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Portland, Oregon (orientacyjnie)"
+    },
+    "center": [
+      45.536,
+      -122.705
+    ]
+  },
+  "in-priyadarshini-mattoo-1996-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Vasant Kunj, Delhi (orientacyjnie)"
+    },
+    "center": [
+      28.526,
+      77.157
+    ]
+  },
+  "za-tshegofatso-pule-2020-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Johannesburg, miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      -26.204,
+      28.046
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ie-fiona-pender-1996",
+    "place": "ie-fiona-pender-1996-city",
+    "years": [
+      1996
+    ],
+    "category": "missing",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Fiony Pender w Tullamore",
+        "summary": "23 sierpnia około szóstej rano 25-letnią Fionę widziano w jej mieszkaniu przy Church Street. Była w siódmym miesiącu ciąży. W sierpniu 2026 r. irlandzka policja potwierdziła, że nadal prowadzi śledztwo w sprawie jej zaginięcia i zabójstwa."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2026/august/21-08-2026-30th-anniversary-of-the-disappearance-and-murder-of-fiona-pender-23rd-august-1996.html"
+    ]
+  },
+  {
+    "id": "au-fiona-burns-john-lee-1990",
+    "place": "au-fiona-burns-john-lee-1990-city",
+    "years": [
+      1990
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Fiony Burns i Johna Lee",
+        "summary": "Nastolatków widziano, gdy podróżowali autostopem między Adelajdą a Bordertown. 18 października na parkingu przy Western Highway w pobliżu Kanivy znaleziono ciała 15-letniej Fiony i 14-letniego Johna. Sekcje wykazały, że oboje zginęli od ran kłutych."
+      }
+    },
+    "source": [
+      "Victoria Police",
+      "https://www.police.vic.gov.au/cold-case-fiona-burns-and-john-lee"
+    ]
+  },
+  {
+    "id": "au-trudie-adams-1978",
+    "place": "au-trudie-adams-1978-city",
+    "years": [
+      1978
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Trudie Adams po zabawie w Newport",
+        "summary": "18-latka sama wyszła z imprezy w klubie ratowników. Nad ranem 25 czerwca widziano, jak na Barrenjoey Road wsiadała do jasnego samochodu marki Holden. Policja podejrzewa, że została uprowadzona i zabita."
+      }
+    },
+    "source": [
+      "NSW Police Force",
+      "https://www.police.nsw.gov.au/can_you_help_us?a=138617"
+    ]
+  },
+  {
+    "id": "au-janine-vaughan-2001",
+    "place": "au-janine-vaughan-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Czerwony samochód i zaginięcie Janine Vaughan",
+        "summary": "7 grudnia około 3.50 nad ranem 31-latka wsiadła do czerwonego auta przy Keppel Street po wyjściu z klubu. W 2009 r. koroner stwierdził jej śmierć, ale nie ustalił przyczyny. Policja bada podejrzenie zabójstwa."
+      }
+    },
+    "source": [
+      "NSW Police Force",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1,000,000_reward_to_help_solve_disappearance_of_bathurst_woman"
+    ]
+  },
+  {
+    "id": "au-evelyn-greenup-1990",
+    "place": "au-evelyn-greenup-1990-city",
+    "years": [
+      1990
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo czteroletniej Evelyn Greenup",
+        "summary": "4 października Evelyn położono spać w domu babci w Bowraville. Dziewczynka zniknęła. W kwietniu 1991 r. w zaroślach w pobliżu Congarinni Road znaleziono jej szczątki."
+      }
+    },
+    "source": [
+      "NSW Police Force",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/reward_increased_to_$1_million_for_information_over_bowraville_murder_of_evelyn_greenup"
+    ],
+    "statusNote": {
+      "pl": "Mężczyzna sądzony w tej sprawie został uniewinniony. Sąd odrzucił późniejszy wniosek o kolejny proces."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2018/sep/13/bowraville-murders-court-rejects-retrial-bid-over-aboriginal-childrens-deaths"
+    ]
+  },
+  {
+    "id": "nz-alicia-oreilly-1980",
+    "place": "nz-alicia-oreilly-1980-city",
+    "years": [
+      1980
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo sześcioletniej Alicii O’Reilly",
+        "summary": "Rankiem 16 sierpnia dziewczynkę znaleziono martwą w jej łóżku w domu przy Canal Road. W tym samym pokoju spała jej ośmioletnia siostra. Policja przesłuchała setki osób."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2021/alicia-oreilly-1980"
+    ],
+    "statusNote": {
+      "pl": "W 2020 r. policja wznowiła śledztwo pod nazwą Sturbridge. Po uzyskaniu próbki DNA śledczy zaczęli sprawdzać możliwości genealogii genetycznej."
+    },
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/operation-sturbridge-police-investigation-carries-45-years-alicia%E2%80%99s-murder?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "nz-kayo-matsuzawa-1998",
+    "place": "nz-kayo-matsuzawa-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Kayo Matsuzawy w centrum Auckland",
+        "summary": "11 września Japonka przyleciała z Christchurch, zameldowała się w hostelu i wyszła zwiedzać miasto. Jedno z ostatnich nagrań pochodziło z kamery przy Queen Street. Po jedenastu dniach jej ciało znaleziono w pomieszczeniu przy klatce schodowej budynku Centrecourt."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2019/kayo-matsuzawa-1998"
+    ]
+  },
+  {
+    "id": "nz-kirsa-jensen-1983",
+    "place": "nz-kirsa-jensen-1983-city",
+    "years": [
+      1983
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Kirsy Jensen podczas konnej przejażdżki",
+        "summary": "1 września po lekcjach 14-latka wyjechała konno na nadbrzeże w Awatoto. Ostatni raz widziano ją z koniem o imieniu Commodore przy dawnym stanowisku artyleryjskim. W komunikacie w 40. rocznicę zaginięcia policja potwierdziła, że sprawa pozostaje otwarta."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
+    ]
+  },
+  {
+    "id": "ca-derek-chen-son-2023",
+    "place": "ca-derek-chen-son-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Dereka Chena i jego syna w Richmond",
+        "summary": "30 listopada około 22.30 policjanci przyjechali do domu przy Goldsmith Drive. W środku znaleźli ciała 46-letniego Dereka Chena i jego 13-letniego syna. W grudniu 2026 r. kanadyjscy śledczy ponowili apel o informacje."
+      }
+    },
+    "source": [
+      "RCMP / IHIT",
+      "https://rcmp.ca/en/bc/ihit/news/2026/12/4359269"
+    ]
+  },
+  {
+    "id": "gb-melanie-hall-1996",
+    "place": "gb-melanie-hall-1996-city",
+    "years": [
+      1996
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie i zabójstwo Melanie Hall",
+        "summary": "9 czerwca o 1.10 w nocy 25-latkę widziano w klubie Cadillacs przy Walcot Street w Bath. Dopiero w październiku 2009 r. przy zjeździe z autostrady M5 w pobliżu Thornbury odnaleziono jej szczątki."
+      }
+    },
+    "source": [
+      "Avon and Somerset Police",
+      "https://www.avonandsomerset.police.uk/news/melanie-hall-appeal/"
+    ]
+  },
+  {
+    "id": "gb-linda-lyn-bryant-1998",
+    "place": "gb-linda-lyn-bryant-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lindy „Lyn” Bryant w Kornwalii",
+        "summary": "20 października 40-letnia Lyn wyszła z psem na spacer w pobliżu domu. Jej ciało znaleziono przy wjeździe na pole między kaplicą metodystów w Ruan High Lanes a Treviles Manor. Policja nadal poszukuje sprawcy."
+      }
+    },
+    "source": [
+      "Devon and Cornwall Police",
+      "https://news.devon-cornwall.police.uk/murder-appeal-catch-linda-lyn-bryant-killer/"
+    ]
+  },
+  {
+    "id": "gb-julie-finley-1994",
+    "place": "gb-julie-finley-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Julie Finley",
+        "summary": "5 sierpnia o 23.45 widziano 23-letnią Julie przed pubem przy Pembroke Place w Liverpoolu. Następnego ranka odnaleziono jej ciało na polu przy obwodnicy Rainford. Śledczy ustalili, że została uduszona."
+      }
+    },
+    "source": [
+      "Merseyside Police",
+      "https://www.merseyside.police.uk/news/merseyside/news/2026/october-2026/crimewatch-live-appeal-to-help-catch-killer-of-julie-finley-in-1994/"
+    ]
+  },
+  {
+    "id": "gb-shani-warren-1987",
+    "place": "gb-shani-warren-1987-city",
+    "years": [
+      1987
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Shani Warren nad jeziorem Taplow",
+        "summary": "17 kwietnia nad jeziorem Taplow zginęła Shani Warren. Po ponownym zbadaniu sprawy przez specjalny zespół policji w maju 2022 r. sąd uznał Donalda Robertsona za winnego jej zabójstwa, napaści seksualnej i bezprawnego pozbawienia wolności."
+      }
+    },
+    "source": [
+      "Thames Valley Police",
+      "https://www.thamesvalley.police.uk/news/thames-valley/news/2022/may/16-05-2022/statement-from-rape-victim-of-donald-robertson--slough/"
+    ]
+  },
+  {
+    "id": "gb-libby-squire-2019",
+    "place": "gb-libby-squire-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo studentki Libby Squire",
+        "summary": "Późnym wieczorem 31 stycznia Paweł Relowicz spotkał studentkę i zawiózł ją na tereny sportowe przy Oak Road. Za gwałt i zabójstwo sąd skazał go na dożywocie. Wyznaczył 27 lat jako minimalny okres przed możliwością warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2021/feb/12/libby-squire-murderer-jailed-pawel-relowicz"
+    ]
+  },
+  {
+    "id": "gb-april-jones-2012",
+    "place": "gb-april-jones-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i zabójstwo April Jones",
+        "summary": "W październiku pięcioletnia April zniknęła podczas zabawy w pobliżu domu w Machynlleth. W maju 2013 r. sąd skazał Marka Bridgera za uprowadzenie i zabójstwo dziecka na dożywocie bez możliwości warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2013/may/30/mark-bridger-jailed-life-april-jones"
+    ]
+  },
+  {
+    "id": "gb-sian-ocallaghan-2011",
+    "place": "gb-sian-ocallaghan-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Sian O’Callaghan po wyjściu z klubu",
+        "summary": "Nad ranem 19 marca 22-latka wyszła z klubu Suju w Swindon i wsiadła do taksówki Christophera Halliwella. W październiku 2012 r. kierowca przyznał się przed sądem w Bristolu do jej zabójstwa."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2012/oct/19/taxi-driver-admits-sian-ocallaghan-murder"
+    ],
+    "statusNote": {
+      "pl": "Za zabójstwo Sian O’Callaghan sąd wymierzył Halliwellowi dożywocie."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2016/sep/23/chris-halliwell-taxi-driver-given-full-life-term-for-becky-godden"
+    ]
+  },
+  {
+    "id": "us-asha-degree-2000",
+    "place": "us-asha-degree-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Ashy Jaquilli Degree",
+        "summary": "14 lutego około 2.30 w nocy rodzina widziała dziewczynkę śpiącą w swoim pokoju. O czwartej kierowcy zauważyli ją na drodze nr 18 w Shelby. Ponad rok później w hrabstwie Burke odnaleziono zakopany plecak szkolny Ashy."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/kidnap/asha-jaquilla-degree/download.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-kyron-horman-2010",
+    "place": "us-kyron-horman-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "missing",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Kyrona Hormana po szkolnym pokazie",
+        "summary": "Rankiem 4 czerwca siedmioletni Kyron uczestniczył w pokazie naukowym w szkole podstawowej Skyline w Portland. Po pokazie widziano go tam po raz ostatni. Sprawę prowadzi biuro szeryfa hrabstwa Multnomah."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/kidnap/kyron-richard-horman/"
+    ],
+    "statusNote": {
+      "pl": "W czerwcu 2026 r. biuro szeryfa poinformowało o zwiększeniu zespołu i analizie ponad 5300 dokumentów po cyfryzacji akt."
+    },
+    "statusSource": [
+      "Biuro szeryfa hrabstwa Multnomah",
+      "https://www.mcso.us/public-information/multnomah-county-sheriffs-office-leveraging-new-technology-kyron-horman-case"
+    ]
+  },
+  {
+    "id": "in-priyadarshini-mattoo-1996",
+    "place": "in-priyadarshini-mattoo-1996-city",
+    "years": [
+      1996
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo studentki prawa Priyadarshini Mattoo",
+        "summary": "W styczniu w Delhi zginęła Priyadarshini Mattoo. Pierwszy proces zakończył się uniewinnieniem Santosha Kumara Singha. W 2006 r. sąd wyższej instancji uznał go za winnego gwałtu i zabójstwa. W 2010 r. Sąd Najwyższy utrzymał skazanie i zamienił karę śmierci na dożywocie."
+      }
+    },
+    "source": [
+      "The Indian Express",
+      "https://indianexpress.com/article/india/crime/priyadarshini-mattoo-killer-escapes-death-gets-life/"
+    ],
+    "statusNote": {
+      "pl": "Do ataku doszło 23 stycznia w domu studentki w dzielnicy Vasant Kunj."
+    },
+    "statusSource": [
+      "The Indian Express",
+      "https://indianexpress.com/article/india/crime/free-but-fair/"
+    ]
+  },
+  {
+    "id": "za-tshegofatso-pule-2020",
+    "place": "za-tshegofatso-pule-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Tshegofatso Pule",
+        "summary": "Ciało Tshegofatso Pule odnaleziono w czerwcu 2020 r. Sąd w Johannesburgu uznał jej partnera Ntuthuko Shobę za winnego zabójstwa z premedytacją. W lipcu 2022 r. wymierzył mu karę dożywocia."
+      }
+    },
+    "source": [
+      "Rząd Republiki Południowej Afryki",
+      "https://www.gov.za/news/media-statements/government-welcomes-ntuthuko-shoba%E2%80%99s-sentencing-murdering-his-girlfriend-29"
+    ]
+  }
+]);
