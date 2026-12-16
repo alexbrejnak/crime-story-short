@@ -8445,3 +8445,630 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "fr-paris-bataclan-novembre-2015-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Paryż, okolice Bataclanu (orientacyjnie)"
+    },
+    "center": [
+      48.863,
+      2.371
+    ]
+  },
+  "fr-nice-promenade-2016-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Nicea, Promenada Anglików (orientacyjnie)"
+    },
+    "center": [
+      43.694,
+      7.26
+    ]
+  },
+  "be-bruxelles-zaventem-maelbeek-2016-city": {
+    "country": "BE",
+    "name": {
+      "pl": "Bruksela, okolice stacji Maelbeek (orientacyjnie)"
+    },
+    "center": [
+      50.844,
+      4.377
+    ]
+  },
+  "gb-manchester-arena-abedi-2017-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Manchester Arena (orientacyjnie)"
+    },
+    "center": [
+      53.488,
+      -2.244
+    ]
+  },
+  "es-madrid-atocha-11m-2004-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Madryt, stacja Atocha (orientacyjnie)"
+    },
+    "center": [
+      40.406,
+      -3.69
+    ]
+  },
+  "id-bali-kuta-sari-club-2002-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Kuta, Bali (orientacyjnie)"
+    },
+    "center": [
+      -8.718,
+      115.175
+    ]
+  },
+  "nz-christchurch-mosques-2019-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Christchurch (orientacyjnie)"
+    },
+    "center": [
+      -43.53,
+      172.62
+    ]
+  },
+  "ca-quebec-bissonnette-2017-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Quebec, Sainte-Foy (orientacyjnie)"
+    },
+    "center": [
+      46.779,
+      -71.306
+    ]
+  },
+  "in-mumbai-kasab-2008-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Mumbaj (orientacyjnie)"
+    },
+    "center": [
+      18.94,
+      72.835
+    ]
+  },
+  "it-bologna-centrale-1980-city": {
+    "country": "IT",
+    "name": {
+      "pl": "Bolonia, dworzec główny (orientacyjnie)"
+    },
+    "center": [
+      44.506,
+      11.343
+    ]
+  },
+  "gb-lockerbie-pan-am-103-1988-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Lockerbie, Szkocja (orientacyjnie)"
+    },
+    "center": [
+      55.123,
+      -3.356
+    ]
+  },
+  "tn-tunis-bardo-2015-city": {
+    "country": "TN",
+    "name": {
+      "pl": "Tunis, Muzeum Bardo (orientacyjnie)"
+    },
+    "center": [
+      36.809,
+      10.134
+    ]
+  },
+  "gb-finsbury-park-osborne-2017-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Finsbury Park (orientacyjnie)"
+    },
+    "center": [
+      51.564,
+      -0.106
+    ]
+  },
+  "de-halle-balliet-2019-city": {
+    "country": "DE",
+    "name": {
+      "pl": "Halle nad Soławą (orientacyjnie)"
+    },
+    "center": [
+      51.493,
+      11.969
+    ]
+  },
+  "es-barcelona-cambrils-17a-2017-city": {
+    "country": "ES",
+    "name": {
+      "pl": "Barcelona, La Rambla (orientacyjnie)"
+    },
+    "center": [
+      41.382,
+      2.172
+    ]
+  },
+  "fr-charlie-hebdo-hyper-cacher-2015-city": {
+    "country": "FR",
+    "name": {
+      "pl": "Paryż, okolice dawnej redakcji (orientacyjnie)"
+    },
+    "center": [
+      48.859,
+      2.37
+    ]
+  },
+  "gb-reading-forbury-saadallah-2020-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Reading, Forbury Gardens (orientacyjnie)"
+    },
+    "center": [
+      51.457,
+      -0.967
+    ]
+  },
+  "us-boston-marathon-tsarnaev-2013-city": {
+    "country": "US",
+    "name": {
+      "pl": "Boston, Massachusetts (orientacyjnie)"
+    },
+    "center": [
+      42.35,
+      -71.078
+    ]
+  },
+  "us-el-paso-walmart-crusius-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "El Paso, Teksas (orientacyjnie)"
+    },
+    "center": [
+      31.778,
+      -106.391
+    ]
+  },
+  "us-oklahoma-city-mcveigh-1995-city": {
+    "country": "US",
+    "name": {
+      "pl": "Oklahoma City (orientacyjnie)"
+    },
+    "center": [
+      35.473,
+      -97.517
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "fr-paris-bataclan-novembre-2015",
+    "place": "fr-paris-bataclan-novembre-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamachy w Paryżu i Saint-Denis 13 listopada",
+        "summary": "W serii ataków zginęło 130 osób, w tym 90 na koncercie w Bataclanie. W czerwcu 2022 r. sąd w Paryżu skazał Salaha Abdeslama na dożywocie za udział w zamachach."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2022/jun/29/paris-attacker-salah-abdeslam-found-guilty-of-and-terrorism"
+    ]
+  },
+  {
+    "id": "fr-nice-promenade-2016",
+    "place": "fr-nice-promenade-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na promenadzie w Nicei",
+        "summary": "14 lipca podczas obchodów francuskiego święta narodowego na nadmorskiej promenadzie zginęło 86 osób. W 2022 r. sąd w Paryżu skazał osiem osób w związku z atakiem. Dwóm wymierzył kary po 18 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2022/dec/13/bastille-day-terror-attack-trial"
+    ]
+  },
+  {
+    "id": "be-bruxelles-zaventem-maelbeek-2016",
+    "place": "be-bruxelles-zaventem-maelbeek-2016-city",
+    "years": [
+      2016
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamachy na lotnisku i w brukselskim metrze",
+        "summary": "22 marca zaatakowano pasażerów portu lotniczego i metra. W lipcu 2023 r. ława przysięgłych uznała sześciu mężczyzn za winnych zabójstwa. We wrześniu Mohamed Abrini usłyszał wyrok 30 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/sep/16/eight-men-sentenced-over-2016-brussels-bombings-ending-belgiums-largest-ever-criminal-trial"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje miejsce ataku na metro. Drugim miejscem zamachów było lotnisko w Zaventem."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/ng-interactive/2016/mar/22/where-the-brussels-attackers-struck"
+    ]
+  },
+  {
+    "id": "gb-manchester-arena-abedi-2017",
+    "place": "gb-manchester-arena-abedi-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach po koncercie w Manchester Arena",
+        "summary": "22 maja po koncercie Ariany Grande w zamachu zginęły 22 osoby. Hashem Abedi pomagał swojemu bratu Salmanowi w przygotowaniu ataku. W 2020 r. sąd skazał go na dożywocie z minimalnym okresem 55 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2020/aug/20/manchester-arena-bombing-hashem-abedi-jailed-for-at-least-55-years"
+    ]
+  },
+  {
+    "id": "es-madrid-atocha-11m-2004",
+    "place": "es-madrid-atocha-11m-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "11-M. Zamachy w madryckich pociągach",
+        "summary": "W marcowych atakach na cztery pociągi podmiejskie zginęło ponad 190 osób. W pierwszym procesie zapadło 21 wyroków skazujących. W 2008 r. Sąd Najwyższy Hiszpanii uniewinnił czterech wcześniej skazanych."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2008/jul/17/spain.terrorism"
+    ],
+    "statusNote": {
+      "pl": "Pinezka wskazuje stację Atocha, jedno z miejsc zamachów z 11 marca 2004 r."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/cities/2019/may/25/life-after-death-survivors-of-terror-attacks"
+    ]
+  },
+  {
+    "id": "id-bali-kuta-sari-club-2002",
+    "place": "id-bali-kuta-sari-club-2002-city",
+    "years": [
+      2002
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamachy w klubach na Bali",
+        "summary": "W atakach w kurorcie Kuta zginęły 202 osoby. Większość ofiar stanowili zagraniczni turyści. W listopadzie 2008 r. w Indonezji wykonano wyroki śmierci na trzech mężczyznach skazanych za udział w zamachach."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2008/nov/09/bali-bombings-islamic-terrorists-executed"
+    ]
+  },
+  {
+    "id": "nz-christchurch-mosques-2019",
+    "place": "nz-christchurch-mosques-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ataki na dwa meczety w Christchurch",
+        "summary": "W marcu napastnik zabił 51 osób w dwóch meczetach. W sierpniu 2020 r. sąd skazał Brentona Tarranta na dożywocie bez możliwości warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/aug/27/christchurch-shooting-mosque-gunman-sentenced-to"
+    ],
+    "statusNote": {
+      "pl": "30 kwietnia 2026 r. sąd apelacyjny odmówił Tarrantowi zgody na podważenie wcześniejszego przyznania się do winy."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2026/apr/30/christchurch-gunman-shooter-mosque-attacker-appeal-fails-ntwnfb"
+    ]
+  },
+  {
+    "id": "ca-quebec-bissonnette-2017",
+    "place": "ca-quebec-bissonnette-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo sześciu wiernych w meczecie w Quebecu",
+        "summary": "Alexandre Bissonnette przyznał się do sześciu zabójstw i sześciu usiłowań zabójstwa po ataku w Islamskim Centrum Kultury. W 2019 r. sąd wymierzył mu dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2019/feb/08/canada-mosque-alexandre-bissonnette-sentence-life-attacker"
+    ],
+    "statusNote": {
+      "pl": "Po rozstrzygnięciach sądu apelacyjnego i Sądu Najwyższego Kanady skazany może ubiegać się o warunkowe zwolnienie po 25 latach."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2022/may/27/canada-supreme-court-life-without-parole-cruel-unconstitutional"
+    ]
+  },
+  {
+    "id": "in-mumbai-kasab-2008",
+    "place": "in-mumbai-kasab-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Listopadowe zamachy w Mumbaju",
+        "summary": "W atakach na hotele, dworzec i inne miejsca w mieście zginęło ponad 160 osób. Jedynym z napastników, który przeżył, był Ajmal Kasab. W listopadzie 2012 r. w więzieniu w Pune wykonano na nim wyrok śmierci."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2012/nov/21/mumbai-terror-attacks-gunman-hanged"
+    ]
+  },
+  {
+    "id": "it-bologna-centrale-1980",
+    "place": "it-bologna-centrale-1980-city",
+    "years": [
+      1980
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na dworcu w Bolonii",
+        "summary": "2 sierpnia na stacji Bologna Centrale zginęło 85 osób, a ponad 200 zostało rannych. Wśród skazanych za zamach byli członkowie neofaszystowskiej organizacji NAR, w tym Francesca Mambro i Giusva Fioravanti."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/aug/07/italian-official-rebuked-for-proclaiming-innocence-of-bologna-terrorists"
+    ]
+  },
+  {
+    "id": "gb-lockerbie-pan-am-103-1988",
+    "place": "gb-lockerbie-pan-am-103-1988-city",
+    "years": [
+      1988
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na lot Pan Am 103 nad Lockerbie",
+        "summary": "W katastrofie samolotu nad Szkocją zginęło 270 osób, w tym mieszkańcy Lockerbie. W styczniu 2021 r. sąd apelacyjny w Edynburgu odrzucił próbę podważenia wyroku skazującego Abdelbaseta al-Megrahiego."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2021/jan/15/megrahi-family-to-appeal-to-uk-supreme-court-over-lockerbie-conviction"
+    ]
+  },
+  {
+    "id": "tn-tunis-bardo-2015",
+    "place": "tn-tunis-bardo-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach w Muzeum Bardo w Tunisie",
+        "summary": "W marcowym ataku na muzeum zginęło 21 zagranicznych turystów i tunezyjski ochroniarz. W 2019 r. tunezyjska prokuratura poinformowała o trzech wyrokach dożywocia za zabójstwa w Bardo."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2019/feb/09/seven-jailed-2015-tunisia-terror-attacks"
+    ]
+  },
+  {
+    "id": "gb-finsbury-park-osborne-2017",
+    "place": "gb-finsbury-park-osborne-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na muzułmanów w Finsbury Park",
+        "summary": "W czerwcu w północnym Londynie zginął Makram Ali. Sąd uznał Darrena Osborne’a za winnego jego zabójstwa i usiłowania zabójstwa innych osób. W 2018 r. skazał go na dożywocie z minimalnym okresem 43 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2018/feb/02/finsbury-park-attack-darren-osborne-jailed"
+    ]
+  },
+  {
+    "id": "de-halle-balliet-2019",
+    "place": "de-halle-balliet-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak w Halle w święto Jom Kipur",
+        "summary": "9 października w Halle zginęły dwie osoby. Napastnik próbował zaatakować synagogę, w której zgromadzili się wierni. W grudniu 2020 r. niemiecki sąd skazał Stephana Ballieta na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/dec/21/halle-synagogue-attack-gunman-sentenced-life-prison-stephan-balliet"
+    ]
+  },
+  {
+    "id": "es-barcelona-cambrils-17a-2017",
+    "place": "es-barcelona-cambrils-17a-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamachy w Barcelonie i Cambrils",
+        "summary": "17 sierpnia doszło do ataku na pieszych na La Rambla. Następnego dnia zaatakowano ludzi w Cambrils. Łącznie zginęło 16 osób. W maju 2021 r. sąd Audiencia Nacional skazał trzech mężczyzn za pomoc sprawcom."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2021/may/27/three-men-jailed-over-2017-catalonia-terror-attacks"
+    ]
+  },
+  {
+    "id": "fr-charlie-hebdo-hyper-cacher-2015",
+    "place": "fr-charlie-hebdo-hyper-cacher-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na redakcję „Charlie Hebdo” i powiązane zamachy",
+        "summary": "7 stycznia zaatakowano redakcję tygodnika. W ciągu trzech dni w Paryżu i okolicach zginęło 17 osób, w tym ofiary ataku na sklep Hyper Cacher. W grudniu 2020 r. sąd skazał 14 osób za różne przestępstwa związane z zamachami."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2020/dec/16/charlie-hebdo-trial-french-court-convicts-14-over-2015-terror-attacks"
+    ]
+  },
+  {
+    "id": "gb-reading-forbury-saadallah-2020",
+    "place": "gb-reading-forbury-saadallah-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo trzech mężczyzn w parku w Reading",
+        "summary": "W czerwcu w parku zginęło trzech mężczyzn. Khairi Saadallah przyznał się do trzech zabójstw i trzech usiłowań zabójstwa. W styczniu 2021 r. sąd orzekł dożywocie bez możliwości warunkowego zwolnienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2021/jan/11/reading-attacker-khairi-saadallah-given-whole-life-prison-sentence"
+    ],
+    "statusNote": {
+      "pl": "Po ataku w Forbury Gardens pamięć ofiar uczczono minutą ciszy."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2020/jun/22/reading-terror-attack-minutes-silence-to-be-held-in-memory-of-victims"
+    ]
+  },
+  {
+    "id": "us-boston-marathon-tsarnaev-2013",
+    "place": "us-boston-marathon-tsarnaev-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach podczas maratonu w Bostonie",
+        "summary": "W zamachu zginęły trzy osoby, a ponad 260 zostało rannych. W czerwcu 2015 r. sąd federalny w Bostonie skazał Dżochara Carnajewa na karę śmierci."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ma/pr/judge-imposes-death-sentence-boston-marathon-bomber"
+    ],
+    "statusNote": {
+      "pl": "W marcu 2022 r. Sąd Najwyższy USA przywrócił karę śmierci orzeczoną wobec Dzhokhara Tsarnaeva."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/us-news/2022/mar/04/boston-marathon-bomber-death-sentence-supreme-court-dzhokhar-tsarnaev"
+    ]
+  },
+  {
+    "id": "us-el-paso-walmart-crusius-2019",
+    "place": "us-el-paso-walmart-crusius-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo 23 osób w sklepie w El Paso",
+        "summary": "3 sierpnia w sklepie Walmart zginęły 23 osoby, a 22 zostały ranne. Patrick Crusius przyznał się m.in. do przestępstw z nienawiści. W lipcu 2023 r. sąd federalny wymierzył mu 90 następujących po sobie kar dożywocia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-90-consecutive-life-sentences-mass-shooting-el-paso"
+    ]
+  },
+  {
+    "id": "us-oklahoma-city-mcveigh-1995",
+    "place": "us-oklahoma-city-mcveigh-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "terrorism",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na budynek federalny w Oklahoma City",
+        "summary": "W zamachu na budynek im. Alfreda P. Murraha zginęło 168 osób. W 1997 r. ława przysięgłych w Denver zdecydowała o karze śmierci dla Timothy’ego McVeigha. Wyrok wykonano w czerwcu 2001 r."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2001/jun/11/mcveigh.usa"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 1738,
+  "count": 1758,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1472,6 +1472,19 @@
       ]
     },
     {
+      "id": "be-bruxelles-zaventem-maelbeek-2016",
+      "place": "be-bruxelles-zaventem-maelbeek-2016-city",
+      "country": "BE",
+      "years": [
+        2016
+      ],
+      "title": "Zamachy na lotnisku i w brukselskim metrze",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/sep/16/eight-men-sentenced-over-2016-brussels-bombings-ending-belgiums-largest-ever-criminal-trial"
+      ]
+    },
+    {
       "id": "beverley-allitt",
       "place": "gb-beverley-allitt",
       "country": "GB",
@@ -2343,6 +2356,19 @@
       "source": [
         "RCMP Nowa Szkocja",
         "https://rcmp.ca/en/nova-scotia/news/2026/05/4353039"
+      ]
+    },
+    {
+      "id": "ca-quebec-bissonnette-2017",
+      "place": "ca-quebec-bissonnette-2017-city",
+      "country": "CA",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo sześciu wiernych w meczecie w Quebecu",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2019/feb/08/canada-mosque-alexandre-bissonnette-sentence-life-attacker"
       ]
     },
     {
@@ -4080,6 +4106,19 @@
       ]
     },
     {
+      "id": "de-halle-balliet-2019",
+      "place": "de-halle-balliet-2019-city",
+      "country": "DE",
+      "years": [
+        2019
+      ],
+      "title": "Atak w Halle w święto Jom Kipur",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2020/dec/21/halle-synagogue-attack-gunman-sentenced-life-prison-stephan-balliet"
+      ]
+    },
+    {
       "id": "de-heidenheim-maria-boegerl-2010",
       "place": "de-heidenheim-brenz",
       "country": "DE",
@@ -4845,6 +4884,19 @@
       ]
     },
     {
+      "id": "es-barcelona-cambrils-17a-2017",
+      "place": "es-barcelona-cambrils-17a-2017-city",
+      "country": "ES",
+      "years": [
+        2017
+      ],
+      "title": "Zamachy w Barcelonie i Cambrils",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2021/may/27/three-men-jailed-over-2017-catalonia-terror-attacks"
+      ]
+    },
+    {
       "id": "es-candelaria-anna-olivia-2021",
       "place": "es-candelaria",
       "country": "ES",
@@ -5064,6 +5116,19 @@
       "source": [
         "El País",
         "https://elpais.com/sociedad/2021-12-10/prision-permanente-revisable-para-bernardo-montoya-por-la-violacion-y-asesinato-de-laura-luelmo.html?outputType=amp"
+      ]
+    },
+    {
+      "id": "es-madrid-atocha-11m-2004",
+      "place": "es-madrid-atocha-11m-2004-city",
+      "country": "ES",
+      "years": [
+        2004
+      ],
+      "title": "11-M. Zamachy w madryckich pociągach",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2008/jul/17/spain.terrorism"
       ]
     },
     {
@@ -5484,6 +5549,19 @@
       ]
     },
     {
+      "id": "fr-charlie-hebdo-hyper-cacher-2015",
+      "place": "fr-charlie-hebdo-hyper-cacher-2015-city",
+      "country": "FR",
+      "years": [
+        2015
+      ],
+      "title": "Atak na redakcję „Charlie Hebdo” i powiązane zamachy",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2020/dec/16/charlie-hebdo-trial-french-court-convicts-14-over-2015-terror-attacks"
+      ]
+    },
+    {
       "id": "fr-corsica-erignac-1998",
       "place": "fr-corsica-erignac-1998-place",
       "country": "FR",
@@ -5533,6 +5611,32 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/business/2010/oct/05/jerome-kerviel-jail-sentence"
+      ]
+    },
+    {
+      "id": "fr-nice-promenade-2016",
+      "place": "fr-nice-promenade-2016-city",
+      "country": "FR",
+      "years": [
+        2016
+      ],
+      "title": "Zamach na promenadzie w Nicei",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2022/dec/13/bastille-day-terror-attack-trial"
+      ]
+    },
+    {
+      "id": "fr-paris-bataclan-novembre-2015",
+      "place": "fr-paris-bataclan-novembre-2015-city",
+      "country": "FR",
+      "years": [
+        2015
+      ],
+      "title": "Zamachy w Paryżu i Saint-Denis 13 listopada",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2022/jun/29/paris-attacker-salah-abdeslam-found-guilty-of-and-terrorism"
       ]
     },
     {
@@ -5779,6 +5883,19 @@
       ]
     },
     {
+      "id": "gb-finsbury-park-osborne-2017",
+      "place": "gb-finsbury-park-osborne-2017-city",
+      "country": "GB",
+      "years": [
+        2017
+      ],
+      "title": "Atak na muzułmanów w Finsbury Park",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2018/feb/02/finsbury-park-attack-darren-osborne-jailed"
+      ]
+    },
+    {
       "id": "gb-goya-bunton-1961",
       "place": "gb-goya-bunton-1961-city",
       "country": "GB",
@@ -5883,6 +6000,32 @@
       ]
     },
     {
+      "id": "gb-lockerbie-pan-am-103-1988",
+      "place": "gb-lockerbie-pan-am-103-1988-city",
+      "country": "GB",
+      "years": [
+        1988
+      ],
+      "title": "Zamach na lot Pan Am 103 nad Lockerbie",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2021/jan/15/megrahi-family-to-appeal-to-uk-supreme-court-over-lockerbie-conviction"
+      ]
+    },
+    {
+      "id": "gb-manchester-arena-abedi-2017",
+      "place": "gb-manchester-arena-abedi-2017-city",
+      "country": "GB",
+      "years": [
+        2017
+      ],
+      "title": "Zamach po koncercie w Manchester Arena",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2020/aug/20/manchester-arena-bombing-hashem-abedi-jailed-for-at-least-55-years"
+      ]
+    },
+    {
       "id": "gb-martin-ohagan-2001",
       "place": "gb-martin-ohagan-2001-city",
       "country": "GB",
@@ -5919,6 +6062,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk-news/live/2023/apr/03/olivia-pratt-korbel-killer-thomas-cashman-sentencing-latest-updates"
+      ]
+    },
+    {
+      "id": "gb-reading-forbury-saadallah-2020",
+      "place": "gb-reading-forbury-saadallah-2020-city",
+      "country": "GB",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo trzech mężczyzn w parku w Reading",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2021/jan/11/reading-attacker-khairi-saadallah-given-whole-life-prison-sentence"
       ]
     },
     {
@@ -7038,6 +7194,19 @@
       ]
     },
     {
+      "id": "id-bali-kuta-sari-club-2002",
+      "place": "id-bali-kuta-sari-club-2002-city",
+      "country": "ID",
+      "years": [
+        2002
+      ],
+      "title": "Zamachy w klubach na Bali",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2008/nov/09/bali-bombings-islamic-terrorists-executed"
+      ]
+    },
+    {
       "id": "id-jakarta-mirna-salihin-2016",
       "place": "id-jakarta",
       "country": "ID",
@@ -7220,6 +7389,19 @@
       "source": [
         "The Indian Express – odzyskanie zabytków w Hajdarabadzie",
         "https://indianexpress.com/article/india/hyderabad-nizams-museum-theft-artefacts-recovered-two-arrested-5350633/"
+      ]
+    },
+    {
+      "id": "in-mumbai-kasab-2008",
+      "place": "in-mumbai-kasab-2008-city",
+      "country": "IN",
+      "years": [
+        2008
+      ],
+      "title": "Listopadowe zamachy w Mumbaju",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2012/nov/21/mumbai-terror-attacks-gunman-hanged"
       ]
     },
     {
@@ -8468,6 +8650,19 @@
       "source": [
         "RÚV",
         "https://www.ruv.is/english/2023-04-27-16-years-in-prison-for-bardavogur-murder"
+      ]
+    },
+    {
+      "id": "it-bologna-centrale-1980",
+      "place": "it-bologna-centrale-1980-city",
+      "country": "IT",
+      "years": [
+        1980
+      ],
+      "title": "Zamach na dworcu w Bolonii",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/aug/07/italian-official-rebuked-for-proclaiming-innocence-of-bologna-terrorists"
       ]
     },
     {
@@ -12654,6 +12849,19 @@
       "source": [
         "Policja Nowej Zelandii",
         "https://www.police.govt.nz/stolenwanted/coldcase/2024/simon-buis-1980"
+      ]
+    },
+    {
+      "id": "nz-christchurch-mosques-2019",
+      "place": "nz-christchurch-mosques-2019-city",
+      "country": "NZ",
+      "years": [
+        2019
+      ],
+      "title": "Ataki na dwa meczety w Christchurch",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2020/aug/27/christchurch-shooting-mosque-gunman-sentenced-to"
       ]
     },
     {
@@ -18810,6 +19018,19 @@
       ]
     },
     {
+      "id": "tn-tunis-bardo-2015",
+      "place": "tn-tunis-bardo-2015-city",
+      "country": "TN",
+      "years": [
+        2015
+      ],
+      "title": "Zamach w Muzeum Bardo w Tunisie",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2019/feb/09/seven-jailed-2015-tunisia-terror-attacks"
+      ]
+    },
+    {
       "id": "to-kali-fungavaka-2012",
       "place": "to-kali-fungavaka-2012-city",
       "country": "TO",
@@ -19492,6 +19713,19 @@
       ]
     },
     {
+      "id": "us-boston-marathon-tsarnaev-2013",
+      "place": "us-boston-marathon-tsarnaev-2013-city",
+      "country": "US",
+      "years": [
+        2013
+      ],
+      "title": "Zamach podczas maratonu w Bostonie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ma/pr/judge-imposes-death-sentence-boston-marathon-bomber"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -19502,6 +19736,19 @@
       "source": [
         "Archiwa Narodowe USA – zamach w Dallas",
         "https://www.archives.gov/publications/prologue/2017/fall/jfk-records"
+      ]
+    },
+    {
+      "id": "us-el-paso-walmart-crusius-2019",
+      "place": "us-el-paso-walmart-crusius-2019-city",
+      "country": "US",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo 23 osób w sklepie w El Paso",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-90-consecutive-life-sentences-mass-shooting-el-paso"
       ]
     },
     {
@@ -19736,6 +19983,19 @@
       "source": [
         "HISTORY – zabójstwo Johna Lennona i wyrok",
         "https://www.history.com/this-day-in-history/August-24/john-lennons-killer-sentenced"
+      ]
+    },
+    {
+      "id": "us-oklahoma-city-mcveigh-1995",
+      "place": "us-oklahoma-city-mcveigh-1995-city",
+      "country": "US",
+      "years": [
+        1995
+      ],
+      "title": "Zamach na budynek federalny w Oklahoma City",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2001/jun/11/mcveigh.usa"
       ]
     },
     {
