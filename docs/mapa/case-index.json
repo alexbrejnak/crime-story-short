@@ -1,5 +1,5 @@
 {
-  "count": 1547,
+  "count": 1550,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4831,6 +4831,45 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Fundusz_Obs%C5%82ugi_Zad%C5%82u%C5%BCenia_Zagranicznego"
+      ]
+    },
+    {
+      "id": "ga-egniga-2003",
+      "place": "ga-egniga-2003-place",
+      "country": "GA",
+      "years": [
+        2003
+      ],
+      "title": "Tajemnicza śmierć Serge’a Egnigi",
+      "source": [
+        "Gabonreview",
+        "https://www.gabonreview.com/ces-assassinats-jamais-elucides/"
+      ]
+    },
+    {
+      "id": "ga-mabicka-2015",
+      "place": "ga-mabicka-2015-place",
+      "country": "GA",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo Joeffrida Mabicki Mboyiego",
+      "source": [
+        "Gabon Media Time",
+        "https://gabonmediatime.com/libreville-condamne-a-30-ans-demprisonnement-pour-avoir-maquille-son-crime-en-suicide/"
+      ]
+    },
+    {
+      "id": "ga-yogno-2013",
+      "place": "ga-yogno-2013-place",
+      "country": "GA",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo Amadou Yogno",
+      "source": [
+        "Gabonreview",
+        "https://www.gabonreview.com/ces-assassinats-jamais-elucides/"
       ]
     },
     {
