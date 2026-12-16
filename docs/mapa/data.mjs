@@ -23,7 +23,7 @@ import { puertoRicoCases, puertoRicoPlaces } from './cases-puerto-rico.mjs?v=202
 import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
 import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=pl-20261215-2019';
 import {worldReports} from './news-world.mjs?v=20261216-1';
-import { internationalCases, internationalPlaces } from './cases-world.mjs?v=cape-verde-20261215-1797369775';
+import { internationalCases, internationalPlaces } from './cases-world.mjs?v=20261216-orlandi';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=case-review-6';
 
 export const catalog = {
