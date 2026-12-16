@@ -1,5 +1,5 @@
 {
-  "count": 1519,
+  "count": 1522,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4175,6 +4175,32 @@
       ]
     },
     {
+      "id": "es-ibiza-christmas-2017",
+      "place": "es-ibiza-christmas-2017-place",
+      "country": "ES",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo młodego mężczyzny w Boże Narodzenie",
+      "source": [
+        "Europa Press",
+        "https://www.europapress.es/illes-balears/noticia-condenan-22-anos-carcel-acusado-asesinato-joven-ibiza-navidad-2017-20190416171849.html"
+      ]
+    },
+    {
+      "id": "es-ibiza-figueretes-2017",
+      "place": "es-ibiza-figueretes-2017-place",
+      "country": "ES",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo kobiety w Ses Figueretes",
+      "source": [
+        "Periódico de Ibiza",
+        "https://www.periodicodeibiza.es/sucesos/ultimas/2019/06/14/1087733/audiencia-condena-ocho-anos-prision-autor-confeso-del-crimen-mujer-ibiza.html"
+      ]
+    },
+    {
       "id": "es-la-laguna-damaso-rodriguez-martin-1981",
       "place": "es-la-laguna",
       "country": "ES",
@@ -4603,6 +4629,19 @@
       "source": [
         "Espacio Angular, reportaż oparty na archiwum Penguin News",
         "https://espacioangular.org/historias-de-criminales-y-detectives-en-malvinas/"
+      ]
+    },
+    {
+      "id": "fr-corsica-erignac-1998",
+      "place": "fr-corsica-erignac-1998-place",
+      "country": "FR",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo prefekta Claude’a Érignaca",
+      "source": [
+        "Europejski Trybunał Praw Człowieka",
+        "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-5571538-7028103&library=ECHR"
       ]
     },
     {
