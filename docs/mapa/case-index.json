@@ -1,5 +1,5 @@
 {
-  "count": 1400,
+  "count": 1402,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -11681,6 +11681,32 @@
       "source": [
         "Prokuratura Okręgowa w Łodzi",
         "https://www.gov.pl/web/po-lodz/akt-oskarzenia-w-sprawie-rozboju-z-uzyciem-noza-w-taksowce"
+      ]
+    },
+    {
+      "id": "rs-curuvija-1999",
+      "place": "rs-belgrade-curuvija",
+      "country": "RS",
+      "years": [
+        1999
+      ],
+      "title": "Zabójstwo Slavka Ćuruviji",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/slavko-curuvija/"
+      ]
+    },
+    {
+      "id": "rs-pantic-2001",
+      "place": "rs-jagodina-pantic",
+      "country": "RS",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Milana Panticia",
+      "source": [
+        "ANEM",
+        "https://anem.org.rs/en/strane/nekaznjivost-napada-na-novinare-u-srbiji-od-111-predmeta-samo-tri-sa-osudujucim-presudama"
       ]
     },
     {
