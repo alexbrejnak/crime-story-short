@@ -1,5 +1,5 @@
 {
-  "count": 1513,
+  "count": 1517,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -4251,6 +4251,58 @@
       "source": [
         "El País – wyrok",
         "https://elpais.com/politica/2017/11/27/actualidad/1511796299_738278.html"
+      ]
+    },
+    {
+      "id": "es-mallorca-cotoner-2016",
+      "place": "es-mallorca-cotoner-2016-place",
+      "country": "ES",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo kobiety w Son Cotoner",
+      "source": [
+        "Europa Press",
+        "https://www.europapress.es/illes-balears/noticia-jurado-declara-culpable-asesinato-hombre-estrangulo-mujer-palma-2016-20180427132909.html"
+      ]
+    },
+    {
+      "id": "es-mallorca-hichou-2006",
+      "place": "es-mallorca-hichou-2006-place",
+      "country": "ES",
+      "years": [
+        2006
+      ],
+      "title": "Zabójstwo Noury Hichou",
+      "source": [
+        "Europa Press",
+        "https://www.europapress.es/nacional/noticia-condenado-19-anos-prision-hombre-asesino-pareja-cuchilladas-palma-mallorca-2006-20080417151131.html"
+      ]
+    },
+    {
+      "id": "es-mallorca-pastilla-2024",
+      "place": "es-mallorca-pastilla-2024-place",
+      "country": "ES",
+      "years": [
+        2024
+      ],
+      "title": "Zabójstwo kobiety w Can Pastilla",
+      "source": [
+        "Cadena SER / Europa Press",
+        "https://cadenaser.com/baleares/2026/10/31/condenado-a-25-anos-de-prision-el-hombre-que-asesino-a-su-pareja-en-palma-en-presencia-de-su-bebe-radio-mallorca/"
+      ]
+    },
+    {
+      "id": "es-mallorca-playa-2023",
+      "place": "es-mallorca-playa-2023-place",
+      "country": "ES",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo 33-letniego mężczyzny w Playa de Palma",
+      "source": [
+        "Cadena SER",
+        "https://cadenaser.com/baleares/2025/03/27/condenado-a-18-anos-de-carcel-por-asesinar-a-punaladas-a-un-hombre-en-playa-de-palma-radio-mallorca/"
       ]
     },
     {
