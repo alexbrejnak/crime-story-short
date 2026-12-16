@@ -1,5 +1,5 @@
 {
-  "count": 1451,
+  "count": 1471,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1276,6 +1276,19 @@
       ]
     },
     {
+      "id": "bi-ndadaye-1993",
+      "place": "bi-ndadaye-1993-city",
+      "country": "BI",
+      "years": [
+        1993
+      ],
+      "title": "Zabójstwo prezydenta Burundi",
+      "source": [
+        "ONZ",
+        "https://cdn.un.org/unyearbook/yun/pdf/1993/1993_273.pdf#page=1"
+      ]
+    },
+    {
       "id": "bialystok-rozboj-lipiec-2025",
       "place": "pl-bialystok",
       "country": "PL",
@@ -1692,6 +1705,19 @@
       ]
     },
     {
+      "id": "bs-anthony-petit-2021",
+      "place": "bs-anthony-petit-2021-city",
+      "country": "BS",
+      "years": [
+        2021
+      ],
+      "title": "Śmierć Anthony’ego Petita na wyspie Eleuthera",
+      "source": [
+        "The Tribune",
+        "https://www.tribune242.com/news/2026/dec/10/murder-accused-acquitted-as-witness-evidence-falls-short/"
+      ]
+    },
+    {
       "id": "bukowno-atak-w-lesie-2026",
       "place": "pl-bukowno-olkuski",
       "country": "PL",
@@ -1702,6 +1728,19 @@
       "source": [
         "Prokuratura Okręgowa w Krakowie",
         "https://www.gov.pl/web/po-krakow/tymczasowe-aresztowanie-podejrzanego-o-zabojstwo-i-usilowanie-zabojstwa-w-bukownie-dokonane-przy-uzyciu-broni-czarnoprochowej"
+      ]
+    },
+    {
+      "id": "bw-montshiwa-2015",
+      "place": "bw-montshiwa-2015-city",
+      "country": "BW",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo Michaela Montshiwy",
+      "source": [
+        "Mmegi",
+        "https://www.mmegi.bw/ampArticle/185422"
       ]
     },
     {
@@ -1949,6 +1988,19 @@
       "source": [
         "La Jornada",
         "https://web.jornada.com.mx/2012/12/13/estados/034n3est"
+      ]
+    },
+    {
+      "id": "cf-sibut-reporters-2018",
+      "place": "cf-sibut-reporters-2018-city",
+      "country": "CF",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo trzech rosyjskich dziennikarzy",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/orkhan-dzhemal/"
       ]
     },
     {
@@ -3013,6 +3065,19 @@
       "source": [
         "Expresso das Ilhas",
         "https://expressodasilhas.cv/pais/2014/03/15/zezinho-catana-condenado-a-pena-maxima-e-yara-alfama-a-10-anos-de-prisao/41676"
+      ]
+    },
+    {
+      "id": "cy-hadjicostis-2010",
+      "place": "cy-hadjicostis-2010-city",
+      "country": "CY",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Andisa Hadjicostisa",
+      "source": [
+        "Cyprus Mail",
+        "https://archive.cyprus-mail.com/2013/06/13/life-imprisonment-for-defendants-in-andis-murder/"
       ]
     },
     {
@@ -4241,6 +4306,19 @@
       ]
     },
     {
+      "id": "et-hachalu-hundessa-2020",
+      "place": "et-hachalu-hundessa-2020-city",
+      "country": "ET",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo Hachalu Hundessy",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/news/2020/6/30/ethiopian-singer-hachalu-hundessa-shot-dead-in-addis-ababa"
+      ]
+    },
+    {
       "id": "eugene-weidmann",
       "place": "fr-eugene-weidmann",
       "country": "FR",
@@ -4945,6 +5023,19 @@
       ]
     },
     {
+      "id": "gy-kaieteur-news-2006",
+      "place": "gy-kaieteur-news-2006-city",
+      "country": "GY",
+      "years": [
+        2006
+      ],
+      "title": "Zabójstwo pięciu pracowników drukarni",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2007/02/attacks-on-the-press-2006-snapshotsattacks-develop/"
+      ]
+    },
+    {
       "id": "hans-van-zon",
       "place": "nl-hans-van-zon",
       "country": "NL",
@@ -5511,20 +5602,6 @@
       ]
     },
     {
-      "id": "int-9hJmn7fUTRU",
-      "place": "us-clemmons",
-      "country": "US",
-      "years": [
-        2009,
-        2014
-      ],
-      "title": "Sprawa Pazuzu Algarada",
-      "source": [
-        "Associated Press / FOX – sprawa z Clemmons",
-        "https://www.fox5dc.com/news/man-charged-in-2-deaths-in-clemmons-found-dead-in-prison.amp"
-      ]
-    },
-    {
       "id": "int-9Nqkuvafloc",
       "place": "us-salt-lake-city",
       "country": "US",
@@ -5536,6 +5613,20 @@
       "source": [
         "FBI i prokuratura federalna – wyrok w sprawie Smart",
         "https://archives.fbi.gov/archives/saltlakecity/press-releases/2011/slc052511a.htm"
+      ]
+    },
+    {
+      "id": "int-9hJmn7fUTRU",
+      "place": "us-clemmons",
+      "country": "US",
+      "years": [
+        2009,
+        2014
+      ],
+      "title": "Sprawa Pazuzu Algarada",
+      "source": [
+        "Associated Press / FOX – sprawa z Clemmons",
+        "https://www.fox5dc.com/news/man-charged-in-2-deaths-in-clemmons-found-dead-in-prison.amp"
       ]
     },
     {
@@ -5553,45 +5644,6 @@
       ]
     },
     {
-      "id": "int-a3NfNl48SMg",
-      "place": "ch-seewen",
-      "country": "CH",
-      "years": [
-        1976
-      ],
-      "title": "Zabójstwo pięciu osób w Seewen",
-      "source": [
-        "Prokuratura kantonu Solura – komunikat w sprawie Seewen",
-        "https://so.ch/fileadmin/internet/bjd/bjd-stawa/pdf/Medienmitteilung/2013/Medienmitteilung_27_11_2013.pdf"
-      ]
-    },
-    {
-      "id": "int-ab1p3OMMinc",
-      "place": "us-savona",
-      "country": "US",
-      "years": [
-        1993
-      ],
-      "title": "Zabójstwo Derricka Robiego",
-      "source": [
-        "Spectrum News – lokalizacja, wyrok i dalsze decyzje",
-        "https://spectrumlocalnews.com/product-pages/nyc/public-safety/2021/11/17/-i-would-say-i-m-sorry----parole-eligible-steuben-county-child-killer-eric-smith-says"
-      ]
-    },
-    {
-      "id": "int-afwF0OiovvI",
-      "place": "gb-stoke-on-trent",
-      "country": "GB",
-      "years": [
-        2008
-      ],
-      "title": "Zabójstwo Glenna Hollinsheada",
-      "source": [
-        "RTÉ – lokalizacja i wyrok",
-        "https://www.rte.ie/news/2009/1126/124703-erikssons/"
-      ]
-    },
-    {
       "id": "int-ASf7wTqYgjQ",
       "place": "at-graz",
       "country": "AT",
@@ -5602,19 +5654,6 @@
       "source": [
         "Austriackie MSW – proces i wyrok",
         "https://www.bmi.gv.at/magazin/2024_03_04/30_true_crime.html"
-      ]
-    },
-    {
-      "id": "int-bWVpJa6npMc",
-      "place": "ua-zhytomyr",
-      "country": "UA",
-      "years": [
-        1999
-      ],
-      "title": "Proces Anatolija Onoprijenki",
-      "source": [
-        "The Day – wyrok sądu w Żytomierzu",
-        "https://old.day.kyiv.ua/en/article/day-after-day/what-will-president-do"
       ]
     },
     {
@@ -5629,19 +5668,6 @@
       "source": [
         "North State Public Radio – lokalizacja i wyrok",
         "https://www.mynspr.org/2015-04-17/red-bluff-man-who-held-girl-in-a-box-denied-parole"
-      ]
-    },
-    {
-      "id": "int-cmPJAGpzfYE",
-      "place": "us-chicago",
-      "country": "US",
-      "years": [
-        1982
-      ],
-      "title": "Sprawa grupy Robina Gechta",
-      "source": [
-        "Sąd apelacyjny Illinois – People v. Gecht",
-        "https://www.illinoiscourts.gov/Resources/63a74182-9c74-49ab-bf91-97185f6d292c/1063487.pdf"
       ]
     },
     {
@@ -5671,46 +5697,6 @@
       ]
     },
     {
-      "id": "int-d6OJ1Ag3luk",
-      "place": "at-amstetten",
-      "country": "AT",
-      "years": [
-        1984,
-        2008
-      ],
-      "title": "Uwięzienie Elisabeth Fritzl",
-      "source": [
-        "ORF – chronologia sprawy z Amstetten",
-        "https://noe.orf.at/stories/3242103/"
-      ]
-    },
-    {
-      "id": "int-d8f0k5Qtc1Y",
-      "place": "us-philadelphia",
-      "country": "US",
-      "years": [
-        1895
-      ],
-      "title": "Proces H.H. Holmesa za zabójstwo Benjamina Pitezela",
-      "source": [
-        "Biblioteka prawa UC Berkeley – akta procesu",
-        "https://lawcat.berkeley.edu/record/381875"
-      ]
-    },
-    {
-      "id": "int-d8HK8fxJDoY",
-      "place": "us-townsend",
-      "country": "US",
-      "years": [
-        1987
-      ],
-      "title": "Sprawa Daniela LaPlante’a",
-      "source": [
-        "Najwyższy Sąd Massachusetts – Commonwealth v. LaPlante",
-        "https://law.justia.com/cases/massachusetts/supreme-court/1993/416-mass-433-3.html"
-      ]
-    },
-    {
       "id": "int-D9ROIWxF8Xs",
       "place": "us-philadelphia",
       "country": "US",
@@ -5722,20 +5708,6 @@
       "source": [
         "FBI – federalna sprawa Kermita Gosnella",
         "https://archives.fbi.gov/archives/philadelphia/press-releases/2013/philadelphia-doctor-pleads-guilty-to-running-pill-mill"
-      ]
-    },
-    {
-      "id": "int-dgeFeRBj3UI",
-      "place": "us-cleveland",
-      "country": "US",
-      "years": [
-        2007,
-        2009
-      ],
-      "title": "Sprawa Anthony’ego Sowella",
-      "source": [
-        "Sąd Najwyższy Ohio – State v. Sowell",
-        "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-Ohio-8025.pdf"
       ]
     },
     {
@@ -5767,47 +5739,6 @@
       ]
     },
     {
-      "id": "int-Ek1UBZHkcbw",
-      "place": "at-vienna",
-      "country": "AT",
-      "years": [
-        2008,
-        2010
-      ],
-      "title": "Sprawa Estibaliz Carranzy",
-      "source": [
-        "Kurier – chronologia sprawy Carranzy",
-        "https://kurier.at/leben/eislady-estibaliz-carranza-ueber-ihre-neue-liebe-im-gefaengnis-er-ist-ein-psychopath/400111925"
-      ]
-    },
-    {
-      "id": "int-eMbfzPNQi98",
-      "place": "us-north-bend-wa",
-      "country": "US",
-      "years": [
-        2012
-      ],
-      "title": "Sprawa Petera Kellera",
-      "source": [
-        "ABC News – ustalenia policji i lokalizacja",
-        "https://abcnews.com/us/peter-keller-police-find-body-bunker-believed-alleged/story?id=16233994"
-      ]
-    },
-    {
-      "id": "int-eNY-JZW0TK8",
-      "place": "be-marcinelle",
-      "country": "BE",
-      "years": [
-        1995,
-        1996
-      ],
-      "title": "Sprawa Marca Dutroux",
-      "source": [
-        "The Brussels Times – przebieg sprawy",
-        "https://www.brusselstimes.com/belgium/181332/marc-dutroux-the-serial-killer-whose-crimes-changed-belgium/"
-      ]
-    },
-    {
       "id": "int-EWdurjJw44g",
       "place": "us-anchorage",
       "country": "US",
@@ -5822,30 +5753,17 @@
       ]
     },
     {
-      "id": "int-fDwXW64cGjE",
-      "place": "us-anchorage",
-      "country": "US",
+      "id": "int-Ek1UBZHkcbw",
+      "place": "at-vienna",
+      "country": "AT",
       "years": [
-        2011,
-        2012
+        2008,
+        2010
       ],
-      "title": "Sprawa Israela Keyesa i uprowadzenie Samanthy Koenig",
+      "title": "Sprawa Estibaliz Carranzy",
       "source": [
-        "FBI – ustalenia w sprawie Israela Keyesa",
-        "https://www.fbi.gov/news/stories/new-information-released-in-serial-killer-case"
-      ]
-    },
-    {
-      "id": "int-Fvz-8wD8A7Y",
-      "place": "us-san-diego",
-      "country": "US",
-      "years": [
-        1978
-      ],
-      "title": "Sprawa Mary Vincent",
-      "source": [
-        "Raport kalifornijski w archiwum Departamentu Sprawiedliwości USA",
-        "https://www.ojp.gov/pdffiles1/Digitization/113523NCJRS.pdf#page=6"
+        "Kurier – chronologia sprawy Carranzy",
+        "https://kurier.at/leben/eislady-estibaliz-carranza-ueber-ihre-neue-liebe-im-gefaengnis-er-ist-ein-psychopath/400111925"
       ]
     },
     {
@@ -5859,6 +5777,19 @@
       "source": [
         "Sąd Najwyższy Nowej Południowej Walii – Regina v. Knight",
         "https://www.leaplegalsoftware.com/au/area-of-law/criminal/nsw/case-notes/post/regina-v-knight-2001-nswsc-1011-revised-29"
+      ]
+    },
+    {
+      "id": "int-Fvz-8wD8A7Y",
+      "place": "us-san-diego",
+      "country": "US",
+      "years": [
+        1978
+      ],
+      "title": "Sprawa Mary Vincent",
+      "source": [
+        "Raport kalifornijski w archiwum Departamentu Sprawiedliwości USA",
+        "https://www.ojp.gov/pdffiles1/Digitization/113523NCJRS.pdf#page=6"
       ]
     },
     {
@@ -5901,19 +5832,6 @@
       ]
     },
     {
-      "id": "int-hvc-609cBXc",
-      "place": "jp-zama",
-      "country": "JP",
-      "years": [
-        2017
-      ],
-      "title": "Zabójstwa w Zama",
-      "source": [
-        "Nippon.com – lokalizacja i wynik postępowania",
-        "https://www.nippon.com/en/japan-data/h02460/hanging-of-zama-killer-is-japan%E2%80%99s-first-execution-since-2022.html"
-      ]
-    },
-    {
       "id": "int-IL0olrgRP0w",
       "place": "us-fort-wayne",
       "country": "US",
@@ -5924,19 +5842,6 @@
       "source": [
         "WFYI – ustalenia śledczych w sprawie April Tinsley",
         "https://www.wfyi.org/public-affairs/2018-07-15/arrest-made-in-april-tinsley-homicide-case"
-      ]
-    },
-    {
-      "id": "int-iXRoOroodZ0",
-      "place": "gb-newcastle",
-      "country": "GB",
-      "years": [
-        1968
-      ],
-      "title": "Sprawa Mary Bell",
-      "source": [
-        "The Guardian – archiwalna relacja z wyroku",
-        "https://www.theguardian.com/uk/1968/dec/18/ukcrime.childprotection"
       ]
     },
     {
@@ -5954,19 +5859,6 @@
       ]
     },
     {
-      "id": "int-jdIMQNhmBxE",
-      "place": "gb-muswell-hill",
-      "country": "GB",
-      "years": [
-        1983
-      ],
-      "title": "Sprawa Dennisa Nilsena",
-      "source": [
-        "BBC – relacja o wyroku w sprawie Nilsena",
-        "https://www.youtube.com/watch?v=0QQsTJuQrq0"
-      ]
-    },
-    {
       "id": "int-JmNqG8D4xFQ",
       "place": "us-decatur-ga",
       "country": "US",
@@ -5980,29 +5872,386 @@
       ]
     },
     {
-      "id": "int-mc51ECZStuM",
-      "place": "us-los-angeles",
+      "id": "int-N_bsgjfaETY",
+      "place": "us-cheshire-ct",
       "country": "US",
       "years": [
-        2014
+        2007
       ],
-      "title": "Sprawa Samuela Little’a",
+      "title": "Zabójstwa rodziny Petit",
       "source": [
-        "FBI – ustalenia w sprawie Samuela Little’a",
-        "https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619"
+        "Sąd Najwyższy Connecticut – State v. Komisarjevsky",
+        "https://law.justia.com/cases/connecticut/supreme-court/2021/sc18973.html"
       ]
     },
     {
-      "id": "int-mcPO90NxHuE",
-      "place": "ru-angarsk",
-      "country": "RU",
+      "id": "int-NzIxA6vXcSU",
+      "place": "us-dallas",
+      "country": "US",
+      "years": [
+        2013
+      ],
+      "title": "Sprawa Christophera Duntscha",
+      "source": [
+        "Sąd Apelacyjny Teksasu – Duntsch v. State",
+        "https://images.law.com/contrib/content/uploads/documents/401/14203/duntsch-majority.pdf"
+      ]
+    },
+    {
+      "id": "int-OOsGW99oi8c",
+      "place": "se-blomberg",
+      "country": "SE",
       "years": [
         2015
       ],
-      "title": "Sprawa Michaiła Popkowa",
+      "title": "Zabójstwo Lisy Holm",
       "source": [
-        "Interfax – wyrok za zabójstwa w obwodzie irkuckim",
-        "https://www.interfax-russia.ru/military/news_eng/237208"
+        "Sveriges Radio – lokalizacja i wyrok",
+        "https://www.sverigesradio.se/artikel/6304075"
+      ]
+    },
+    {
+      "id": "int-OYJeqLgPE6E",
+      "place": "ph-cagayan-de-oro",
+      "country": "PH",
+      "years": [
+        2018
+      ],
+      "title": "Sprawa Petera Scully’ego",
+      "source": [
+        "Sąd Najwyższy Filipin – decyzja w sprawie Scully’ego",
+        "https://sc.judiciary.gov.ph/sc-upholds-life-sentence-of-peter-scully-for-qualified-trafficking/"
+      ]
+    },
+    {
+      "id": "int-OrU0ptqPs0c",
+      "place": "mx-matamoros",
+      "country": "MX",
+      "years": [
+        1989
+      ],
+      "title": "Uprowadzenie Marka Kilroya",
+      "source": [
+        "The Washington Post – miejsce zaginięcia i ustalenia śledczych",
+        "https://www.washingtonpost.com/history/2023/03/09/matamoros-mexico-kidnapping-mark-kilroy/"
+      ]
+    },
+    {
+      "id": "int-Sehv7xMwepQ",
+      "place": "us-indianapolis",
+      "country": "US",
+      "years": [
+        1965
+      ],
+      "title": "Zabójstwo Sylvii Likens",
+      "source": [
+        "Encyclopedia of Indianapolis – sprawa Sylvii Likens",
+        "https://indyencyclopedia.org/sylvia-likens-murder-case/"
+      ]
+    },
+    {
+      "id": "int-SjY1B720h4A",
+      "place": "us-tampa",
+      "country": "US",
+      "years": [
+        1984
+      ],
+      "title": "Sprawa Bobby’ego Joe Longa",
+      "source": [
+        "Sąd Najwyższy Florydy – Long v. State",
+        "https://law.justia.com/cases/florida/supreme-court/2018/sc17-942.html"
+      ]
+    },
+    {
+      "id": "int-T8HQKEyVF-o",
+      "place": "us-elephant-butte",
+      "country": "US",
+      "years": [
+        1999
+      ],
+      "title": "Sprawa Davida Parkera Raya",
+      "source": [
+        "FBI – przebieg sprawy",
+        "https://www.fbi.gov/contact-us/field-offices/albuquerque/items-david-parker-ray"
+      ]
+    },
+    {
+      "id": "int-TFDDL5ywgqI",
+      "place": "us-clifton-park",
+      "country": "US",
+      "years": [
+        2015,
+        2017
+      ],
+      "title": "Sprawa NXIVM",
+      "source": [
+        "Departament Sprawiedliwości USA – zarzuty i lokalizacja",
+        "https://www.justice.gov/usao-edny/pr/founder-nxivm-purported-self-help-organization-and-five-others-charged-superseding"
+      ]
+    },
+    {
+      "id": "int-W7tRNsn9skk",
+      "place": "us-westfield-nj",
+      "country": "US",
+      "years": [
+        1971
+      ],
+      "title": "Zabójstwa rodziny Johna Lista",
+      "source": [
+        "Sąd apelacyjny New Jersey – State v. List",
+        "https://law.justia.com/cases/new-jersey/appellate-division-published/1993/270-n-j-super-169-1.html"
+      ]
+    },
+    {
+      "id": "int-XRtYiztNOzs",
+      "place": "ec-ambato",
+      "country": "EC",
+      "years": [
+        1980
+      ],
+      "title": "Pedro Alonso López – „Potwór z Andów”",
+      "source": [
+        "Universidad Internacional SEK – zatrzymanie w Ambato i śledztwo (PDF)",
+        "https://repositorio.uisek.edu.ec/bitstream/123456789/695/3/Donoso%20Gallegos%2C%20Ver%C3%B3nica#page=15"
+      ]
+    },
+    {
+      "id": "int-Y7cdv8S2A5k",
+      "place": "us-berkeley",
+      "country": "US",
+      "years": [
+        1974
+      ],
+      "title": "Uprowadzenie Patty Hearst",
+      "source": [
+        "FBI – śledztwo w sprawie Patty Hearst",
+        "https://www.fbi.gov/history/cases-and-criminals/patty-hearst"
+      ]
+    },
+    {
+      "id": "int-YoAHaLzY18k",
+      "place": "at-strasshof",
+      "country": "AT",
+      "years": [
+        1998,
+        2006
+      ],
+      "title": "Uprowadzenie Nataschy Kampusch",
+      "source": [
+        "ORF – sprawa Kampusch w Strasshof",
+        "https://noe.orf.at/stories/3366955/"
+      ]
+    },
+    {
+      "id": "int-Zn2Iqgt_zRo",
+      "place": "pk-lahore",
+      "country": "PK",
+      "years": [
+        1999
+      ],
+      "title": "Sprawa Javeda Iqbala",
+      "source": [
+        "Dawn – wyrok i dalszy przebieg sprawy",
+        "https://www.dawn.com/news/717"
+      ]
+    },
+    {
+      "id": "int-a3NfNl48SMg",
+      "place": "ch-seewen",
+      "country": "CH",
+      "years": [
+        1976
+      ],
+      "title": "Zabójstwo pięciu osób w Seewen",
+      "source": [
+        "Prokuratura kantonu Solura – komunikat w sprawie Seewen",
+        "https://so.ch/fileadmin/internet/bjd/bjd-stawa/pdf/Medienmitteilung/2013/Medienmitteilung_27_11_2013.pdf"
+      ]
+    },
+    {
+      "id": "int-ab1p3OMMinc",
+      "place": "us-savona",
+      "country": "US",
+      "years": [
+        1993
+      ],
+      "title": "Zabójstwo Derricka Robiego",
+      "source": [
+        "Spectrum News – lokalizacja, wyrok i dalsze decyzje",
+        "https://spectrumlocalnews.com/product-pages/nyc/public-safety/2021/11/17/-i-would-say-i-m-sorry----parole-eligible-steuben-county-child-killer-eric-smith-says"
+      ]
+    },
+    {
+      "id": "int-afwF0OiovvI",
+      "place": "gb-stoke-on-trent",
+      "country": "GB",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo Glenna Hollinsheada",
+      "source": [
+        "RTÉ – lokalizacja i wyrok",
+        "https://www.rte.ie/news/2009/1126/124703-erikssons/"
+      ]
+    },
+    {
+      "id": "int-bWVpJa6npMc",
+      "place": "ua-zhytomyr",
+      "country": "UA",
+      "years": [
+        1999
+      ],
+      "title": "Proces Anatolija Onoprijenki",
+      "source": [
+        "The Day – wyrok sądu w Żytomierzu",
+        "https://old.day.kyiv.ua/en/article/day-after-day/what-will-president-do"
+      ]
+    },
+    {
+      "id": "int-cmPJAGpzfYE",
+      "place": "us-chicago",
+      "country": "US",
+      "years": [
+        1982
+      ],
+      "title": "Sprawa grupy Robina Gechta",
+      "source": [
+        "Sąd apelacyjny Illinois – People v. Gecht",
+        "https://www.illinoiscourts.gov/Resources/63a74182-9c74-49ab-bf91-97185f6d292c/1063487.pdf"
+      ]
+    },
+    {
+      "id": "int-d6OJ1Ag3luk",
+      "place": "at-amstetten",
+      "country": "AT",
+      "years": [
+        1984,
+        2008
+      ],
+      "title": "Uwięzienie Elisabeth Fritzl",
+      "source": [
+        "ORF – chronologia sprawy z Amstetten",
+        "https://noe.orf.at/stories/3242103/"
+      ]
+    },
+    {
+      "id": "int-d8HK8fxJDoY",
+      "place": "us-townsend",
+      "country": "US",
+      "years": [
+        1987
+      ],
+      "title": "Sprawa Daniela LaPlante’a",
+      "source": [
+        "Najwyższy Sąd Massachusetts – Commonwealth v. LaPlante",
+        "https://law.justia.com/cases/massachusetts/supreme-court/1993/416-mass-433-3.html"
+      ]
+    },
+    {
+      "id": "int-d8f0k5Qtc1Y",
+      "place": "us-philadelphia",
+      "country": "US",
+      "years": [
+        1895
+      ],
+      "title": "Proces H.H. Holmesa za zabójstwo Benjamina Pitezela",
+      "source": [
+        "Biblioteka prawa UC Berkeley – akta procesu",
+        "https://lawcat.berkeley.edu/record/381875"
+      ]
+    },
+    {
+      "id": "int-dgeFeRBj3UI",
+      "place": "us-cleveland",
+      "country": "US",
+      "years": [
+        2007,
+        2009
+      ],
+      "title": "Sprawa Anthony’ego Sowella",
+      "source": [
+        "Sąd Najwyższy Ohio – State v. Sowell",
+        "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-Ohio-8025.pdf"
+      ]
+    },
+    {
+      "id": "int-eMbfzPNQi98",
+      "place": "us-north-bend-wa",
+      "country": "US",
+      "years": [
+        2012
+      ],
+      "title": "Sprawa Petera Kellera",
+      "source": [
+        "ABC News – ustalenia policji i lokalizacja",
+        "https://abcnews.com/us/peter-keller-police-find-body-bunker-believed-alleged/story?id=16233994"
+      ]
+    },
+    {
+      "id": "int-eNY-JZW0TK8",
+      "place": "be-marcinelle",
+      "country": "BE",
+      "years": [
+        1995,
+        1996
+      ],
+      "title": "Sprawa Marca Dutroux",
+      "source": [
+        "The Brussels Times – przebieg sprawy",
+        "https://www.brusselstimes.com/belgium/181332/marc-dutroux-the-serial-killer-whose-crimes-changed-belgium/"
+      ]
+    },
+    {
+      "id": "int-fDwXW64cGjE",
+      "place": "us-anchorage",
+      "country": "US",
+      "years": [
+        2011,
+        2012
+      ],
+      "title": "Sprawa Israela Keyesa i uprowadzenie Samanthy Koenig",
+      "source": [
+        "FBI – ustalenia w sprawie Israela Keyesa",
+        "https://www.fbi.gov/news/stories/new-information-released-in-serial-killer-case"
+      ]
+    },
+    {
+      "id": "int-hvc-609cBXc",
+      "place": "jp-zama",
+      "country": "JP",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwa w Zama",
+      "source": [
+        "Nippon.com – lokalizacja i wynik postępowania",
+        "https://www.nippon.com/en/japan-data/h02460/hanging-of-zama-killer-is-japan%E2%80%99s-first-execution-since-2022.html"
+      ]
+    },
+    {
+      "id": "int-iXRoOroodZ0",
+      "place": "gb-newcastle",
+      "country": "GB",
+      "years": [
+        1968
+      ],
+      "title": "Sprawa Mary Bell",
+      "source": [
+        "The Guardian – archiwalna relacja z wyroku",
+        "https://www.theguardian.com/uk/1968/dec/18/ukcrime.childprotection"
+      ]
+    },
+    {
+      "id": "int-jdIMQNhmBxE",
+      "place": "gb-muswell-hill",
+      "country": "GB",
+      "years": [
+        1983
+      ],
+      "title": "Sprawa Dennisa Nilsena",
+      "source": [
+        "BBC – relacja o wyroku w sprawie Nilsena",
+        "https://www.youtube.com/watch?v=0QQsTJuQrq0"
       ]
     },
     {
@@ -6033,16 +6282,29 @@
       ]
     },
     {
-      "id": "int-N_bsgjfaETY",
-      "place": "us-cheshire-ct",
+      "id": "int-mc51ECZStuM",
+      "place": "us-los-angeles",
       "country": "US",
       "years": [
-        2007
+        2014
       ],
-      "title": "Zabójstwa rodziny Petit",
+      "title": "Sprawa Samuela Little’a",
       "source": [
-        "Sąd Najwyższy Connecticut – State v. Komisarjevsky",
-        "https://law.justia.com/cases/connecticut/supreme-court/2021/sc18973.html"
+        "FBI – ustalenia w sprawie Samuela Little’a",
+        "https://www.fbi.gov/news/stories/samuel-little-most-prolific-serial-killer-in-us-history-100619"
+      ]
+    },
+    {
+      "id": "int-mcPO90NxHuE",
+      "place": "ru-angarsk",
+      "country": "RU",
+      "years": [
+        2015
+      ],
+      "title": "Sprawa Michaiła Popkowa",
+      "source": [
+        "Interfax – wyrok za zabójstwa w obwodzie irkuckim",
+        "https://www.interfax-russia.ru/military/news_eng/237208"
       ]
     },
     {
@@ -6057,58 +6319,6 @@
       "source": [
         "Library and Archives Canada – opracowanie sprawy",
         "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/002/MR71697.PDF"
-      ]
-    },
-    {
-      "id": "int-NzIxA6vXcSU",
-      "place": "us-dallas",
-      "country": "US",
-      "years": [
-        2013
-      ],
-      "title": "Sprawa Christophera Duntscha",
-      "source": [
-        "Sąd Apelacyjny Teksasu – Duntsch v. State",
-        "https://images.law.com/contrib/content/uploads/documents/401/14203/duntsch-majority.pdf"
-      ]
-    },
-    {
-      "id": "int-OOsGW99oi8c",
-      "place": "se-blomberg",
-      "country": "SE",
-      "years": [
-        2015
-      ],
-      "title": "Zabójstwo Lisy Holm",
-      "source": [
-        "Sveriges Radio – lokalizacja i wyrok",
-        "https://www.sverigesradio.se/artikel/6304075"
-      ]
-    },
-    {
-      "id": "int-OrU0ptqPs0c",
-      "place": "mx-matamoros",
-      "country": "MX",
-      "years": [
-        1989
-      ],
-      "title": "Uprowadzenie Marka Kilroya",
-      "source": [
-        "The Washington Post – miejsce zaginięcia i ustalenia śledczych",
-        "https://www.washingtonpost.com/history/2023/03/09/matamoros-mexico-kidnapping-mark-kilroy/"
-      ]
-    },
-    {
-      "id": "int-OYJeqLgPE6E",
-      "place": "ph-cagayan-de-oro",
-      "country": "PH",
-      "years": [
-        2018
-      ],
-      "title": "Sprawa Petera Scully’ego",
-      "source": [
-        "Sąd Najwyższy Filipin – decyzja w sprawie Scully’ego",
-        "https://sc.judiciary.gov.ph/sc-upholds-life-sentence-of-peter-scully-for-qualified-trafficking/"
       ]
     },
     {
@@ -6139,45 +6349,6 @@
       ]
     },
     {
-      "id": "int-Sehv7xMwepQ",
-      "place": "us-indianapolis",
-      "country": "US",
-      "years": [
-        1965
-      ],
-      "title": "Zabójstwo Sylvii Likens",
-      "source": [
-        "Encyclopedia of Indianapolis – sprawa Sylvii Likens",
-        "https://indyencyclopedia.org/sylvia-likens-murder-case/"
-      ]
-    },
-    {
-      "id": "int-siG2R0Y0Kx4",
-      "place": "us-slaughter",
-      "country": "US",
-      "years": [
-        2022
-      ],
-      "title": "Śmierć Lacey Fletcher",
-      "source": [
-        "WAFB – lokalizacja i wyrok",
-        "https://www.wafb.com/2024/03/20/parents-lacey-fletcher-sentenced-daughters-death/"
-      ]
-    },
-    {
-      "id": "int-SjY1B720h4A",
-      "place": "us-tampa",
-      "country": "US",
-      "years": [
-        1984
-      ],
-      "title": "Sprawa Bobby’ego Joe Longa",
-      "source": [
-        "Sąd Najwyższy Florydy – Long v. State",
-        "https://law.justia.com/cases/florida/supreme-court/2018/sc17-942.html"
-      ]
-    },
-    {
       "id": "int-sT9IMtFRYCw",
       "place": "us-hamilton-nj",
       "country": "US",
@@ -6191,30 +6362,16 @@
       ]
     },
     {
-      "id": "int-T8HQKEyVF-o",
-      "place": "us-elephant-butte",
+      "id": "int-siG2R0Y0Kx4",
+      "place": "us-slaughter",
       "country": "US",
       "years": [
-        1999
+        2022
       ],
-      "title": "Sprawa Davida Parkera Raya",
+      "title": "Śmierć Lacey Fletcher",
       "source": [
-        "FBI – przebieg sprawy",
-        "https://www.fbi.gov/contact-us/field-offices/albuquerque/items-david-parker-ray"
-      ]
-    },
-    {
-      "id": "int-TFDDL5ywgqI",
-      "place": "us-clifton-park",
-      "country": "US",
-      "years": [
-        2015,
-        2017
-      ],
-      "title": "Sprawa NXIVM",
-      "source": [
-        "Departament Sprawiedliwości USA – zarzuty i lokalizacja",
-        "https://www.justice.gov/usao-edny/pr/founder-nxivm-purported-self-help-organization-and-five-others-charged-superseding"
+        "WAFB – lokalizacja i wyrok",
+        "https://www.wafb.com/2024/03/20/parents-lacey-fletcher-sentenced-daughters-death/"
       ]
     },
     {
@@ -6297,32 +6454,6 @@
       ]
     },
     {
-      "id": "int-W7tRNsn9skk",
-      "place": "us-westfield-nj",
-      "country": "US",
-      "years": [
-        1971
-      ],
-      "title": "Zabójstwa rodziny Johna Lista",
-      "source": [
-        "Sąd apelacyjny New Jersey – State v. List",
-        "https://law.justia.com/cases/new-jersey/appellate-division-published/1993/270-n-j-super-169-1.html"
-      ]
-    },
-    {
-      "id": "int-XRtYiztNOzs",
-      "place": "ec-ambato",
-      "country": "EC",
-      "years": [
-        1980
-      ],
-      "title": "Pedro Alonso López – „Potwór z Andów”",
-      "source": [
-        "Universidad Internacional SEK – zatrzymanie w Ambato i śledztwo (PDF)",
-        "https://repositorio.uisek.edu.ec/bitstream/123456789/695/3/Donoso%20Gallegos%2C%20Ver%C3%B3nica#page=15"
-      ]
-    },
-    {
       "id": "int-xxiRSV6roeU",
       "place": "us-cleveland",
       "country": "US",
@@ -6334,19 +6465,6 @@
       "source": [
         "Prokuratura Generalna Ohio – sprawa uprowadzeń w Cleveland",
         "https://www.ohioattorneygeneral.gov/Media/News-Releases/May-2013/Attorney-General-DeWine-Announces-Results-of-Natio"
-      ]
-    },
-    {
-      "id": "int-Y7cdv8S2A5k",
-      "place": "us-berkeley",
-      "country": "US",
-      "years": [
-        1974
-      ],
-      "title": "Uprowadzenie Patty Hearst",
-      "source": [
-        "FBI – śledztwo w sprawie Patty Hearst",
-        "https://www.fbi.gov/history/cases-and-criminals/patty-hearst"
       ]
     },
     {
@@ -6376,46 +6494,6 @@
       ]
     },
     {
-      "id": "int-YoAHaLzY18k",
-      "place": "at-strasshof",
-      "country": "AT",
-      "years": [
-        1998,
-        2006
-      ],
-      "title": "Uprowadzenie Nataschy Kampusch",
-      "source": [
-        "ORF – sprawa Kampusch w Strasshof",
-        "https://noe.orf.at/stories/3366955/"
-      ]
-    },
-    {
-      "id": "int-zmfemOvfic8",
-      "place": "us-plainfield-wi",
-      "country": "US",
-      "years": [
-        1957
-      ],
-      "title": "Sprawa Eda Geina",
-      "source": [
-        "UPI – archiwalna relacja o sprawie z Plainfield",
-        "https://www.upi.com/Archives/1984/08/01/Butcher-of-Plainfield-buried-near-mother/8604180460083/"
-      ]
-    },
-    {
-      "id": "int-Zn2Iqgt_zRo",
-      "place": "pk-lahore",
-      "country": "PK",
-      "years": [
-        1999
-      ],
-      "title": "Sprawa Javeda Iqbala",
-      "source": [
-        "Dawn – wyrok i dalszy przebieg sprawy",
-        "https://www.dawn.com/news/717"
-      ]
-    },
-    {
       "id": "int-zN49JiurYN8",
       "place": "jp-ichikawa",
       "country": "JP",
@@ -6439,6 +6517,19 @@
       "source": [
         "Węgierskie Archiwum Narodowe – dokumenty sprawy",
         "https://mnl.gov.hu/mnl/pml/hirek/hordokba_zart_titkok_kiss_bela_a_cinkotai_rem"
+      ]
+    },
+    {
+      "id": "int-zmfemOvfic8",
+      "place": "us-plainfield-wi",
+      "country": "US",
+      "years": [
+        1957
+      ],
+      "title": "Sprawa Eda Geina",
+      "source": [
+        "UPI – archiwalna relacja o sprawie z Plainfield",
+        "https://www.upi.com/Archives/1984/08/01/Butcher-of-Plainfield-buried-near-mother/8604180460083/"
       ]
     },
     {
@@ -8560,6 +8651,19 @@
       ]
     },
     {
+      "id": "ls-lipolelo-thabane-2017",
+      "place": "ls-lipolelo-thabane-2017-city",
+      "country": "LS",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Lipolelo Thabane",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/news/2020/6/3/lesothos-former-first-lady-arrested-in-murder-case"
+      ]
+    },
+    {
       "id": "lt-kaunas-furmanavicius-2009",
       "place": "lt-kaunas",
       "country": "LT",
@@ -8874,6 +8978,19 @@
       "source": [
         "Omówienie wyroku Sądu Najwyższego Nowej Południowej Walii",
         "https://www.leaplegalsoftware.com/au/area-of-law/criminal/nsw/case-notes/post/2000-nswsc-285"
+      ]
+    },
+    {
+      "id": "md-chisinau-airport-2023",
+      "place": "md-chisinau-airport-2023-city",
+      "country": "MD",
+      "years": [
+        2023
+      ],
+      "title": "Dwie ofiary na lotnisku w Kiszyniowie",
+      "source": [
+        "Radio Wolna Europa",
+        "https://www.rferl.org/a/moldova-airport-shootout-suspect-dies-custody/32488383.html"
       ]
     },
     {
@@ -9377,6 +9494,19 @@
       "source": [
         "RTÉ – uniewinnienie oskarżonych",
         "https://www.rte.ie/news/2012/0712/328858-michaela-mcareavey-jury-expected-to-retire/"
+      ]
+    },
+    {
+      "id": "mv-ahmed-rilwan-2014",
+      "place": "mv-ahmed-rilwan-2014-city",
+      "country": "MV",
+      "years": [
+        2014
+      ],
+      "title": "Uprowadzenie Ahmeda Rilwana",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/report/2022/04/14/i-could-have-been-next/stymied-reforms-maldives"
       ]
     },
     {
@@ -9890,6 +10020,19 @@
       ]
     },
     {
+      "id": "ni-angel-gahona-2018",
+      "place": "ni-angel-gahona-2018-city",
+      "country": "NI",
+      "years": [
+        2018
+      ],
+      "title": "Śmierć reportera podczas transmisji na żywo",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/angel-eduardo-gahona/"
+      ]
+    },
+    {
       "id": "ni-carlos-guadamuz-2004",
       "place": "ni-carlos-guadamuz-2004-city",
       "country": "NI",
@@ -10294,6 +10437,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al"
+      ]
+    },
+    {
+      "id": "pa-dario-fernandez-2011",
+      "place": "pa-dario-fernandez-2011-city",
+      "country": "PA",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo właściciela Radia Mi Favorita",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/wp-content/uploads/2012/02/attacks_on_the_press_2011.pdf#page=316"
       ]
     },
     {
@@ -11086,6 +11242,19 @@
       ]
     },
     {
+      "id": "pk-irshad-mastoi-2014",
+      "place": "pk-irshad-mastoi-2014-city",
+      "country": "PK",
+      "years": [
+        2014
+      ],
+      "title": "Atak na redakcję agencji prasowej w Kwecie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2014/08/three-shot-dead-at-pakistans-online-international/"
+      ]
+    },
+    {
       "id": "pk-saleem-shahzad-2011",
       "place": "pk-saleem-shahzad-2011-city",
       "country": "PK",
@@ -11096,6 +11265,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/reports/2013/05/pakistan-roots-impunity-journalists-killed/amp/"
+      ]
+    },
+    {
+      "id": "pk-wali-khan-babar-2011",
+      "place": "pk-wali-khan-babar-2011-city",
+      "country": "PK",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo reportera Geo TV",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
       ]
     },
     {
@@ -13462,6 +13644,19 @@
       ]
     },
     {
+      "id": "rw-rugambage-2010",
+      "place": "rw-rugambage-2010-city",
+      "country": "RW",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo Jeana-Léonarda Rugambage",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2011/02/attacks-on-the-press-2010-rwanda/"
+      ]
+    },
+    {
       "id": "rzeszow-wlamanie-jubiler-2025",
       "place": "pl-rzeszow",
       "country": "PL",
@@ -13553,6 +13748,19 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Samos%C4%85d_we_W%C5%82odowie"
+      ]
+    },
+    {
+      "id": "sd-mohammed-taha-2006",
+      "place": "sd-mohammed-taha-2006-city",
+      "country": "SD",
+      "years": [
+        2006
+      ],
+      "title": "Porwanie i śmierć redaktora „Al-Wifaq”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2006/09/editor-kidnapped-and-beheaded/"
       ]
     },
     {
@@ -13779,6 +13987,19 @@
       "source": [
         "Prokuratura Okręgowa w Krakowie",
         "https://www.gov.pl/web/po-krakow/przejecie-przez-prokurature-okregowa-w-krakowie-sledztwa-w-sprawie-smierci-czterech-osob-w-skawinie"
+      ]
+    },
+    {
+      "id": "sl-alpha-amadu-bah-1999",
+      "place": "sl-alpha-amadu-bah-1999-city",
+      "country": "SL",
+      "years": [
+        1999
+      ],
+      "title": "Zabójstwo dziennikarza „Independent Observer”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/alpha-amadu-bah/"
       ]
     },
     {
@@ -15258,6 +15479,19 @@
       ]
     },
     {
+      "id": "sr-fort-zeelandia-1982",
+      "place": "sr-fort-zeelandia-1982-city",
+      "country": "SR",
+      "years": [
+        1982
+      ],
+      "title": "Grudniowe zabójstwa w Surinamie",
+      "source": [
+        "Centre for War Survivors",
+        "https://centreforwarsurvivors.org/cases/december-murders-case/"
+      ]
+    },
+    {
       "id": "ss-isaiah-abraham-2012",
       "place": "ss-isaiah-abraham-2012-city",
       "country": "SS",
@@ -15444,6 +15678,32 @@
       "source": [
         "Radio Szczecin",
         "https://radioszczecin.pl/1%2C515156%2Csmierc-19-latka-w-swinoujsciu-trzech-mezczyzn-z-"
+      ]
+    },
+    {
+      "id": "sy-radio-fresh-2018",
+      "place": "sy-radio-fresh-2018-city",
+      "country": "SY",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo dwóch dziennikarzy Radia Fresh",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/raed-fares/"
+      ]
+    },
+    {
+      "id": "sz-thulani-maseko-2023",
+      "place": "sz-thulani-maseko-2023-city",
+      "country": "SZ",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo prawnika Thulaniego Maseko",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2023/01/25/eswatini-activist-rights-lawyer-brutally-killed"
       ]
     },
     {

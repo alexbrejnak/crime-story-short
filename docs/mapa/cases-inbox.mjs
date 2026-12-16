@@ -1283,3 +1283,588 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "rw-rugambage-2010-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Kigali"
+    },
+    "center": [
+      -1.95,
+      30.06
+    ]
+  },
+  "bi-ndadaye-1993-city": {
+    "country": "BI",
+    "name": {
+      "pl": "Bużumbura"
+    },
+    "center": [
+      -3.38,
+      29.36
+    ]
+  },
+  "ls-lipolelo-thabane-2017-city": {
+    "country": "LS",
+    "name": {
+      "pl": "Okolice Maseru"
+    },
+    "center": [
+      -29.32,
+      27.48
+    ]
+  },
+  "md-chisinau-airport-2023-city": {
+    "country": "MD",
+    "name": {
+      "pl": "Kiszyniów – lotnisko"
+    },
+    "center": [
+      46.935,
+      28.931
+    ]
+  },
+  "cy-hadjicostis-2010-city": {
+    "country": "CY",
+    "name": {
+      "pl": "Nikozja – Engomi"
+    },
+    "center": [
+      35.16,
+      33.33
+    ]
+  },
+  "gy-kaieteur-news-2006-city": {
+    "country": "GY",
+    "name": {
+      "pl": "Okolice Georgetown"
+    },
+    "center": [
+      6.78,
+      -58.16
+    ]
+  },
+  "sr-fort-zeelandia-1982-city": {
+    "country": "SR",
+    "name": {
+      "pl": "Paramaribo – Fort Zeelandia"
+    },
+    "center": [
+      5.825,
+      -55.15
+    ]
+  },
+  "pa-dario-fernandez-2011-city": {
+    "country": "PA",
+    "name": {
+      "pl": "Penonomé"
+    },
+    "center": [
+      8.52,
+      -80.36
+    ]
+  },
+  "ni-angel-gahona-2018-city": {
+    "country": "NI",
+    "name": {
+      "pl": "Bluefields"
+    },
+    "center": [
+      12.01,
+      -83.76
+    ]
+  },
+  "sl-alpha-amadu-bah-1999-city": {
+    "country": "SL",
+    "name": {
+      "pl": "Freetown"
+    },
+    "center": [
+      8.48,
+      -13.23
+    ]
+  },
+  "sd-mohammed-taha-2006-city": {
+    "country": "SD",
+    "name": {
+      "pl": "Chartum"
+    },
+    "center": [
+      15.59,
+      32.53
+    ]
+  },
+  "sy-radio-fresh-2018-city": {
+    "country": "SY",
+    "name": {
+      "pl": "Kafranbel"
+    },
+    "center": [
+      35.61,
+      36.56
+    ]
+  },
+  "cf-sibut-reporters-2018-city": {
+    "country": "CF",
+    "name": {
+      "pl": "Na północ od Sibut (orientacyjnie)"
+    },
+    "center": [
+      6.01,
+      19.09
+    ]
+  },
+  "et-hachalu-hundessa-2020-city": {
+    "country": "ET",
+    "name": {
+      "pl": "Addis Abeba"
+    },
+    "center": [
+      9.03,
+      38.75
+    ]
+  },
+  "sz-thulani-maseko-2023-city": {
+    "country": "SZ",
+    "name": {
+      "pl": "Luhleko – okolice Bhunya"
+    },
+    "center": [
+      -26.55,
+      31.02
+    ]
+  },
+  "bs-anthony-petit-2021-city": {
+    "country": "BS",
+    "name": {
+      "pl": "Eleuthera (orientacyjnie)"
+    },
+    "center": [
+      25.18,
+      -76.2
+    ]
+  },
+  "bw-montshiwa-2015-city": {
+    "country": "BW",
+    "name": {
+      "pl": "Gaborone – Block 6"
+    },
+    "center": [
+      -24.63,
+      25.88
+    ]
+  },
+  "mv-ahmed-rilwan-2014-city": {
+    "country": "MV",
+    "name": {
+      "pl": "Hulhumalé"
+    },
+    "center": [
+      4.213,
+      73.54
+    ]
+  },
+  "pk-wali-khan-babar-2011-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Karaczi – Liaquatabad"
+    },
+    "center": [
+      24.91,
+      67.05
+    ]
+  },
+  "pk-irshad-mastoi-2014-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Kweta"
+    },
+    "center": [
+      30.18,
+      67.01
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "rw-rugambage-2010",
+    "place": "rw-rugambage-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jeana-Léonarda Rugambage",
+        "summary": "24 czerwca dziennikarz gazety „Umuvugizi” wjeżdżał na posesję w Kigali. Napastnik zastrzelił go przy bramie."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2011/02/attacks-on-the-press-2010-rwanda/"
+    ]
+  },
+  {
+    "id": "bi-ndadaye-1993",
+    "place": "bi-ndadaye-1993-city",
+    "years": [
+      1993
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo prezydenta Burundi",
+        "summary": "Melchior Ndadaye objął urząd w lipcu. W nocy z 20 na 21 października doszło do wojskowego przewrotu, podczas którego zginęli prezydent i inni przywódcy polityczni."
+      }
+    },
+    "source": [
+      "ONZ",
+      "https://cdn.un.org/unyearbook/yun/pdf/1993/1993_273.pdf#page=1"
+    ]
+  },
+  {
+    "id": "ls-lipolelo-thabane-2017",
+    "place": "ls-lipolelo-thabane-2017-city",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lipolelo Thabane",
+        "summary": "W czerwcu w okolicach Maseru zastrzelono Lipolelo Thabane. W chwili śmierci była w trakcie rozwodu z politykiem Thomasem Thabane."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2020/6/3/lesothos-former-first-lady-arrested-in-murder-case"
+    ]
+  },
+  {
+    "id": "md-chisinau-airport-2023",
+    "place": "md-chisinau-airport-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Dwie ofiary na lotnisku w Kiszyniowie",
+        "summary": "30 czerwca po odmowie wjazdu do Mołdawii podróżny zastrzelił dwie osoby pełniące służbę na lotnisku. Podejrzany zmarł 3 lipca w wyniku odniesionych ran."
+      }
+    },
+    "source": [
+      "Radio Wolna Europa",
+      "https://www.rferl.org/a/moldova-airport-shootout-suspect-dies-custody/32488383.html"
+    ]
+  },
+  {
+    "id": "cy-hadjicostis-2010",
+    "place": "cy-hadjicostis-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Andisa Hadjicostisa",
+        "summary": "11 stycznia zastrzelono szefa grupy medialnej Sigma, gdy wychodził z domu. W czerwcu 2013 roku sąd w Nikozji skazał cztery osoby na dożywocie."
+      }
+    },
+    "source": [
+      "Cyprus Mail",
+      "https://archive.cyprus-mail.com/2013/06/13/life-imprisonment-for-defendants-in-andis-murder/"
+    ]
+  },
+  {
+    "id": "gy-kaieteur-news-2006",
+    "place": "gy-kaieteur-news-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo pięciu pracowników drukarni",
+        "summary": "Tuż przed północą 8 sierpnia napastnicy wtargnęli do drukarni dziennika „Kaieteur News”. Zginęło pięciu pracowników, a ochroniarz został ciężko ranny."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2007/02/attacks-on-the-press-2006-snapshotsattacks-develop/"
+    ]
+  },
+  {
+    "id": "sr-fort-zeelandia-1982",
+    "place": "sr-fort-zeelandia-1982-city",
+    "years": [
+      1982
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Grudniowe zabójstwa w Surinamie",
+        "summary": "W grudniu w forcie zginęło 15 przeciwników wojskowego reżimu. W 2023 roku sąd utrzymał wyrok 20 lat więzienia dla Desiego Boutersego."
+      }
+    },
+    "source": [
+      "Centre for War Survivors",
+      "https://centreforwarsurvivors.org/cases/december-murders-case/"
+    ]
+  },
+  {
+    "id": "pa-dario-fernandez-2011",
+    "place": "pa-dario-fernandez-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo właściciela Radia Mi Favorita",
+        "summary": "6 listopada Darío Fernández Jaén wracał do domu w Penonomé, gdy został zastrzelony. Był też politykiem i byłym gubernatorem."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/wp-content/uploads/2012/02/attacks_on_the_press_2011.pdf#page=316"
+    ]
+  },
+  {
+    "id": "ni-angel-gahona-2018",
+    "place": "ni-angel-gahona-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć reportera podczas transmisji na żywo",
+        "summary": "21 kwietnia Ángel Gahona relacjonował protesty przeciwko reformie emerytalnej. Zginął od strzału, gdy pokazywał uszkodzony bankomat przed ratuszem."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/angel-eduardo-gahona/"
+    ]
+  },
+  {
+    "id": "sl-alpha-amadu-bah-1999",
+    "place": "sl-alpha-amadu-bah-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dziennikarza „Independent Observer”",
+        "summary": "17 stycznia rebelianci przyszli do domu, w którym przebywał Alpha Amadu Bah. Według świadka pytali o inną osobę. Zabili dziennikarza."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/alpha-amadu-bah/"
+    ]
+  },
+  {
+    "id": "sd-mohammed-taha-2006",
+    "place": "sd-mohammed-taha-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Porwanie i śmierć redaktora „Al-Wifaq”",
+        "summary": "We wrześniu zamaskowani napastnicy uprowadzili sprzed domu redaktora naczelnego dziennika. Następnego dnia znaleziono ciało Mohammeda Tahy Mohammeda Ahmeda."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2006/09/editor-kidnapped-and-beheaded/"
+    ]
+  },
+  {
+    "id": "sy-radio-fresh-2018",
+    "place": "sy-radio-fresh-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dwóch dziennikarzy Radia Fresh",
+        "summary": "23 listopada Raed Fares i Hamoud al-Jnaid jechali relacjonować protest. Napastnicy zastrzelili obu dziennikarzy w Kafranbel."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/raed-fares/"
+    ]
+  },
+  {
+    "id": "cf-sibut-reporters-2018",
+    "place": "cf-sibut-reporters-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo trzech rosyjskich dziennikarzy",
+        "summary": "30 lipca około 30 km na północ od Sibut zginęli Orchan Dżemal, Aleksandr Rastorgujew i Kiriłł Radczenko. Napastnicy zaatakowali ich podczas podróży samochodem."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/orkhan-dzhemal/"
+    ]
+  },
+  {
+    "id": "et-hachalu-hundessa-2020",
+    "place": "et-hachalu-hundessa-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Hachalu Hundessy",
+        "summary": "Pod koniec czerwca w stolicy Etiopii zastrzelono popularnego muzyka i działacza społeczności Oromo. Po informacji o jego śmierci w mieście wybuchły protesty."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2020/6/30/ethiopian-singer-hachalu-hundessa-shot-dead-in-addis-ababa"
+    ]
+  },
+  {
+    "id": "sz-thulani-maseko-2023",
+    "place": "sz-thulani-maseko-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo prawnika Thulaniego Maseko",
+        "summary": "21 stycznia we własnym domu zginął Thulani Maseko, prawnik i działacz opozycji. Human Rights Watch wezwała do niezależnego śledztwa."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2023/01/25/eswatini-activist-rights-lawyer-brutally-killed"
+    ]
+  },
+  {
+    "id": "bs-anthony-petit-2021",
+    "place": "bs-anthony-petit-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć Anthony’ego Petita na wyspie Eleuthera",
+        "summary": "5 lutego zastrzelono Anthony’ego Petita. W 2026 roku sąd uniewinnił oskarżonego. Uznał, że zeznania dwóch anonimowych świadków nie wystarczyły do skazania."
+      }
+    },
+    "source": [
+      "The Tribune",
+      "https://www.tribune242.com/news/2026/dec/10/murder-accused-acquitted-as-witness-evidence-falls-short/"
+    ]
+  },
+  {
+    "id": "bw-montshiwa-2015",
+    "place": "bw-montshiwa-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Michaela Montshiwy",
+        "summary": "Michael Montshiwa kierował firmą Fairgrounds Holdings. W 2015 roku został zastrzelony we własnym domu w dzielnicy Block 6."
+      }
+    },
+    "source": [
+      "Mmegi",
+      "https://www.mmegi.bw/ampArticle/185422"
+    ]
+  },
+  {
+    "id": "mv-ahmed-rilwan-2014",
+    "place": "mv-ahmed-rilwan-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Ahmeda Rilwana",
+        "summary": "Dziennikarz zaginął 8 sierpnia. W 2019 roku komisja śledcza podała, że napastnicy porwali go przed domem, zabrali na łódź i zabili."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/report/2022/04/14/i-could-have-been-next/stymied-reforms-maldives"
+    ]
+  },
+  {
+    "id": "pk-wali-khan-babar-2011",
+    "place": "pk-wali-khan-babar-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reportera Geo TV",
+        "summary": "W styczniu w Karaczi zastrzelono dziennikarza Walego Khana Babara. W marcu 2014 roku pakistański sąd skazał sześć osób za udział w tej zbrodni."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
+    ]
+  },
+  {
+    "id": "pk-irshad-mastoi-2014",
+    "place": "pk-irshad-mastoi-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Atak na redakcję agencji prasowej w Kwecie",
+        "summary": "W sierpniu napastnicy wtargnęli do biura Online International News Network. Zginęli szef redakcji Irshad Mastoi, reporter Ghulam Rasool Khattak i księgowy Muhammad Younis."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2014/08/three-shot-dead-at-pakistans-online-international/"
+    ]
+  }
+]);
