@@ -1,7 +1,7 @@
 import {newsTranslation} from './news-i18n.mjs?v=2';
 import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=3';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
-import { catalog } from './data.mjs?v=20261216-vatican';
+import { catalog } from './data.mjs?v=20261216-orlandi';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
 
 const locale = document.documentElement.lang;
@@ -217,7 +217,7 @@ fillOptions(country, Object.keys(catalog.countries)
   .filter(id => id !== 'PL').sort((a, b) => countryName(a).localeCompare(countryName(b), locale)), countryName);
 
 function countryCases() {
-  return cases.filter(entry => !country.value || entry.location.country === country.value);
+  return cases.filter(entry => !country.value || entry.location.country === country.value || entry.relatedCountries?.includes(country.value));
 }
 
 function refreshCountryOptions() {
@@ -423,7 +423,7 @@ function cardFor(entry) {
   const card = node('article', null, 'bubble-case');
   card.dataset.caseId = entry.id;
   const title = node('h3', entry.copy.title);
-  const locationDetails = [regionName(entry.location.region), countryName(entry.location.country)];
+  const locationDetails = [regionName(entry.location.region), countryName(entry.location.country), ...(entry.relatedCountries ?? []).map(countryName)];
   const metadata = node('p', [...locationDetails, yearLabel(entry.years), categoryName(entry.category)].filter(Boolean).join(' · '), 'metadata');
   const caseStatus = node('p', `Status: ${statusName(entry.status)}`, 'case-status');
   const actions = node('div', null, 'bubble-actions');
@@ -526,7 +526,7 @@ function render() {
   const available = countryCases();
   const results = available.filter(entry => {
     const searchable = makeSearchIndex(entry, [
-      regionName(entry.location.region), countryName(entry.location.country), categoryName(entry.category), ...entry.years,
+      regionName(entry.location.region), countryName(entry.location.country), ...(entry.relatedCountries ?? []).map(countryName), categoryName(entry.category), ...entry.years,
     ]);
     return matchesSearch(searchable, words)
       && (!region.value || entry.location.region === region.value)
