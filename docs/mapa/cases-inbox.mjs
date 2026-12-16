@@ -1868,3 +1868,644 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "ag-ben-catherine-mullany-2008-city": {
+    "country": "AG",
+    "name": {
+      "pl": "Valley Church (orientacyjnie)"
+    },
+    "center": [
+      17.056,
+      -61.892
+    ]
+  },
+  "ad-antoni-areny-baro-1943-city": {
+    "country": "AD",
+    "name": {
+      "pl": "Canillo (orientacyjnie)"
+    },
+    "center": [
+      42.567,
+      1.6
+    ]
+  },
+  "km-ahmed-abdallah-1989-city": {
+    "country": "KM",
+    "name": {
+      "pl": "Moroni (orientacyjnie)"
+    },
+    "center": [
+      -11.7,
+      43.25
+    ]
+  },
+  "gd-maurice-bishop-1983-city": {
+    "country": "GD",
+    "name": {
+      "pl": "Saint George’s – Fort Rupert (orientacyjnie)"
+    },
+    "center": [
+      12.05,
+      -61.754
+    ]
+  },
+  "ir-dariush-parvaneh-forouhar-1998-city": {
+    "country": "IR",
+    "name": {
+      "pl": "Teheran (orientacyjnie)"
+    },
+    "center": [
+      35.69,
+      51.39
+    ]
+  },
+  "li-jurgen-frick-2014-city": {
+    "country": "LI",
+    "name": {
+      "pl": "Balzers (orientacyjnie)"
+    },
+    "center": [
+      47.066,
+      9.503
+    ]
+  },
+  "lu-diana-santos-2022-city": {
+    "country": "LU",
+    "name": {
+      "pl": "Diekirch (orientacyjnie)"
+    },
+    "center": [
+      49.868,
+      6.16
+    ]
+  },
+  "mc-edmond-safra-vivian-torrent-1999-city": {
+    "country": "MC",
+    "name": {
+      "pl": "Monako – Avenue d’Ostende (orientacyjnie)"
+    },
+    "center": [
+      43.736,
+      7.423
+    ]
+  },
+  "mn-zorig-sanjasuuren-1998-city": {
+    "country": "MN",
+    "name": {
+      "pl": "Ułan Bator (orientacyjnie)"
+    },
+    "center": [
+      47.92,
+      106.92
+    ]
+  },
+  "lc-roger-pratt-2014-city": {
+    "country": "LC",
+    "name": {
+      "pl": "Vieux Fort (orientacyjnie)"
+    },
+    "center": [
+      13.717,
+      -60.95
+    ]
+  },
+  "tl-balibo-five-1975-city": {
+    "country": "TL",
+    "name": {
+      "pl": "Balibo (orientacyjnie)"
+    },
+    "center": [
+      -8.97,
+      125.045
+    ]
+  },
+  "kn-tony-fetherston-2000-city": {
+    "country": "KN",
+    "name": {
+      "pl": "Okolice Basseterre (orientacyjnie)"
+    },
+    "center": [
+      17.3,
+      -62.73
+    ]
+  },
+  "il-yitzhak-rabin-1995-city": {
+    "country": "IL",
+    "name": {
+      "pl": "Tel Awiw (orientacyjnie)"
+    },
+    "center": [
+      32.081,
+      34.781
+    ]
+  },
+  "sv-oscar-romero-1980-city": {
+    "country": "SV",
+    "name": {
+      "pl": "San Salvador (orientacyjnie)"
+    },
+    "center": [
+      13.7,
+      -89.22
+    ]
+  },
+  "tn-chokri-belaid-2013-city": {
+    "country": "TN",
+    "name": {
+      "pl": "Tunis – El Menzah VI (orientacyjnie)"
+    },
+    "center": [
+      36.85,
+      10.17
+    ]
+  },
+  "ne-koure-aid-workers-2020-city": {
+    "country": "NE",
+    "name": {
+      "pl": "Okolice Kouré (orientacyjnie)"
+    },
+    "center": [
+      13.31,
+      2.58
+    ]
+  },
+  "to-kali-fungavaka-2012-city": {
+    "country": "TO",
+    "name": {
+      "pl": "Nuku’alofa (orientacyjnie)"
+    },
+    "center": [
+      -21.139,
+      -175.202
+    ]
+  },
+  "tm-ogulsapar-muradova-2006-city": {
+    "country": "TM",
+    "name": {
+      "pl": "Aszchabad – miejsce zatrzymania (orientacyjnie)"
+    },
+    "center": [
+      37.96,
+      58.33
+    ]
+  },
+  "td-ibni-oumar-mahamat-saleh-2008-city": {
+    "country": "TD",
+    "name": {
+      "pl": "Ndżamena (orientacyjnie)"
+    },
+    "center": [
+      12.12,
+      15.06
+    ]
+  },
+  "ps-shireen-abu-akleh-2022-city": {
+    "country": "PS",
+    "name": {
+      "pl": "Dżanin – Zachodni Brzeg (orientacyjnie)"
+    },
+    "center": [
+      32.46,
+      35.295
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ag-ben-catherine-mullany-2008",
+    "place": "ag-ben-catherine-mullany-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Bena i Catherine Mullany",
+        "summary": "W lipcu brytyjscy nowożeńcy zostali postrzeleni w domku na terenie hotelu Cocos na Antigui. Oboje zmarli. W grudniu 2011 r. dwóch mężczyzn skazano na dożywocie."
+      }
+    },
+    "source": [
+      "ITV News",
+      "https://www.itv.com/news/wales/update/2014-06-20/mullany-murderers-were-given-life-sentences-in-2011/"
+    ]
+  },
+  {
+    "id": "ad-antoni-areny-baro-1943",
+    "place": "ad-antoni-areny-baro-1943-city",
+    "years": [
+      1943
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Antoniego Areny Baró w Canillo",
+        "summary": "W nocy z 31 lipca na 1 sierpnia Pere Areny Aleix zabił śpiącego brata. Sąd uznał, że motywem był spadek. 18 października w Andorze po raz ostatni wykonano karę śmierci."
+      }
+    },
+    "source": [
+      "BonDia",
+      "https://www.bondia.ad/societat/es-compleixen-70-anys-de-la-darrera-execucio-al-principat"
+    ]
+  },
+  {
+    "id": "km-ahmed-abdallah-1989",
+    "place": "km-ahmed-abdallah-1989-city",
+    "years": [
+      1989
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć prezydenta Komorów Ahmeda Abdallaha",
+        "summary": "W listopadzie w pałacu prezydenckim w Moroni zginął Ahmed Abdallah. Dziesięć lat później przed francuskim sądem stanęli dwaj mężczyźni oskarżeni o jego zabójstwo."
+      }
+    },
+    "source": [
+      "Los Angeles Times",
+      "https://www.latimes.com/archives/la-xpm-1989-11-28-mn-238-story.html"
+    ],
+    "statusNote": {
+      "pl": "W maju 1999 r. sąd w Paryżu uniewinnił Boba Denarda i Dominique’a Malacrino."
+    },
+    "statusSource": [
+      "Le Monde",
+      "https://www.lemonde.fr/archives/article/1999/05/21/bob-denard-a-ete-acquitte-du-meurtre-de-l-ancien-president-comorien-abdallah_4418550_1819218.html"
+    ]
+  },
+  {
+    "id": "gd-maurice-bishop-1983",
+    "place": "gd-maurice-bishop-1983-city",
+    "years": [
+      1983
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo premiera Grenady Maurice’a Bishopa",
+        "summary": "19 października w Forcie Rupert, znanym dziś jako Fort George, zginęli premier Maurice Bishop i jego współpracownicy. W procesie grupy znanej jako „Grenada 17” zapadły wyroki skazujące."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2003/oct/23/usa.julianborger1"
+    ],
+    "statusNote": {
+      "pl": "W opublikowanej relacji Callistus Bernard opisał wywiezienie ciał z fortu."
+    },
+    "statusSource": [
+      "NOW Grenada – relacja Callistusa Bernarda",
+      "https://www.nowgrenada.com/wp-content/uploads/2020/07/Booklet.pdf#page=4"
+    ]
+  },
+  {
+    "id": "ir-dariush-parvaneh-forouhar-1998",
+    "place": "ir-dariush-parvaneh-forouhar-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo małżeństwa Forouharów",
+        "summary": "22 listopada w swoim domu w Teheranie zginęli opozycjoniści Dariush i Parvaneh Forouhar. Oboje wcześniej zgłaszali, że obawiają się o swoje bezpieczeństwo."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/1998/11/24/human-rights-watch-deplores-pattern-harassment-and-killing-opposition-figures-iran"
+    ]
+  },
+  {
+    "id": "li-jurgen-frick-2014",
+    "place": "li-jurgen-frick-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dyrektora banku Jürgena Fricka",
+        "summary": "7 kwietnia w podziemnym garażu banku w Balzers zastrzelono jego dyrektora, Jürgena Fricka. Nazajutrz bank poinformował, że wcześniej były zarządzający funduszami próbował wymusić na nim ustępstwa finansowe."
+      }
+    },
+    "source": [
+      "SWI swissinfo.ch",
+      "https://www.swissinfo.ch/ger/bank-spricht-von-erpressung-nach-toetungsdelikt-in-liechtenstein/38341162"
+    ]
+  },
+  {
+    "id": "lu-diana-santos-2022",
+    "place": "lu-diana-santos-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Diany Santos",
+        "summary": "18 września w Diekirch zginęła 40-letnia Portugalka Diana Santos. Następnego dnia część jej ciała odnaleziono po francuskiej stronie granicy, w Mont-Saint-Martin. W lutym 2026 r. sąd w Diekirch skazał oskarżonego na dożywocie. Mężczyzna zaprzeczał, że zabił kobietę."
+      }
+    },
+    "source": [
+      "RTL Today",
+      "https://today.rtl.lu/news/luxembourg/life-sentence-for-murder-of-diana-santos-in-diekirch-1923459138"
+    ]
+  },
+  {
+    "id": "mc-edmond-safra-vivian-torrent-1999",
+    "place": "mc-edmond-safra-vivian-torrent-1999-city",
+    "years": [
+      1999
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pożar w Monako i śmierć Edmonda Safry oraz Vivian Torrent",
+        "summary": "3 grudnia w pożarze zginęli bankier i pielęgniarka. Ted Maher przyznał, że wzniecił ogień. W 2002 r. sąd skazał go na dziesięć lat więzienia za podpalenie, które doprowadziło do śmierci dwóch osób."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2002/dec/03/jonhenley"
+    ]
+  },
+  {
+    "id": "mn-zorig-sanjasuuren-1998",
+    "place": "mn-zorig-sanjasuuren-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo mongolskiego parlamentarzysty",
+        "summary": "2 października Zorig Sanjasuuren wrócił wieczorem do mieszkania w centrum Ułan Bator. W środku czekali napastnicy. Parlamentarzysta zginął od ciosów nożem."
+      }
+    },
+    "source": [
+      "Unia Międzyparlamentarna",
+      "https://www.ipu.org/news/features/human-rights-cases/2014-05/zorig-sanjasuuren-mongolia"
+    ],
+    "statusNote": {
+      "pl": "W 2021 r. Sąd Najwyższy skierował sprawę do dalszego śledztwa. W 2024 r. Unia Międzyparlamentarna ponowiła apel o wyjaśnienie zabójstwa."
+    },
+    "statusSource": [
+      "Unia Międzyparlamentarna",
+      "https://www.ipu.org/file/19751/download#page=38"
+    ]
+  },
+  {
+    "id": "lc-roger-pratt-2014",
+    "place": "lc-roger-pratt-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Rogera Pratta na jachcie",
+        "summary": "W styczniu napastnicy weszli na jacht „Magnetic Attraction” zakotwiczony w pobliżu Vieux Fort. W czasie napadu zginął 62-letni Brytyjczyk Roger Pratt."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2014/jan/20/three-held-st-lucia-yacht-killing"
+    ],
+    "statusNote": {
+      "pl": "W 2020 r. „Caribbean Compass” poinformował, że sąd uznał trzech mężczyzn za winnych zabójstwa, a czwartego za winnego spowodowania śmierci na podstawie łagodniejszej kwalifikacji prawnej."
+    },
+    "statusSource": [
+      "Caribbean Compass / University of Florida",
+      "https://ufdcimages.uflib.ufl.edu/UF/00/09/56/27/00158/04-20220.pdf#page=5"
+    ]
+  },
+  {
+    "id": "tl-balibo-five-1975",
+    "place": "tl-balibo-five-1975-city",
+    "years": [
+      1975
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć pięciu dziennikarzy w Balibo",
+        "summary": "W Balibo zginęli Brian Peters, Malcolm Rennie, Greg Shackleton, Gary Cunningham i Tony Stewart. Sprawa dziennikarzy pracujących dla australijskich mediów stała się znana jako „Balibo Five”."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/media/greenslade/2007/feb/06/howfivejournalistsweremurd"
+    ],
+    "statusNote": {
+      "pl": "W 2007 r. australijska koroner uznała, że żołnierze indonezyjscy celowo zabili dziennikarzy."
+    },
+    "statusSource": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2007-11-16/balibo-5-deliberately-killed-coroner-finds/727656"
+    ]
+  },
+  {
+    "id": "kn-tony-fetherston-2000",
+    "place": "kn-tony-fetherston-2000-city",
+    "years": [
+      2000
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Tony’ego Fetherstona na Saint Kitts",
+        "summary": "W styczniu zamaskowany napastnik zażądał pieniędzy od 67-letniego Brytyjczyka. Kiedy Tony Fetherston odmówił, został zastrzelony przed domem w pobliżu Basseterre."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2000/jan/29/juliahartleybrewer"
+    ]
+  },
+  {
+    "id": "il-yitzhak-rabin-1995",
+    "place": "il-yitzhak-rabin-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamach na premiera Icchaka Rabina",
+        "summary": "4 listopada po wiecu pokojowym w Tel Awiwie zastrzelono premiera Izraela. W marcu 1996 r. sąd uznał Jigala Amira (Yigal Amir) za winnego zabójstwa Icchaka Rabina."
+      }
+    },
+    "source": [
+      "The Washington Post",
+      "https://www.washingtonpost.com/archive/national/1996/03/27/israeli-court-convicts-assassin-of-rabin/6f5ca9dd-9908-4b5e-b50e-4ac3b1898478/"
+    ],
+    "statusNote": {
+      "pl": "Za zabójstwo premiera Amir został skazany na dożywocie."
+    },
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/film/2019/oct/11/incitement-assassination-yitzhak-rabin-yigal-amir"
+    ]
+  },
+  {
+    "id": "sv-oscar-romero-1980",
+    "place": "sv-oscar-romero-1980-city",
+    "years": [
+      1980
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo arcybiskupa Óscara Romero",
+        "summary": "24 marca arcybiskup San Salvador odprawiał mszę w kaplicy szpitala onkologicznego Divina Providencia. Zginął w zamachu podczas nabożeństwa."
+      }
+    },
+    "source": [
+      "Vatican News",
+      "https://www.vaticannews.va/en/pope/news/2018-10/oscar-romero-martyr-poor.html"
+    ]
+  },
+  {
+    "id": "tn-chokri-belaid-2013",
+    "place": "tn-chokri-belaid-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Chokriego Belaïda",
+        "summary": "6 lutego w dzielnicy El Menzah VI w Tunisie napastnicy postrzelili lidera lewicowej partii, gdy wsiadał do samochodu przed domem. Polityk zginął."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2013/07/25/tunisia-investigate-killing-opposition-figure"
+    ],
+    "statusNote": {
+      "pl": "W październiku 2025 r. sąd apelacyjny w Tunisie wydał orzeczenia dotyczące 23 oskarżonych. Wśród orzeczonych kar były dwie kary śmierci."
+    },
+    "statusSource": [
+      "La Presse de Tunisie",
+      "https://www.lapresse.tn/2025/10/14/assassinat-de-chokri-belaid-la-cour-dappel-de-tunis-prononce-des-condamnations-lourdes/"
+    ]
+  },
+  {
+    "id": "ne-koure-aid-workers-2020",
+    "place": "ne-koure-aid-workers-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Atak na pracowników organizacji pomocowej w Nigrze",
+        "summary": "9 sierpnia w rezerwacie żyraf niedaleko Kouré zginęło osiem osób. Wśród ofiar było sześciu francuskich pracowników organizacji pomocowej, miejscowy przewodnik i kierowca."
+      }
+    },
+    "source": [
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2020/8/9/gunmen-kill-8-in-niger-including-six-french-aid-workers"
+    ]
+  },
+  {
+    "id": "to-kali-fungavaka-2012",
+    "place": "to-kali-fungavaka-2012-city",
+    "years": [
+      2012
+    ],
+    "category": "violence",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć po zatrzymaniu w Nuku’alofie",
+        "summary": "Kali Fungavaka, policjant z Nowej Zelandii, podczas wizyty na Tonga trafił do policyjnego aresztu w Nuku’alofie. W nocy z 17 na 18 sierpnia doznał tam obrażeń głowy i ciała. Zmarł 23 sierpnia."
+      }
+    },
+    "source": [
+      "Sąd Najwyższy Tonga",
+      "https://ago.gov.to/cms/judgements/category/125-cv-2016.html?download=1226%3Aaudra-watts-v-kot-unreported-supreme-court-of-tonga-cv-15-15-2-mar-16-lcj-paulsen&start=20#page=2"
+    ]
+  },
+  {
+    "id": "tm-ogulsapar-muradova-2006",
+    "place": "tm-ogulsapar-muradova-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "violence",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć Ogulsapar Muradowej po zatrzymaniu",
+        "summary": "W czerwcu w Aszchabadzie policja zatrzymała działaczkę i współpracowniczkę Radia Wolna Europa. Ogulsapar Muradova zmarła w czasie pozbawienia wolności. We wrześniu rodzinie wydano jej ciało."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/ogulsapar-muradova/"
+    ],
+    "statusNote": {
+      "pl": "Komitet Praw Człowieka ONZ uznał władze Turkmenistanu za odpowiedzialne za tortury i śmierć dziennikarki."
+    },
+    "statusSource": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2018/08/09/turkmenistan-un-blames-government-activists-death"
+    ]
+  },
+  {
+    "id": "td-ibni-oumar-mahamat-saleh-2008",
+    "place": "td-ibni-oumar-mahamat-saleh-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie rzecznika opozycji w Czadzie",
+        "summary": "3 lutego wieczorem żołnierze przyjechali pod dom, w którym mieszkał Ibni Oumar Mahamat Saleh. Według relacji zebranych przez Human Rights Watch zabrali polityka z domu w Ndżamenie. Jego dalszy los pozostał nieznany."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2008/02/26/chad-account-disappeared-opposition-leaders"
+    ]
+  },
+  {
+    "id": "ps-shireen-abu-akleh-2022",
+    "place": "ps-shireen-abu-akleh-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "violence",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć reporterki Szirin Abu Akli w Dżaninie",
+        "summary": "11 maja Shireen Abu Akleh, korespondentka Al-Dżaziry, została śmiertelnie postrzelona podczas relacjonowania operacji izraelskiej armii w Dżaninie. Według CPJ do maja 2026 r. śledztwo FBI nie przyniosło widocznych postępów."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/shireen-abu-akleh/"
+    ]
+  }
+]);

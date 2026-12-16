@@ -1,8 +1,21 @@
 {
-  "count": 1471,
+  "count": 1491,
   "duplicates": [],
   "missing": [],
   "entries": [
+    {
+      "id": "ad-antoni-areny-baro-1943",
+      "place": "ad-antoni-areny-baro-1943-city",
+      "country": "AD",
+      "years": [
+        1943
+      ],
+      "title": "Zabójstwo Antoniego Areny Baró w Canillo",
+      "source": [
+        "BonDia",
+        "https://www.bondia.ad/societat/es-compleixen-70-anys-de-la-darrera-execucio-al-principat"
+      ]
+    },
     {
       "id": "adolf-seefeld",
       "place": "de-adolf-seefeld",
@@ -183,6 +196,19 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Afera_%C5%BCyrardowska"
+      ]
+    },
+    {
+      "id": "ag-ben-catherine-mullany-2008",
+      "place": "ag-ben-catherine-mullany-2008-city",
+      "country": "AG",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo Bena i Catherine Mullany",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/wales/update/2014-06-20/mullany-murderers-were-given-life-sentences-in-2011/"
       ]
     },
     {
@@ -4602,6 +4628,19 @@
       ]
     },
     {
+      "id": "gd-maurice-bishop-1983",
+      "place": "gd-maurice-bishop-1983-city",
+      "country": "GD",
+      "years": [
+        1983
+      ],
+      "title": "Zabójstwo premiera Grenady Maurice’a Bishopa",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2003/oct/23/usa.julianborger1"
+      ]
+    },
+    {
       "id": "gdynia-zabojstwo-seniorki-2019",
       "place": "pl-gdynia",
       "country": "PL",
@@ -5402,6 +5441,19 @@
       "source": [
         "Garda Síochána",
         "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2022/december/an-garda-siochana-public-appeal-for-information-and-media-briefing-murder-of-sophie-toscan-du-plantier-schull-12th-december-2022.html"
+      ]
+    },
+    {
+      "id": "il-yitzhak-rabin-1995",
+      "place": "il-yitzhak-rabin-1995-city",
+      "country": "IL",
+      "years": [
+        1995
+      ],
+      "title": "Zamach na premiera Icchaka Rabina",
+      "source": [
+        "The Washington Post",
+        "https://www.washingtonpost.com/archive/national/1996/03/27/israeli-court-convicts-assassin-of-rabin/6f5ca9dd-9908-4b5e-b50e-4ac3b1898478/"
       ]
     },
     {
@@ -6569,6 +6621,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/sardasht-osman/"
+      ]
+    },
+    {
+      "id": "ir-dariush-parvaneh-forouhar-1998",
+      "place": "ir-dariush-parvaneh-forouhar-1998-city",
+      "country": "IR",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo małżeństwa Forouharów",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/1998/11/24/human-rights-watch-deplores-pattern-harassment-and-killing-opposition-figures-iran"
       ]
     },
     {
@@ -8205,6 +8270,32 @@
       ]
     },
     {
+      "id": "km-ahmed-abdallah-1989",
+      "place": "km-ahmed-abdallah-1989-city",
+      "country": "KM",
+      "years": [
+        1989
+      ],
+      "title": "Śmierć prezydenta Komorów Ahmeda Abdallaha",
+      "source": [
+        "Los Angeles Times",
+        "https://www.latimes.com/archives/la-xpm-1989-11-28-mn-238-story.html"
+      ]
+    },
+    {
+      "id": "kn-tony-fetherston-2000",
+      "place": "kn-tony-fetherston-2000-city",
+      "country": "KN",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo Tony’ego Fetherstona na Saint Kitts",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2000/jan/29/juliahartleybrewer"
+      ]
+    },
+    {
       "id": "kochanowice-smierc-mezczyzny-2025",
       "place": "pl-kochanowice",
       "country": "PL",
@@ -8479,6 +8570,19 @@
       ]
     },
     {
+      "id": "lc-roger-pratt-2014",
+      "place": "lc-roger-pratt-2014-city",
+      "country": "LC",
+      "years": [
+        2014
+      ],
+      "title": "Śmierć Rogera Pratta na jachcie",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2014/jan/20/three-held-st-lucia-yacht-killing"
+      ]
+    },
+    {
       "id": "lee-chun-jae",
       "place": "kr-lee-chun-jae",
       "country": "KR",
@@ -8583,6 +8687,19 @@
       "source": [
         "Prokuratura Okręgowa w Rzeszowie",
         "https://www.gov.pl/web/po-rzeszow/13082026-1"
+      ]
+    },
+    {
+      "id": "li-jurgen-frick-2014",
+      "place": "li-jurgen-frick-2014-city",
+      "country": "LI",
+      "years": [
+        2014
+      ],
+      "title": "Zabójstwo dyrektora banku Jürgena Fricka",
+      "source": [
+        "SWI swissinfo.ch",
+        "https://www.swissinfo.ch/ger/bank-spricht-von-erpressung-nach-toetungsdelikt-in-liechtenstein/38341162"
       ]
     },
     {
@@ -8700,6 +8817,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/vitas-lingis/"
+      ]
+    },
+    {
+      "id": "lu-diana-santos-2022",
+      "place": "lu-diana-santos-2022-city",
+      "country": "LU",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Diany Santos",
+      "source": [
+        "RTL Today",
+        "https://today.rtl.lu/news/luxembourg/life-sentence-for-murder-of-diana-santos-in-diekirch-1923459138"
       ]
     },
     {
@@ -8978,6 +9108,19 @@
       "source": [
         "Omówienie wyroku Sądu Najwyższego Nowej Południowej Walii",
         "https://www.leaplegalsoftware.com/au/area-of-law/criminal/nsw/case-notes/post/2000-nswsc-285"
+      ]
+    },
+    {
+      "id": "mc-edmond-safra-vivian-torrent-1999",
+      "place": "mc-edmond-safra-vivian-torrent-1999-city",
+      "country": "MC",
+      "years": [
+        1999
+      ],
+      "title": "Pożar w Monako i śmierć Edmonda Safry oraz Vivian Torrent",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2002/dec/03/jonhenley"
       ]
     },
     {
@@ -9411,6 +9554,19 @@
       "source": [
         "The Irrawaddy – przebieg ataku i proces",
         "https://www.irrawaddy.com/news/burma/two-sentenced-death-killing-nld-lawyer-u-ko-ni.html"
+      ]
+    },
+    {
+      "id": "mn-zorig-sanjasuuren-1998",
+      "place": "mn-zorig-sanjasuuren-1998-city",
+      "country": "MN",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo mongolskiego parlamentarzysty",
+      "source": [
+        "Unia Międzyparlamentarna",
+        "https://www.ipu.org/news/features/human-rights-cases/2014-05/zorig-sanjasuuren-mongolia"
       ]
     },
     {
@@ -9978,6 +10134,19 @@
       "source": [
         "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
         "https://www.gov.pl/web/po-ostrow-wielkopolski/wyrok-dla-sprawcy-napadu-na-stacje-benzynowa-w-kepnie"
+      ]
+    },
+    {
+      "id": "ne-koure-aid-workers-2020",
+      "place": "ne-koure-aid-workers-2020-city",
+      "country": "NE",
+      "years": [
+        2020
+      ],
+      "title": "Atak na pracowników organizacji pomocowej w Nigrze",
+      "source": [
+        "Al Jazeera",
+        "https://www.aljazeera.com/news/2020/8/9/gunmen-kill-8-in-niger-including-six-french-aid-workers"
       ]
     },
     {
@@ -11774,6 +11943,19 @@
       "source": [
         "Prokuratura Okręgowa w Przemyślu",
         "https://www.gov.pl/web/po-przemysl/komunikat-prasowy-przelom-w-miedzynarodowym-sledztwie-prokuratury-okregowej-w-przemyslu-prowadzonym-w-sprawie-kradziezy-obrazow-autorstwa-znanych-zagranicznych-malarzy"
+      ]
+    },
+    {
+      "id": "ps-shireen-abu-akleh-2022",
+      "place": "ps-shireen-abu-akleh-2022-city",
+      "country": "PS",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć reporterki Szirin Abu Akli w Dżaninie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/shireen-abu-akleh/"
       ]
     },
     {
@@ -15655,6 +15837,19 @@
       ]
     },
     {
+      "id": "sv-oscar-romero-1980",
+      "place": "sv-oscar-romero-1980-city",
+      "country": "SV",
+      "years": [
+        1980
+      ],
+      "title": "Zabójstwo arcybiskupa Óscara Romero",
+      "source": [
+        "Vatican News",
+        "https://www.vaticannews.va/en/pope/news/2018-10/oscar-romero-martyr-poor.html"
+      ]
+    },
+    {
       "id": "swiecko-boczow-napady-2025",
       "place": "pl-swiecko",
       "country": "PL",
@@ -15772,6 +15967,19 @@
       ]
     },
     {
+      "id": "td-ibni-oumar-mahamat-saleh-2008",
+      "place": "td-ibni-oumar-mahamat-saleh-2008-city",
+      "country": "TD",
+      "years": [
+        2008
+      ],
+      "title": "Zaginięcie rzecznika opozycji w Czadzie",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2008/02/26/chad-account-disappeared-opposition-leaders"
+      ]
+    },
+    {
       "id": "tf-chung-yong-21-2013",
       "place": "tf-crozet-waters",
       "country": "TF",
@@ -15837,6 +16045,58 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2003/08/cpj-requests-information-on-29-murdered-journalist/amp/"
+      ]
+    },
+    {
+      "id": "tl-balibo-five-1975",
+      "place": "tl-balibo-five-1975-city",
+      "country": "TL",
+      "years": [
+        1975
+      ],
+      "title": "Śmierć pięciu dziennikarzy w Balibo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/media/greenslade/2007/feb/06/howfivejournalistsweremurd"
+      ]
+    },
+    {
+      "id": "tm-ogulsapar-muradova-2006",
+      "place": "tm-ogulsapar-muradova-2006-city",
+      "country": "TM",
+      "years": [
+        2006
+      ],
+      "title": "Śmierć Ogulsapar Muradowej po zatrzymaniu",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/ogulsapar-muradova/"
+      ]
+    },
+    {
+      "id": "tn-chokri-belaid-2013",
+      "place": "tn-chokri-belaid-2013-city",
+      "country": "TN",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo Chokriego Belaïda",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2013/07/25/tunisia-investigate-killing-opposition-figure"
+      ]
+    },
+    {
+      "id": "to-kali-fungavaka-2012",
+      "place": "to-kali-fungavaka-2012-city",
+      "country": "TO",
+      "years": [
+        2012
+      ],
+      "title": "Śmierć po zatrzymaniu w Nuku’alofie",
+      "source": [
+        "Sąd Najwyższy Tonga",
+        "https://ago.gov.to/cms/judgements/category/125-cv-2016.html?download=1226%3Aaudra-watts-v-kot-unreported-supreme-court-of-tonga-cv-15-15-2-mar-16-lcj-paulsen&start=20#page=2"
       ]
     },
     {
