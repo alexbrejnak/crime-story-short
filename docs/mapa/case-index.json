@@ -1,5 +1,5 @@
 {
-  "count": 1397,
+  "count": 1398,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9680,6 +9680,19 @@
       "source": [
         "Policja Nowej Zelandii",
         "https://www.police.govt.nz/stolenwanted/coldcase/2024/simon-buis-1980"
+      ]
+    },
+    {
+      "id": "nz-donald-fraser-1933",
+      "place": "nz-riccarton-1933",
+      "country": "NZ",
+      "years": [
+        1933
+      ],
+      "title": "Niewyjaśnione zabójstwo Donalda Frasera",
+      "source": [
+        "Muzeum Policji Nowej Zelandii",
+        "https://www.police.govt.nz/index.php/about-us/history-and-museum/museum/exhibitions/curators-casefile/riccarton-hotel-unsolved-murder"
       ]
     },
     {
