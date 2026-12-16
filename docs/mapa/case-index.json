@@ -1,5 +1,5 @@
 {
-  "count": 1411,
+  "count": 1431,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -40,6 +40,45 @@
       "source": [
         "The National – prawomocne rozstrzygnięcie",
         "https://www.thenationalnews.com/uae/courts/kerry-winter-murderer-s-life-sentence-upheld-1.578079"
+      ]
+    },
+    {
+      "id": "af-abdul-samad-rohani-2008",
+      "place": "af-abdul-samad-rohani-2008-city",
+      "country": "AF",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo – Abdul Samad Rohani",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2008/06/afghanistan-bbc-reporter-gunned-down/"
+      ]
+    },
+    {
+      "id": "af-malalai-maiwand-2020",
+      "place": "af-malalai-maiwand-2020-city",
+      "country": "AF",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo – Malalai Maiwand",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/malalai-maiwand/"
+      ]
+    },
+    {
+      "id": "af-sardar-ahmad-2014",
+      "place": "af-sardar-ahmad-2014-city",
+      "country": "AF",
+      "years": [
+        2014
+      ],
+      "title": "Zabójstwo – Sardar Ahmad i inne ofiary ataku na hotel Serena",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2014/03/afghan-journalist-among-those-dead-in-kabul-attack/amp/"
       ]
     },
     {
@@ -831,6 +870,19 @@
       ]
     },
     {
+      "id": "az-elmar-huseynov-2005",
+      "place": "az-elmar-huseynov-2005-city",
+      "country": "AZ",
+      "years": [
+        2005
+      ],
+      "title": "Zabójstwo – Elmar Huseynov",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/elmar-huseynov/"
+      ]
+    },
+    {
       "id": "bakow-stalowowolski-potrojne-zabojstwo-2023",
       "place": "pl-bakow-stalowowolski",
       "country": "PL",
@@ -1130,6 +1182,19 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Bezpieczna_Kasa_Oszcz%C4%99dno%C5%9Bci"
+      ]
+    },
+    {
+      "id": "bf-norbert-zongo-1998",
+      "place": "bf-norbert-zongo-1998-city",
+      "country": "BF",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo – Norbert Zongo i jego towarzysze",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/reports/2001/04/zongo/"
       ]
     },
     {
@@ -1853,6 +1918,19 @@
       ]
     },
     {
+      "id": "ci-jean-helene-2003",
+      "place": "ci-jean-helene-2003-city",
+      "country": "CI",
+      "years": [
+        2003
+      ],
+      "title": "Zabójstwo – Jean Hélène",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2003/10/french-journalist-assassinated/"
+      ]
+    },
+    {
       "id": "ciechanow-zabojstwo-partnerki-2025",
       "place": "pl-ciechanow",
       "country": "PL",
@@ -2059,6 +2137,19 @@
       "source": [
         "UPI",
         "https://www.upi.com/Archives/1982/01/14/Clifford-Robert-Olson-sentenced-to-25-years-without-parole/6693379832400/"
+      ]
+    },
+    {
+      "id": "cm-martinez-zogo-2023",
+      "place": "cm-martinez-zogo-2023-city",
+      "country": "CM",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo – Martinez Zogo",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/martinez-zogo/"
       ]
     },
     {
@@ -4342,6 +4433,19 @@
       ]
     },
     {
+      "id": "ge-georgy-sanaya-2001",
+      "place": "ge-georgy-sanaya-2001-city",
+      "country": "GE",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo – Georgy Sanaya",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/georgy-sanaya/"
+      ]
+    },
+    {
       "id": "gesche-gottfried",
       "place": "de-gesche-gottfried",
       "country": "DE",
@@ -6218,6 +6322,45 @@
       "source": [
         "Węgierskie Archiwum Narodowe – dokumenty sprawy",
         "https://mnl.gov.hu/mnl/pml/hirek/hordokba_zart_titkok_kiss_bela_a_cinkotai_rem"
+      ]
+    },
+    {
+      "id": "iq-atwar-bahjat-2006",
+      "place": "iq-atwar-bahjat-2006-city",
+      "country": "IQ",
+      "years": [
+        2006
+      ],
+      "title": "Zabójstwo – Atwar Bahjat i ekipa Al-Arabiya",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/atwar-bahjat/"
+      ]
+    },
+    {
+      "id": "iq-kawa-garmyane-2013",
+      "place": "iq-kawa-garmyane-2013-city",
+      "country": "IQ",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo – Kawa Garmyane",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/kawa-garmyane/"
+      ]
+    },
+    {
+      "id": "iq-sardasht-osman-2010",
+      "place": "iq-sardasht-osman-2010-city",
+      "country": "IQ",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo – Sardasht Osman",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/sardasht-osman/"
       ]
     },
     {
@@ -8209,6 +8352,19 @@
       ]
     },
     {
+      "id": "lk-lasantha-wickrematunge-2009",
+      "place": "lk-lasantha-wickrematunge-2009-city",
+      "country": "LK",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo – Lasantha Wickrematunge",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/lasantha-wickrematunge/"
+      ]
+    },
+    {
       "id": "lodz-hostel-smierc-2025",
       "place": "pl-lodz",
       "country": "PL",
@@ -8549,6 +8705,19 @@
       "source": [
         "Omówienie wyroku Sądu Najwyższego Nowej Południowej Walii",
         "https://www.leaplegalsoftware.com/au/area-of-law/criminal/nsw/case-notes/post/2000-nswsc-285"
+      ]
+    },
+    {
+      "id": "me-dusko-jovanovic-2004",
+      "place": "me-dusko-jovanovic-2004-city",
+      "country": "ME",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo – Duško Jovanović",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/dusko-jovanovic/"
       ]
     },
     {
@@ -8917,6 +9086,19 @@
       "source": [
         "Policja Warmińsko-Mazurska",
         "https://warminsko-mazurska.policja.gov.pl/ol/aktualnosci/66813,Areszt-za-usilowanie-zabojstwa.html"
+      ]
+    },
+    {
+      "id": "ml-ghislaine-dupont-2013",
+      "place": "ml-ghislaine-dupont-2013-city",
+      "country": "ML",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo – Ghislaine Dupont i Claude Verlon",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/ghislaine-dupont/"
       ]
     },
     {
@@ -10667,6 +10849,45 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-sdny/programs/victim-witness-services/united-states-v-bernard-l-madoff-and-related-cases"
+      ]
+    },
+    {
+      "id": "pk-abdul-haq-baloch-2012",
+      "place": "pk-abdul-haq-baloch-2012-city",
+      "country": "PK",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo – Abdul Haq Baloch",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2012/10/armed-men-kill-pakistani-journalist-in-khuzdar/"
+      ]
+    },
+    {
+      "id": "pk-daniel-pearl-2002",
+      "place": "pk-daniel-pearl-2002-city",
+      "country": "PK",
+      "years": [
+        2002
+      ],
+      "title": "Zabójstwo – Daniel Pearl",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/daniel-pearl/"
+      ]
+    },
+    {
+      "id": "pk-saleem-shahzad-2011",
+      "place": "pk-saleem-shahzad-2011-city",
+      "country": "PK",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo – Saleem Shahzad",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/reports/2013/05/pakistan-roots-impunity-journalists-killed/amp/"
       ]
     },
     {
@@ -14069,6 +14290,19 @@
       ]
     },
     {
+      "id": "so-ilaria-alpi-1994",
+      "place": "so-ilaria-alpi-1994-city",
+      "country": "SO",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo – Ilaria Alpi i Miran Krovatin",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://www.refworld.org/reference/annualreport/cpj/1995/81287"
+      ]
+    },
+    {
       "id": "sopot-kradziez-bizuterii-2023",
       "place": "pl-sopot",
       "country": "PL",
@@ -16472,6 +16706,32 @@
       "source": [
         "Los Angeles Times",
         "https://www.latimes.com/archives/la-xpm-2004-feb-14-fg-briefs14.3-story.html"
+      ]
+    },
+    {
+      "id": "ye-abdel-karim-al-khaiwani-2015",
+      "place": "ye-abdel-karim-al-khaiwani-2015-city",
+      "country": "YE",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo – Abdel Karim al-Khaiwani",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/abdel-karim-al-khaiwani-2/"
+      ]
+    },
+    {
+      "id": "ye-nabil-hasan-al-quaety-2020",
+      "place": "ye-nabil-hasan-al-quaety-2020-city",
+      "country": "YE",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo – Nabil Hasan al-Quaety",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/nabil-hasan-al-quaety/"
       ]
     },
     {
