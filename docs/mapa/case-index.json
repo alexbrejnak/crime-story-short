@@ -1,5 +1,5 @@
 {
-  "count": 1597,
+  "count": 1617,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -896,6 +896,19 @@
       ]
     },
     {
+      "id": "au-marilyn-joy-wallman-1972",
+      "place": "au-marilyn-joy-wallman-1972-city",
+      "country": "AU",
+      "years": [
+        1972
+      ],
+      "title": "Zaginięcie Marilyn Joy Wallman w drodze na autobus",
+      "source": [
+        "Queensland Police Service",
+        "https://www.police.qld.gov.au/sites/default/files/2026-11/Reward%20Poster%20v.03%2012NOV26.pdf#page=1"
+      ]
+    },
+    {
       "id": "au-melbourne-bookie-1976",
       "place": "au-bandali-debs",
       "country": "AU",
@@ -909,6 +922,19 @@
       ]
     },
     {
+      "id": "au-roslyn-reay-2005",
+      "place": "au-roslyn-reay-2005-city",
+      "country": "AU",
+      "years": [
+        2005
+      ],
+      "title": "Zabójstwo Roslyn Reay w Cooks Hill",
+      "source": [
+        "NSW Police Force",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/750000_reward/murder_of_roslyn_reay"
+      ]
+    },
+    {
       "id": "au-sydney-thorne-1960",
       "place": "au-leonard-lawson",
       "country": "AU",
@@ -919,6 +945,19 @@
       "source": [
         "ABC – rekonstrukcja porwania i procesu w Sydney",
         "https://www.abc.net.au/lateline/archive/articles/2015/11/02/s4344051.htm"
+      ]
+    },
+    {
+      "id": "au-thornbury-maria-james-1980",
+      "place": "au-thornbury-maria-james-1980-city",
+      "country": "AU",
+      "years": [
+        1980
+      ],
+      "title": "Zabójstwo Marii James w antykwariacie",
+      "source": [
+        "Victoria Police",
+        "https://www.police.vic.gov.au/media/12773"
       ]
     },
     {
@@ -958,6 +997,19 @@
       "source": [
         "Biuro Wysokiego Przedstawiciela w Bośni i Hercegowinie",
         "https://www.ohr.int/ohr_archive/human-rights-report-march-1999/?print=pdf#page=1"
+      ]
+    },
+    {
+      "id": "ba-visegrad-pionirska-lukic-1992",
+      "place": "ba-visegrad-pionirska-lukic-1992-city",
+      "country": "BA",
+      "years": [
+        1992
+      ],
+      "title": "Podpalenie domu przy ulicy Pionirskiej w Višegradzie",
+      "source": [
+        "MTKJ",
+        "https://www.icty.org/en/press/life-imprisonment-milan-luki%C4%87-confirmed-sredoje-luki%C4%87%E2%80%99s-sentence-reduced"
       ]
     },
     {
@@ -1952,6 +2004,19 @@
       ]
     },
     {
+      "id": "ca-keezondre-smith-2022",
+      "place": "ca-keezondre-smith-2022-city",
+      "country": "CA",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć Keezondre’a Smitha przy Hollis Street",
+      "source": [
+        "Halifax Regional Police",
+        "https://cdn.halifax.ca/sites/default/files/documents/fire-police/police/police_crimes_and_warrants_major_unsolved_cases_keezondre_smith_0.pdf#page=1"
+      ]
+    },
+    {
       "id": "ca-kingston-drew-1970",
       "place": "ca-kingston-on",
       "country": "CA",
@@ -2014,6 +2079,32 @@
       "source": [
         "Global News",
         "https://globalnews.ca/news/7402754/calvin-hoover-toronto-police-christine-jessop-murder/"
+      ]
+    },
+    {
+      "id": "ca-quentin-dorsainvil-2024",
+      "place": "ca-quentin-dorsainvil-2024-city",
+      "country": "CA",
+      "years": [
+        2024
+      ],
+      "title": "Zabójstwo Quentina Dorsainvila w Ottawie",
+      "source": [
+        "Ottawa Police Service",
+        "https://www.ottawapolice.ca/en/news/posts/two-years-later-investigators-continue-to-seek-answers-in-the-murder-of-quentin-dorsainvil/"
+      ]
+    },
+    {
+      "id": "ca-thelma-krull-2015",
+      "place": "ca-thelma-krull-2015-city",
+      "country": "CA",
+      "years": [
+        2015
+      ],
+      "title": "Zaginięcie i śmierć Thelmy Krull",
+      "source": [
+        "Winnipeg Police Service",
+        "https://www.winnipeg.ca/police/community/news-releases/2025-07-11-homicide-thelma-krull-c15-145099"
       ]
     },
     {
@@ -2095,6 +2186,19 @@
       ]
     },
     {
+      "id": "cd-bogoro-germain-katanga-2003",
+      "place": "cd-bogoro-germain-katanga-2003-city",
+      "country": "CD",
+      "years": [
+        2003
+      ],
+      "title": "Masakra w Bogoro",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2014/03/07/icc-congolese-rebel-leader-found-guilty"
+      ]
+    },
+    {
       "id": "cd-chebeya-bazana-2010",
       "place": "cd-chebeya-bazana-2010-city",
       "country": "CD",
@@ -2144,6 +2248,20 @@
       "source": [
         "La Jornada",
         "https://web.jornada.com.mx/2012/12/13/estados/034n3est"
+      ]
+    },
+    {
+      "id": "cf-bangui-yekatom-ngaissona-2013",
+      "place": "cf-bangui-yekatom-ngaissona-2013-city",
+      "country": "CF",
+      "years": [
+        2013,
+        2014
+      ],
+      "title": "Ataki na ludność cywilną w Bangi i na zachodzie kraju",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2025/07/24/central-african-republic-icc-convicts-two-anti-balaka-leaders"
       ]
     },
     {
@@ -2647,6 +2765,19 @@
       ]
     },
     {
+      "id": "co-james-terry-watson-2013",
+      "place": "co-bogota-general",
+      "country": "CO",
+      "years": [
+        2013
+      ],
+      "title": "Porwanie i zabójstwo Jamesa „Terry’ego” Watsona",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edva/pr/three-defendants-sentenced-and-two-additional-defendants-plead-guilty-their-roles"
+      ]
+    },
+    {
       "id": "co-jorge-enrique-pulido-1989",
       "place": "co-bogota-centro",
       "country": "CO",
@@ -2696,6 +2827,19 @@
       "source": [
         "Policja Kolumbii – periodyk historyczny",
         "https://www.policia.gov.co/sites/default/files/publicaciones-institucionales/periodico-pnc-edicion-16.pdf#page=14"
+      ]
+    },
+    {
+      "id": "co-uribe-chiran-2020",
+      "place": "co-bogota-general",
+      "country": "CO",
+      "years": [
+        2020
+      ],
+      "title": "Porwanie dwóch amerykańskich żołnierzy w Bogocie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdfl/pr/colombian-national-sentenced-over-20-years-prison-role-conspiracy-kidnap-and-assault"
       ]
     },
     {
@@ -5306,6 +5450,19 @@
       ]
     },
     {
+      "id": "gm-mile-2-michael-correa-2006",
+      "place": "gm-mile-2-michael-correa-2006-city",
+      "country": "GM",
+      "years": [
+        2006
+      ],
+      "title": "Tortury po nieudanej próbie przewrotu w Gambii",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-co/pr/gambian-man-first-non-us-national-convicted-torture-sentenced-over-67-years-prison"
+      ]
+    },
+    {
       "id": "gn-aissatou-boiro-2012",
       "place": "gn-aissatou-boiro-2012-city",
       "country": "GN",
@@ -6091,6 +6248,22 @@
       "source": [
         "The Washington Post",
         "https://www.washingtonpost.com/archive/national/1996/03/27/israeli-court-convicts-assassin-of-rabin/6f5ca9dd-9908-4b5e-b50e-4ac3b1898478/"
+      ]
+    },
+    {
+      "id": "in-ahmedabad-hitesh-patel-2013",
+      "place": "in-ahmedabad-hitesh-patel-2013-city",
+      "country": "IN",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "title": "Fałszywi urzędnicy z centrów telefonicznych w Ahmadabadzie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edla/pr/owner-and-operator-india-based-call-centers-sentenced-prison-scamming-us-victims-out"
       ]
     },
     {
@@ -7595,6 +7768,23 @@
       "source": [
         "The Guardian – zaginięcie Williamsa i uchylenie wyroków",
         "https://www.theguardian.com/music/article/2024/aug/01/jamaican-dancehall-star-vybz-kartel-released-from-prison-after-13-years"
+      ]
+    },
+    {
+      "id": "jm-troy-williams-lottery-2019",
+      "place": "jm-troy-williams-lottery-2019-city",
+      "country": "JM",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "title": "Oszustwa loteryjne i proces Troya Williamsa",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-wdpa/pr/jamaican-man-sentenced-65-years-prison-role-international-lottery-scam-targeting"
       ]
     },
     {
@@ -9524,6 +9714,23 @@
       ]
     },
     {
+      "id": "lr-gbatala-chuckie-taylor-1999",
+      "place": "lr-gbatala-chuckie-taylor-1999-city",
+      "country": "LR",
+      "years": [
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ],
+      "title": "Tortury w Liberii i proces Chuckiego Taylora",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/roy-belfast-jr-aka-chuckie-taylor-sentenced-torture-charges"
+      ]
+    },
+    {
       "id": "lr-tyron-brown-2018",
       "place": "lr-tyron-brown-2018-city",
       "country": "LR",
@@ -10297,6 +10504,19 @@
       "source": [
         "Policja Warmińsko-Mazurska",
         "https://warminsko-mazurska.policja.gov.pl/ol/aktualnosci/66813,Areszt-za-usilowanie-zabojstwa.html"
+      ]
+    },
+    {
+      "id": "mk-ljuboten-tarculovski-2001",
+      "place": "mk-ljuboten-tarculovski-2001-city",
+      "country": "MK",
+      "years": [
+        2001
+      ],
+      "title": "Zbrodnie podczas operacji w Ljuboten",
+      "source": [
+        "MTKJ",
+        "https://www.icty.org/en/press/appeals-chamber-affirms-conviction-johan-tar%C4%8Dulovski-and-acquittal-ljube-bo%C5%A1koski"
       ]
     },
     {
@@ -11193,6 +11413,19 @@
       ]
     },
     {
+      "id": "nz-angela-blackmoore-1995",
+      "place": "nz-angela-blackmoore-1995-city",
+      "country": "NZ",
+      "years": [
+        1995
+      ],
+      "title": "Zabójstwo Angeli Blackmoore",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-angela-blackmoore-murder"
+      ]
+    },
+    {
       "id": "nz-ashburton-kirsty-bentley-1998",
       "place": "nz-ashburton",
       "country": "NZ",
@@ -11711,6 +11944,24 @@
       "source": [
         "Międzyamerykański Trybunał Praw Człowieka",
         "https://www.corteidh.or.cr/ver_ficha_tecnica.cfm?lang=es&nId_Ficha=214"
+      ]
+    },
+    {
+      "id": "pe-lima-alcedo-mendoza-2013",
+      "place": "pe-lima-alcedo-mendoza-2013-city",
+      "country": "PE",
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "title": "Darmowe tablety, za które żądano pieniędzy",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdfl/pr/peruvian-national-sentenced-transnational-government-imposter-scheme-defrauded"
       ]
     },
     {
@@ -14911,6 +15162,20 @@
       ]
     },
     {
+      "id": "sd-darfur-ali-kushayb-2003",
+      "place": "sd-darfur-ali-kushayb-2003-city",
+      "country": "SD",
+      "years": [
+        2003,
+        2004
+      ],
+      "title": "Zbrodnie w Darfurze i proces Alego Kushayba",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2025/10/06/darfur-icc-convicts-former-janjaweed-militia-leader"
+      ]
+    },
+    {
       "id": "sd-mohammed-taha-2006",
       "place": "sd-mohammed-taha-2006-city",
       "country": "SD",
@@ -15068,6 +15333,19 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Mariusz_Sowi%C5%84ski"
+      ]
+    },
+    {
+      "id": "sg-kovan-iskandar-rahmat-2013",
+      "place": "sg-kovan-iskandar-rahmat-2013-city",
+      "country": "SG",
+      "years": [
+        2013
+      ],
+      "title": "Podwójne zabójstwo w Kovan",
+      "source": [
+        "CNA",
+        "https://www.channelnewsasia.com/singapore/iskandar-rahmat-death-penalty-hanging-former-police-officer-kovan-double-murders-4917511"
       ]
     },
     {

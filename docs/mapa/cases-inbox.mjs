@@ -3916,3 +3916,631 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "mk-ljuboten-tarculovski-2001-city": {
+    "country": "MK",
+    "name": {
+      "pl": "Ljuboten (orientacyjnie)"
+    },
+    "center": [
+      42.094,
+      21.469
+    ]
+  },
+  "ba-visegrad-pionirska-lukic-1992-city": {
+    "country": "BA",
+    "name": {
+      "pl": "Višegrad (orientacyjnie)"
+    },
+    "center": [
+      43.78,
+      19.29
+    ]
+  },
+  "sg-kovan-iskandar-rahmat-2013-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Singapur, Kovan (orientacyjnie)"
+    },
+    "center": [
+      1.36,
+      103.886
+    ]
+  },
+  "sd-darfur-ali-kushayb-2003-city": {
+    "country": "SD",
+    "name": {
+      "pl": "Mukjar, Darfur (orientacyjnie)"
+    },
+    "center": [
+      11.955,
+      23.281
+    ]
+  },
+  "cf-bangui-yekatom-ngaissona-2013-city": {
+    "country": "CF",
+    "name": {
+      "pl": "Bangi (orientacyjnie)"
+    },
+    "center": [
+      4.395,
+      18.56
+    ]
+  },
+  "cd-bogoro-germain-katanga-2003-city": {
+    "country": "CD",
+    "name": {
+      "pl": "Bogoro, Ituri (orientacyjnie)"
+    },
+    "center": [
+      1.41,
+      30.28
+    ]
+  },
+  "au-thornbury-maria-james-1980-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Melbourne, Thornbury (orientacyjnie)"
+    },
+    "center": [
+      -37.757,
+      145.001
+    ]
+  },
+  "au-marilyn-joy-wallman-1972-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Okolice Mackay, Queensland (orientacyjnie)"
+    },
+    "center": [
+      -21.04,
+      149.16
+    ]
+  },
+  "au-roslyn-reay-2005-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Newcastle, Cooks Hill (orientacyjnie)"
+    },
+    "center": [
+      -32.933,
+      151.77
+    ]
+  },
+  "nz-angela-blackmoore-1995-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Christchurch, Wainoni (orientacyjnie)"
+    },
+    "center": [
+      -43.517,
+      172.696
+    ]
+  },
+  "ca-keezondre-smith-2022-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Halifax (orientacyjnie)"
+    },
+    "center": [
+      44.647,
+      -63.572
+    ]
+  },
+  "ca-thelma-krull-2015-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Winnipeg, okolice Grassie Boulevard (orientacyjnie)"
+    },
+    "center": [
+      49.918,
+      -97.066
+    ]
+  },
+  "ca-quentin-dorsainvil-2024-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Ottawa, Nepean Street (orientacyjnie)"
+    },
+    "center": [
+      45.414,
+      -75.705
+    ]
+  },
+  "in-ahmedabad-hitesh-patel-2013-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Ahmadabad (orientacyjnie)"
+    },
+    "center": [
+      23.023,
+      72.571
+    ]
+  },
+  "jm-troy-williams-lottery-2019-city": {
+    "country": "JM",
+    "name": {
+      "pl": "Montego Bay, parafia Saint James (orientacyjnie)"
+    },
+    "center": [
+      18.477,
+      -77.92
+    ]
+  },
+  "gm-mile-2-michael-correa-2006-city": {
+    "country": "GM",
+    "name": {
+      "pl": "Bandżul, więzienie Mile 2 (orientacyjnie)"
+    },
+    "center": [
+      13.465,
+      -16.604
+    ]
+  },
+  "co-bogota-general": {
+    "country": "CO",
+    "name": {
+      "pl": "Bogotá (orientacyjnie)"
+    },
+    "center": [
+      4.65,
+      -74.08
+    ]
+  },
+  "lr-gbatala-chuckie-taylor-1999-city": {
+    "country": "LR",
+    "name": {
+      "pl": "Gbatala, hrabstwo Bong (orientacyjnie)"
+    },
+    "center": [
+      6.887,
+      -9.677
+    ]
+  },
+  "pe-lima-alcedo-mendoza-2013-city": {
+    "country": "PE",
+    "name": {
+      "pl": "Lima (orientacyjnie)"
+    },
+    "center": [
+      -12.046,
+      -77.043
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "mk-ljuboten-tarculovski-2001",
+    "place": "mk-ljuboten-tarculovski-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zbrodnie podczas operacji w Ljuboten",
+        "summary": "12 sierpnia podczas akcji policyjnej zginęło trzech albańskich cywilów. Trybunał w Hadze uznał Johana Tarčulovskiego za odpowiedzialnego także za niszczenie mienia i znęcanie się nad trzynastoma osobami. Izba Apelacyjna utrzymała karę 12 lat więzienia oraz uniewinnienie byłego ministra Ljubego Boškoskiego."
+      }
+    },
+    "source": [
+      "MTKJ",
+      "https://www.icty.org/en/press/appeals-chamber-affirms-conviction-johan-tar%C4%8Dulovski-and-acquittal-ljube-bo%C5%A1koski"
+    ]
+  },
+  {
+    "id": "ba-visegrad-pionirska-lukic-1992",
+    "place": "ba-visegrad-pionirska-lukic-1992-city",
+    "years": [
+      1992
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Podpalenie domu przy ulicy Pionirskiej w Višegradzie",
+        "summary": "14 czerwca kobiety, dzieci i starszych mężczyzn zamknięto w jednym pokoju. Milan Lukić podpalił dom. Izba Apelacyjna ustaliła, że zginęły 53 osoby. Utrzymała dożywocie dla Milana Lukicia, a karę Sredojego Lukicia za zbrodnie w Višegradzie obniżyła do 27 lat."
+      }
+    },
+    "source": [
+      "MTKJ",
+      "https://www.icty.org/en/press/life-imprisonment-milan-luki%C4%87-confirmed-sredoje-luki%C4%87%E2%80%99s-sentence-reduced"
+    ]
+  },
+  {
+    "id": "sg-kovan-iskandar-rahmat-2013",
+    "place": "sg-kovan-iskandar-rahmat-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Podwójne zabójstwo w Kovan",
+        "summary": "10 lipca zginęli właściciel warsztatu Tan Boon Sin i jego syn Tan Chee Heong. Poszukiwania doprowadziły policję do Johor Bahru w Malezji. W 2015 r. sąd skazał Iskandara Rahmata za oba zabójstwa. Wyrok śmierci wykonano 5 lutego 2025 r."
+      }
+    },
+    "source": [
+      "CNA",
+      "https://www.channelnewsasia.com/singapore/iskandar-rahmat-death-penalty-hanging-former-police-officer-kovan-double-murders-4917511"
+    ]
+  },
+  {
+    "id": "sd-darfur-ali-kushayb-2003",
+    "place": "sd-darfur-ali-kushayb-2003-city",
+    "years": [
+      2003,
+      2004
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zbrodnie w Darfurze i proces Alego Kushayba",
+        "summary": "Mukjar było jedną z czterech miejscowości objętych sprawą Alego Muhammada Alego Abd-Al-Rahmana, znanego też jako Ali Kosheib. W październiku 2025 r. Międzynarodowy Trybunał Karny uznał go winnym 27 zarzutów dotyczących zbrodni wojennych i zbrodni przeciwko ludzkości, w tym zabójstw."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2025/10/06/darfur-icc-convicts-former-janjaweed-militia-leader"
+    ],
+    "statusNote": {
+      "pl": "W grudniu 2025 r. sąd wymierzył karę 20 lat więzienia. Obrona zaskarżyła wyrok, a obie strony odwołały się od wymiaru kary."
+    },
+    "statusSource": [
+      "Międzynarodowy Trybunał Karny",
+      "https://www.icc-cpi.int/sites/default/files/2026-12/TheCourtToday-Eng-2026-12.pdf#page=4"
+    ]
+  },
+  {
+    "id": "cf-bangui-yekatom-ngaissona-2013",
+    "place": "cf-bangui-yekatom-ngaissona-2013-city",
+    "years": [
+      2013,
+      2014
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Ataki na ludność cywilną w Bangi i na zachodzie kraju",
+        "summary": "24 lipca 2025 r. Międzynarodowy Trybunał Karny skazał dwóch przywódców milicji antybalaka za zbrodnie wojenne i zbrodnie przeciwko ludzkości, w tym zabójstwa. Alfred Yékatom usłyszał wyrok 15 lat więzienia, a Patrice-Édouard Ngaïssona 12 lat."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2025/07/24/central-african-republic-icc-convicts-two-anti-balaka-leaders"
+    ],
+    "statusNote": {
+      "pl": "We wrześniu 2025 r. obrońcy obu skazanych i prokuratura zgłosili apelacje."
+    },
+    "statusSource": [
+      "Międzynarodowy Trybunał Karny",
+      "https://www.icc-cpi.int/sites/default/files/2025-09/yekatom-ngaissonaEn.pdf#page=2"
+    ]
+  },
+  {
+    "id": "cd-bogoro-germain-katanga-2003",
+    "place": "cd-bogoro-germain-katanga-2003-city",
+    "years": [
+      2003
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Masakra w Bogoro",
+        "summary": "24 lutego napastnicy zaatakowali mieszkańców wsi w regionie Ituri. W marcu 2014 r. Międzynarodowy Trybunał Karny uznał Germaina Katangę za winnego pomocnictwa w zabójstwach i ataku na ludność cywilną. Sędziowie nie uznali za udowodnione wszystkich zarzutów."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2014/03/07/icc-congolese-rebel-leader-found-guilty"
+    ]
+  },
+  {
+    "id": "au-thornbury-maria-james-1980",
+    "place": "au-thornbury-maria-james-1980-city",
+    "years": [
+      1980
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Marii James w antykwariacie",
+        "summary": "17 czerwca Maria James zginęła w domu przy High Street, w którym prowadziła też sklep z używanymi książkami. Dwa postępowania przed koronerem, w 1982 i 2021 r., nie przyniosły rozstrzygnięcia. Policja stanu Wiktoria nadal prowadzi śledztwo."
+      }
+    },
+    "source": [
+      "Victoria Police",
+      "https://www.police.vic.gov.au/media/12773"
+    ]
+  },
+  {
+    "id": "au-marilyn-joy-wallman-1972",
+    "place": "au-marilyn-joy-wallman-1972-city",
+    "years": [
+      1972
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Marilyn Joy Wallman w drodze na autobus",
+        "summary": "21 marca czternastolatka wyjechała rowerem na przystanek szkolnego autobusu. Kilka minut później jej bracia znaleźli przy drodze rower i torbę. W 2015 r. badanie DNA potwierdziło, że szczątki odkryte w 1974 r. w Mirani należały do Marilyn. Policja podejrzewa zabójstwo."
+      }
+    },
+    "source": [
+      "Queensland Police Service",
+      "https://www.police.qld.gov.au/sites/default/files/2026-11/Reward%20Poster%20v.03%2012NOV26.pdf#page=1"
+    ]
+  },
+  {
+    "id": "au-roslyn-reay-2005",
+    "place": "au-roslyn-reay-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Roslyn Reay w Cooks Hill",
+        "summary": "3 kwietnia członek rodziny znalazł ciało 52-letniej Roslyn w jej domu przy Laman Street. Kobieta miała liczne rany kłute. Według policji Nowej Południowej Walii śledczy z zespołu Oro nie postawili nikomu zarzutów."
+      }
+    },
+    "source": [
+      "NSW Police Force",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/750000_reward/murder_of_roslyn_reay"
+    ]
+  },
+  {
+    "id": "nz-angela-blackmoore-1995",
+    "place": "nz-angela-blackmoore-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Angeli Blackmoore",
+        "summary": "17 sierpnia 21-letnia Angela zginęła we własnym domu w Christchurch. W 2019 r. policja ponownie zaapelowała o informacje. Jedna osoba przyznała się do winy w 2020 r. W kwietniu 2024 r. sąd wymierzył dwóm kolejnym osobom kary dożywocia."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-angela-blackmoore-murder"
+    ],
+    "statusNote": {
+      "pl": "Policja wskazała dom przy Vancouver Crescent w Wainoni jako miejsce zabójstwa."
+    },
+    "statusSource": [
+      "New Zealand Police – apel z 2019 r.",
+      "https://www.police.govt.nz/news/release/100000-reward-unsolved-murder-advisory"
+    ]
+  },
+  {
+    "id": "ca-keezondre-smith-2022",
+    "place": "ca-keezondre-smith-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Keezondre’a Smitha przy Hollis Street",
+        "summary": "26 marca około godziny 3.50 policjanci odebrali zgłoszenie o strzałach w centrum Halifaxu. Na miejscu znaleźli rannego 20-latka. Keezondre Kentrez Rayshawn Smith zmarł w szpitalu. Śledczy poszukują świadków."
+      }
+    },
+    "source": [
+      "Halifax Regional Police",
+      "https://cdn.halifax.ca/sites/default/files/documents/fire-police/police/police_crimes_and_warrants_major_unsolved_cases_keezondre_smith_0.pdf#page=1"
+    ]
+  },
+  {
+    "id": "ca-thelma-krull-2015",
+    "place": "ca-thelma-krull-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie i śmierć Thelmy Krull",
+        "summary": "11 lipca Thelma wyszła rano na spacer. W pobliżu szkoły Kildonan East znaleziono jej okulary i telefon. W październiku 2018 r. myśliwy natrafił na jej szczątki w gminie Taché. Dziesięć lat po zaginięciu policja ponowiła apel o informacje."
+      }
+    },
+    "source": [
+      "Winnipeg Police Service",
+      "https://www.winnipeg.ca/police/community/news-releases/2025-07-11-homicide-thelma-krull-c15-145099"
+    ]
+  },
+  {
+    "id": "ca-quentin-dorsainvil-2024",
+    "place": "ca-quentin-dorsainvil-2024-city",
+    "years": [
+      2024
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Quentina Dorsainvila w Ottawie",
+        "summary": "Wieczorem 15 września w pobliżu skrzyżowania Nepean i Percy zginął 17-letni Quentin. W drugą rocznicę zabójstwa śledczy z Ottawy ponownie poprosili o kontakt osoby, które wiedzą, co wydarzyło się tamtego wieczoru."
+      }
+    },
+    "source": [
+      "Ottawa Police Service",
+      "https://www.ottawapolice.ca/en/news/posts/two-years-later-investigators-continue-to-seek-answers-in-the-murder-of-quentin-dorsainvil/"
+    ]
+  },
+  {
+    "id": "in-ahmedabad-hitesh-patel-2013",
+    "place": "in-ahmedabad-hitesh-patel-2013-city",
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Fałszywi urzędnicy z centrów telefonicznych w Ahmadabadzie",
+        "summary": "Rozmówcy podawali się za amerykańskich urzędników podatkowych i imigracyjnych. Żądali pieniędzy, grożąc aresztowaniem lub deportacją. W listopadzie 2020 r. sąd w Teksasie skazał Hitesha Madhubhaia Patela, znanego jako Hitesh Hinglaj, na 20 lat więzienia za prowadzenie i finansowanie centrów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edla/pr/owner-and-operator-india-based-call-centers-sentenced-prison-scamming-us-victims-out"
+    ]
+  },
+  {
+    "id": "jm-troy-williams-lottery-2019",
+    "place": "jm-troy-williams-lottery-2019-city",
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Oszustwa loteryjne i proces Troya Williamsa",
+        "summary": "Starsi ludzie otrzymywali telefony o rzekomej wygranej. Zanim mieli dostać nagrodę, musieli wpłacić podatki i opłaty. Pieniądze wypłacano m.in. z bankomatów na Jamajce. 21 lipca 2026 r. amerykański sąd skazał Troya Williamsa z Montego Bay na sześć i pół roku więzienia za udział w procederze."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-wdpa/pr/jamaican-man-sentenced-65-years-prison-role-international-lottery-scam-targeting"
+    ]
+  },
+  {
+    "id": "gm-mile-2-michael-correa-2006",
+    "place": "gm-mile-2-michael-correa-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Tortury po nieudanej próbie przewrotu w Gambii",
+        "summary": "W marcu zatrzymanych podejrzewanych o udział w próbie zamachu stanu przewieziono do więzienia Mile 2. Ława przysięgłych w Kolorado uznała, że Michael Sang Correa osobiście torturował pięć osób. W sierpniu 2025 r. sąd skazał go na 67 lat i sześć miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-co/pr/gambian-man-first-non-us-national-convicted-torture-sentenced-over-67-years-prison"
+    ]
+  },
+  {
+    "id": "co-james-terry-watson-2013",
+    "place": "co-bogota-general",
+    "years": [
+      2013
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie i zabójstwo Jamesa „Terry’ego” Watsona",
+        "summary": "20 czerwca agent amerykańskiej DEA wsiadł w Bogocie do taksówki. Grupa rabująca pasażerów taksówek zaatakowała go podczas kursu. Watson wydostał się z auta, ale zmarł wskutek obrażeń. W grudniu 2014 r. trzech uczestników przestępstwa usłyszało wyroki od 20 do 27 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edva/pr/three-defendants-sentenced-and-two-additional-defendants-plead-guilty-their-roles"
+    ]
+  },
+  {
+    "id": "co-uribe-chiran-2020",
+    "place": "co-bogota-general",
+    "years": [
+      2020
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie dwóch amerykańskich żołnierzy w Bogocie",
+        "summary": "5 marca w pubie dwóm żołnierzom dodano do napojów substancję odurzającą. Sprawcy uprowadzili ich, okradli i zostawili w różnych miejscach. W maju 2025 r. Kenny Julieth Uribe Chiran, ostatnia z trzech skazanych osób, usłyszała wyrok 262 miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdfl/pr/colombian-national-sentenced-over-20-years-prison-role-conspiracy-kidnap-and-assault"
+    ]
+  },
+  {
+    "id": "lr-gbatala-chuckie-taylor-1999",
+    "place": "lr-gbatala-chuckie-taylor-1999-city",
+    "years": [
+      1999,
+      2000,
+      2001,
+      2002,
+      2003
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Tortury w Liberii i proces Chuckiego Taylora",
+        "summary": "Roy Belfast Jr., znany jako Chuckie Taylor, dowodził jednostką odpowiedzialną za ochronę prezydenta Liberii. W 2008 r. amerykańska ława przysięgłych uznała go za winnego m.in. pięciu czynów polegających na torturowaniu ludzi. W styczniu 2009 r. sąd wymierzył mu karę 97 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/roy-belfast-jr-aka-chuckie-taylor-sentenced-torture-charges"
+    ],
+    "statusNote": {
+      "pl": "Jednym z miejsc wskazanych w akcie oskarżenia była baza w Gbatali."
+    },
+    "statusSource": [
+      "Departament Sprawiedliwości USA – akt oskarżenia",
+      "https://www.justice.gov/file/488071/dl#page=8"
+    ]
+  },
+  {
+    "id": "pe-lima-alcedo-mendoza-2013",
+    "place": "pe-lima-alcedo-mendoza-2013-city",
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Darmowe tablety, za które żądano pieniędzy",
+        "summary": "Pracownicy centrum telefonicznego w Limie przekonywali hiszpańskojęzycznych mieszkańców USA, że otrzymają bezpłatne tablety lub kursy językowe. Potem żądali zapłaty pod groźbą aresztowania. W listopadzie 2026 r. amerykański sąd skazał Carlę Magaly Alcedo Mendozę na osiem lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdfl/pr/peruvian-national-sentenced-transnational-government-imposter-scheme-defrauded"
+    ],
+    "statusNote": {
+      "pl": "Według aktu oskarżenia proceder trwał od stycznia 2013 r. do grudnia 2018 r."
+    },
+    "statusSource": [
+      "Departament Sprawiedliwości USA – ekstradycja",
+      "https://www.justice.gov/opa/pr/peruvian-national-extradited-overseeing-call-center-threatened-and-defrauded-spanish"
+    ]
+  }
+]);
