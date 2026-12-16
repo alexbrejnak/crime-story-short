@@ -1,5 +1,5 @@
 {
-  "count": 1778,
+  "count": 1798,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -53,6 +53,20 @@
       "source": [
         "The National – prawomocne rozstrzygnięcie",
         "https://www.thenationalnews.com/uae/courts/kerry-winter-murderer-s-life-sentence-upheld-1.578079"
+      ]
+    },
+    {
+      "id": "ae-wafi-city-dubai-2007",
+      "place": "ae-wafi-city-dubai-2007-city",
+      "country": "AE",
+      "years": [
+        2007,
+        2008
+      ],
+      "title": "Napad na salon jubilerski w Wafi City",
+      "source": [
+        "Gulf News",
+        "https://gulfnews.com/uae/crime/wafi-robbery-man-jailed-for-10-years-1.110908"
       ]
     },
     {
@@ -934,6 +948,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2012/jun/12/dingo-took-baby-azaria-chamberlain"
+      ]
+    },
+    {
+      "id": "au-danfx-daniel-ali-2016",
+      "place": "au-danfx-daniel-ali-2016-city",
+      "country": "AU",
+      "years": [
+        2016,
+        2017,
+        2024
+      ],
+      "title": "DanFX Trade – sprzeniewierzenie pieniędzy inwestorów",
+      "source": [
+        "ASIC",
+        "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-112mr-danfx-trade-former-director-daniel-ali-jailed-for-fraud"
       ]
     },
     {
@@ -2520,6 +2549,20 @@
       "source": [
         "Toronto Police Service",
         "https://www.tps.ca/organizational-chart/specialized-operations-command/detective-operations/investigative-services/homicide/case/65/2017/"
+      ]
+    },
+    {
+      "id": "ca-vallieres-maple-syrup-blandford-2012",
+      "place": "ca-vallieres-maple-syrup-blandford-2012-city",
+      "country": "CA",
+      "years": [
+        2012,
+        2022
+      ],
+      "title": "Woda w beczkach zamiast syropu klonowego",
+      "source": [
+        "Sąd Najwyższy Kanady",
+        "https://scc-csc.gc.ca/pdf/cb/2022/39162-eng.pdf#page=1"
       ]
     },
     {
@@ -6013,6 +6056,19 @@
       ]
     },
     {
+      "id": "gb-daniel-pugh-devon-2026",
+      "place": "gb-daniel-pugh-devon-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Daniel Pugh – obietnice zysków w reklamach na Facebooku",
+      "source": [
+        "Financial Conduct Authority",
+        "https://www.fca.org.uk/news/press-releases/fca-secures-confiscation-order-against-ponzi-scheme-fraudster"
+      ]
+    },
+    {
       "id": "gb-finsbury-park-osborne-2017",
       "place": "gb-finsbury-park-osborne-2017-city",
       "country": "GB",
@@ -6036,6 +6092,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/artanddesign/2012/nov/30/1961-goya-crime-national-gallery"
+      ]
+    },
+    {
+      "id": "gb-great-train-robbery-bridego-reynolds-biggs-1963",
+      "place": "gb-great-train-robbery-bridego-reynolds-biggs-1963-city",
+      "country": "GB",
+      "years": [
+        1963
+      ],
+      "title": "Wielki napad na pociąg pocztowy",
+      "source": [
+        "British Transport Police",
+        "https://www.btp.police.uk/police-forces/british-transport-police/areas/about-us/about-us/our-history/crime-history/great-train-robbery/"
       ]
     },
     {
@@ -6063,6 +6132,20 @@
       "source": [
         "The Guardian – wyrok w sprawie Michaela Seeda",
         "https://www.theguardian.com/uk-news/2019/mar/15/hatton-garden-heist-ringleader-basil-michael-seed-found-guilty"
+      ]
+    },
+    {
+      "id": "gb-heathrow-swissport-2004",
+      "place": "gb-heathrow-swissport-2004-city",
+      "country": "GB",
+      "years": [
+        2004,
+        2005
+      ],
+      "title": "Udaremniony napad na magazyn Swissport na Heathrow",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2005/sep/17/ukcrime.audreygillan"
       ]
     },
     {
@@ -6193,6 +6276,21 @@
       "source": [
         "Avon and Somerset Police",
         "https://www.avonandsomerset.police.uk/news/melanie-hall-appeal/"
+      ]
+    },
+    {
+      "id": "gb-millennium-dome-betson-cockran-2000",
+      "place": "gb-millennium-dome-betson-cockran-2000-city",
+      "country": "GB",
+      "years": [
+        2000,
+        2002,
+        2004
+      ],
+      "title": "Próba kradzieży diamentów z Millennium Dome",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2004/jan/22/dome"
       ]
     },
     {
@@ -13040,6 +13138,19 @@
       ]
     },
     {
+      "id": "nz-bryan-martin-joshua-grant-2023",
+      "place": "nz-bryan-martin-joshua-grant-2023-city",
+      "country": "NZ",
+      "years": [
+        2023
+      ],
+      "title": "Oszustwa hipoteczne na rynku nieruchomości w Auckland",
+      "source": [
+        "Serious Fraud Office NZ",
+        "https://www.sfo.govt.nz/media-cases/media-releases/two-sentenced-to-prison-in-sfos-8-7-million-mortgage-fraud-case"
+      ]
+    },
+    {
       "id": "nz-christchurch-mosques-2019",
       "place": "nz-christchurch-mosques-2019-city",
       "country": "NZ",
@@ -13050,6 +13161,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2020/aug/27/christchurch-shooting-mosque-gunman-sentenced-to"
+      ]
+    },
+    {
+      "id": "nz-david-ross-asset-management-2012",
+      "place": "nz-david-ross-asset-management-2012-city",
+      "country": "NZ",
+      "years": [
+        2012,
+        2013,
+        2015
+      ],
+      "title": "Ross Asset Management – klienci nie mogli wypłacić oszczędności",
+      "source": [
+        "Financial Markets Authority",
+        "https://www.fma.govt.nz/about-us/enforcement/cases/david-ross/"
       ]
     },
     {
@@ -13102,6 +13228,35 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
+      ]
+    },
+    {
+      "id": "nz-tuira-alex-aroha-2014",
+      "place": "nz-tuira-alex-aroha-2014-city",
+      "country": "NZ",
+      "years": [
+        2014,
+        2021,
+        2025
+      ],
+      "title": "Alex i Aroha Tuira – 106 transakcji i pozorne inwestycje",
+      "source": [
+        "Serious Fraud Office NZ",
+        "https://www.sfo.govt.nz/media-cases/media-releases/husband-and-wife-sentenced-in-sfo-ponzi-scheme-case-involving-almost-4-million"
+      ]
+    },
+    {
+      "id": "nz-waiouru-kapa-wakeren-2007",
+      "place": "nz-waiouru-kapa-wakeren-2007-city",
+      "country": "NZ",
+      "years": [
+        2007,
+        2010
+      ],
+      "title": "Kradzież 96 odznaczeń z muzeum w Waiouru",
+      "source": [
+        "Policja Nowej Zelandii",
+        "https://www.police.govt.nz/news/release/25217?cmax=&cmin=&search="
       ]
     },
     {
@@ -19986,6 +20141,21 @@
       ]
     },
     {
+      "id": "us-dc-solar-jeff-carpoff-2011",
+      "place": "us-dc-solar-jeff-carpoff-2011-city",
+      "country": "US",
+      "years": [
+        2011,
+        2018,
+        2021
+      ],
+      "title": "DC Solar – fałszywe umowy najmu generatorów",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edca/pr/dc-solar-owner-sentenced-30-years-prison-billion-dollar-ponzi-scheme"
+      ]
+    },
+    {
       "id": "us-el-paso-walmart-crusius-2019",
       "place": "us-el-paso-walmart-crusius-2019-city",
       "country": "US",
@@ -20035,6 +20205,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-mdpa/pr/lackawanna-county-man-sentenced-96-months-imprisonment-theft-major-artwork"
+      ]
+    },
+    {
+      "id": "us-feeding-our-future-aimee-bock-2026",
+      "place": "us-feeding-our-future-aimee-bock-2026-city",
+      "country": "US",
+      "years": [
+        2026
+      ],
+      "title": "Feeding Our Future – fikcyjne posiłki dla dzieci",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-mn/pr/feeding-our-future-ringleader-sentenced-500-months"
       ]
     },
     {
@@ -20260,6 +20443,35 @@
       ]
     },
     {
+      "id": "us-martin-shkreli-msmb-2017",
+      "place": "us-martin-shkreli-msmb-2017-city",
+      "country": "US",
+      "years": [
+        2017,
+        2018
+      ],
+      "title": "Martin Shkreli i inwestorzy funduszy MSMB",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edny/pr/martin-shkreli-sentenced-seven-years-imprisonment-multi-million-dollar-fraud-scheme"
+      ]
+    },
+    {
+      "id": "us-medical-capital-lampariello-2008",
+      "place": "us-medical-capital-lampariello-2008-city",
+      "country": "US",
+      "years": [
+        2008,
+        2009,
+        2016
+      ],
+      "title": "Medical Capital – pieniądze nowych inwestorów trafiały do poprzednich",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-cdca/pr/orange-county-businessman-sentenced-over-10-years-federal-prison-defrauding-investors"
+      ]
+    },
+    {
       "id": "us-oklahoma-city-mcveigh-1995",
       "place": "us-oklahoma-city-mcveigh-1995-city",
       "country": "US",
@@ -20273,6 +20485,19 @@
       ]
     },
     {
+      "id": "us-peregrine-russell-wasendorf-2013",
+      "place": "us-peregrine-russell-wasendorf-2013-city",
+      "country": "US",
+      "years": [
+        2013
+      ],
+      "title": "Peregrine Financial Group – ponad 215 mln dolarów klientów",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ndia/pr/peregrine-financial-group-ceo-sentenced-50-years-fraud-embezzlement-and-lying"
+      ]
+    },
+    {
       "id": "us-portland-wyeth-estrella-2013",
       "place": "us-portland-wyeth-estrella-2013-city",
       "country": "US",
@@ -20283,6 +20508,32 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/massachusetts-man-sentenced-over-seven-years-prison-interstate-transportation-stolen-property"
+      ]
+    },
+    {
+      "id": "us-raj-rajaratnam-galleon-2011",
+      "place": "us-raj-rajaratnam-galleon-2011-city",
+      "country": "US",
+      "years": [
+        2011
+      ],
+      "title": "Raj Rajaratnam i poufne informacje giełdowe",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/nys/pressreleases/October11/rajaratnamrajsentencingpr.pdf#page=1"
+      ]
+    },
+    {
+      "id": "us-robert-shapiro-woodbridge-2019",
+      "place": "us-robert-shapiro-woodbridge-2019-city",
+      "country": "US",
+      "years": [
+        2019
+      ],
+      "title": "Robert Shapiro i piramida Woodbridge",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdfl/pr/mastermind-13-billion-investment-fraud-ponzi-scheme-one-largest-ever-sentenced-twenty"
       ]
     },
     {
@@ -20366,6 +20617,20 @@
       ]
     },
     {
+      "id": "us-telexfree-james-merrill-2016",
+      "place": "us-telexfree-james-merrill-2016-city",
+      "country": "US",
+      "years": [
+        2016,
+        2017
+      ],
+      "title": "TelexFree – piramida pod szyldem telefonii internetowej",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+      ]
+    },
+    {
       "id": "us-yingying-zhang-2017",
       "place": "us-yingying-zhang-2017-city",
       "country": "US",
@@ -20376,6 +20641,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/us-news/2019/jul/19/yingying-zhang-killing-us-man-jailed-for-life-for-and-of-chinese-scholar"
+      ]
+    },
+    {
+      "id": "us-zeekrewards-paul-burks-2010",
+      "place": "us-zeekrewards-paul-burks-2010-city",
+      "country": "US",
+      "years": [
+        2010,
+        2012,
+        2017
+      ],
+      "title": "ZeekRewards – piramida związana z serwisem aukcyjnym",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-wdnc/pr/former-zeekrewards-ceo-sentenced-more-14-years-operating-900-million-internet-ponzi"
       ]
     },
     {

@@ -9685,3 +9685,608 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "nz-waiouru-kapa-wakeren-2007-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Waiouru (orientacyjnie)"
+    },
+    "center": [
+      -39.48,
+      175.67
+    ]
+  },
+  "gb-millennium-dome-betson-cockran-2000-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Greenwich (orientacyjnie)"
+    },
+    "center": [
+      51.503,
+      0.003
+    ]
+  },
+  "gb-great-train-robbery-bridego-reynolds-biggs-1963-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Buckinghamshire, Bridego Bridge (orientacyjnie)"
+    },
+    "center": [
+      51.879,
+      -0.669
+    ]
+  },
+  "ae-wafi-city-dubai-2007-city": {
+    "country": "AE",
+    "name": {
+      "pl": "Dubaj, Wafi City (orientacyjnie)"
+    },
+    "center": [
+      25.23,
+      55.319
+    ]
+  },
+  "ca-vallieres-maple-syrup-blandford-2012-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Saint-Louis-de-Blandford, Québec (orientacyjnie)"
+    },
+    "center": [
+      46.25,
+      -72
+    ]
+  },
+  "gb-heathrow-swissport-2004-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Heathrow (orientacyjnie)"
+    },
+    "center": [
+      51.47,
+      -0.454
+    ]
+  },
+  "us-raj-rajaratnam-galleon-2011-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork, Manhattan, sąd federalny (orientacyjnie)"
+    },
+    "center": [
+      40.714,
+      -74.002
+    ]
+  },
+  "us-zeekrewards-paul-burks-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Charlotte, Karolina Północna (orientacyjnie)"
+    },
+    "center": [
+      35.227,
+      -80.843
+    ]
+  },
+  "us-martin-shkreli-msmb-2017-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork, Brooklyn, sąd federalny (orientacyjnie)"
+    },
+    "center": [
+      40.696,
+      -73.99
+    ]
+  },
+  "us-feeding-our-future-aimee-bock-2026-city": {
+    "country": "US",
+    "name": {
+      "pl": "Minneapolis, Minnesota (orientacyjnie)"
+    },
+    "center": [
+      44.978,
+      -93.265
+    ]
+  },
+  "us-robert-shapiro-woodbridge-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "Miami, sąd federalny (orientacyjnie)"
+    },
+    "center": [
+      25.78,
+      -80.194
+    ]
+  },
+  "us-dc-solar-jeff-carpoff-2011-city": {
+    "country": "US",
+    "name": {
+      "pl": "Benicia, Kalifornia (orientacyjnie)"
+    },
+    "center": [
+      38.049,
+      -122.159
+    ]
+  },
+  "us-medical-capital-lampariello-2008-city": {
+    "country": "US",
+    "name": {
+      "pl": "Tustin, Kalifornia, biuro spółki (orientacyjnie)"
+    },
+    "center": [
+      33.746,
+      -117.826
+    ]
+  },
+  "us-peregrine-russell-wasendorf-2013-city": {
+    "country": "US",
+    "name": {
+      "pl": "Cedar Falls, Iowa (orientacyjnie)"
+    },
+    "center": [
+      42.535,
+      -92.445
+    ]
+  },
+  "au-danfx-daniel-ali-2016-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Brisbane, sąd okręgowy (orientacyjnie)"
+    },
+    "center": [
+      -27.47,
+      153.025
+    ]
+  },
+  "gb-daniel-pugh-devon-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Southwark Crown Court (orientacyjnie)"
+    },
+    "center": [
+      51.505,
+      -0.081
+    ]
+  },
+  "nz-david-ross-asset-management-2012-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Wellington (orientacyjnie)"
+    },
+    "center": [
+      -41.286,
+      174.776
+    ]
+  },
+  "nz-tuira-alex-aroha-2014-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Christchurch, sąd (orientacyjnie)"
+    },
+    "center": [
+      -43.53,
+      172.63
+    ]
+  },
+  "us-telexfree-james-merrill-2016-city": {
+    "country": "US",
+    "name": {
+      "pl": "Worcester, Massachusetts, sąd federalny (orientacyjnie)"
+    },
+    "center": [
+      42.263,
+      -71.802
+    ]
+  },
+  "nz-bryan-martin-joshua-grant-2023-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland (orientacyjnie)"
+    },
+    "center": [
+      -36.849,
+      174.763
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "nz-waiouru-kapa-wakeren-2007",
+    "place": "nz-waiouru-kapa-wakeren-2007-city",
+    "years": [
+      2007,
+      2010
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kradzież 96 odznaczeń z muzeum w Waiouru",
+        "summary": "2 grudnia 2007 r. z muzeum wojskowego zniknęło m.in. dziewięć Krzyży Wiktorii. Policja odzyskała odznaczenia. W 2010 r. James Kapa i Ronald van Wakeren przyznali się do kradzieży. Obaj usłyszeli wyroki więzienia."
+      }
+    },
+    "source": [
+      "Policja Nowej Zelandii",
+      "https://www.police.govt.nz/news/release/25217?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "gb-millennium-dome-betson-cockran-2000",
+    "place": "gb-millennium-dome-betson-cockran-2000-city",
+    "years": [
+      2000,
+      2002,
+      2004
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Próba kradzieży diamentów z Millennium Dome",
+        "summary": "7 listopada 2000 r. policjanci udaremnili napad na wystawę firmy De Beers. W 2002 r. Raymond Betson i William Cockran zostali skazani za zmowę w celu dokonania rozboju. Dwa lata później sąd apelacyjny skrócił ich kary z 18 do 15 lat."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2004/jan/22/dome"
+    ]
+  },
+  {
+    "id": "gb-great-train-robbery-bridego-reynolds-biggs-1963",
+    "place": "gb-great-train-robbery-bridego-reynolds-biggs-1963-city",
+    "years": [
+      1963
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Wielki napad na pociąg pocztowy",
+        "summary": "8 sierpnia 1963 r. sprawcy zatrzymali pociąg jadący z Glasgow do Londynu. Przy moście Bridego wynieśli z wagonu 120 worków z pieniędzmi. Wśród skazanych byli Ronnie Biggs i zatrzymany po pięciu latach Bruce Reynolds."
+      }
+    },
+    "source": [
+      "British Transport Police",
+      "https://www.btp.police.uk/police-forces/british-transport-police/areas/about-us/about-us/our-history/crime-history/great-train-robbery/"
+    ]
+  },
+  {
+    "id": "ae-wafi-city-dubai-2007",
+    "place": "ae-wafi-city-dubai-2007-city",
+    "years": [
+      2007,
+      2008
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Napad na salon jubilerski w Wafi City",
+        "summary": "W kwietniu 2007 r. w centrum handlowym w Dubaju doszło do napadu na jubilera. Wartość łupu oszacowano na 14,7 mln dirhamów. W 2008 r. sąd pierwszej instancji skazał jednego ze wspólników na dziesięć lat więzienia."
+      }
+    },
+    "source": [
+      "Gulf News",
+      "https://gulfnews.com/uae/crime/wafi-robbery-man-jailed-for-10-years-1.110908"
+    ]
+  },
+  {
+    "id": "ca-vallieres-maple-syrup-blandford-2012",
+    "place": "ca-vallieres-maple-syrup-blandford-2012-city",
+    "years": [
+      2012,
+      2022
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Woda w beczkach zamiast syropu klonowego",
+        "summary": "W lipcu 2012 r. podczas inwentaryzacji w magazynie producentów syropu odkryto podmianę zawartości beczek. Wartość skradzionego syropu przekroczyła 18 mln dolarów kanadyjskich. W 2022 r. Sąd Najwyższy przywrócił grzywnę przekraczającą 9 mln dolarów dla Richarda Vallières’a."
+      }
+    },
+    "source": [
+      "Sąd Najwyższy Kanady",
+      "https://scc-csc.gc.ca/pdf/cb/2022/39162-eng.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-heathrow-swissport-2004",
+    "place": "gb-heathrow-swissport-2004-city",
+    "years": [
+      2004,
+      2005
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Udaremniony napad na magazyn Swissport na Heathrow",
+        "summary": "W maju 2004 r. grupa próbowała przejąć transport złota, diamenty i gotówkę w magazynie lotniczym. Policja udaremniła napad. We wrześniu 2005 r. ośmiu mężczyzn skazano łącznie na ponad 66 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2005/sep/17/ukcrime.audreygillan"
+    ]
+  },
+  {
+    "id": "us-raj-rajaratnam-galleon-2011",
+    "place": "us-raj-rajaratnam-galleon-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Raj Rajaratnam i poufne informacje giełdowe",
+        "summary": "Założyciel funduszu Galleon wykorzystywał w obrocie giełdowym informacje niedostępne publicznie. W październiku 2011 r. sąd federalny na Manhattanie skazał go na 11 lat więzienia i wymierzył grzywnę w wysokości 10 mln dolarów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/nys/pressreleases/October11/rajaratnamrajsentencingpr.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-zeekrewards-paul-burks-2010",
+    "place": "us-zeekrewards-paul-burks-2010-city",
+    "years": [
+      2010,
+      2012,
+      2017
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "ZeekRewards – piramida związana z serwisem aukcyjnym",
+        "summary": "Paul Burks prowadził internetową piramidę finansową pod pozorem działalności serwisu aukcyjnego. W lutym 2017 r. otrzymał karę 176 miesięcy więzienia. Sąd nakazał mu także zapłatę 244 mln dolarów na rzecz poszkodowanych."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-wdnc/pr/former-zeekrewards-ceo-sentenced-more-14-years-operating-900-million-internet-ponzi"
+    ]
+  },
+  {
+    "id": "us-martin-shkreli-msmb-2017",
+    "place": "us-martin-shkreli-msmb-2017-city",
+    "years": [
+      2017,
+      2018
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Martin Shkreli i inwestorzy funduszy MSMB",
+        "summary": "Shkreli wprowadzał inwestorów w błąd, pozyskując pieniądze dla funduszy inwestycyjnych. W sierpniu 2017 r. ława przysięgłych uznała go za winnego m.in. oszustw związanych z papierami wartościowymi. W marcu 2018 r. sąd wymierzył mu siedem lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edny/pr/martin-shkreli-sentenced-seven-years-imprisonment-multi-million-dollar-fraud-scheme"
+    ]
+  },
+  {
+    "id": "us-feeding-our-future-aimee-bock-2026",
+    "place": "us-feeding-our-future-aimee-bock-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Feeding Our Future – fikcyjne posiłki dla dzieci",
+        "summary": "Podczas pandemii uczestnicy procederu wykazywali w dokumentacji posiłki, których nie wydali dzieciom. Wyłudzali w ten sposób pieniądze z programu federalnego. W maju 2026 r. Aimee Bock, założycielka organizacji, usłyszała wyrok 500 miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-mn/pr/feeding-our-future-ringleader-sentenced-500-months"
+    ]
+  },
+  {
+    "id": "us-robert-shapiro-woodbridge-2019",
+    "place": "us-robert-shapiro-woodbridge-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Robert Shapiro i piramida Woodbridge",
+        "summary": "Robert Shapiro kierował piramidą finansową o wartości 1,3 mld dolarów. Przyznał się do udziału w zmowie przestępczej i uchylania się od opodatkowania. W sierpniu 2019 r. sąd w Miami skazał go na 25 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdfl/pr/mastermind-13-billion-investment-fraud-ponzi-scheme-one-largest-ever-sentenced-twenty"
+    ]
+  },
+  {
+    "id": "us-dc-solar-jeff-carpoff-2011",
+    "place": "us-dc-solar-jeff-carpoff-2011-city",
+    "years": [
+      2011,
+      2018,
+      2021
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "DC Solar – fałszywe umowy najmu generatorów",
+        "summary": "Firma z Benicii oferowała mobilne generatory słoneczne. Inwestorom przedstawiano fikcyjne umowy najmu i nierzetelne dane o przychodach. W listopadzie 2021 r. współwłaściciel firmy Jeff Carpoff został skazany na 30 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edca/pr/dc-solar-owner-sentenced-30-years-prison-billion-dollar-ponzi-scheme"
+    ]
+  },
+  {
+    "id": "us-medical-capital-lampariello-2008",
+    "place": "us-medical-capital-lampariello-2008-city",
+    "years": [
+      2008,
+      2009,
+      2016
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Medical Capital – pieniądze nowych inwestorów trafiały do poprzednich",
+        "summary": "W latach 2008–2009 Joseph Lampariello wykorzystywał wpłaty inwestorów do wypłat dla wcześniejszych klientów i pobierał opłaty dla siebie. W czerwcu 2016 r. sąd skazał go na 121 miesięcy więzienia i nakazał zwrot blisko 40 mln dolarów."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-cdca/pr/orange-county-businessman-sentenced-over-10-years-federal-prison-defrauding-investors"
+    ]
+  },
+  {
+    "id": "us-peregrine-russell-wasendorf-2013",
+    "place": "us-peregrine-russell-wasendorf-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Peregrine Financial Group – ponad 215 mln dolarów klientów",
+        "summary": "Russell Wasendorf senior przywłaszczył ponad 215 mln dolarów powierzonych jego firmie przez klientów. W styczniu 2013 r. sąd federalny w stanie Iowa skazał byłego szefa Peregrine na 50 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ndia/pr/peregrine-financial-group-ceo-sentenced-50-years-fraud-embezzlement-and-lying"
+    ]
+  },
+  {
+    "id": "au-danfx-daniel-ali-2016",
+    "place": "au-danfx-daniel-ali-2016-city",
+    "years": [
+      2016,
+      2017,
+      2024
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "DanFX Trade – sprzeniewierzenie pieniędzy inwestorów",
+        "summary": "Daniel Farook Ali kierował firmą, która bez licencji prowadziła działalność na rynku walutowym. W 2024 r. przyznał się do pięciu oszustw na łączną kwotę 771 303 dolarów australijskich. Sąd w Brisbane skazał go na siedem lat i trzy miesiące więzienia."
+      }
+    },
+    "source": [
+      "ASIC",
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-112mr-danfx-trade-former-director-daniel-ali-jailed-for-fraud"
+    ]
+  },
+  {
+    "id": "gb-daniel-pugh-devon-2026",
+    "place": "gb-daniel-pugh-devon-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Daniel Pugh – obietnice zysków w reklamach na Facebooku",
+        "summary": "Pugh pozyskiwał inwestorów przez Facebooka. Tylko 19 proc. zebranych środków przeznaczono na transakcje. Otrzymał karę siedmiu lat i sześciu miesięcy więzienia. W czerwcu 2026 r. sąd nakazał mu zapłacić ponad 452 tys. funtów w ramach konfiskaty."
+      }
+    },
+    "source": [
+      "Financial Conduct Authority",
+      "https://www.fca.org.uk/news/press-releases/fca-secures-confiscation-order-against-ponzi-scheme-fraudster"
+    ]
+  },
+  {
+    "id": "nz-david-ross-asset-management-2012",
+    "place": "nz-david-ross-asset-management-2012-city",
+    "years": [
+      2012,
+      2013,
+      2015
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ross Asset Management – klienci nie mogli wypłacić oszczędności",
+        "summary": "Skargi klientów w 2012 r. zapoczątkowały dochodzenie w sprawie piramidy finansowej. Rok później sąd w Wellington skazał Davida Rossa na dziesięć lat i dziesięć miesięcy więzienia. W 2015 r. oddalono apelację dotyczącą minimalnego okresu odbywania kary."
+      }
+    },
+    "source": [
+      "Financial Markets Authority",
+      "https://www.fma.govt.nz/about-us/enforcement/cases/david-ross/"
+    ]
+  },
+  {
+    "id": "nz-tuira-alex-aroha-2014",
+    "place": "nz-tuira-alex-aroha-2014-city",
+    "years": [
+      2014,
+      2021,
+      2025
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Alex i Aroha Tuira – 106 transakcji i pozorne inwestycje",
+        "summary": "W latach 2014–2021 małżonkowie wyłudzili 3,9 mln dolarów nowozelandzkich. Choć obiecywali klientom zyski, nie inwestowali pieniędzy. W 2025 r. sąd skazał Alexa Tuirę na sześć lat i cztery miesiące więzienia, a Arohę Tuirę na pięć lat i dwa miesiące."
+      }
+    },
+    "source": [
+      "Serious Fraud Office NZ",
+      "https://www.sfo.govt.nz/media-cases/media-releases/husband-and-wife-sentenced-in-sfo-ponzi-scheme-case-involving-almost-4-million"
+    ]
+  },
+  {
+    "id": "us-telexfree-james-merrill-2016",
+    "place": "us-telexfree-james-merrill-2016-city",
+    "years": [
+      2016,
+      2017
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "TelexFree – piramida pod szyldem telefonii internetowej",
+        "summary": "James Merrill, były prezes TelexFree, w październiku 2016 r. przyznał się do oszustw i zmowy w celu ich popełnienia. W marcu 2017 r. sąd federalny w Worcester wymierzył mu sześć lat więzienia i trzy lata nadzoru po zwolnieniu."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+    ]
+  },
+  {
+    "id": "nz-bryan-martin-joshua-grant-2023",
+    "place": "nz-bryan-martin-joshua-grant-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Oszustwa hipoteczne na rynku nieruchomości w Auckland",
+        "summary": "Dwie pary chciały zainwestować w nieruchomości, choć nie miały dochodów wymaganych przez kredytodawców. W sprawie oszustw na 8,7 mln dolarów nowozelandzkich Bryan Martin został skazany na cztery lata więzienia, a Joshua Grant na 28 miesięcy."
+      }
+    },
+    "source": [
+      "Serious Fraud Office NZ",
+      "https://www.sfo.govt.nz/media-cases/media-releases/two-sentenced-to-prison-in-sfos-8-7-million-mortgage-fraud-case"
+    ]
+  }
+]);
