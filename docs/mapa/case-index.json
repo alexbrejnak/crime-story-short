@@ -1,5 +1,5 @@
 {
-  "count": 1529,
+  "count": 1531,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -5147,6 +5147,32 @@
       "source": [
         "Prokuratura Okręgowa w Zielonej Górze",
         "https://www.gov.pl/web/po-zielona-gora/trzech-mezczyzn-oskarzonych-o-zabojstwo-ze-szczegolnym-okrucienstwem-grozi-im-dozywocie"
+      ]
+    },
+    {
+      "id": "gr-heraklion-hanlon-2009",
+      "place": "gr-heraklion-hanlon-2009-place",
+      "country": "GR",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo Jean Hanlon",
+      "source": [
+        "To Vima",
+        "https://www.tovima.com/society/greek-man-convicted-of-murdering-scottish-woman-in-crete/"
+      ]
+    },
+    {
+      "id": "gr-heraklion-kleio-2019",
+      "place": "gr-heraklion-kleio-2019-place",
+      "country": "GR",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo 31-letniej Kleio",
+      "source": [
+        "Neakriti",
+        "https://www.neakriti.gr/kriti/irakleio/2043833_irakleio-xekinise-efeteio-gia-ti-gynaikoktonia-tis-31hronis-kleioys-2019"
       ]
     },
     {
