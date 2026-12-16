@@ -1,5 +1,5 @@
 {
-  "count": 1537,
+  "count": 1540,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -16505,6 +16505,19 @@
       ]
     },
     {
+      "id": "tn-brahmi-2013",
+      "place": "tn-brahmi-2013-place",
+      "country": "TN",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo Mohameda Brahmiego",
+      "source": [
+        "AFP",
+        "https://today.lorientlejour.com/article/1327303/tunisia-launches-probe-into-decade-old-political-killings.html"
+      ]
+    },
+    {
       "id": "tn-chokri-belaid-2013",
       "place": "tn-chokri-belaid-2013-city",
       "country": "TN",
@@ -16515,6 +16528,32 @@
       "source": [
         "Human Rights Watch",
         "https://www.hrw.org/news/2013/07/25/tunisia-investigate-killing-opposition-figure"
+      ]
+    },
+    {
+      "id": "tn-djerba-ghriba-2002",
+      "place": "tn-djerba-ghriba-2002-place",
+      "country": "TN",
+      "years": [
+        2002
+      ],
+      "title": "Zamach na synagogę Al-Ghariba",
+      "source": [
+        "Le Monde",
+        "https://www.lemonde.fr/afrique/article/2026/02/16/en-tunisie-la-justice-rend-son-verdict-dans-le-proces-frustrant-de-l-attentat-de-la-synagogue-de-la-ghriba_6666996_3212.html"
+      ]
+    },
+    {
+      "id": "tn-djerba-ghriba-2023",
+      "place": "tn-djerba-ghriba-2023-place",
+      "country": "TN",
+      "years": [
+        2023
+      ],
+      "title": "Zamach na synagogę Al-Ghariba w 2023 r.",
+      "source": [
+        "Le Monde",
+        "https://www.lemonde.fr/afrique/article/2026/02/16/en-tunisie-la-justice-rend-son-verdict-dans-le-proces-frustrant-de-l-attentat-de-la-synagogue-de-la-ghriba_6666996_3212.html"
       ]
     },
     {
