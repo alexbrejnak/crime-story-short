@@ -1,5 +1,5 @@
 {
-  "count": 1540,
+  "count": 1542,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -5082,6 +5082,32 @@
       "source": [
         "Human Rights Watch",
         "https://www.hrw.org/news/2012/11/16/guinea-ensure-justice-treasury-chiefs-death"
+      ]
+    },
+    {
+      "id": "gn-conakry-stadium-2009",
+      "place": "gn-conakry-stadium-2009-place",
+      "country": "GN",
+      "years": [
+        2009
+      ],
+      "title": "Masakra na stadionie w Konakry",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2024/07/31/guinea-landmark-verdict-stadium-mass-killings-trial"
+      ]
+    },
+    {
+      "id": "gn-diallo-journalist-2016",
+      "place": "gn-diallo-journalist-2016-place",
+      "country": "GN",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo dziennikarza El Hadj Mohameda Diallo",
+      "source": [
+        "Media Foundation for West Africa",
+        "https://mfwa.org/judge-delivers-controversial-judgment-in-case-of-murdered-journalist/"
       ]
     },
     {
