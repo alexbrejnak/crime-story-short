@@ -538,9 +538,9 @@ function render() {
   });
   displayedCases = results;
   const n = results.length, m = new Set(results.map(e => e.location.country)).size;
-  const counts = {en:['cases','countries'],fr:['affaires','pays'],de:['Fälle','Länder'],es:['casos','países'],ru:['дел','стран'],zh:['起案件','个国家'],ja:['件','か国']};
+  const counts = {en:['cases','countries and territories'],fr:['affaires','pays et territoires'],de:['Fälle','Länder und Gebiete'],es:['casos','países y territorios'],ru:['дел','стран и территорий'],zh:['起案件','个国家和地区'],ja:['件','の国・地域']};
   const labels = counts[uiLanguage()];
-  byId('tally').textContent = labels ? n+' '+labels[0]+' · '+m+' '+labels[1] : n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'kraj','kraje','krajów');
+  byId('tally').textContent = labels ? n+' '+labels[0]+' · '+m+' '+labels[1] : n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'państwo lub terytorium','państwa i terytoria','państw i terytoriów');
   const active = [country,region,category,year,status].filter(el=>el.value).length
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
