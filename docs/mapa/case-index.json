@@ -1,5 +1,5 @@
 {
-  "count": 1542,
+  "count": 1545,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -16461,6 +16461,45 @@
       "source": [
         "Administracja TAAF – walka z nielegalnymi połowami",
         "https://taaf.fr/missions-et-activites/souverainete-francaise/lutte-contre-la-peche-illicite/"
+      ]
+    },
+    {
+      "id": "tg-amorin-1992",
+      "place": "tg-amorin-1992-place",
+      "country": "TG",
+      "years": [
+        1992
+      ],
+      "title": "Zabójstwo Tavio Amorina",
+      "source": [
+        "Amnesty International",
+        "https://www.amnesty.org/en/documents/afr57/020/1999/en/"
+      ]
+    },
+    {
+      "id": "tg-edeh-1994",
+      "place": "tg-edeh-1994-place",
+      "country": "TG",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo Gastona Aziaduvo Edeha",
+      "source": [
+        "ONZ – dokument A/51/210",
+        "https://digitallibrary.un.org/record/219956/files/A_51_210-EN.pdf#page=143"
+      ]
+    },
+    {
+      "id": "tg-rupprecht-1996",
+      "place": "tg-rupprecht-1996-place",
+      "country": "TG",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo dyplomaty Thomasa Rupprechta",
+      "source": [
+        "Departament Stanu USA",
+        "https://1997-2001.state.gov/global/human_rights/1997_hrp_report/togo.html"
       ]
     },
     {
