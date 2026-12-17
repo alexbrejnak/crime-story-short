@@ -11497,3 +11497,601 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "us-aldrich-ames-1994-city": {
+    "country": "US",
+    "name": {
+      "pl": "Arlington, Wirginia (orientacyjnie)"
+    },
+    "center": [
+      38.88,
+      -77.1
+    ]
+  },
+  "us-robert-hanssen-2001-city": {
+    "country": "US",
+    "name": {
+      "pl": "Foxstone Park, Wirginia (orientacyjnie)"
+    },
+    "center": [
+      38.92,
+      -77.25
+    ]
+  },
+  "us-ana-montes-1984-city": {
+    "country": "US",
+    "name": {
+      "pl": "Waszyngton (orientacyjnie)"
+    },
+    "center": [
+      38.895,
+      -77.026
+    ]
+  },
+  "us-harold-nicholson-2006-city": {
+    "country": "US",
+    "name": {
+      "pl": "Portland, Oregon (orientacyjnie)"
+    },
+    "center": [
+      45.52,
+      -122.68
+    ]
+  },
+  "us-earl-pitts-1996-city": {
+    "country": "US",
+    "name": {
+      "pl": "Quantico, Wirginia (orientacyjnie)"
+    },
+    "center": [
+      38.52,
+      -77.45
+    ]
+  },
+  "us-kendall-gwendolyn-myers-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Waszyngton (orientacyjnie)"
+    },
+    "center": [
+      38.893,
+      -77.019
+    ]
+  },
+  "us-alexander-yuk-ching-ma-2020-city": {
+    "country": "US",
+    "name": {
+      "pl": "Honolulu, Hawaje (orientacyjnie)"
+    },
+    "center": [
+      21.31,
+      -157.86
+    ]
+  },
+  "us-yanjun-xu-2022-city": {
+    "country": "US",
+    "name": {
+      "pl": "Cincinnati, Ohio (orientacyjnie)"
+    },
+    "center": [
+      39.1,
+      -84.51
+    ]
+  },
+  "us-brian-regan-2003-city": {
+    "country": "US",
+    "name": {
+      "pl": "Okolice Waszyngtonu (orientacyjnie)"
+    },
+    "center": [
+      38.91,
+      -77.04
+    ]
+  },
+  "us-noshir-gowadia-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Honolulu, Hawaje (orientacyjnie)"
+    },
+    "center": [
+      21.307,
+      -157.862
+    ]
+  },
+  "gb-houghton-gee-portland-1961-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Portland, Dorset (orientacyjnie)"
+    },
+    "center": [
+      50.57,
+      -2.45
+    ]
+  },
+  "gb-klaus-fuchs-1950-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Old Bailey (orientacyjnie)"
+    },
+    "center": [
+      51.515,
+      -0.102
+    ]
+  },
+  "de-david-ballantyne-smith-2023-city": {
+    "country": "DE",
+    "name": {
+      "pl": "Berlin (orientacyjnie)"
+    },
+    "center": [
+      52.516,
+      13.38
+    ]
+  },
+  "gb-daniel-khalife-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Wandsworth (orientacyjnie)"
+    },
+    "center": [
+      51.45,
+      -0.18
+    ]
+  },
+  "ee-konstantin-jegorov-2026-city": {
+    "country": "EE",
+    "name": {
+      "pl": "Tallinn, sąd okręgu Harju (orientacyjnie)"
+    },
+    "center": [
+      59.43,
+      24.77
+    ]
+  },
+  "ee-herman-simm-2009-city": {
+    "country": "EE",
+    "name": {
+      "pl": "Tartu (orientacyjnie)"
+    },
+    "center": [
+      58.36,
+      26.75
+    ]
+  },
+  "se-peyman-kia-2023-city": {
+    "country": "SE",
+    "name": {
+      "pl": "Sztokholm (orientacyjnie)"
+    },
+    "center": [
+      59.33,
+      18.06
+    ]
+  },
+  "ca-jeffrey-delisle-2007-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Halifax (orientacyjnie)"
+    },
+    "center": [
+      44.65,
+      -63.57
+    ]
+  },
+  "ca-cameron-ortis-2024-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Ottawa (orientacyjnie)"
+    },
+    "center": [
+      45.42,
+      -75.69
+    ]
+  },
+  "au-david-mcbride-2024-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Canberra (orientacyjnie)"
+    },
+    "center": [
+      -35.28,
+      149.13
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-aldrich-ames-1994",
+    "place": "us-aldrich-ames-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Aldrich Ames i tajemnice CIA",
+        "summary": "W 1985 r. Aldrich Hazen Ames zaoferował swoje usługi KGB. FBI zatrzymało go w Arlington 21 lutego 1994 r. W kwietniu Ames i jego żona Rosario przyznali się do winy. On usłyszał wyrok dożywocia bez możliwości zwolnienia warunkowego, ona dostała 63 miesiące więzienia."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/aldrich-ames"
+    ]
+  },
+  {
+    "id": "us-robert-hanssen-2001",
+    "place": "us-robert-hanssen-2001-city",
+    "years": [
+      2001,
+      2002
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Robert Hanssen i skrytka przy kładce w Foxstone Park",
+        "summary": "18 lutego 2001 r. agenci FBI czekali w parku na swojego kolegę. Hanssen przyniósł tam pakunek z tajnymi materiałami. W lipcu przyznał się do 15 zarzutów szpiegostwa. W 2002 r. sąd skazał go na dożywocie bez możliwości zwolnienia warunkowego. Zmarł w 2023 r."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/robert-hanssen"
+    ]
+  },
+  {
+    "id": "us-ana-montes-1984",
+    "place": "us-ana-montes-1984-city",
+    "years": [
+      1984,
+      2002
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ana Montes i tożsamość czterech agentów na Kubie",
+        "summary": "Kiedy rozpoczął się jej werbunek, Ana Montes pracowała w Departamencie Sprawiedliwości w Waszyngtonie. Przyznała, że ujawniła tożsamość czterech amerykańskich funkcjonariuszy wywiadu działających pod przykryciem na Kubie. W 2002 r. sąd wymierzył jej 25 lat więzienia."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/ana-montes"
+    ]
+  },
+  {
+    "id": "us-harold-nicholson-2006",
+    "place": "us-harold-nicholson-2006-city",
+    "years": [
+      2006,
+      2008,
+      2011
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Harold Nicholson przekazywał informacje Rosji z więzienia",
+        "summary": "Były pracownik CIA odsiadywał już wyrok za zmowę szpiegowską. Przyznał, że z pomocą syna Nathaniela przekazywał Rosji informacje i odbierał pieniądze za dawną działalność. W styczniu 2011 r. sąd w Portland wymierzył mu dodatkowe osiem lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/imprisoned-spy-sentenced-8-more-years-conspiracy-act-agent-russian-government-and-money"
+    ]
+  },
+  {
+    "id": "us-earl-pitts-1996",
+    "place": "us-earl-pitts-1996-city",
+    "years": [
+      1996,
+      1997
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zatrzymanie Earla Pittsa w akademii FBI",
+        "summary": "18 grudnia 1996 r. w Quantico zatrzymano Earla Edwina Pittsa, agenta z trzynastoletnim stażem. Miesiąc później przyznał się do szpiegostwa na rzecz Moskwy. W czerwcu 1997 r. usłyszał wyrok 27 lat więzienia."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/artifacts/earl-pitts-chair"
+    ]
+  },
+  {
+    "id": "us-kendall-gwendolyn-myers-2010",
+    "place": "us-kendall-gwendolyn-myers-2010-city",
+    "years": [
+      2010
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Walter i Gwendolyn Myersowie. Blisko trzy dekady współpracy z Kubą",
+        "summary": "Były urzędnik Departamentu Stanu Walter Kendall Myers i jego żona Gwendolyn uczestniczyli w przekazywaniu Kubie tajnych informacji o obronności USA. W 2010 r. jego skazano na dożywocie bez możliwości zwolnienia warunkowego, ją na 81 miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-state-department-official-sentenced-life-prison-nearly-30-year-espionage-conspiracy"
+    ]
+  },
+  {
+    "id": "us-alexander-yuk-ching-ma-2020",
+    "place": "us-alexander-yuk-ching-ma-2020-city",
+    "years": [
+      2020,
+      2024
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Alexander Yuk Ching Ma i tajne informacje dla Chin",
+        "summary": "Były oficer CIA z Honolulu przyznał w rozmowie z działającym pod przykryciem pracownikiem FBI, że pomógł przekazać tajne informacje chińskiemu wywiadowi. W sierpniu 2020 r. został zatrzymany. We wrześniu 2024 r. za zmowę szpiegowską dostał dziesięć lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-cia-officer-sentenced-10-years-prison-conspiracy-commit-espionage?os=os"
+    ]
+  },
+  {
+    "id": "us-yanjun-xu-2022",
+    "place": "us-yanjun-xu-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Yanjun Xu i próba kradzieży tajemnic firmy lotniczej",
+        "summary": "Oficer chińskiego wywiadu zapraszał pracowników amerykańskich firm lotniczych do Chin i próbował zdobyć zastrzeżone informacje. W listopadzie 2022 r. sąd federalny w Cincinnati skazał go na 20 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/chinese-government-intelligence-officer-sentenced-20-years-prison-espionage-crimes-attempting"
+    ]
+  },
+  {
+    "id": "us-brian-regan-2003",
+    "place": "us-brian-regan-2003-city",
+    "years": [
+      2003
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Brian Regan i zakopane materiały wywiadowcze",
+        "summary": "Brian P. Regan ukrył pod ziemią w okolicach Waszyngtonu m.in. skradzione dokumenty, nagrania i fotografie. W lutym 2003 r. ława przysięgłych uznała go za winnego. Za próbę szpiegostwa i bezprawne gromadzenie informacji obronnych dostał dożywocie."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/artifacts/brian-p-regan-espionage-case"
+    ]
+  },
+  {
+    "id": "us-noshir-gowadia-2010",
+    "place": "us-noshir-gowadia-2010-city",
+    "years": [
+      2010,
+      2011
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Proces Noshira Gowadii w Honolulu",
+        "summary": "Po blisko czterech miesiącach procesu ława przysięgłych w Honolulu uznała Noshira Gowadię za winnego m.in. przekazania Chinom tajnych informacji o obronności USA. W styczniu 2011 r. sąd wymierzył mu karę 32 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/hawaii-man-sentenced-32-years-prison-providing-defense-information-and-services-people-s"
+    ]
+  },
+  {
+    "id": "gb-houghton-gee-portland-1961",
+    "place": "gb-houghton-gee-portland-1961-city",
+    "years": [
+      1961,
+      1970
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Siatka szpiegowska w bazie marynarki w Portland",
+        "summary": "Po wykryciu kradzieży tajemnic z bazy w hrabstwie Dorset skazano pięć osób. Harry Houghton i Ethel Gee w 1961 r. dostali po 15 lat więzienia. Wyszli na wolność w 1970 r. i rok później wzięli ślub."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2019/sep/24/portland-spy-ring-could-have-been-stopped-four-years-earlier-files-say"
+    ]
+  },
+  {
+    "id": "gb-klaus-fuchs-1950",
+    "place": "gb-klaus-fuchs-1950-city",
+    "years": [
+      1950
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Klaus Fuchs przed sądem za ujawnienie tajemnic atomowych",
+        "summary": "Fizyk Klaus Fuchs przyznał w londyńskim sądzie Old Bailey, że przekazywał radzieckim agentom informacje o badaniach atomowych. W marcu 1950 r. usłyszał najwyższy przewidziany wówczas za ten czyn wyrok 14 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/theguardian/2011/mar/02/atomic-scientist-spy-case-1950"
+    ]
+  },
+  {
+    "id": "de-david-ballantyne-smith-2023",
+    "place": "de-david-ballantyne-smith-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ochroniarz brytyjskiej ambasady w Berlinie szpiegował dla Rosji",
+        "summary": "David Ballantyne Smith kopiował dokumenty z biurek i niezamkniętych szaf w ambasadzie. Ujawnił też dane pracowników zajmujących się obronnością. W lutym 2023 r. brytyjski sąd skazał go na ponad 13 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/feb/17/british-guard-david-smith-jailed-13-years-spying-for-russia-at-uk-embassy-in-berlin"
+    ]
+  },
+  {
+    "id": "gb-daniel-khalife-2023",
+    "place": "gb-daniel-khalife-2023-city",
+    "years": [
+      2023,
+      2025
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ucieczka Daniela Khalife’a z więzienia Wandsworth",
+        "summary": "We wrześniu 2023 r. były żołnierz uciekł z aresztu pod podwoziem samochodu dostawczego. W lutym 2025 r. sąd w Woolwich wymierzył mu 14 lat i trzy miesiące pozbawienia wolności za szpiegostwo na rzecz Iranu i ucieczkę."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2025/feb/03/daniel-khalife-former-soldier-who-spied-for-iran-jailed"
+    ]
+  },
+  {
+    "id": "ee-konstantin-jegorov-2026",
+    "place": "ee-konstantin-jegorov-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Konstantin Jegorov przekazywał informacje rosyjskiej FSB",
+        "summary": "Według estońskiej prokuratury Jegorov informował funkcjonariusza FSB o wydarzeniach w Estonii i innych państwach Europy. Po zawarciu porozumienia z prokuraturą sąd w Harju skazał go na osiem lat i miesiąc więzienia."
+      }
+    },
+    "source": [
+      "ERR",
+      "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison"
+    ]
+  },
+  {
+    "id": "ee-herman-simm-2009",
+    "place": "ee-herman-simm-2009-city",
+    "years": [
+      2009,
+      2019
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Herman Simm. Wyrok za zdradę i zwolnienie z więzienia w Tartu",
+        "summary": "25 lutego 2009 r. sąd skazał Simma na 12 lat i sześć miesięcy więzienia za zdradę i przekazywanie informacji rosyjskiemu wywiadowi zagranicznemu. W grudniu 2019 r. Simm przedterminowo opuścił więzienie w Tartu."
+      }
+    },
+    "source": [
+      "ERR",
+      "https://news.err.ee/1017059/convicted-traitor-herman-simm-released-early-from-prison"
+    ]
+  },
+  {
+    "id": "se-peyman-kia-2023",
+    "place": "se-peyman-kia-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Dwaj bracia skazani w Sztokholmie za szpiegostwo",
+        "summary": "W styczniu 2023 r. sąd w Sztokholmie uznał, że bracia przez ponad dekadę szpiegowali dla rosyjskiego wywiadu wojskowego. Były funkcjonariusz szwedzkich służb Peyman Kia dostał dożywocie, jego młodszy brat dziesięć lat więzienia. Obaj zaprzeczali zarzutom."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2023/jan/19/former-swedish-intelligence-officer-receives-life-term-for-spying-for-russia"
+    ]
+  },
+  {
+    "id": "ca-jeffrey-delisle-2007",
+    "place": "ca-jeffrey-delisle-2007-city",
+    "years": [
+      2007,
+      2013,
+      2018
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Jeffrey Delisle wynosił tajne dane z ośrodka w Halifaxie",
+        "summary": "Oficer kanadyjskiej marynarki używał dyskietek i pamięci USB. Przyznał, że sprzedawał Rosji tajne informacje wojskowe. W 2013 r. dostał 20 lat więzienia. W 2018 r. komisja zezwoliła mu na wychodzenie z zakładu karnego w ciągu dnia."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/4402061/delisle-granted-day-parole/"
+    ]
+  },
+  {
+    "id": "ca-cameron-ortis-2024",
+    "place": "ca-cameron-ortis-2024-city",
+    "years": [
+      2024
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Cameron Ortis i wyciek tajnych informacji z kanadyjskiej policji",
+        "summary": "Byłego wysokiego rangą pracownika kanadyjskiej policji federalnej uznano za winnego ujawnienia tajnych informacji osobom objętym działaniami policji. W lutym 2024 r. sąd w Ottawie orzekł karę 14 lat więzienia. Po odliczeniach do odbycia pozostawało wówczas siedem lat."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/10278189/cameron-ortis-rcmp-leak-sentence/"
+    ]
+  },
+  {
+    "id": "au-david-mcbride-2024",
+    "place": "au-david-mcbride-2024-city",
+    "years": [
+      2024,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "David McBride i dokumenty o wojnie w Afganistanie",
+        "summary": "Były prawnik wojskowy wykradł tajne dokumenty dotyczące wojny w Afganistanie i przekazał je mediom. W maju 2024 r. sąd wymierzył mu karę pięciu lat i ośmiu miesięcy więzienia. Po 27 miesiącach McBride warunkowo opuścił więzienie w Canberze."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2026/aug/13/david-mcbride-released-jail-prison-parole"
+    ]
+  }
+]);

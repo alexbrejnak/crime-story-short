@@ -1,5 +1,5 @@
 {
-  "count": 1838,
+  "count": 1858,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1005,6 +1005,20 @@
       "source": [
         "ABC News Australia",
         "https://www.abc.net.au/news/2018-11-22/david-eastman-found-not-guilty-of-murdering-top-act-cop/10511292"
+      ]
+    },
+    {
+      "id": "au-david-mcbride-2024",
+      "place": "au-david-mcbride-2024-city",
+      "country": "AU",
+      "years": [
+        2024,
+        2026
+      ],
+      "title": "David McBride i dokumenty o wojnie w Afganistanie",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2026/aug/13/david-mcbride-released-jail-prison-parole"
       ]
     },
     {
@@ -2452,6 +2466,19 @@
       ]
     },
     {
+      "id": "ca-cameron-ortis-2024",
+      "place": "ca-cameron-ortis-2024-city",
+      "country": "CA",
+      "years": [
+        2024
+      ],
+      "title": "Cameron Ortis i wyciek tajnych informacji z kanadyjskiej policji",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/10278189/cameron-ortis-rcmp-leak-sentence/"
+      ]
+    },
+    {
       "id": "ca-churchill-jeffrey-wood-2021",
       "place": "ca-churchill-jeffrey-wood-2021-city",
       "country": "CA",
@@ -2517,6 +2544,21 @@
       "source": [
         "Global News",
         "https://globalnews.ca/news/7627310/douglas-garland-appeal-update-feb-8-2021/"
+      ]
+    },
+    {
+      "id": "ca-jeffrey-delisle-2007",
+      "place": "ca-jeffrey-delisle-2007-city",
+      "country": "CA",
+      "years": [
+        2007,
+        2013,
+        2018
+      ],
+      "title": "Jeffrey Delisle wynosił tajne dane z ośrodka w Halifaxie",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/4402061/delisle-granted-day-parole/"
       ]
     },
     {
@@ -4310,6 +4352,19 @@
       ]
     },
     {
+      "id": "de-david-ballantyne-smith-2023",
+      "place": "de-david-ballantyne-smith-2023-city",
+      "country": "DE",
+      "years": [
+        2023
+      ],
+      "title": "Ochroniarz brytyjskiej ambasady w Berlinie szpiegował dla Rosji",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/feb/17/british-guard-david-smith-jailed-13-years-spying-for-russia-at-uk-embassy-in-berlin"
+      ]
+    },
+    {
       "id": "de-dresden-green-vault-2019",
       "place": "de-dresden",
       "country": "DE",
@@ -4912,6 +4967,33 @@
       "source": [
         "Wikipedia",
         "https://pl.wikipedia.org/wiki/Edmund_Kolanowski"
+      ]
+    },
+    {
+      "id": "ee-herman-simm-2009",
+      "place": "ee-herman-simm-2009-city",
+      "country": "EE",
+      "years": [
+        2009,
+        2019
+      ],
+      "title": "Herman Simm. Wyrok za zdradę i zwolnienie z więzienia w Tartu",
+      "source": [
+        "ERR",
+        "https://news.err.ee/1017059/convicted-traitor-herman-simm-released-early-from-prison"
+      ]
+    },
+    {
+      "id": "ee-konstantin-jegorov-2026",
+      "place": "ee-konstantin-jegorov-2026-city",
+      "country": "EE",
+      "years": [
+        2026
+      ],
+      "title": "Konstantin Jegorov przekazywał informacje rosyjskiej FSB",
+      "source": [
+        "ERR",
+        "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison"
       ]
     },
     {
@@ -6263,6 +6345,20 @@
       ]
     },
     {
+      "id": "gb-daniel-khalife-2023",
+      "place": "gb-daniel-khalife-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2025
+      ],
+      "title": "Ucieczka Daniela Khalife’a z więzienia Wandsworth",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2025/feb/03/daniel-khalife-former-soldier-who-spied-for-iran-jailed"
+      ]
+    },
+    {
       "id": "gb-daniel-pugh-devon-2026",
       "place": "gb-daniel-pugh-devon-2026-city",
       "country": "GB",
@@ -6386,6 +6482,20 @@
       ]
     },
     {
+      "id": "gb-houghton-gee-portland-1961",
+      "place": "gb-houghton-gee-portland-1961-city",
+      "country": "GB",
+      "years": [
+        1961,
+        1970
+      ],
+      "title": "Siatka szpiegowska w bazie marynarki w Portland",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2019/sep/24/portland-spy-ring-could-have-been-stopped-four-years-earlier-files-say"
+      ]
+    },
+    {
       "id": "gb-ingram-whittock-2001",
       "place": "gb-ingram-whittock-2001-city",
       "country": "GB",
@@ -6449,6 +6559,19 @@
       "source": [
         "Merseyside Police",
         "https://www.merseyside.police.uk/news/merseyside/news/2026/october-2026/crimewatch-live-appeal-to-help-catch-killer-of-julie-finley-in-1994/"
+      ]
+    },
+    {
+      "id": "gb-klaus-fuchs-1950",
+      "place": "gb-klaus-fuchs-1950-city",
+      "country": "GB",
+      "years": [
+        1950
+      ],
+      "title": "Klaus Fuchs przed sądem za ujawnienie tajemnic atomowych",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/theguardian/2011/mar/02/atomic-scientist-spy-case-1950"
       ]
     },
     {
@@ -17440,6 +17563,19 @@
       ]
     },
     {
+      "id": "se-peyman-kia-2023",
+      "place": "se-peyman-kia-2023-city",
+      "country": "SE",
+      "years": [
+        2023
+      ],
+      "title": "Dwaj bracia skazani w Sztokholmie za szpiegostwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2023/jan/19/former-swedish-intelligence-officer-receives-life-term-for-spying-for-russia"
+      ]
+    },
+    {
       "id": "se-stockholm-norrmalmstorg-1973",
       "place": "se-stockholm",
       "country": "SE",
@@ -20486,6 +20622,47 @@
       ]
     },
     {
+      "id": "us-aldrich-ames-1994",
+      "place": "us-aldrich-ames-1994-city",
+      "country": "US",
+      "years": [
+        1994
+      ],
+      "title": "Aldrich Ames i tajemnice CIA",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/aldrich-ames"
+      ]
+    },
+    {
+      "id": "us-alexander-yuk-ching-ma-2020",
+      "place": "us-alexander-yuk-ching-ma-2020-city",
+      "country": "US",
+      "years": [
+        2020,
+        2024
+      ],
+      "title": "Alexander Yuk Ching Ma i tajne informacje dla Chin",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-cia-officer-sentenced-10-years-prison-conspiracy-commit-espionage?os=os"
+      ]
+    },
+    {
+      "id": "us-ana-montes-1984",
+      "place": "us-ana-montes-1984-city",
+      "country": "US",
+      "years": [
+        1984,
+        2002
+      ],
+      "title": "Ana Montes i tożsamość czterech agentów na Kubie",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/ana-montes"
+      ]
+    },
+    {
       "id": "us-anna-sorokin-delvey-2019",
       "place": "us-anna-sorokin-delvey-2019-city",
       "country": "US",
@@ -20552,6 +20729,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/judge-imposes-death-sentence-boston-marathon-bomber"
+      ]
+    },
+    {
+      "id": "us-brian-regan-2003",
+      "place": "us-brian-regan-2003-city",
+      "country": "US",
+      "years": [
+        2003
+      ],
+      "title": "Brian Regan i zakopane materiały wywiadowcze",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/artifacts/brian-p-regan-espionage-case"
       ]
     },
     {
@@ -20622,6 +20812,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edca/pr/dc-solar-owner-sentenced-30-years-prison-billion-dollar-ponzi-scheme"
+      ]
+    },
+    {
+      "id": "us-earl-pitts-1996",
+      "place": "us-earl-pitts-1996-city",
+      "country": "US",
+      "years": [
+        1996,
+        1997
+      ],
+      "title": "Zatrzymanie Earla Pittsa w akademii FBI",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/artifacts/earl-pitts-chair"
       ]
     },
     {
@@ -20714,6 +20918,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/us-news/2023/dec/21/glynn-simmons-innocent-longest-wrongful-imprisonment"
+      ]
+    },
+    {
+      "id": "us-harold-nicholson-2006",
+      "place": "us-harold-nicholson-2006-city",
+      "country": "US",
+      "years": [
+        2006,
+        2008,
+        2011
+      ],
+      "title": "Harold Nicholson przekazywał informacje Rosji z więzienia",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/imprisoned-spy-sentenced-8-more-years-conspiracy-act-agent-russian-government-and-money"
       ]
     },
     {
@@ -20899,6 +21118,19 @@
       ]
     },
     {
+      "id": "us-kendall-gwendolyn-myers-2010",
+      "place": "us-kendall-gwendolyn-myers-2010-city",
+      "country": "US",
+      "years": [
+        2010
+      ],
+      "title": "Walter i Gwendolyn Myersowie. Blisko trzy dekady współpracy z Kubą",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-state-department-official-sentenced-life-prison-nearly-30-year-espionage-conspiracy"
+      ]
+    },
+    {
       "id": "us-kyron-horman-2010",
       "place": "us-kyron-horman-2010-city",
       "country": "US",
@@ -20980,6 +21212,20 @@
       ]
     },
     {
+      "id": "us-noshir-gowadia-2010",
+      "place": "us-noshir-gowadia-2010-city",
+      "country": "US",
+      "years": [
+        2010,
+        2011
+      ],
+      "title": "Proces Noshira Gowadii w Honolulu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/hawaii-man-sentenced-32-years-prison-providing-defense-information-and-services-people-s"
+      ]
+    },
+    {
       "id": "us-oklahoma-city-mcveigh-1995",
       "place": "us-oklahoma-city-mcveigh-1995-city",
       "country": "US",
@@ -21029,6 +21275,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archive/usao/nys/pressreleases/October11/rajaratnamrajsentencingpr.pdf#page=1"
+      ]
+    },
+    {
+      "id": "us-robert-hanssen-2001",
+      "place": "us-robert-hanssen-2001-city",
+      "country": "US",
+      "years": [
+        2001,
+        2002
+      ],
+      "title": "Robert Hanssen i skrytka przy kładce w Foxstone Park",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/robert-hanssen"
       ]
     },
     {
@@ -21149,6 +21409,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+      ]
+    },
+    {
+      "id": "us-yanjun-xu-2022",
+      "place": "us-yanjun-xu-2022-city",
+      "country": "US",
+      "years": [
+        2022
+      ],
+      "title": "Yanjun Xu i próba kradzieży tajemnic firmy lotniczej",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/chinese-government-intelligence-officer-sentenced-20-years-prison-espionage-crimes-attempting"
       ]
     },
     {
