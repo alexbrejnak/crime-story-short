@@ -55,5 +55,5 @@ if(found.length>1){const extra=document.createElement('p');extra.style.marginTop
 }
 document.querySelectorAll('[data-day-shift]').forEach(b=>b.addEventListener('click',()=>{chosen.setUTCDate(chosen.getUTCDate()+Number(b.dataset.dayShift));document.querySelectorAll('.crime-extra-count').forEach(x=>x.remove());renderDay();}));
 renderDay();
-const start=()=>{if(window.L)renderNear();else setTimeout(start,250);};start();
+const start=()=>{if(!window.L){setTimeout(start,350);return;}try{renderNear();}catch(error){console.error('Nearby map:',error);document.getElementById('crime-near-map').textContent='Nie udało się uruchomić podglądu. Odśwież stronę.';}};window.addEventListener('load',()=>setTimeout(start,1200),{once:true});if(document.readyState==='complete')setTimeout(start,1200);
 }
