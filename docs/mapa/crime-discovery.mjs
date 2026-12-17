@@ -27,7 +27,7 @@ counter.textContent=nearby.length+' spraw · '+grouped.size+' miejscowości';
 results.innerHTML='<ol>'+nearby.map(c=>'<li><a href="'+link(c)+'">'+safe(c.title)+'</a> <small> · '+Math.round(c.km)+' km · '+safe(c.place.name?.pl||'')+'</small></li>').join('')+'</ol>';
 if(!nearby.length)results.textContent='Brak spraw w wybranym promieniu. Zwiększ odległość.';
 if(!window.L){document.getElementById('crime-near-map').textContent='Podgląd mapy jest chwilowo niedostępny.';return;}
-if(!map){map=L.map('crime-near-map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:19,attribution:'© OpenStreetMap © CARTO'}).addTo(map);layer=L.layerGroup().addTo(map);}
+if(!map){map=L.map('crime-near-map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});map.setView(p.center,Math.max(4,Math.min(12,Math.round(11-Math.log2(radius/10)))));L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:19,attribution:'© OpenStreetMap © CARTO'}).addTo(map);layer=L.layerGroup().addTo(map);}
 layer.clearLayers();if(circle)circle.remove();
 circle=L.circle(p.center,{radius:radius*1000,color:'#9bb8d7',weight:1.6,dashArray:'5 5',fillColor:'#6984a1',fillOpacity:.05}).addTo(map);
 const marker=(center,n,isCenter=false)=>L.marker(center,{icon:L.divIcon({className:'',html:'<div class="crime-pin'+(isCenter?' center':'')+'" style="width:29px;height:29px">'+n+'</div>',iconSize:[33,33],iconAnchor:[16,16]})}).addTo(layer);
