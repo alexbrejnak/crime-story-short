@@ -43,6 +43,7 @@
   <script type="module" src="./news-standalone.mjs?v=20261217-map0830"></script>
   <script type="module" src="./app.mjs?v=20261217-map0830"></script>
   <script defer src="./analytics-consent-localized.js?v=1"></script>
+<script type="module" src="./crime-discovery.mjs?v=20261217"></script>
 </head>
 <body>
   <header class="masthead map-masthead">
@@ -149,6 +150,15 @@
       <div id="news-list" class="feed"></div>
       <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Zobacz archiwum wiadomości ↗</a>
     </section>
+<section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne" style="max-width:1180px;margin:24px auto;padding:18px;border:1px solid #5555;border-radius:12px">
+  <h2>Odkrywaj sprawy kryminalne</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+    <section><h3>📅 Tego dnia</h3><p>Sprawy, w których opisach występuje dzisiejsza data. Data może dotyczyć także odkrycia przestępstwa lub wydarzenia w śledztwie.</p><ul id="crime-on-this-day" aria-live="polite"><li>Ładowanie…</li></ul></section>
+    <section><h3>📍 Zbrodnie w twojej okolicy</h3><p>Wpisz miejscowość. Nie potrzebujemy Twojej dokładnej lokalizacji.</p>
+    <form id="crime-nearby-form"><label for="crime-city">Miejscowość</label> <input id="crime-city" type="search" placeholder="np. Ostrołęka" required minlength="2" style="max-width:210px"> <label for="crime-radius">Promień</label> <select id="crime-radius"><option value="10">10 km</option><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option></select> <button type="submit">Pokaż sprawy</button></form>
+    <div id="crime-nearby-results" aria-live="polite"></div></section>
+  </div>
+</section>
   </main>
   <footer class="map-site-footer"><span>Crime Story Short © <span id="copyright-year">2026</span></span><div class="social-links map-footer-links"><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></div></footer>
   <script>
