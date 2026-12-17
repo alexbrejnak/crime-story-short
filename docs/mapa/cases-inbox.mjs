@@ -12095,3 +12095,607 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "us-wei-qiang-lin-2025-city": {
+    "country": "US",
+    "name": {
+      "pl": "Buffalo, Nowy Jork (orientacyjnie)"
+    },
+    "center": [
+      42.886,
+      -78.878
+    ]
+  },
+  "us-john-slattery-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "Waco, Teksas (orientacyjnie)"
+    },
+    "center": [
+      31.55,
+      -97.15
+    ]
+  },
+  "us-victor-tsimbal-1999-city": {
+    "country": "US",
+    "name": {
+      "pl": "North Miami Beach, Floryda (orientacyjnie)"
+    },
+    "center": [
+      25.933,
+      -80.162
+    ]
+  },
+  "us-song-shen-zhen-2013-city": {
+    "country": "US",
+    "name": {
+      "pl": "Calexico, Kalifornia (orientacyjnie)"
+    },
+    "center": [
+      32.667,
+      -115.499
+    ]
+  },
+  "us-calvin-bautista-2018-city": {
+    "country": "US",
+    "name": {
+      "pl": "Champlain, Nowy Jork (orientacyjnie)"
+    },
+    "center": [
+      44.997,
+      -73.455
+    ]
+  },
+  "us-jose-manuel-perez-2016-city": {
+    "country": "US",
+    "name": {
+      "pl": "Los Angeles, Kalifornia (orientacyjnie)"
+    },
+    "center": [
+      34.052,
+      -118.244
+    ]
+  },
+  "us-claudia-castillo-2018-city": {
+    "country": "US",
+    "name": {
+      "pl": "San Ysidro, San Diego (orientacyjnie)"
+    },
+    "center": [
+      32.555,
+      -117.047
+    ]
+  },
+  "ca-zhongmin-zheng-2022-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Calgary, Alberta (orientacyjnie)"
+    },
+    "center": [
+      51.045,
+      -114.07
+    ]
+  },
+  "ca-steve-gionet-2017-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Północny wschód Nowego Brunszwiku (orientacyjnie)"
+    },
+    "center": [
+      47.79,
+      -64.94
+    ]
+  },
+  "ca-cyril-dsouza-2018-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Oshawa, Ontario (orientacyjnie)"
+    },
+    "center": [
+      43.898,
+      -78.866
+    ]
+  },
+  "ca-gregory-logan-2013-city": {
+    "country": "CA",
+    "name": {
+      "pl": "St. Stephen, Nowy Brunszwik (orientacyjnie)"
+    },
+    "center": [
+      45.194,
+      -67.275
+    ]
+  },
+  "ca-dong-yan-2014-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Region Niagara, Ontario (orientacyjnie)"
+    },
+    "center": [
+      43.09,
+      -79.08
+    ]
+  },
+  "ca-thai-hoang-khoi-le-2022-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Surrey, Kolumbia Brytyjska (orientacyjnie)"
+    },
+    "center": [
+      49.19,
+      -122.85
+    ]
+  },
+  "nz-gunak-lee-2025-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Manukau, Auckland (orientacyjnie)"
+    },
+    "center": [
+      -36.993,
+      174.879
+    ]
+  },
+  "nz-richard-brosnan-2022-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Palmerston North (orientacyjnie)"
+    },
+    "center": [
+      -40.356,
+      175.61
+    ]
+  },
+  "za-bethuel-baloyi-2020-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Skukuza, Park Narodowy Krugera (orientacyjnie)"
+    },
+    "center": [
+      -24.995,
+      31.592
+    ]
+  },
+  "za-france-phiri-pangolin-2023-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Mahikeng (orientacyjnie)"
+    },
+    "center": [
+      -25.86,
+      25.64
+    ]
+  },
+  "sg-gumede-sthembiso-joel-2022-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Lotnisko Changi (orientacyjnie)"
+    },
+    "center": [
+      1.364,
+      103.991
+    ]
+  },
+  "hk-dhaka-rhino-horns-2025-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Lotnisko w Hongkongu (orientacyjnie)"
+    },
+    "center": [
+      22.308,
+      113.918
+    ]
+  },
+  "gb-jeffrey-lendrum-2018-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn, Heathrow (orientacyjnie)"
+    },
+    "center": [
+      51.47,
+      -0.454
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-wei-qiang-lin-2025",
+    "place": "us-wei-qiang-lin-2025-city",
+    "years": [
+      2025
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Żywe gady w paczkach opisanych jako zabawki",
+        "summary": "Wei Qiang Lin wysyłał do Hongkongu żółwie, węże i jaszczurki. W deklaracjach podawał, że w środku są zabawki. W grudniu 2025 r. sąd federalny w Buffalo skazał go za fałszywe oznaczanie przesyłek na dwa lata więzienia i 2339 dolarów grzywny."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/opa/pr/chinese-national-sentenced-prison-trafficking-reptiles"
+    ]
+  },
+  {
+    "id": "us-john-slattery-2019",
+    "place": "us-john-slattery-2019-city",
+    "years": [
+      2019,
+      2020
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "John Slattery i nielegalny handel rogami nosorożców czarnych",
+        "summary": "W sierpniu 2019 r. Slattery został zatrzymany w Irlandii, która następnie wydała go Stanom Zjednoczonym. W lipcu 2020 r. przyznał się do udziału w zmowie w celu handlu rogami nosorożców czarnych. Sąd w Waco wymierzył mu rok więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/irish-national-sentenced-prison-trafficking-rhinoceros-horns"
+    ]
+  },
+  {
+    "id": "us-victor-tsimbal-1999",
+    "place": "us-victor-tsimbal-1999-city",
+    "years": [
+      1999,
+      2002
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kawior z Rosji trafiał przez Polskę do USA",
+        "summary": "Victor Tsimbal, właściciel firmy Beluga Caviar w North Miami Beach, przyznał się do przemytu, zmowy i prania pieniędzy. W 1999 r. dzięki fałszywym dokumentom sprowadził przez Polskę więcej kawioru z bieługi, niż wynosił roczny limit eksportowy Rosji. W 2002 r. dostał 41 miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/opa/pr/2002/November/02_enrd_654.htm"
+    ]
+  },
+  {
+    "id": "us-song-shen-zhen-2013",
+    "place": "us-song-shen-zhen-2013-city",
+    "years": [
+      2013,
+      2014
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kontrola w Calexico ujawniła przemyt części chronionych ryb",
+        "summary": "W kwietniu 2013 r. uwagę funkcjonariusza na przejściu Calexico West zwróciły wybrzuszenia pod dywanikami samochodu. Znalazł tam 27 suszonych pęcherzy pławnych ryb totoaba. Cała sprawa dotyczyła 241 pęcherzy. W 2014 r. Song Shen Zhen został skazany na rok więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdca/pr/fishy-business-smuggler-swim-bladders-sentenced-federal-court"
+    ]
+  },
+  {
+    "id": "us-calvin-bautista-2018",
+    "place": "us-calvin-bautista-2018-city",
+    "years": [
+      2018,
+      2024
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pasażer autobusu przewoził trzy pytony w spodniach",
+        "summary": "W lipcu 2018 r. Calvin Bautista przejechał przez granicę z Kanadą w Champlain. Nie miał wymaganych zezwoleń na wwóz trzech pytonów birmańskich. Przyznał się do przemytu. W 2024 r. sąd orzekł rok nadzoru i 5 tys. dolarów grzywny."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ndny/pr/queens-man-sentenced-smuggling-snakes"
+    ]
+  },
+  {
+    "id": "us-jose-manuel-perez-2016",
+    "place": "us-jose-manuel-perez-2016-city",
+    "years": [
+      2016,
+      2022,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "José Manuel Perez i przemyt co najmniej 1700 gadów",
+        "summary": "Przez sześć lat Perez i jego wspólnicy sprowadzali do USA zwierzęta bez wymaganych zezwoleń. W sierpniu 2022 r. Perez przyznał się do przemytu i nielegalnego handlu dzikimi zwierzętami. W maju 2026 r. w Los Angeles usłyszał wyrok 65 miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-cdca/pr/oxnard-man-sentenced-nearly-5-12-years-federal-prison-trafficking-least-1700-animals"
+    ]
+  },
+  {
+    "id": "us-claudia-castillo-2018",
+    "place": "us-claudia-castillo-2018-city",
+    "years": [
+      2018,
+      2019,
+      2020
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Przemyt strzykw z Meksyku do San Diego",
+        "summary": "Claudia Castillo z Tijuany zlecała przewożenie chronionych strzykw do magazynu przy granicy w San Ysidro. Stamtąd miały trafiać do dalszej sprzedaży. Castillo przyznała się do udziału w procederze. W czerwcu 2020 r. sąd federalny w San Diego wymierzył jej osiem miesięcy pozbawienia wolności."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdca/pr/sea-cucumber-smuggler-sentenced-eight-months-jail"
+    ]
+  },
+  {
+    "id": "ca-zhongmin-zheng-2022",
+    "place": "ca-zhongmin-zheng-2022-city",
+    "years": [
+      2022,
+      2024
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamiast klocków w paczce były żółwie i jaja",
+        "summary": "W maju 2022 r. kanadyjscy funkcjonariusze sprawdzili przesyłkę z Chin zadeklarowaną jako klocki dla dzieci. Trzy dni później podczas przeszukania z udziałem policji z Calgary zabezpieczyli 63 żółwie i 58 jaj. Zhongmin Zheng przyznał się do winy. W 2024 r. sąd nakazał mu zapłacić 35 tys. dolarów kanadyjskich."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/alberta-resident-sentenced-fine-prohibition-turtles.html"
+    ]
+  },
+  {
+    "id": "ca-steve-gionet-2017",
+    "place": "ca-steve-gionet-2017-city",
+    "years": [
+      2017,
+      2018
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Polowanie na kaczki morskie w okresie ochronnym",
+        "summary": "11 kwietnia 2017 r. funkcjonariusze obserwowali Steve’a Gioneta podczas polowania. Znaleźli u niego siedem martwych kaczek morskich. W lipcu 2018 r. myśliwy przyznał się do winy. Sąd orzekł 6 tys. dolarów kanadyjskich grzywny i przepadek sprzętu."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/unlawful-migratory-bird-hunt-results-fine-equipment-forfeiture-new-brunswick-hunter.html"
+    ]
+  },
+  {
+    "id": "ca-cyril-dsouza-2018",
+    "place": "ca-cyril-dsouza-2018-city",
+    "years": [
+      2018,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Nieprawdziwe dane w dokumentach wywozu niedźwiedzi polarnych",
+        "summary": "W 2018 r. śledczy odkryli rozbieżności w zezwoleniach na wywóz do Chin spreparowanego niedźwiedzia polarnego i dwóch skór. Preparatorem był Cyril D’Souza. We wrześniu 2023 r. przyznał się w sądzie w Oshawie do dwóch zarzutów. Dostał 60 tys. dolarów kanadyjskich grzywny."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/ontario-taxidermist-fined-60000-after-violating-federal-wildlife-law-for-unlawful-polar-bear-exports.html"
+    ]
+  },
+  {
+    "id": "ca-gregory-logan-2013",
+    "place": "ca-gregory-logan-2013-city",
+    "years": [
+      2013
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Greg Logan i około 250 kłów narwali wywiezionych do USA",
+        "summary": "Sprawa obejmowała siedem lat nielegalnego eksportu. W październiku 2013 r. Gregory Logan został uznany za winnego siedmiu zarzutów. Sąd nakazał mu zapłacić 385 tys. dolarów kanadyjskich. Cztery miesiące z ośmiomiesięcznej kary miał spędzić w areszcie domowym."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/news/archive/2013/10/ivory-smuggler-guilty-narwhal-tusk-trafficking-case-ends-385-000-penalty-conditional-sentence-court-orders.html"
+    ]
+  },
+  {
+    "id": "ca-dong-yan-2014",
+    "place": "ca-dong-yan-2014-city",
+    "years": [
+      2014,
+      2016
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "38 żółwi przywiązanych do ciała podróżnego",
+        "summary": "W czerwcu 2014 r. podczas kontroli na granicy w regionie Niagara funkcjonariusze znaleźli przy Dong Yanie 38 żółwi. W 2016 r. za nielegalny wwóz gadów sąd wymierzył mu m.in. 3500 dolarów kanadyjskich grzywny i na dziesięć lat zakazał mu posiadania żółwi."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/environment-climate-change/news/2016/02/fine-and-probation-for-wildlife-smuggler-caught-at-canada-united-states-border-with-turtles-strapped-to-his-legs.html"
+    ]
+  },
+  {
+    "id": "ca-thai-hoang-khoi-le-2022",
+    "place": "ca-thai-hoang-khoi-le-2022-city",
+    "years": [
+      2022,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zamówienie żółwia doprowadziło śledczych do kajmana",
+        "summary": "Informacja o sprowadzeniu chronionego żółwia z innej prowincji skłoniła służby do wszczęcia dochodzenia w 2022 r. W domu mieszkańca Surrey znaleziono kilka chronionych gadów, w tym kajmana. W maju 2026 r. Thai Hoang Khoi Le przyznał się do dwóch zarzutów i dostał 6 tys. dolarów kanadyjskich grzywny."
+      }
+    },
+    "source": [
+      "Environment and Climate Change Canada",
+      "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/bc-resident-fined-federal-provincial-wildlife-offences-turtles.html"
+    ]
+  },
+  {
+    "id": "nz-gunak-lee-2025",
+    "place": "nz-gunak-lee-2025-city",
+    "years": [
+      2025
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Za dziesięć gekonów miał zapłacić 15 tys. dolarów amerykańskich",
+        "summary": "Gunak Lee uzgodnił w hotelu zakup chronionych gekonów. Sprzedawcą był działający pod przykryciem funkcjonariusz. Dwa zwierzęta użyte w operacji wróciły pod opiekę służb. W grudniu 2025 r. sąd w Manukau skazał Lee na 14 miesięcy więzienia za zakup gadów i zamiar ich nielegalnego wywozu."
+      }
+    },
+    "source": [
+      "Department of Conservation",
+      "https://www.doc.govt.nz/news/media-releases/2025-media-releases/smuggler-caught-green-handed-with-rare-native-gecko/"
+    ]
+  },
+  {
+    "id": "nz-richard-brosnan-2022",
+    "place": "nz-richard-brosnan-2022-city",
+    "years": [
+      2022,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "63 jaszczurki bez zezwolenia. Proces w Palmerston North",
+        "summary": "Richard Brosnan trzymał gekony i scynki należące do 11 gatunków. Dawne zezwolenia na dwa gatunki już wygasły. W listopadzie 2023 r. sąd wymierzył mu 7 tys. dolarów nowozelandzkich grzywny. Trzy gekony udało się wypuścić w Alpach Południowych."
+      }
+    },
+    "source": [
+      "Department of Conservation",
+      "https://www.doc.govt.nz/news/media-releases/2023-media-releases/geckos-returned-to-wild-as-court-case-culminates/"
+    ]
+  },
+  {
+    "id": "za-bethuel-baloyi-2020",
+    "place": "za-bethuel-baloyi-2020-city",
+    "years": [
+      2020,
+      2025
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabicie dwóch nosorożców w Parku Krugera",
+        "summary": "W marcu 2020 r. strażnicy natrafili w rejonie Pretoriuskop na trzech uzbrojonych mężczyzn. W grudniu 2025 r. sąd w Skukuzie skazał Bethuela Baloyiego na 16 lat więzienia m.in. za zabicie dwóch nosorożców i posiadanie broni."
+      }
+    },
+    "source": [
+      "National Prosecuting Authority",
+      "https://www.npa.gov.za/media/skukuza-poacher-sentenced-16-years-direct-imprisonment"
+    ]
+  },
+  {
+    "id": "za-france-phiri-pangolin-2023",
+    "place": "za-france-phiri-pangolin-2023-city",
+    "years": [
+      2023,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Na stacji paliw uratowano młodą samicę łuskowca",
+        "summary": "W czerwcu 2023 r. podczas akcji służb w pobliżu Montshioa Stad odebrano handlarzom żywego łuskowca. 26 maja 2026 r. sąd w Mahikeng skazał Ralpha Tlhorise’a France’a i Edwarda Phiriego na osiem lat więzienia każdego. Zarzuty wobec dwóch innych osób wycofano."
+      }
+    },
+    "source": [
+      "Rząd RPA, prowincja North West",
+      "https://www.gov.za/news/media-statements/north-west-deddet-welcomes-eight-year-sentence-pangolin-traffickers-28-may"
+    ]
+  },
+  {
+    "id": "sg-gumede-sthembiso-joel-2022",
+    "place": "sg-gumede-sthembiso-joel-2022-city",
+    "years": [
+      2022,
+      2024
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "W bagażu tranzytowym na Changi znaleziono 34,7 kg rogów nosorożców",
+        "summary": "W październiku 2022 r. na lotnisku w Singapurze służby przejęły 20 fragmentów rogów. Pasażer leciał z RPA do Laosu. Gumede Sthembiso Joel przyznał się do dwóch zarzutów. W styczniu 2024 r. został skazany na dwa lata więzienia."
+      }
+    },
+    "source": [
+      "National Parks Board",
+      "https://www.nparks.gov.sg/news/news-detail/man-sentenced-to-24-months'-imprisonment-for-smuggling-34.7-kg-of-rhinoceros-horns"
+    ]
+  },
+  {
+    "id": "hk-dhaka-rhino-horns-2025",
+    "place": "hk-dhaka-rhino-horns-2025-city",
+    "years": [
+      2025,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pomalowane na czarno rogi nosorożców w bagażu z Dhaki",
+        "summary": "29 czerwca 2025 r. celnicy w Hongkongu znaleźli w bagażu podróżnego owinięte folią fragmenty rogów. Badanie potwierdziło, że to rogi nosorożców o łącznej masie 7,7 kg. 26 lutego 2026 r. sąd skazał 60-letniego pasażera na dwa lata więzienia."
+      }
+    },
+    "source": [
+      "Rząd Hongkongu",
+      "https://www.info.gov.hk/gia/general/202602/26/P2026022600457.htm"
+    ]
+  },
+  {
+    "id": "gb-jeffrey-lendrum-2018",
+    "place": "gb-jeffrey-lendrum-2018-city",
+    "years": [
+      2018,
+      2019
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Jeffrey Lendrum i 19 jaj chronionych ptaków na Heathrow",
+        "summary": "W czerwcu 2018 r. funkcjonariuszy zainteresowała ciężka kurtka pasażera, który w upalny dzień przyleciał z Johannesburga. Mężczyzna przewoził przy ciele jaja rzadkich ptaków. W styczniu 2019 r. za próbę przemytu został skazany na trzy lata i miesiąc więzienia."
+      }
+    },
+    "source": [
+      "GOV.UK",
+      "https://www.gov.uk/government/news/wildlife-criminal-jailed-for-rare-bird-eggs-importation-attempt"
+    ]
+  }
+]);

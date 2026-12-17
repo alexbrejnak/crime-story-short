@@ -1,5 +1,5 @@
 {
-  "count": 1858,
+  "count": 1878,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2506,6 +2506,20 @@
       ]
     },
     {
+      "id": "ca-cyril-dsouza-2018",
+      "place": "ca-cyril-dsouza-2018-city",
+      "country": "CA",
+      "years": [
+        2018,
+        2023
+      ],
+      "title": "Nieprawdziwe dane w dokumentach wywozu niedźwiedzi polarnych",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/ontario-taxidermist-fined-60000-after-violating-federal-wildlife-law-for-unlawful-polar-bear-exports.html"
+      ]
+    },
+    {
       "id": "ca-david-milgaard-gail-miller-1969",
       "place": "ca-david-milgaard-gail-miller-1969-city",
       "country": "CA",
@@ -2534,6 +2548,20 @@
       ]
     },
     {
+      "id": "ca-dong-yan-2014",
+      "place": "ca-dong-yan-2014-city",
+      "country": "CA",
+      "years": [
+        2014,
+        2016
+      ],
+      "title": "38 żółwi przywiązanych do ciała podróżnego",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/environment-climate-change/news/2016/02/fine-and-probation-for-wildlife-smuggler-caught-at-canada-united-states-border-with-turtles-strapped-to-his-legs.html"
+      ]
+    },
+    {
       "id": "ca-douglas-garland-liknes-nathan-obrien-2014",
       "place": "ca-douglas-garland-liknes-nathan-obrien-2014-city",
       "country": "CA",
@@ -2544,6 +2572,19 @@
       "source": [
         "Global News",
         "https://globalnews.ca/news/7627310/douglas-garland-appeal-update-feb-8-2021/"
+      ]
+    },
+    {
+      "id": "ca-gregory-logan-2013",
+      "place": "ca-gregory-logan-2013-city",
+      "country": "CA",
+      "years": [
+        2013
+      ],
+      "title": "Greg Logan i około 250 kłów narwali wywiezionych do USA",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/news/archive/2013/10/ivory-smuggler-guilty-narwhal-tusk-trafficking-case-ends-385-000-penalty-conditional-sentence-court-orders.html"
       ]
     },
     {
@@ -2694,6 +2735,20 @@
       ]
     },
     {
+      "id": "ca-steve-gionet-2017",
+      "place": "ca-steve-gionet-2017-city",
+      "country": "CA",
+      "years": [
+        2017,
+        2018
+      ],
+      "title": "Polowanie na kaczki morskie w okresie ochronnym",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/unlawful-migratory-bird-hunt-results-fine-equipment-forfeiture-new-brunswick-hunter.html"
+      ]
+    },
+    {
       "id": "ca-steven-truscott-lynne-harper-1959",
       "place": "ca-steven-truscott-lynne-harper-1959-city",
       "country": "CA",
@@ -2705,6 +2760,20 @@
       "source": [
         "Death Penalty Information Center",
         "https://deathpenaltyinfo.org/canadian-man-who-once-faced-death-penalty-acquitted-after-48-years"
+      ]
+    },
+    {
+      "id": "ca-thai-hoang-khoi-le-2022",
+      "place": "ca-thai-hoang-khoi-le-2022-city",
+      "country": "CA",
+      "years": [
+        2022,
+        2026
+      ],
+      "title": "Zamówienie żółwia doprowadziło śledczych do kajmana",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/bc-resident-fined-federal-provincial-wildlife-offences-turtles.html"
       ]
     },
     {
@@ -2823,6 +2892,20 @@
       "source": [
         "RCMP Saskatchewan",
         "https://rcmp.ca/en/saskatchewan/news/2026/04/4352074"
+      ]
+    },
+    {
+      "id": "ca-zhongmin-zheng-2022",
+      "place": "ca-zhongmin-zheng-2022-city",
+      "country": "CA",
+      "years": [
+        2022,
+        2024
+      ],
+      "title": "Zamiast klocków w paczce były żółwie i jaja",
+      "source": [
+        "Environment and Climate Change Canada",
+        "https://www.canada.ca/en/environment-climate-change/services/environmental-enforcement/notifications/alberta-resident-sentenced-fine-prohibition-turtles.html"
       ]
     },
     {
@@ -6522,6 +6605,20 @@
       ]
     },
     {
+      "id": "gb-jeffrey-lendrum-2018",
+      "place": "gb-jeffrey-lendrum-2018-city",
+      "country": "GB",
+      "years": [
+        2018,
+        2019
+      ],
+      "title": "Jeffrey Lendrum i 19 jaj chronionych ptaków na Heathrow",
+      "source": [
+        "GOV.UK",
+        "https://www.gov.uk/government/news/wildlife-criminal-jailed-for-rare-bird-eggs-importation-attempt"
+      ]
+    },
+    {
       "id": "gb-joanna-yeates-vincent-tabak-2010",
       "place": "gb-joanna-yeates-vincent-tabak-2010-city",
       "country": "GB",
@@ -7619,6 +7716,20 @@
       "source": [
         "Kalifornijski Departament Więziennictwa",
         "https://www.cdcr.ca.gov/news/2022/08/19/herbert-mullin-dies-of-natural-causes/"
+      ]
+    },
+    {
+      "id": "hk-dhaka-rhino-horns-2025",
+      "place": "hk-dhaka-rhino-horns-2025-city",
+      "country": "HK",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Pomalowane na czarno rogi nosorożców w bagażu z Dhaki",
+      "source": [
+        "Rząd Hongkongu",
+        "https://www.info.gov.hk/gia/general/202602/26/P2026022600457.htm"
       ]
     },
     {
@@ -13755,6 +13866,19 @@
       ]
     },
     {
+      "id": "nz-gunak-lee-2025",
+      "place": "nz-gunak-lee-2025-city",
+      "country": "NZ",
+      "years": [
+        2025
+      ],
+      "title": "Za dziesięć gekonów miał zapłacić 15 tys. dolarów amerykańskich",
+      "source": [
+        "Department of Conservation",
+        "https://www.doc.govt.nz/news/media-releases/2025-media-releases/smuggler-caught-green-handed-with-rare-native-gecko/"
+      ]
+    },
+    {
       "id": "nz-hakyung-lee-yuna-minu-2018",
       "place": "nz-hakyung-lee-yuna-minu-2018-city",
       "country": "NZ",
@@ -13793,6 +13917,20 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
+      ]
+    },
+    {
+      "id": "nz-richard-brosnan-2022",
+      "place": "nz-richard-brosnan-2022-city",
+      "country": "NZ",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "63 jaszczurki bez zezwolenia. Proces w Palmerston North",
+      "source": [
+        "Department of Conservation",
+        "https://www.doc.govt.nz/news/media-releases/2023-media-releases/geckos-returned-to-wild-as-court-case-culminates/"
       ]
     },
     {
@@ -17750,6 +17888,20 @@
       ]
     },
     {
+      "id": "sg-gumede-sthembiso-joel-2022",
+      "place": "sg-gumede-sthembiso-joel-2022-city",
+      "country": "SG",
+      "years": [
+        2022,
+        2024
+      ],
+      "title": "W bagażu tranzytowym na Changi znaleziono 34,7 kg rogów nosorożców",
+      "source": [
+        "National Parks Board",
+        "https://www.nparks.gov.sg/news/news-detail/man-sentenced-to-24-months'-imprisonment-for-smuggling-34.7-kg-of-rhinoceros-horns"
+      ]
+    },
+    {
       "id": "sg-kovan-iskandar-rahmat-2013",
       "place": "sg-kovan-iskandar-rahmat-2013-city",
       "country": "SG",
@@ -20758,6 +20910,35 @@
       ]
     },
     {
+      "id": "us-calvin-bautista-2018",
+      "place": "us-calvin-bautista-2018-city",
+      "country": "US",
+      "years": [
+        2018,
+        2024
+      ],
+      "title": "Pasażer autobusu przewoził trzy pytony w spodniach",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ndny/pr/queens-man-sentenced-smuggling-snakes"
+      ]
+    },
+    {
+      "id": "us-claudia-castillo-2018",
+      "place": "us-claudia-castillo-2018-city",
+      "country": "US",
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "title": "Przemyt strzykw z Meksyku do San Diego",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdca/pr/sea-cucumber-smuggler-sentenced-eight-months-jail"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -21118,6 +21299,35 @@
       ]
     },
     {
+      "id": "us-john-slattery-2019",
+      "place": "us-john-slattery-2019-city",
+      "country": "US",
+      "years": [
+        2019,
+        2020
+      ],
+      "title": "John Slattery i nielegalny handel rogami nosorożców czarnych",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/irish-national-sentenced-prison-trafficking-rhinoceros-horns"
+      ]
+    },
+    {
+      "id": "us-jose-manuel-perez-2016",
+      "place": "us-jose-manuel-perez-2016-city",
+      "country": "US",
+      "years": [
+        2016,
+        2022,
+        2026
+      ],
+      "title": "José Manuel Perez i przemyt co najmniej 1700 gadów",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-cdca/pr/oxnard-man-sentenced-nearly-5-12-years-federal-prison-trafficking-least-1700-animals"
+      ]
+    },
+    {
       "id": "us-kendall-gwendolyn-myers-2010",
       "place": "us-kendall-gwendolyn-myers-2010-city",
       "country": "US",
@@ -21385,6 +21595,20 @@
       ]
     },
     {
+      "id": "us-song-shen-zhen-2013",
+      "place": "us-song-shen-zhen-2013-city",
+      "country": "US",
+      "years": [
+        2013,
+        2014
+      ],
+      "title": "Kontrola w Calexico ujawniła przemyt części chronionych ryb",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdca/pr/fishy-business-smuggler-swim-bladders-sentenced-federal-court"
+      ]
+    },
+    {
       "id": "us-tara-leigh-calico-1988",
       "place": "us-tara-leigh-calico-1988-city",
       "country": "US",
@@ -21409,6 +21633,33 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+      ]
+    },
+    {
+      "id": "us-victor-tsimbal-1999",
+      "place": "us-victor-tsimbal-1999-city",
+      "country": "US",
+      "years": [
+        1999,
+        2002
+      ],
+      "title": "Kawior z Rosji trafiał przez Polskę do USA",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/opa/pr/2002/November/02_enrd_654.htm"
+      ]
+    },
+    {
+      "id": "us-wei-qiang-lin-2025",
+      "place": "us-wei-qiang-lin-2025-city",
+      "country": "US",
+      "years": [
+        2025
+      ],
+      "title": "Żywe gady w paczkach opisanych jako zabawki",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/opa/pr/chinese-national-sentenced-prison-trafficking-reptiles"
       ]
     },
     {
@@ -22370,6 +22621,20 @@
       ]
     },
     {
+      "id": "za-bethuel-baloyi-2020",
+      "place": "za-bethuel-baloyi-2020-city",
+      "country": "ZA",
+      "years": [
+        2020,
+        2025
+      ],
+      "title": "Zabicie dwóch nosorożców w Parku Krugera",
+      "source": [
+        "National Prosecuting Authority",
+        "https://www.npa.gov.za/media/skukuza-poacher-sentenced-16-years-direct-imprisonment"
+      ]
+    },
+    {
       "id": "za-cape-town-biehl-1993",
       "place": "za-cape-town",
       "country": "ZA",
@@ -22406,6 +22671,20 @@
       "source": [
         "Daily Maverick – wydarzenia w dzielnicy Claremont",
         "https://www.dailymaverick.co.za/article/2021-08-25-claremont-community-in-cape-town-commemorates-uyinene-mrwetyanas-death/"
+      ]
+    },
+    {
+      "id": "za-france-phiri-pangolin-2023",
+      "place": "za-france-phiri-pangolin-2023-city",
+      "country": "ZA",
+      "years": [
+        2023,
+        2026
+      ],
+      "title": "Na stacji paliw uratowano młodą samicę łuskowca",
+      "source": [
+        "Rząd RPA, prowincja North West",
+        "https://www.gov.za/news/media-statements/north-west-deddet-welcomes-eight-year-sentence-pangolin-traffickers-28-may"
       ]
     },
     {
