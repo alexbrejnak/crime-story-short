@@ -10900,3 +10900,600 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "us-maura-murray-haverhill-2004-city": {
+    "country": "US",
+    "name": {
+      "pl": "Haverhill, New Hampshire (orientacyjnie)"
+    },
+    "center": [
+      44.119,
+      -71.936
+    ]
+  },
+  "us-jennifer-joyce-kesse-2006-city": {
+    "country": "US",
+    "name": {
+      "pl": "Orlando, Floryda (orientacyjnie)"
+    },
+    "center": [
+      28.54,
+      -81.38
+    ]
+  },
+  "us-brianna-maitland-2004-city": {
+    "country": "US",
+    "name": {
+      "pl": "Montgomery, Vermont (orientacyjnie)"
+    },
+    "center": [
+      44.88,
+      -72.61
+    ]
+  },
+  "us-tara-leigh-calico-1988-city": {
+    "country": "US",
+    "name": {
+      "pl": "Belen, Nowy Meksyk (orientacyjnie)"
+    },
+    "center": [
+      34.662,
+      -106.776
+    ]
+  },
+  "us-jason-jolkowski-2001-city": {
+    "country": "US",
+    "name": {
+      "pl": "Omaha, Nebraska (orientacyjnie)"
+    },
+    "center": [
+      41.286,
+      -96.01
+    ]
+  },
+  "ie-annie-mccarrick-1993-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Sandymount, Dublin (orientacyjnie)"
+    },
+    "center": [
+      53.33,
+      -6.214
+    ]
+  },
+  "ie-josephine-jo-jo-dullard-1995-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Moone, hrabstwo Kildare (orientacyjnie)"
+    },
+    "center": [
+      52.98,
+      -6.817
+    ]
+  },
+  "ie-ciara-breen-1997-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Dundalk (orientacyjnie)"
+    },
+    "center": [
+      54.004,
+      -6.405
+    ]
+  },
+  "ie-mary-boyle-cashelard-1977-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Cashelard, hrabstwo Donegal (orientacyjnie)"
+    },
+    "center": [
+      54.522,
+      -8.088
+    ]
+  },
+  "ie-philip-cairns-1986-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Rathfarnham, Dublin (orientacyjnie)"
+    },
+    "center": [
+      53.291,
+      -6.296
+    ]
+  },
+  "ie-imelda-keenan-1994-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Waterford (orientacyjnie)"
+    },
+    "center": [
+      52.259,
+      -7.106
+    ]
+  },
+  "ie-fiona-sinnott-1998-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Broadway, hrabstwo Wexford (orientacyjnie)"
+    },
+    "center": [
+      52.219,
+      -6.388
+    ]
+  },
+  "au-william-tyrrell-kendall-2014-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Kendall, Nowa Południowa Walia (orientacyjnie)"
+    },
+    "center": [
+      -31.633,
+      152.703
+    ]
+  },
+  "au-gordana-kotevski-1994-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Charlestown, Nowa Południowa Walia (orientacyjnie)"
+    },
+    "center": [
+      -32.964,
+      151.694
+    ]
+  },
+  "au-marion-barter-florabella-remakel-1997-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Southport, Queensland (orientacyjnie)"
+    },
+    "center": [
+      -27.969,
+      153.414
+    ]
+  },
+  "au-rose-howell-repton-2003-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Repton, Nowa Południowa Walia (orientacyjnie)"
+    },
+    "center": [
+      -30.44,
+      153.035
+    ]
+  },
+  "au-revelle-balmain-1994-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Kingsford, Sydney (orientacyjnie)"
+    },
+    "center": [
+      -33.924,
+      151.229
+    ]
+  },
+  "gb-claudia-lawrence-york-2009-city": {
+    "country": "GB",
+    "name": {
+      "pl": "York (orientacyjnie)"
+    },
+    "center": [
+      53.96,
+      -1.08
+    ]
+  },
+  "gb-damien-damo-nettles-1996-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Cowes, wyspa Wight (orientacyjnie)"
+    },
+    "center": [
+      50.763,
+      -1.298
+    ]
+  },
+  "gb-luke-durbin-2006-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Ipswich (orientacyjnie)"
+    },
+    "center": [
+      52.055,
+      1.157
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-maura-murray-haverhill-2004",
+    "place": "us-maura-murray-haverhill-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Maura Murray i porzucony samochód na drodze nr 112",
+        "summary": "9 lutego 2004 r. około 19.30 samochód 21-letniej Maury Murray wypadł z zaśnieżonej drogi w Haverhill. Gdy przyjechali policjanci, przy aucie nikogo nie było. Wcześniej tego dnia kamera zarejestrowała Maurę przy bankomacie."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/vicap/missing-persons/maura-murray---haverhill-new-hampshire/"
+    ]
+  },
+  {
+    "id": "us-jennifer-joyce-kesse-2006",
+    "place": "us-jennifer-joyce-kesse-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Jennifer Kesse w Orlando",
+        "summary": "24 stycznia 2006 r. pracodawca poinformował rodzinę Jennifer Joyce Kesse, że nie przyszła do pracy. Bliscy zgłosili jej zaginięcie. Kamera zarejestrowała osobę odchodzącą od auta Jennifer po zaparkowaniu go około półtora kilometra od jej mieszkania."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/vicap/missing-persons/kesse_orlando_fl.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-brianna-maitland-2004",
+    "place": "us-brianna-maitland-2004-city",
+    "years": [
+      2004
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Samochód Brianny Maitland przy opuszczonej stodole",
+        "summary": "Wieczorem 19 marca 2004 r. 17-letnia Brianna skończyła pracę w restauracji w Montgomery. Odjechała zielonym oldsmobilem. Samochód znaleziono około półtora kilometra dalej, z tyłem wbitym w ścianę nieużywanej stodoły."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/kidnap/brianna-maitland/download.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-tara-leigh-calico-1988",
+    "place": "us-tara-leigh-calico-1988-city",
+    "years": [
+      1988
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Tara Calico nie wróciła z przejażdżki rowerowej",
+        "summary": "20 września 1988 r. o 9.30 Tara Leigh Calico wyjechała z domu w Belen. Korzystała z roweru matki, bo jej własny był uszkodzony. Około 11.45 widziano ją na drodze nr 47 w hrabstwie Valencia."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/kidnap/tara-leigh-calico/"
+    ]
+  },
+  {
+    "id": "us-jason-jolkowski-2001",
+    "place": "us-jason-jolkowski-2001-city",
+    "years": [
+      2001
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Jasona Jolkowskiego w drodze do pracy",
+        "summary": "13 czerwca 2001 r. Jason wyszedł z domu w Omaha. Miał spotkać się ze znajomym przy szkole Benson High School. Według FBI po raz ostatni widziano go, gdy szedł do pracy w restauracji."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/kidnap/jason-jolkowski"
+    ]
+  },
+  {
+    "id": "ie-annie-mccarrick-1993",
+    "place": "ie-annie-mccarrick-1993-city",
+    "years": [
+      1993
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Ostatnie zakupy Annie McCarrick w Sandymount",
+        "summary": "26 marca 1993 r. Annie kupiła żywność w sklepie w Dublinie. W jej mieszkaniu znaleziono nierozpakowane zakupy i paragon z godziny 11.02. To ostatnia potwierdzona czynność Annie. Irlandzka policja prowadzi śledztwo w sprawie zabójstwa."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2024/march/an-garda-siochana-appeals-for-information-on-the-31st-anniversary-of-the-murder-and-disappearacne-of-annie-mccarrick-26th-march-2024.html"
+    ]
+  },
+  {
+    "id": "ie-josephine-jo-jo-dullard-1995",
+    "place": "ie-josephine-jo-jo-dullard-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Josephine „Jo Jo” Dullard w Moone",
+        "summary": "9 listopada 1995 r. Jo Jo wracała do domu w Callan. Około 23.37 widziano ją po raz ostatni, gdy opuszczała Moone. Po ponownej analizie materiału irlandzka policja zaczęła badać jej zaginięcie jako podejrzenie zabójstwa."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2020/october/investigation-into-the-disappearance-and-murder-of-josephine-%E2%80%9Cjo-jo%E2%80%9D-dullard-in-november-1995.html"
+    ]
+  },
+  {
+    "id": "ie-ciara-breen-1997",
+    "place": "ie-ciara-breen-1997-city",
+    "years": [
+      1997
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Ciara Breen zniknęła nocą z domu w Dundalk",
+        "summary": "Wieczorem 12 lutego 1997 r. 17-letnia Ciara i jej matka zjadły razem kolację, a potem oglądały telewizję. Krótko po północy poszły spać. Przed drugą matka zauważyła, że córki nie ma w łóżku, a okno od strony ulicy jest otwarte."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/crime-prevention/crimecall-on-rte/crimecall-episodes/2014/december-15/missing-person-ciara-breen.html"
+    ]
+  },
+  {
+    "id": "ie-mary-boyle-cashelard-1977",
+    "place": "ie-mary-boyle-cashelard-1977-city",
+    "years": [
+      1977
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie sześcioletniej Mary Boyle",
+        "summary": "18 marca 1977 r. sześcioletnia Mary zaginęła w pobliżu domu dziadków w Cashelard w hrabstwie Donegal. Dziewczynka z Belcruit przebywała tam z rodzicami i rodzeństwem. Policja badała m.in. podejrzenie uprowadzenia."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2014/october/arrest-in-relation-to-disappearance-of-mary-boyle-in-1977.html"
+    ]
+  },
+  {
+    "id": "ie-philip-cairns-1986",
+    "place": "ie-philip-cairns-1986-city",
+    "years": [
+      1986
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Tornister Philipa Cairnsa w zaułku niedaleko szkoły",
+        "summary": "23 października 1986 r. około 13.30 Philip wyszedł z domu, żeby wrócić na lekcje w Coláiste Éanna. Sześć dni później w przejściu między Ann Devlin Road a Ann Devlin Drive znaleziono jego tornister. Brakowało części książek."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2021/october/philip-cairns-appeal-35th-anniversary-23rd-october-2021.html"
+    ]
+  },
+  {
+    "id": "ie-imelda-keenan-1994",
+    "place": "ie-imelda-keenan-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Ostatni ślad Imeldy Keenan w Waterford",
+        "summary": "3 stycznia 1994 r. 22-letnia Imelda wyszła z mieszkania około 13.30 i poszła William Street. Po raz ostatni widziano ją, gdy przechodziła przez ulicę w pobliżu hotelu Tower i Lombard Street. W 2026 r. policja ponowiła apel o informacje."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/organised-serious-crime/garda-national-protective-services-bureau-gnpsb-/missing-persons-unit/missing-persons/2026%20press%20releases%20missing%20persons/january/renewed-appeal-on-32nd-anniversary-of-imelda-keenan-s-disappearance-3rd-january-1994.html"
+    ]
+  },
+  {
+    "id": "ie-fiona-sinnott-1998",
+    "place": "ie-fiona-sinnott-1998-city",
+    "years": [
+      1998,
+      2025
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Fiony Sinnott po spotkaniu w Broadway",
+        "summary": "8 lutego 1998 r. Fiona spotkała się ze znajomymi w pubie Butler’s. Około północy wyszła z lokalu. To ostatni potwierdzony ślad Fiony. W lipcu 2025 r. policja prowadząca śledztwo w sprawie zabójstwa rozpoczęła przeszukanie terenu w hrabstwie Wexford."
+      }
+    },
+    "source": [
+      "An Garda Síochána",
+      "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2025/july/investigation-into-the-disappearance-and-murder-of-fiona-sinnott-in-february-1998.html"
+    ]
+  },
+  {
+    "id": "au-william-tyrrell-kendall-2014",
+    "place": "au-william-tyrrell-kendall-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie trzyletniego Williama Tyrrella",
+        "summary": "12 września 2014 r. około 10.30 William zniknął podczas zabawy na posesji babci w Kendall. W ciągu kilku godzin do poszukiwań w lasach, przy strumieniach i na pastwiskach dołączyły setki mieszkańców i ratowników."
+      }
+    },
+    "source": [
+      "Policja Nowej Południowej Walii",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1_million_nsw_government_reward_announced_for_the_return_on_william_tyrrell"
+    ]
+  },
+  {
+    "id": "au-gordana-kotevski-1994",
+    "place": "au-gordana-kotevski-1994-city",
+    "years": [
+      1994,
+      2019
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie Gordany Kotevski w Charlestown",
+        "summary": "24 listopada 1994 r. około 21.00 16-letnia Gordana szła z centrum handlowego do domu ciotki. Na Powell Street widziano, jak ktoś siłą wciąga ją do samochodu. W 2019 r. policja powołała zespół do ponownego zbadania tej sprawy i dwóch innych zaginięć."
+      }
+    },
+    "source": [
+      "Policja Nowej Południowej Walii",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1_million_reward_for_information_into_disappearance_and_suspected_murder_of_gordana_kotevski"
+    ]
+  },
+  {
+    "id": "au-marion-barter-florabella-remakel-1997",
+    "place": "au-marion-barter-florabella-remakel-1997-city",
+    "years": [
+      1997,
+      2024
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Marion Barter i nazwisko Florabella Remakel",
+        "summary": "22 czerwca 1997 r. 51-letnią Marion widziano na dworcu autobusowym w Southport. Policja badała jej możliwy powrót do Australii pod nazwiskiem Florabella Remakel. W 2024 r. koroner stwierdził, że kobieta nie żyje. Okoliczności śmierci pozostały niewyjaśnione."
+      }
+    },
+    "source": [
+      "Policja Nowej Południowej Walii",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/suspicious_disappearance_of_marion_barter"
+    ]
+  },
+  {
+    "id": "au-rose-howell-repton-2003",
+    "place": "au-rose-howell-repton-2003-city",
+    "years": [
+      2003,
+      2012
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Rose Howell w drodze do Bundagen",
+        "summary": "11 kwietnia 2003 r. około 18.15 18-letnia Rose szła przez Repton w kierunku domu. Dwa dni później nie przyszła na spotkanie z matką. W 2012 r. koroner uznał jej śmierć za prawdopodobną, lecz nie ustalił daty, miejsca ani przyczyny."
+      }
+    },
+    "source": [
+      "Policja Nowej Południowej Walii",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/750000_reward/disappearance_of_rose_howell"
+    ]
+  },
+  {
+    "id": "au-revelle-balmain-1994",
+    "place": "au-revelle-balmain-1994-city",
+    "years": [
+      1994,
+      2026
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Revelle Balmain w Sydney",
+        "summary": "5 listopada 1994 r. 22-letnią Revelle widziano w Kingsford. W okolicy Ainslie Street odnaleziono jej kosmetyczkę, klucze i but. W lipcu 2026 r. koroner zalecił przekazanie sprawy jej śmierci do dalszego badania przez jednostkę do spraw niewyjaśnionych zabójstw."
+      }
+    },
+    "source": [
+      "Policja Nowej Południowej Walii",
+      "https://www.police.nsw.gov.au/can_you_help_us?a=138696"
+    ],
+    "statusSource": [
+      "NSW Department of Communities and Justice",
+      "https://sheriff.nsw.gov.au/content/dcj/dcj-website/dcj/legal-and-justice/laws-and-legislation/legal-assistance-and-applications/responses-to-coronial-recommendations/inquest-into-the-death-of-revelle-balmain.html"
+    ],
+    "statusNote": {
+      "pl": "Ustalenia koronera z 31 lipca 2026 r."
+    }
+  },
+  {
+    "id": "gb-claudia-lawrence-york-2009",
+    "place": "gb-claudia-lawrence-york-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Claudii Lawrence w Yorku",
+        "summary": "Ostatni kontakt z Claudią odnotowano 18 marca 2009 r. Dwa dni później zgłoszono jej zaginięcie. Po pięciu tygodniach policja poinformowała, że podejrzewa zabójstwo. W siedemnastą rocznicę zaginięcia ponownie zaapelowała do świadków."
+      }
+    },
+    "source": [
+      "North Yorkshire Police",
+      "https://www.northyorkshire.police.uk/news/north-yorkshire/news/news/2026/03-march/17-years-since-claudias-disappearance/"
+    ]
+  },
+  {
+    "id": "gb-damien-damo-nettles-1996",
+    "place": "gb-damien-damo-nettles-1996-city",
+    "years": [
+      1996
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Ostatnia noc Damiena Nettlesa w Cowes",
+        "summary": "Wieczorem 2 listopada 1996 r. 16-letni Damien, nazywany przez znajomych Damo, rozstał się z kolegą w West Cowes. O 23.40 nagrała go kamera w barze. Krótko po północy widziano go jeszcze na High Street, gdy szedł sam w stronę domu."
+      }
+    },
+    "source": [
+      "Hampshire & Isle of Wight Constabulary",
+      "https://www.hampshire.police.uk/news/hampshire/news/missing/2026/october/we-have-missed-damien-every-day-for-three-decades--can-you-help-to-unlock-the-mystery-of-damien-nettles-disappearance-in-cowes-in-1996/"
+    ]
+  },
+  {
+    "id": "gb-luke-durbin-2006",
+    "place": "gb-luke-durbin-2006-city",
+    "years": [
+      2006
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Luke Durbin i ostatnie nagranie w Ipswich",
+        "summary": "Po wyjściu z klubu Zest 19-letni Luke bezskutecznie szukał transportu do domu. 12 maja 2006 r. około czwartej nad ranem kamera zarejestrowała go na Dogs Head Street, gdy szedł w kierunku dworca autobusowego. Następnego dnia rodzina zgłosiła zaginięcie."
+      }
+    },
+    "source": [
+      "Suffolk Constabulary",
+      "https://www.suffolk.police.uk/news/suffolk/news/news/2026/may/luke-durbin--20th-anniversary-appeal-for-missing-hollesley-teenager/"
+    ]
+  }
+]);

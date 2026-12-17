@@ -1,5 +1,5 @@
 {
-  "count": 1818,
+  "count": 1838,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1047,6 +1047,20 @@
       ]
     },
     {
+      "id": "au-gordana-kotevski-1994",
+      "place": "au-gordana-kotevski-1994-city",
+      "country": "AU",
+      "years": [
+        1994,
+        2019
+      ],
+      "title": "Uprowadzenie Gordany Kotevski w Charlestown",
+      "source": [
+        "Policja Nowej Południowej Walii",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1_million_reward_for_information_into_disappearance_and_suspected_murder_of_gordana_kotevski"
+      ]
+    },
+    {
       "id": "au-gordon-wood-caroline-byrne-1995",
       "place": "au-gordon-wood-caroline-byrne-1995-city",
       "country": "AU",
@@ -1156,6 +1170,20 @@
       ]
     },
     {
+      "id": "au-marion-barter-florabella-remakel-1997",
+      "place": "au-marion-barter-florabella-remakel-1997-city",
+      "country": "AU",
+      "years": [
+        1997,
+        2024
+      ],
+      "title": "Marion Barter i nazwisko Florabella Remakel",
+      "source": [
+        "Policja Nowej Południowej Walii",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/suspicious_disappearance_of_marion_barter"
+      ]
+    },
+    {
       "id": "au-masa-vukotic-2015",
       "place": "au-masa-vukotic-2015-city",
       "country": "AU",
@@ -1193,6 +1221,34 @@
       "source": [
         "ABC News Australia",
         "https://www.abc.net.au/news/2023-08-07/craig-rumsby-sentenced-for-michelle-bright-murder/102695266"
+      ]
+    },
+    {
+      "id": "au-revelle-balmain-1994",
+      "place": "au-revelle-balmain-1994-city",
+      "country": "AU",
+      "years": [
+        1994,
+        2026
+      ],
+      "title": "Zaginięcie Revelle Balmain w Sydney",
+      "source": [
+        "Policja Nowej Południowej Walii",
+        "https://www.police.nsw.gov.au/can_you_help_us?a=138696"
+      ]
+    },
+    {
+      "id": "au-rose-howell-repton-2003",
+      "place": "au-rose-howell-repton-2003-city",
+      "country": "AU",
+      "years": [
+        2003,
+        2012
+      ],
+      "title": "Zaginięcie Rose Howell w drodze do Bundagen",
+      "source": [
+        "Policja Nowej Południowej Walii",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/750000_reward/disappearance_of_rose_howell"
       ]
     },
     {
@@ -1258,6 +1314,19 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2019-09-14/retrofocus-picasso-weeping-woman-famous-unsolved-art-heist/11498936"
+      ]
+    },
+    {
+      "id": "au-william-tyrrell-kendall-2014",
+      "place": "au-william-tyrrell-kendall-2014-city",
+      "country": "AU",
+      "years": [
+        2014
+      ],
+      "title": "Zaginięcie trzyletniego Williama Tyrrella",
+      "source": [
+        "Policja Nowej Południowej Walii",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/$1_million_nsw_government_reward_announced_for_the_return_on_william_tyrrell"
       ]
     },
     {
@@ -6154,6 +6223,19 @@
       ]
     },
     {
+      "id": "gb-claudia-lawrence-york-2009",
+      "place": "gb-claudia-lawrence-york-2009-city",
+      "country": "GB",
+      "years": [
+        2009
+      ],
+      "title": "Zaginięcie Claudii Lawrence w Yorku",
+      "source": [
+        "North Yorkshire Police",
+        "https://www.northyorkshire.police.uk/news/north-yorkshire/news/news/2026/03-march/17-years-since-claudias-disappearance/"
+      ]
+    },
+    {
       "id": "gb-colette-aram-paul-hutchinson-1983",
       "place": "gb-colette-aram-paul-hutchinson-1983-city",
       "country": "GB",
@@ -6165,6 +6247,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2010/jan/25/paul-hutchinson-jailed-colette-aram"
+      ]
+    },
+    {
+      "id": "gb-damien-damo-nettles-1996",
+      "place": "gb-damien-damo-nettles-1996-city",
+      "country": "GB",
+      "years": [
+        1996
+      ],
+      "title": "Ostatnia noc Damiena Nettlesa w Cowes",
+      "source": [
+        "Hampshire & Isle of Wight Constabulary",
+        "https://www.hampshire.police.uk/news/hampshire/news/missing/2026/october/we-have-missed-damien-every-day-for-three-decades--can-you-help-to-unlock-the-mystery-of-damien-nettles-disappearance-in-cowes-in-1996/"
       ]
     },
     {
@@ -6393,6 +6488,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk-news/2021/jan/15/megrahi-family-to-appeal-to-uk-supreme-court-over-lockerbie-conviction"
+      ]
+    },
+    {
+      "id": "gb-luke-durbin-2006",
+      "place": "gb-luke-durbin-2006-city",
+      "country": "GB",
+      "years": [
+        2006
+      ],
+      "title": "Luke Durbin i ostatnie nagranie w Ipswich",
+      "source": [
+        "Suffolk Constabulary",
+        "https://www.suffolk.police.uk/news/suffolk/news/news/2026/may/luke-durbin--20th-anniversary-appeal-for-missing-hollesley-teenager/"
       ]
     },
     {
@@ -7690,6 +7798,19 @@
       ]
     },
     {
+      "id": "ie-annie-mccarrick-1993",
+      "place": "ie-annie-mccarrick-1993-city",
+      "country": "IE",
+      "years": [
+        1993
+      ],
+      "title": "Ostatnie zakupy Annie McCarrick w Sandymount",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2024/march/an-garda-siochana-appeals-for-information-on-the-31st-anniversary-of-the-murder-and-disappearacne-of-annie-mccarrick-26th-march-2024.html"
+      ]
+    },
+    {
       "id": "ie-ashling-murphy-2022",
       "place": "ie-ashling-murphy-2022-city",
       "country": "IE",
@@ -7700,6 +7821,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2023/nov/09/jozef-puska-found-guilty-murdering-ashling-murphy-primary-school-teacher-ireland"
+      ]
+    },
+    {
+      "id": "ie-ciara-breen-1997",
+      "place": "ie-ciara-breen-1997-city",
+      "country": "IE",
+      "years": [
+        1997
+      ],
+      "title": "Ciara Breen zniknęła nocą z domu w Dundalk",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/crime-prevention/crimecall-on-rte/crimecall-episodes/2014/december-15/missing-person-ciara-breen.html"
       ]
     },
     {
@@ -7730,6 +7864,20 @@
       ]
     },
     {
+      "id": "ie-fiona-sinnott-1998",
+      "place": "ie-fiona-sinnott-1998-city",
+      "country": "IE",
+      "years": [
+        1998,
+        2025
+      ],
+      "title": "Zaginięcie Fiony Sinnott po spotkaniu w Broadway",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2025/july/investigation-into-the-disappearance-and-murder-of-fiona-sinnott-in-february-1998.html"
+      ]
+    },
+    {
       "id": "ie-glenageary-murray-1999",
       "place": "ie-glenageary",
       "country": "IE",
@@ -7743,6 +7891,45 @@
       ]
     },
     {
+      "id": "ie-imelda-keenan-1994",
+      "place": "ie-imelda-keenan-1994-city",
+      "country": "IE",
+      "years": [
+        1994
+      ],
+      "title": "Ostatni ślad Imeldy Keenan w Waterford",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/organised-serious-crime/garda-national-protective-services-bureau-gnpsb-/missing-persons-unit/missing-persons/2026%20press%20releases%20missing%20persons/january/renewed-appeal-on-32nd-anniversary-of-imelda-keenan-s-disappearance-3rd-january-1994.html"
+      ]
+    },
+    {
+      "id": "ie-josephine-jo-jo-dullard-1995",
+      "place": "ie-josephine-jo-jo-dullard-1995-city",
+      "country": "IE",
+      "years": [
+        1995
+      ],
+      "title": "Zaginięcie Josephine „Jo Jo” Dullard w Moone",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2020/october/investigation-into-the-disappearance-and-murder-of-josephine-%E2%80%9Cjo-jo%E2%80%9D-dullard-in-november-1995.html"
+      ]
+    },
+    {
+      "id": "ie-mary-boyle-cashelard-1977",
+      "place": "ie-mary-boyle-cashelard-1977-city",
+      "country": "IE",
+      "years": [
+        1977
+      ],
+      "title": "Zaginięcie sześcioletniej Mary Boyle",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2014/october/arrest-in-relation-to-disappearance-of-mary-boyle-in-1977.html"
+      ]
+    },
+    {
       "id": "ie-newbridge-jacob-1998",
       "place": "ie-newbridge",
       "country": "IE",
@@ -7753,6 +7940,19 @@
       "source": [
         "Garda Síochána",
         "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2024/july/renewed-appeal-to-the-public-for-information-on-the-disappearance-and-murder-of-deirdre-jacob-28th-july-2024.html"
+      ]
+    },
+    {
+      "id": "ie-philip-cairns-1986",
+      "place": "ie-philip-cairns-1986-city",
+      "country": "IE",
+      "years": [
+        1986
+      ],
+      "title": "Tornister Philipa Cairnsa w zaułku niedaleko szkoły",
+      "source": [
+        "An Garda Síochána",
+        "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2021/october/philip-cairns-appeal-35th-anniversary-23rd-october-2021.html"
       ]
     },
     {
@@ -20355,6 +20555,19 @@
       ]
     },
     {
+      "id": "us-brianna-maitland-2004",
+      "place": "us-brianna-maitland-2004-city",
+      "country": "US",
+      "years": [
+        2004
+      ],
+      "title": "Samochód Brianny Maitland przy opuszczonej stodole",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/kidnap/brianna-maitland/download.pdf#page=1"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -20647,6 +20860,19 @@
       ]
     },
     {
+      "id": "us-jason-jolkowski-2001",
+      "place": "us-jason-jolkowski-2001-city",
+      "country": "US",
+      "years": [
+        2001
+      ],
+      "title": "Zaginięcie Jasona Jolkowskiego w drodze do pracy",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/kidnap/jason-jolkowski"
+      ]
+    },
+    {
       "id": "us-jeff-german-2022",
       "place": "us-jeff-german-2022-city",
       "country": "US",
@@ -20657,6 +20883,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/jeff-german/"
+      ]
+    },
+    {
+      "id": "us-jennifer-joyce-kesse-2006",
+      "place": "us-jennifer-joyce-kesse-2006-city",
+      "country": "US",
+      "years": [
+        2006
+      ],
+      "title": "Zaginięcie Jennifer Kesse w Orlando",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/vicap/missing-persons/kesse_orlando_fl.pdf#page=1"
       ]
     },
     {
@@ -20710,6 +20949,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edny/pr/martin-shkreli-sentenced-seven-years-imprisonment-multi-million-dollar-fraud-scheme"
+      ]
+    },
+    {
+      "id": "us-maura-murray-haverhill-2004",
+      "place": "us-maura-murray-haverhill-2004-city",
+      "country": "US",
+      "years": [
+        2004
+      ],
+      "title": "Maura Murray i porzucony samochód na drodze nr 112",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/vicap/missing-persons/maura-murray---haverhill-new-hampshire/"
       ]
     },
     {
@@ -20870,6 +21122,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archive/usao/fls/PressReleases/2010/100609-01.html"
+      ]
+    },
+    {
+      "id": "us-tara-leigh-calico-1988",
+      "place": "us-tara-leigh-calico-1988-city",
+      "country": "US",
+      "years": [
+        1988
+      ],
+      "title": "Tara Calico nie wróciła z przejażdżki rowerowej",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/kidnap/tara-leigh-calico/"
       ]
     },
     {
