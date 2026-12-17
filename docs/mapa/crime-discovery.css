@@ -1,0 +1,40 @@
+#crime-discovery{max-width:1180px;margin:32px auto;display:grid;gap:22px;color:#e9edf4;font-family:inherit}
+#crime-discovery .discovery-panel{background:#0d121c;border:1px solid #1c2633;border-radius:15px;padding:24px;box-shadow:0 12px 30px #0002}
+#crime-discovery .discovery-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #293342;padding-bottom:17px;margin-bottom:20px}
+#crime-discovery h2{font-size:clamp(20px,2.4vw,25px);margin:0;color:#f6f7fa;line-height:1.3}
+#crime-discovery h2 .accent{color:#e87879;margin-right:10px}
+#crime-discovery .privacy{font-size:12px;color:#a6afbb}
+#crime-discovery .near-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+#crime-discovery .near-controls label{font-size:13px;color:#aeb8c6}
+#crime-discovery select{background:#1b2633;border:1px solid #3a4a5b;border-radius:7px;color:#f1f5fa;padding:12px;min-width:170px;max-width:100%;font:inherit}
+#crime-discovery .near-controls select{flex:1;max-width:360px}
+#crime-discovery .radius-buttons{display:flex;gap:3px;border:1px solid #344354;border-radius:8px;padding:4px;background:#141d29}
+#crime-discovery button{cursor:pointer;color:#f4f6fb;font:inherit}
+#crime-discovery .radius-buttons button{border:0;background:transparent;padding:10px 12px;border-radius:6px;font-size:13px}
+#crime-discovery .radius-buttons button[aria-pressed=true]{background:#354a66;box-shadow:inset 0 0 0 1px #6785ac}
+#crime-discovery .near-map-wrap{position:relative;border-radius:10px;overflow:hidden;border:1px solid #344354}
+#crime-discovery #crime-near-map{height:345px;background:#1a2939;z-index:0}
+#crime-discovery .near-counter{position:absolute;z-index:500;top:13px;left:13px;background:#0e1721e8;border:1px solid #3c4b5a;border-radius:8px;padding:10px 12px;font-size:13px}
+#crime-discovery .near-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;font-size:12px;color:#aeb8c6}
+#crime-discovery .text-action{border:0;background:transparent;color:#f08d8d;font-weight:700;font-size:13px}
+#crime-discovery .near-results{margin-top:14px;max-height:300px;overflow:auto}
+#crime-discovery .near-results li{padding:9px 0;border-bottom:1px solid #263240}
+#crime-discovery a{color:#e9edf4;text-decoration:none}
+#crime-discovery a:hover{text-decoration:underline;color:#f08d8d}
+#crime-discovery .day-nav{display:flex;align-items:center;gap:12px;font-size:13px}
+#crime-discovery .day-nav button{background:#17202b;border:1px solid #344050;border-radius:6px;padding:7px 12px;font-size:18px}
+#crime-discovery .day-card{display:grid;grid-template-columns:208px 1fr;gap:24px;padding-bottom:15px;border-bottom:1px solid #263240;margin-bottom:16px}
+#crime-discovery .day-visual{min-height:180px;border-radius:9px;background:linear-gradient(145deg,#34485b,#111b29);display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden}
+#crime-discovery .day-paper{background:#eee5d3;color:#20232b;transform:rotate(-5deg);padding:22px 15px;box-shadow:8px 10px 0 #1119;text-align:center;min-width:135px}
+#crime-discovery .day-paper b{display:block;font-size:40px;line-height:1.2}
+#crime-discovery .day-paper span{font-size:13px;letter-spacing:2px}
+#crime-discovery .day-stamp{color:#a63d3d;border:2px solid #a63d3d;font-weight:800;font-size:12px;margin-top:8px;padding:4px}
+#crime-discovery .day-meta{color:#ed898c;font-size:12px;letter-spacing:1px;text-transform:uppercase;font-weight:800}
+#crime-discovery .day-card h3{font-size:clamp(21px,2.6vw,29px);line-height:1.2;margin:8px 0;color:#f6f7fa}
+#crime-discovery .day-card p{color:#c3ccd7;line-height:1.65;margin:0 0 14px}
+#crime-discovery .day-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#9eabb8}
+#crime-discovery .day-empty{padding:22px 0;color:#bac4d0}
+#crime-discovery .leaflet-container{font-family:inherit}
+#crime-discovery .crime-pin{display:grid;place-items:center;background:#405779;border:2px solid #b2c8e8;color:white;border-radius:50%;box-shadow:0 0 0 5px #5778a144;font-weight:700}
+#crime-discovery .crime-pin.center{background:#b94f59;border-color:#ef9a9e;box-shadow:0 0 0 5px #b94f5944}
+@media(max-width:650px){#crime-discovery .discovery-panel{padding:15px}#crime-discovery .day-card{grid-template-columns:1fr}#crime-discovery .day-visual{min-height:140px}#crime-discovery .discovery-head{align-items:flex-start}#crime-discovery .near-foot{align-items:flex-start}#crime-discovery #crime-near-map{height:290px}}
