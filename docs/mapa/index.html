@@ -43,7 +43,8 @@
   <script type="module" src="./news-standalone.mjs?v=20261217-map0830"></script>
   <script type="module" src="./app.mjs?v=20261217-map0830"></script>
   <script defer src="./analytics-consent-localized.js?v=1"></script>
-<script type="module" src="./crime-discovery.mjs?v=20261217"></script>
+<link rel="stylesheet" href="./crime-discovery.css?v=20261217b">
+<script type="module" src="./crime-discovery.mjs?v=20261217b"></script>
 </head>
 <body>
   <header class="masthead map-masthead">
@@ -150,14 +151,18 @@
       <div id="news-list" class="feed"></div>
       <a class="archive-link" href="./wiadomosci.html" target="_blank" rel="noopener">Zobacz archiwum wiadomości ↗</a>
     </section>
-<section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne" style="max-width:1180px;margin:24px auto;padding:18px;border:1px solid #5555;border-radius:12px">
-  <h2>Odkrywaj sprawy kryminalne</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
-    <section><h3>📅 Tego dnia</h3><p>Sprawy, w których opisach występuje dzisiejsza data. Data może dotyczyć także odkrycia przestępstwa lub wydarzenia w śledztwie.</p><ul id="crime-on-this-day" aria-live="polite"><li>Ładowanie…</li></ul></section>
-    <section><h3>📍 Zbrodnie w twojej okolicy</h3><p>Wpisz miejscowość. Nie potrzebujemy Twojej dokładnej lokalizacji.</p>
-    <form id="crime-nearby-form"><label for="crime-city">Miejscowość</label> <input id="crime-city" type="search" placeholder="np. Ostrołęka" required minlength="2" style="max-width:210px"> <label for="crime-radius">Promień</label> <select id="crime-radius"><option value="10">10 km</option><option value="25">25 km</option><option value="50" selected>50 km</option><option value="100">100 km</option></select> <button type="submit">Pokaż sprawy</button></form>
-    <div id="crime-nearby-results" aria-live="polite"></div></section>
-  </div>
+<section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne">
+  <section class="discovery-panel" aria-label="Zbrodnie w Twojej okolicy">
+    <div class="discovery-head"><h2><span class="accent">⌖</span>Zbrodnie w Twojej okolicy</h2><span class="privacy">♙ Podgląd bez GPS</span></div>
+    <div class="near-controls"><label for="crime-city-select">Miasto</label><select id="crime-city-select" aria-label="Wybierz miasto"></select><label>Promień</label><div class="radius-buttons" role="group" aria-label="Promień wyszukiwania"><button type="button" data-radius="10" aria-pressed="false">10 km</button><button type="button" data-radius="25" aria-pressed="false">25 km</button><button type="button" data-radius="50" aria-pressed="true">50 km</button><button type="button" data-radius="100" aria-pressed="false">100 km</button></div></div>
+    <div class="near-map-wrap"><div id="crime-near-map" aria-label="Mapa spraw w wybranym promieniu"></div><div class="near-counter" id="crime-near-count" aria-live="polite">Ładowanie spraw…</div></div>
+    <div class="near-foot"><span>Odległości w linii prostej między centrami miejscowości.</span><button type="button" class="text-action" id="crime-show-results" aria-controls="crime-nearby-results">Pokaż sprawy ↓</button></div>
+    <div id="crime-nearby-results" class="near-results" hidden aria-live="polite"></div>
+  </section>
+  <section class="discovery-panel" aria-label="Tego dnia w historii kryminalnej">
+    <div class="discovery-head"><h2><span class="accent">▣</span>Tego dnia w historii kryminalnej</h2><div class="day-nav"><button type="button" data-day-shift="-1" aria-label="Poprzedni dzień">‹</button><strong id="crime-day-label"></strong><button type="button" data-day-shift="1" aria-label="Następny dzień">›</button></div></div>
+    <div id="crime-day-card" class="day-card" aria-live="polite">Ładowanie historii…</div>
+  </section>
 </section>
   </main>
   <footer class="map-site-footer"><span>Crime Story Short © <span id="copyright-year">2026</span></span><div class="social-links map-footer-links"><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></div></footer>
