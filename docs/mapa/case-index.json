@@ -1,5 +1,5 @@
 {
-  "count": 1798,
+  "count": 1818,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -951,6 +951,21 @@
       ]
     },
     {
+      "id": "au-claremont-bradley-edwards-rimmer-glennon-1996",
+      "place": "au-claremont-bradley-edwards-rimmer-glennon-1996-city",
+      "country": "AU",
+      "years": [
+        1996,
+        1997,
+        2020
+      ],
+      "title": "Zabójstwa Jane Rimmer i Ciary Glennon w sprawie z Claremont",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2020-12-23/claremont-killer-sentenced-for-murders-rape-and-sexual-assault/13007890"
+      ]
+    },
+    {
       "id": "au-danfx-daniel-ali-2016",
       "place": "au-danfx-daniel-ali-2016-city",
       "country": "AU",
@@ -1114,6 +1129,20 @@
       ]
     },
     {
+      "id": "au-lynette-simms-dawson-chris-1982",
+      "place": "au-lynette-simms-dawson-chris-1982-city",
+      "country": "AU",
+      "years": [
+        1982,
+        2024
+      ],
+      "title": "Zaginięcie Lynette Dawson i proces jej męża",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2024-06-13/nsw-chris-dawson-appeal-quashed/103974084"
+      ]
+    },
+    {
       "id": "au-marilyn-joy-wallman-1972",
       "place": "au-marilyn-joy-wallman-1972-city",
       "country": "AU",
@@ -1150,6 +1179,20 @@
       "source": [
         "Australijskie Narodowe Archiwum Filmu i Dźwięku – Great Bookie Robbery",
         "https://www.nfsa.gov.au/collection/item/great-bookie-robbery"
+      ]
+    },
+    {
+      "id": "au-michelle-bright-craig-rumsby-1999",
+      "place": "au-michelle-bright-craig-rumsby-1999-city",
+      "country": "AU",
+      "years": [
+        1999,
+        2023
+      ],
+      "title": "Zabójstwo Michelle Bright w Gulgong",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2023-08-07/craig-rumsby-sentenced-for-michelle-bright-murder/102695266"
       ]
     },
     {
@@ -2395,6 +2438,19 @@
       ]
     },
     {
+      "id": "ca-douglas-garland-liknes-nathan-obrien-2014",
+      "place": "ca-douglas-garland-liknes-nathan-obrien-2014-city",
+      "country": "CA",
+      "years": [
+        2014
+      ],
+      "title": "Zabójstwo Alvina i Kathy Liknesów oraz ich wnuka",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/7627310/douglas-garland-appeal-update-feb-8-2021/"
+      ]
+    },
+    {
       "id": "ca-keezondre-smith-2022",
       "place": "ca-keezondre-smith-2022-city",
       "country": "CA",
@@ -2431,6 +2487,20 @@
       "source": [
         "London Police Service",
         "https://www.londonpolice.ca/news/posts/cold-case-homicide-solved-using-dna-evidence-68-1101"
+      ]
+    },
+    {
+      "id": "ca-loretta-saunders-leggette-henneberry-2014",
+      "place": "ca-loretta-saunders-leggette-henneberry-2014-city",
+      "country": "CA",
+      "years": [
+        2014,
+        2015
+      ],
+      "title": "Zabójstwo Loretty Saunders w Halifaxie",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/1967856/live-blog-pair-convicted-of-murder-in-loretta-saunders-death-sentenced-to-life/"
       ]
     },
     {
@@ -2496,6 +2566,20 @@
       "source": [
         "Ottawa Police Service",
         "https://www.ottawapolice.ca/en/news/posts/two-years-later-investigators-continue-to-seek-answers-in-the-murder-of-quentin-dorsainvil/"
+      ]
+    },
+    {
+      "id": "ca-shafia-kingston-rideau-2009",
+      "place": "ca-shafia-kingston-rideau-2009-city",
+      "country": "CA",
+      "years": [
+        2009,
+        2012
+      ],
+      "title": "Cztery ofiary w samochodzie na dnie kanału Rideau",
+      "source": [
+        "Global News",
+        "https://globalnews.ca/news/12064240/parole-hearing-for-hamed-shafia-convicted-of-murdering-his-sisters-and-woman/"
       ]
     },
     {
@@ -6016,6 +6100,20 @@
       ]
     },
     {
+      "id": "gb-arlene-fraser-nat-elgin-1998",
+      "place": "gb-arlene-fraser-nat-elgin-1998-city",
+      "country": "GB",
+      "years": [
+        1998,
+        2012
+      ],
+      "title": "Zaginięcie i zabójstwo Arlene Fraser",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2012/may/30/nat-fraser-sentenced-murder-wife"
+      ]
+    },
+    {
       "id": "gb-birmingham-six-1974",
       "place": "gb-birmingham-six-1974-city",
       "country": "GB",
@@ -6056,6 +6154,20 @@
       ]
     },
     {
+      "id": "gb-colette-aram-paul-hutchinson-1983",
+      "place": "gb-colette-aram-paul-hutchinson-1983-city",
+      "country": "GB",
+      "years": [
+        1983,
+        2010
+      ],
+      "title": "Colette Aram i ślad na papierowym ręczniku",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2010/jan/25/paul-hutchinson-jailed-colette-aram"
+      ]
+    },
+    {
       "id": "gb-daniel-pugh-devon-2026",
       "place": "gb-daniel-pugh-devon-2026-city",
       "country": "GB",
@@ -6066,6 +6178,36 @@
       "source": [
         "Financial Conduct Authority",
         "https://www.fca.org.uk/news/press-releases/fca-secures-confiscation-order-against-ponzi-scheme-fraudster"
+      ]
+    },
+    {
+      "id": "gb-elaine-doyle-john-docherty-1986",
+      "place": "gb-elaine-doyle-john-docherty-1986-city",
+      "country": "GB",
+      "years": [
+        1986,
+        2014,
+        2016
+      ],
+      "title": "Zabójstwo Elaine Doyle w Greenock",
+      "source": [
+        "Scottish Legal News",
+        "https://www.scottishlegal.com/articles/john-docherty-loses-appeal-against-conviction-and-sentence-for-murder-of-elaine-doyle"
+      ]
+    },
+    {
+      "id": "gb-emma-caldwell-iain-packer-2005",
+      "place": "gb-emma-caldwell-iain-packer-2005-city",
+      "country": "GB",
+      "years": [
+        2005,
+        2015,
+        2024
+      ],
+      "title": "Emma Caldwell – śledztwo wznowione po dekadzie",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2024/february/iain-packer-convicted-of-murdering-emma-caldwell-in-2005/"
       ]
     },
     {
@@ -6175,6 +6317,20 @@
       ]
     },
     {
+      "id": "gb-joanna-yeates-vincent-tabak-2010",
+      "place": "gb-joanna-yeates-vincent-tabak-2010-city",
+      "country": "GB",
+      "years": [
+        2010,
+        2011
+      ],
+      "title": "Zabójstwo Joanny Yeates w Bristolu",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2011/oct/28/vincent-tabak-guilty-joanna-yeates-murder"
+      ]
+    },
+    {
       "id": "gb-john-anne-darwin-2002",
       "place": "gb-john-anne-darwin-2002-city",
       "country": "GB",
@@ -6240,6 +6396,20 @@
       ]
     },
     {
+      "id": "gb-lynette-white-jeffrey-gafoor-1988",
+      "place": "gb-lynette-white-jeffrey-gafoor-1988-city",
+      "country": "GB",
+      "years": [
+        1988,
+        2003
+      ],
+      "title": "Zabójstwo Lynette White i pomyłka sądowa w Cardiff",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2003/jul/04/ukcrime1"
+      ]
+    },
+    {
       "id": "gb-manchester-arena-abedi-2017",
       "place": "gb-manchester-arena-abedi-2017-city",
       "country": "GB",
@@ -6276,6 +6446,21 @@
       "source": [
         "Avon and Somerset Police",
         "https://www.avonandsomerset.police.uk/news/melanie-hall-appeal/"
+      ]
+    },
+    {
+      "id": "gb-melanie-road-christopher-hampton-1984",
+      "place": "gb-melanie-road-christopher-hampton-1984-city",
+      "country": "GB",
+      "years": [
+        1984,
+        2015,
+        2016
+      ],
+      "title": "Zabójstwo Melanie Road w Bath",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2016/may/09/bristol-man-pleads-guilty-to-1984-of-melanie-road"
       ]
     },
     {
@@ -7518,6 +7703,20 @@
       ]
     },
     {
+      "id": "ie-elaine-ohara-graham-dwyer-2012",
+      "place": "ie-elaine-ohara-graham-dwyer-2012-city",
+      "country": "IE",
+      "years": [
+        2012,
+        2015
+      ],
+      "title": "Zabójstwo Elaine O’Hary w Górach Dublińskich",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2015/apr/20/irish-sadomasochist-graham-dwyer-life-sentence-sex-slave-elaine-ohara"
+      ]
+    },
+    {
       "id": "ie-fiona-pender-1996",
       "place": "ie-fiona-pender-1996-city",
       "country": "IE",
@@ -7580,6 +7779,20 @@
       "source": [
         "Garda Síochána",
         "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2022/december/an-garda-siochana-public-appeal-for-information-and-media-briefing-murder-of-sophie-toscan-du-plantier-schull-12th-december-2022.html"
+      ]
+    },
+    {
+      "id": "ie-sonia-blount-eric-locke-2014",
+      "place": "ie-sonia-blount-eric-locke-2014-city",
+      "country": "IE",
+      "years": [
+        2014,
+        2017
+      ],
+      "title": "Sonia Blount i fałszywy profil na Facebooku",
+      "source": [
+        "The Irish Times",
+        "https://www.irishtimes.com/news/crime-and-law/courts/criminal-court/eric-locke-found-guilty-of-murdering-sonia-blount-in-tallaght-hotel-1.3091990"
       ]
     },
     {
@@ -7674,6 +7887,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2012/nov/21/mumbai-terror-attacks-gunman-hanged"
+      ]
+    },
+    {
+      "id": "in-nitish-katara-vikas-yadav-2002",
+      "place": "in-nitish-katara-vikas-yadav-2002-city",
+      "country": "IN",
+      "years": [
+        2002,
+        2016
+      ],
+      "title": "Porwanie Nitisha Katary z wesela w Ghaziabadzie",
+      "source": [
+        "The Indian Express",
+        "https://indianexpress.com/article/india/india-news-india/nitish-katara-murder-case-sc-modifies-jail-term-for-vikas-yadav-sukhdev-pehlwan/"
       ]
     },
     {
@@ -13205,6 +13432,21 @@
       ]
     },
     {
+      "id": "nz-hakyung-lee-yuna-minu-2018",
+      "place": "nz-hakyung-lee-yuna-minu-2018-city",
+      "country": "NZ",
+      "years": [
+        2018,
+        2022,
+        2025
+      ],
+      "title": "Ciała dwojga dzieci w walizkach z aukcji w Auckland",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2025-11-26/mother-sentenced-life-in-prison-new-zealand-suitcase-murders/106053690"
+      ]
+    },
+    {
       "id": "nz-kayo-matsuzawa-1998",
       "place": "nz-kayo-matsuzawa-1998-city",
       "country": "NZ",
@@ -13228,6 +13470,20 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
+      ]
+    },
+    {
+      "id": "nz-susan-burdett-malcolm-rewa-1992",
+      "place": "nz-susan-burdett-malcolm-rewa-1992-city",
+      "country": "NZ",
+      "years": [
+        1992,
+        2019
+      ],
+      "title": "Zabójstwo Susan Burdett – wyrok po 27 latach",
+      "source": [
+        "Policja Nowej Zelandii",
+        "https://www.police.govt.nz/news/release/statement-malcolm-rewa-sentencing"
       ]
     },
     {
@@ -21615,6 +21871,20 @@
       ]
     },
     {
+      "id": "za-hannah-cornelius-cheslin-marsh-2017",
+      "place": "za-hannah-cornelius-cheslin-marsh-2017-city",
+      "country": "ZA",
+      "years": [
+        2017,
+        2018
+      ],
+      "title": "Porwanie Hannah Cornelius i Cheslina Marsha",
+      "source": [
+        "News24",
+        "https://www.news24.com/southafrica/news/breaking-life-sentences-for-3-found-guilty-of-hannah-cornelius-rape-murder-20181112"
+      ]
+    },
+    {
       "id": "za-henri-van-breda-2015",
       "place": "za-henri-van-breda-2015-city",
       "country": "ZA",
@@ -21625,6 +21895,21 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2018-06-07/herni-van-breda-sentenced-to-life-in-prison-for-family-murder/9837806"
+      ]
+    },
+    {
+      "id": "za-jayde-christopher-panayiotou-2015",
+      "place": "za-jayde-christopher-panayiotou-2015-city",
+      "country": "ZA",
+      "years": [
+        2015,
+        2017,
+        2019
+      ],
+      "title": "Zlecenie zabójstwa Jayde Panayiotou",
+      "source": [
+        "News24",
+        "https://www.news24.com/concourt-dismisses-wife-murderer-christopher-panayiotous-bid-to-appeal-conviction-20190817"
       ]
     },
     {

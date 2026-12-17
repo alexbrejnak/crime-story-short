@@ -10290,3 +10290,613 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "gb-lynette-white-jeffrey-gafoor-1988-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Cardiff, okolice doków (orientacyjnie)"
+    },
+    "center": [
+      51.466,
+      -3.165
+    ]
+  },
+  "gb-melanie-road-christopher-hampton-1984-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Bath (orientacyjnie)"
+    },
+    "center": [
+      51.381,
+      -2.36
+    ]
+  },
+  "gb-colette-aram-paul-hutchinson-1983-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Keyworth (orientacyjnie)"
+    },
+    "center": [
+      52.871,
+      -1.089
+    ]
+  },
+  "gb-arlene-fraser-nat-elgin-1998-city": {
+    "country": "GB",
+    "name": {
+      "pl": "New Elgin, Szkocja (orientacyjnie)"
+    },
+    "center": [
+      57.636,
+      -3.311
+    ]
+  },
+  "gb-joanna-yeates-vincent-tabak-2010-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Bristol (orientacyjnie)"
+    },
+    "center": [
+      51.455,
+      -2.59
+    ]
+  },
+  "ie-elaine-ohara-graham-dwyer-2012-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Góry Dublińskie (orientacyjnie)"
+    },
+    "center": [
+      53.23,
+      -6.31
+    ]
+  },
+  "gb-elaine-doyle-john-docherty-1986-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Greenock, Szkocja (orientacyjnie)"
+    },
+    "center": [
+      55.95,
+      -4.76
+    ]
+  },
+  "gb-emma-caldwell-iain-packer-2005-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Glasgow, miejsce ostatniego nagrania (orientacyjnie)"
+    },
+    "center": [
+      55.837,
+      -4.262
+    ]
+  },
+  "au-claremont-bradley-edwards-rimmer-glennon-1996-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Claremont, Perth (orientacyjnie)"
+    },
+    "center": [
+      -31.982,
+      115.781
+    ]
+  },
+  "au-michelle-bright-craig-rumsby-1999-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Gulgong (orientacyjnie)"
+    },
+    "center": [
+      -32.363,
+      149.533
+    ]
+  },
+  "au-lynette-simms-dawson-chris-1982-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney, Northern Beaches (orientacyjnie)"
+    },
+    "center": [
+      -33.66,
+      151.29
+    ]
+  },
+  "nz-susan-burdett-malcolm-rewa-1992-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland, sąd (orientacyjnie)"
+    },
+    "center": [
+      -36.849,
+      174.77
+    ]
+  },
+  "nz-hakyung-lee-yuna-minu-2018-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland, miejsce wynajęcia magazynu (orientacyjnie)"
+    },
+    "center": [
+      -36.86,
+      174.76
+    ]
+  },
+  "za-hannah-cornelius-cheslin-marsh-2017-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Okolice Stellenbosch (orientacyjnie)"
+    },
+    "center": [
+      -33.937,
+      18.86
+    ]
+  },
+  "za-jayde-christopher-panayiotou-2015-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Okolice Uitenhage, dziś Kariega (orientacyjnie)"
+    },
+    "center": [
+      -33.77,
+      25.4
+    ]
+  },
+  "in-nitish-katara-vikas-yadav-2002-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Ghaziabad, miejsce uprowadzenia (orientacyjnie)"
+    },
+    "center": [
+      28.67,
+      77.45
+    ]
+  },
+  "ie-sonia-blount-eric-locke-2014-city": {
+    "country": "IE",
+    "name": {
+      "pl": "Tallaght, Dublin (orientacyjnie)"
+    },
+    "center": [
+      53.286,
+      -6.37
+    ]
+  },
+  "ca-shafia-kingston-rideau-2009-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Kingston, kanał Rideau (orientacyjnie)"
+    },
+    "center": [
+      44.29,
+      -76.44
+    ]
+  },
+  "ca-douglas-garland-liknes-nathan-obrien-2014-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Calgary, miejsce zaginięcia (orientacyjnie)"
+    },
+    "center": [
+      51.045,
+      -114.07
+    ]
+  },
+  "ca-loretta-saunders-leggette-henneberry-2014-city": {
+    "country": "CA",
+    "name": {
+      "pl": "Halifax (orientacyjnie)"
+    },
+    "center": [
+      44.649,
+      -63.575
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-lynette-white-jeffrey-gafoor-1988",
+    "place": "gb-lynette-white-jeffrey-gafoor-1988-city",
+    "years": [
+      1988,
+      2003
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lynette White i pomyłka sądowa w Cardiff",
+        "summary": "14 lutego 1988 r. w mieszkaniu w portowej części Cardiff znaleziono ciało 20-letniej Lynette White. Za jej śmierć niesłusznie skazano trzech mężczyzn. Badania DNA doprowadziły do Jeffreya Gafoora. W 2003 r. przyznał się do zabójstwa i został skazany na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2003/jul/04/ukcrime1"
+    ]
+  },
+  {
+    "id": "gb-melanie-road-christopher-hampton-1984",
+    "place": "gb-melanie-road-christopher-hampton-1984-city",
+    "years": [
+      1984,
+      2015,
+      2016
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Melanie Road w Bath",
+        "summary": "17-letnia Melanie zginęła 9 czerwca 1984 r. Po ponad trzech dekadach ślad DNA z jej ubrania powiązano z członkiem rodziny Christophera Hamptona. W maju 2016 r. Hampton przyznał się do zabójstwa i usłyszał wyrok dożywocia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2016/may/09/bristol-man-pleads-guilty-to-1984-of-melanie-road"
+    ]
+  },
+  {
+    "id": "gb-colette-aram-paul-hutchinson-1983",
+    "place": "gb-colette-aram-paul-hutchinson-1983-city",
+    "years": [
+      1983,
+      2010
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Colette Aram i ślad na papierowym ręczniku",
+        "summary": "W październiku 1983 r. w Keyworth zginęła 16-letnia Colette Aram. Przełom przyniosło porównanie śladu z papierowego ręcznika z pubu z DNA syna sprawcy. W 2010 r. Paul Hutchinson został skazany na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2010/jan/25/paul-hutchinson-jailed-colette-aram"
+    ]
+  },
+  {
+    "id": "gb-arlene-fraser-nat-elgin-1998",
+    "place": "gb-arlene-fraser-nat-elgin-1998-city",
+    "years": [
+      1998,
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie i zabójstwo Arlene Fraser",
+        "summary": "28 kwietnia 1998 r. 33-letnia Arlene Fraser zniknęła z domu w New Elgin. Do czasu ponownego procesu jej ciała nie odnaleziono. W 2012 r. za zorganizowanie zabójstwa żony Nat Fraser został skazany na dożywocie z minimum 17 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2012/may/30/nat-fraser-sentenced-murder-wife"
+    ]
+  },
+  {
+    "id": "gb-joanna-yeates-vincent-tabak-2010",
+    "place": "gb-joanna-yeates-vincent-tabak-2010-city",
+    "years": [
+      2010,
+      2011
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Joanny Yeates w Bristolu",
+        "summary": "17 grudnia 2010 r. 25-letnia Joanna Yeates zginęła w swoim mieszkaniu w Bristolu. W październiku 2011 r. jej sąsiad Vincent Tabak został skazany za zabójstwo na dożywocie z minimum 20 lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2011/oct/28/vincent-tabak-guilty-joanna-yeates-murder"
+    ]
+  },
+  {
+    "id": "ie-elaine-ohara-graham-dwyer-2012",
+    "place": "ie-elaine-ohara-graham-dwyer-2012-city",
+    "years": [
+      2012,
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Elaine O’Hary w Górach Dublińskich",
+        "summary": "22 sierpnia 2012 r. Graham Dwyer zwabił Elaine O’Harę w góry na południe od Dublina. Tam ją zabił i ukrył ciało. W kwietniu 2015 r. sąd w Dublinie skazał go na dożywocie."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2015/apr/20/irish-sadomasochist-graham-dwyer-life-sentence-sex-slave-elaine-ohara"
+    ]
+  },
+  {
+    "id": "gb-elaine-doyle-john-docherty-1986",
+    "place": "gb-elaine-doyle-john-docherty-1986-city",
+    "years": [
+      1986,
+      2014,
+      2016
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Elaine Doyle w Greenock",
+        "summary": "W czerwcu 1986 r. w pobliżu domu 16-letniej Elaine znaleziono jej ciało. W 2014 r. za zabójstwo nastolatki sąd skazał Johna Docherty’ego na dożywocie. W 2016 r. sędziowie oddalili jego apelację dotyczącą zarówno winy, jak i kary."
+      }
+    },
+    "source": [
+      "Scottish Legal News",
+      "https://www.scottishlegal.com/articles/john-docherty-loses-appeal-against-conviction-and-sentence-for-murder-of-elaine-doyle"
+    ]
+  },
+  {
+    "id": "gb-emma-caldwell-iain-packer-2005",
+    "place": "gb-emma-caldwell-iain-packer-2005-city",
+    "years": [
+      2005,
+      2015,
+      2024
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Emma Caldwell – śledztwo wznowione po dekadzie",
+        "summary": "4 kwietnia 2005 r. kamera zarejestrowała 27-letnią Emmę na południu Glasgow. W 2015 r. policja ponownie zajęła się sprawą. W lutym 2024 r. sąd skazał Iaina Packera za zabójstwo Emmy na dożywocie z minimum 36 lat więzienia."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2024/february/iain-packer-convicted-of-murdering-emma-caldwell-in-2005/"
+    ]
+  },
+  {
+    "id": "au-claremont-bradley-edwards-rimmer-glennon-1996",
+    "place": "au-claremont-bradley-edwards-rimmer-glennon-1996-city",
+    "years": [
+      1996,
+      1997,
+      2020
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwa Jane Rimmer i Ciary Glennon w sprawie z Claremont",
+        "summary": "Jane Rimmer zginęła w 1996 r., a Ciara Glennon rok później. W grudniu 2020 r. sąd Australii Zachodniej skazał Bradleya Edwardsa za oba zabójstwa na dożywocie. Wyznaczył minimalny okres 40 lat więzienia."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2020-12-23/claremont-killer-sentenced-for-murders-rape-and-sexual-assault/13007890"
+    ]
+  },
+  {
+    "id": "au-michelle-bright-craig-rumsby-1999",
+    "place": "au-michelle-bright-craig-rumsby-1999-city",
+    "years": [
+      1999,
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Michelle Bright w Gulgong",
+        "summary": "W 1999 r. w Gulgong zginęła 17-letnia Michelle Bright. W czerwcu 2023 r. ława przysięgłych uznała Craiga Rumsby’ego za winnego jej zabójstwa. W sierpniu sąd wymierzył mu 32 lata więzienia z możliwością ubiegania się o zwolnienie po 24 latach."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2023-08-07/craig-rumsby-sentenced-for-michelle-bright-murder/102695266"
+    ]
+  },
+  {
+    "id": "au-lynette-simms-dawson-chris-1982",
+    "place": "au-lynette-simms-dawson-chris-1982-city",
+    "years": [
+      1982,
+      2024
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Lynette Dawson i proces jej męża",
+        "summary": "Lynette Simms, znana też pod nazwiskiem Dawson, zniknęła w 1982 r. Mimo że nie odnaleziono jej ciała, sąd skazał Chrisa Dawsona za zabójstwo żony na 24 lata więzienia. W czerwcu 2024 r. oddalono jego apelację od wyroku skazującego."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2024-06-13/nsw-chris-dawson-appeal-quashed/103974084"
+    ]
+  },
+  {
+    "id": "nz-susan-burdett-malcolm-rewa-1992",
+    "place": "nz-susan-burdett-malcolm-rewa-1992-city",
+    "years": [
+      1992,
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Susan Burdett – wyrok po 27 latach",
+        "summary": "Susan Burdett zginęła w 1992 r. Sąd uznał Malcolma Rewę za winnego jej zabójstwa. 26 marca 2019 r., 27 lat po śmierci Susan, sąd w Auckland ogłosił wymiar kary."
+      }
+    },
+    "source": [
+      "Policja Nowej Zelandii",
+      "https://www.police.govt.nz/news/release/statement-malcolm-rewa-sentencing"
+    ]
+  },
+  {
+    "id": "nz-hakyung-lee-yuna-minu-2018",
+    "place": "nz-hakyung-lee-yuna-minu-2018-city",
+    "years": [
+      2018,
+      2022,
+      2025
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ciała dwojga dzieci w walizkach z aukcji w Auckland",
+        "summary": "W 2022 r. po sprzedaży zawartości wynajętego magazynu w walizkach odkryto szczątki dwojga dzieci. Zginęły cztery lata wcześniej. W listopadzie 2025 r. sąd w Auckland skazał ich matkę Hakyung Lee za oba zabójstwa na dożywocie."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2025-11-26/mother-sentenced-life-in-prison-new-zealand-suitcase-murders/106053690"
+    ]
+  },
+  {
+    "id": "za-hannah-cornelius-cheslin-marsh-2017",
+    "place": "za-hannah-cornelius-cheslin-marsh-2017-city",
+    "years": [
+      2017,
+      2018
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie Hannah Cornelius i Cheslina Marsha",
+        "summary": "27 maja 2017 r. poza Stellenbosch znaleziono ciało studentki Hannah Cornelius. Jej przyjaciel Cheslin Marsh przeżył atak. W listopadzie 2018 r. trzech mężczyzn skazanych w tej sprawie usłyszało wyroki dożywocia."
+      }
+    },
+    "source": [
+      "News24",
+      "https://www.news24.com/southafrica/news/breaking-life-sentences-for-3-found-guilty-of-hannah-cornelius-rape-murder-20181112"
+    ]
+  },
+  {
+    "id": "za-jayde-christopher-panayiotou-2015",
+    "place": "za-jayde-christopher-panayiotou-2015-city",
+    "years": [
+      2015,
+      2017,
+      2019
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zlecenie zabójstwa Jayde Panayiotou",
+        "summary": "22 kwietnia 2015 r. na polu pod Uitenhage znaleziono ciało Jayde Panayiotou. Zabójstwo zorganizował jej mąż Christopher. W 2017 r. został skazany na dożywocie. W 2019 r. Trybunał Konstytucyjny odrzucił jego wniosek o zgodę na apelację."
+      }
+    },
+    "source": [
+      "News24",
+      "https://www.news24.com/concourt-dismisses-wife-murderer-christopher-panayiotous-bid-to-appeal-conviction-20190817"
+    ]
+  },
+  {
+    "id": "in-nitish-katara-vikas-yadav-2002",
+    "place": "in-nitish-katara-vikas-yadav-2002-city",
+    "years": [
+      2002,
+      2016
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie Nitisha Katary z wesela w Ghaziabadzie",
+        "summary": "W lutym 2002 r. Nitish Katara został uprowadzony z przyjęcia weselnego i zamordowany. W 2016 r. indyjski Sąd Najwyższy zmienił sposób liczenia kar za zabójstwo i niszczenie dowodów. Vikas Yadav miał spędzić w więzieniu 25 lat."
+      }
+    },
+    "source": [
+      "The Indian Express",
+      "https://indianexpress.com/article/india/india-news-india/nitish-katara-murder-case-sc-modifies-jail-term-for-vikas-yadav-sukhdev-pehlwan/"
+    ]
+  },
+  {
+    "id": "ie-sonia-blount-eric-locke-2014",
+    "place": "ie-sonia-blount-eric-locke-2014-city",
+    "years": [
+      2014,
+      2017
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Sonia Blount i fałszywy profil na Facebooku",
+        "summary": "Eric Locke posłużył się fikcyjnym profilem, żeby umówić się z byłą partnerką. 16 lutego 2014 r. Sonia Blount zginęła w pokoju hotelowym w Tallaght. W maju 2017 r. ława przysięgłych jednomyślnie uznała Locke’a za winnego zabójstwa."
+      }
+    },
+    "source": [
+      "The Irish Times",
+      "https://www.irishtimes.com/news/crime-and-law/courts/criminal-court/eric-locke-found-guilty-of-murdering-sonia-blount-in-tallaght-hotel-1.3091990"
+    ]
+  },
+  {
+    "id": "ca-shafia-kingston-rideau-2009",
+    "place": "ca-shafia-kingston-rideau-2009-city",
+    "years": [
+      2009,
+      2012
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Cztery ofiary w samochodzie na dnie kanału Rideau",
+        "summary": "W czerwcu 2009 r. w Kingston znaleziono samochód z ciałami trzech nastoletnich sióstr i pierwszej żony ich ojca. W styczniu 2012 r. Hamed Shafia i jego rodzice zostali uznani za winnych czterech zabójstw pierwszego stopnia."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/12064240/parole-hearing-for-hamed-shafia-convicted-of-murdering-his-sisters-and-woman/"
+    ]
+  },
+  {
+    "id": "ca-douglas-garland-liknes-nathan-obrien-2014",
+    "place": "ca-douglas-garland-liknes-nathan-obrien-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Alvina i Kathy Liknesów oraz ich wnuka",
+        "summary": "Pięcioletni Nathan O’Brien nocował u dziadków w Calgary. W czerwcu 2014 r. cała trójka zaginęła. Ława przysięgłych uznała Douglasa Garlanda za winnego trzech zabójstw pierwszego stopnia. Sąd skazał go na dożywocie."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/7627310/douglas-garland-appeal-update-feb-8-2021/"
+    ]
+  },
+  {
+    "id": "ca-loretta-saunders-leggette-henneberry-2014",
+    "place": "ca-loretta-saunders-leggette-henneberry-2014-city",
+    "years": [
+      2014,
+      2015
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Loretty Saunders w Halifaxie",
+        "summary": "13 lutego 2014 r. Loretta Saunders przyszła po czynsz za podnajmowany pokój. Blake Leggette przyznał się do zabójstwa pierwszego stopnia, a Victoria Henneberry do zabójstwa drugiego stopnia. W kwietniu 2015 r. oboje zostali skazani na dożywocie."
+      }
+    },
+    "source": [
+      "Global News",
+      "https://globalnews.ca/news/1967856/live-blog-pair-convicted-of-murder-in-loretta-saunders-death-sentenced-to-life/"
+    ]
+  }
+]);
