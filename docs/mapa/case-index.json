@@ -1,5 +1,5 @@
 {
-  "count": 1878,
+  "count": 1898,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -3027,6 +3027,20 @@
       ]
     },
     {
+      "id": "ch-air-afrique-hussein-hariri-1987",
+      "place": "ch-air-afrique-hussein-hariri-1987-city",
+      "country": "CH",
+      "years": [
+        1987,
+        1989
+      ],
+      "title": "Śmierć pasażera porwanego samolotu Air Afrique",
+      "source": [
+        "SWI swissinfo.ch",
+        "https://www.swissinfo.ch/eng/demographics/hijacker-on-the-run-from-swiss-prison/2920682"
+      ]
+    },
+    {
       "id": "ch-buhrle-zurich-2008",
       "place": "ch-buhrle-zurich-2008-city",
       "country": "CH",
@@ -3488,6 +3502,21 @@
       ]
     },
     {
+      "id": "co-farc-beltran-herrera-2003",
+      "place": "co-farc-beltran-herrera-2003-city",
+      "country": "CO",
+      "years": [
+        2003,
+        2008,
+        2014
+      ],
+      "title": "Ponad pięć lat w niewoli FARC po awaryjnym lądowaniu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-dc/pr/member-farc-terrorist-organization-sentenced-27-years-prison"
+      ]
+    },
+    {
       "id": "co-francisco-santos-kidnap-1990",
       "place": "co-bogota-centro",
       "country": "CO",
@@ -3909,6 +3938,20 @@
       ]
     },
     {
+      "id": "cu-pan-am-281-pena-soltren-1968",
+      "place": "cu-pan-am-281-pena-soltren-1968-city",
+      "country": "CU",
+      "years": [
+        1968,
+        2011
+      ],
+      "title": "Lot Pan Am 281. Zamiast do San Juan samolot trafił do Hawany",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/nys/pressreleases/January11/penasoltrenluisarmandosentencingprpdf.pdf#page=1"
+      ]
+    },
+    {
       "id": "cu-porwanie-promu-2003",
       "place": "cu-havana",
       "country": "CU",
@@ -3958,6 +4001,20 @@
       "source": [
         "EFE / SWI swissinfo.ch",
         "https://www.swissinfo.ch/spa/un-tribunal-cubano-sentencia-a-cadena-perpetua-al-asesino-de-una-mujer-en-2023/82630190"
+      ]
+    },
+    {
+      "id": "cu-william-potts-piedmont-1984",
+      "place": "cu-william-potts-piedmont-1984-city",
+      "country": "CU",
+      "years": [
+        1984,
+        2014
+      ],
+      "title": "William Potts zmusił pilota do lądowania na Kubie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdfl/pr/us-citizen-sentenced-20-years-prison-1984-hijacking-case"
       ]
     },
     {
@@ -6291,6 +6348,33 @@
       ]
     },
     {
+      "id": "gb-ajay-kaushal-burnley-2005",
+      "place": "gb-ajay-kaushal-burnley-2005-city",
+      "country": "GB",
+      "years": [
+        2005,
+        2009
+      ],
+      "title": "Porwanie przedsiębiorcy z Burnley i okup w wysokości 100 tys. funtów",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2009/oct/27/ajay-kaushal-lancashire-kidnap-arrested"
+      ]
+    },
+    {
+      "id": "gb-ambreen-gul-waqas-malik-2008",
+      "place": "gb-ambreen-gul-waqas-malik-2008-city",
+      "country": "GB",
+      "years": [
+        2008
+      ],
+      "title": "Porwanie byłego szefa w londyńskim Hackney",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2008/jun/24/ukcrime"
+      ]
+    },
+    {
       "id": "gb-andrew-malkinson-2003",
       "place": "gb-andrew-malkinson-2003-city",
       "country": "GB",
@@ -7863,6 +7947,20 @@
       ]
     },
     {
+      "id": "ht-joly-germine-400-mawozo-2021",
+      "place": "ht-joly-germine-400-mawozo-2021-city",
+      "country": "HT",
+      "years": [
+        2021,
+        2025
+      ],
+      "title": "Gang 400 Mawozo uprowadził grupę misjonarzy na Haiti",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-dc/pr/king-violent-haitian-gang-sentenced-life-prison-hostage-taking-16-american-christian"
+      ]
+    },
+    {
       "id": "ht-kenscoff-2025",
       "place": "ht-kenscoff",
       "country": "HT",
@@ -8375,6 +8473,20 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/shujaat-bukhari/"
+      ]
+    },
+    {
+      "id": "in-verdi-lakshadweep-2011",
+      "place": "in-verdi-lakshadweep-2011-city",
+      "country": "IN",
+      "years": [
+        2011,
+        2017
+      ],
+      "title": "Sygnał ze statku Verdi i proces piętnastu piratów",
+      "source": [
+        "The Indian Express",
+        "https://indianexpress.com/article/cities/mumbai/15-somali-pirates-get-7-year-prison-term-4779767/"
       ]
     },
     {
@@ -11406,6 +11518,19 @@
       ]
     },
     {
+      "id": "kr-samho-jewelry-arai-2011",
+      "place": "kr-samho-jewelry-arai-2011-city",
+      "country": "KR",
+      "years": [
+        2011
+      ],
+      "title": "Porwanie statku Samho Jewelry i postrzelenie kapitana",
+      "source": [
+        "The Korea Times",
+        "https://www.koreatimes.co.kr/southkorea/20111222/supreme-court-confirms-life-sentence-for-somali-pirate-1"
+      ]
+    },
+    {
       "id": "kradziez-gotowki-w-lodzkim-kantorze-w-2023-r",
       "place": "pl-lodz",
       "country": "PL",
@@ -13499,6 +13624,20 @@
       ]
     },
     {
+      "id": "nl-samanyolu-aden-2009",
+      "place": "nl-samanyolu-aden-2009-city",
+      "country": "NL",
+      "years": [
+        2009,
+        2010
+      ],
+      "title": "Próba porwania statku Samanyolu w Zatoce Adeńskiej",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2010/jun/17/somali-pirates-jailed-netherlands"
+      ]
+    },
+    {
       "id": "nl-singer-laren-van-gogh-2020",
       "place": "nl-singer-laren-van-gogh-2020-city",
       "country": "NL",
@@ -14899,6 +15038,20 @@
       "source": [
         "Źródło dotyczące sprawy",
         "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/23/34753"
+      ]
+    },
+    {
+      "id": "ph-trankini-haipe-1995",
+      "place": "ph-trankini-haipe-1995-city",
+      "country": "PH",
+      "years": [
+        1995,
+        2010
+      ],
+      "title": "Szesnastu zakładników w pobliżu wodospadu Trankini",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/founding-member-abu-sayyaf-group-sentenced-23-years-prison-1995-hostage-taking-involving-us"
       ]
     },
     {
@@ -18828,6 +18981,20 @@
       ]
     },
     {
+      "id": "so-michael-scott-moore-2012",
+      "place": "so-michael-scott-moore-2012-city",
+      "country": "SO",
+      "years": [
+        2012,
+        2024
+      ],
+      "title": "977 dni w niewoli. Porwanie Michaela Scotta Moore’a",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/two-somali-pirates-sentenced-30-years-each-prison-armed-hostage-taking-american"
+      ]
+    },
+    {
       "id": "sopot-kradziez-bizuterii-2023",
       "place": "pl-sopot",
       "country": "PL",
@@ -20774,6 +20941,33 @@
       ]
     },
     {
+      "id": "us-abduwali-muse-maersk-alabama-2009",
+      "place": "us-abduwali-muse-maersk-alabama-2009-city",
+      "country": "US",
+      "years": [
+        2009,
+        2011
+      ],
+      "title": "Uprowadzenie kapitana kontenerowca Maersk Alabama",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/nys/pressreleases/February11/museabduwalisentencingpr.pdf#page=1"
+      ]
+    },
+    {
+      "id": "us-adam-seymour-alaska-49-2023",
+      "place": "us-adam-seymour-alaska-49-2023-city",
+      "country": "US",
+      "years": [
+        2023
+      ],
+      "title": "Groźby i napaść podczas lotu Alaska Airlines 49",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ak/pr/washington-man-sentenced-interfering-flight-crew-anchorage-flight"
+      ]
+    },
+    {
       "id": "us-aldrich-ames-1994",
       "place": "us-aldrich-ames-1994-city",
       "country": "US",
@@ -20798,6 +20992,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/former-cia-officer-sentenced-10-years-prison-conspiracy-commit-espionage?os=os"
+      ]
+    },
+    {
+      "id": "us-alton-james-johnson-2019",
+      "place": "us-alton-james-johnson-2019-city",
+      "country": "US",
+      "years": [
+        2019,
+        2021
+      ],
+      "title": "Atak na dwie osoby z załogi samolotu do Albuquerque",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-nm/pr/california-man-sentenced-prison-flight-assault"
       ]
     },
     {
@@ -21072,6 +21280,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-mn/pr/feeding-our-future-ringleader-sentenced-500-months"
+      ]
+    },
+    {
+      "id": "us-francisco-severo-torres-2023",
+      "place": "us-francisco-severo-torres-2023-city",
+      "country": "US",
+      "years": [
+        2023,
+        2025
+      ],
+      "title": "Próba otwarcia wyjścia awaryjnego podczas lotu do Bostonu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-ma/pr/man-who-attempted-stab-flight-attendant-and-open-airplane-door-mid-flight-sentenced"
       ]
     },
     {
@@ -21488,6 +21710,19 @@
       ]
     },
     {
+      "id": "us-richard-floyd-mccoy-1972",
+      "place": "us-richard-floyd-mccoy-1972-city",
+      "country": "US",
+      "years": [
+        1972
+      ],
+      "title": "Richard McCoy wyskoczył z samolotu z okupem",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr"
+      ]
+    },
+    {
       "id": "us-robert-hanssen-2001",
       "place": "us-robert-hanssen-2001-city",
       "country": "US",
@@ -21609,6 +21844,20 @@
       ]
     },
     {
+      "id": "us-sv-quest-salad-beyle-abrar-2011",
+      "place": "us-sv-quest-salad-beyle-abrar-2011-city",
+      "country": "US",
+      "years": [
+        2011,
+        2013
+      ],
+      "title": "Cztery osoby zamordowane na jachcie Quest",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edva/pr/three-somali-pirates-sentenced-life-prison-murder-four-americans-aboard-sv-quest"
+      ]
+    },
+    {
       "id": "us-tara-leigh-calico-1988",
       "place": "us-tara-leigh-calico-1988-city",
       "country": "US",
@@ -21633,6 +21882,35 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+      ]
+    },
+    {
+      "id": "us-uss-ashland-mohamed-farah-2010",
+      "place": "us-uss-ashland-mohamed-farah-2010-city",
+      "country": "US",
+      "years": [
+        2010,
+        2013,
+        2017
+      ],
+      "title": "Atak sześciu piratów na USS Ashland",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edva/pr/somali-pirate-sentenced-life-2010-attack-uss-ashland"
+      ]
+    },
+    {
+      "id": "us-uss-nicholas-hasan-2010",
+      "place": "us-uss-nicholas-hasan-2010-city",
+      "country": "US",
+      "years": [
+        2010,
+        2011
+      ],
+      "title": "Piraci pomylili USS Nicholas ze statkiem handlowym",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/vae/news/2011/03/20110314hasannr.html"
       ]
     },
     {

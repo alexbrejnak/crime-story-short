@@ -12699,3 +12699,606 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "us-abduwali-muse-maersk-alabama-2009-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork, Manhattan – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      40.714,
+      -74.002
+    ]
+  },
+  "us-sv-quest-salad-beyle-abrar-2011-city": {
+    "country": "US",
+    "name": {
+      "pl": "Norfolk, Wirginia – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      36.85,
+      -76.29
+    ]
+  },
+  "us-uss-nicholas-hasan-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Norfolk, Wirginia – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      36.851,
+      -76.288
+    ]
+  },
+  "us-uss-ashland-mohamed-farah-2010-city": {
+    "country": "US",
+    "name": {
+      "pl": "Norfolk, Wirginia – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      36.849,
+      -76.292
+    ]
+  },
+  "so-michael-scott-moore-2012-city": {
+    "country": "SO",
+    "name": {
+      "pl": "Okolice Galkayo (orientacyjnie)"
+    },
+    "center": [
+      6.77,
+      47.43
+    ]
+  },
+  "nl-samanyolu-aden-2009-city": {
+    "country": "NL",
+    "name": {
+      "pl": "Rotterdam – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      51.924,
+      4.478
+    ]
+  },
+  "cu-william-potts-piedmont-1984-city": {
+    "country": "CU",
+    "name": {
+      "pl": "Hawana – miejsce lądowania (orientacyjnie)"
+    },
+    "center": [
+      22.99,
+      -82.41
+    ]
+  },
+  "us-richard-floyd-mccoy-1972-city": {
+    "country": "US",
+    "name": {
+      "pl": "Provo, Utah (orientacyjnie)"
+    },
+    "center": [
+      40.234,
+      -111.659
+    ]
+  },
+  "in-verdi-lakshadweep-2011-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Mumbaj – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      18.94,
+      72.835
+    ]
+  },
+  "kr-samho-jewelry-arai-2011-city": {
+    "country": "KR",
+    "name": {
+      "pl": "Seul – Sąd Najwyższy (orientacyjnie)"
+    },
+    "center": [
+      37.493,
+      127.005
+    ]
+  },
+  "ch-air-afrique-hussein-hariri-1987-city": {
+    "country": "CH",
+    "name": {
+      "pl": "Genewa, lotnisko (orientacyjnie)"
+    },
+    "center": [
+      46.238,
+      6.109
+    ]
+  },
+  "cu-pan-am-281-pena-soltren-1968-city": {
+    "country": "CU",
+    "name": {
+      "pl": "Hawana – miejsce lądowania (orientacyjnie)"
+    },
+    "center": [
+      22.991,
+      -82.409
+    ]
+  },
+  "ph-trankini-haipe-1995-city": {
+    "country": "PH",
+    "name": {
+      "pl": "Lake Sebu, Mindanao (orientacyjnie)"
+    },
+    "center": [
+      6.224,
+      124.71
+    ]
+  },
+  "ht-joly-germine-400-mawozo-2021-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Rejon Croix-des-Bouquets (orientacyjnie)"
+    },
+    "center": [
+      18.576,
+      -72.226
+    ]
+  },
+  "co-farc-beltran-herrera-2003-city": {
+    "country": "CO",
+    "name": {
+      "pl": "Na północ od Florencii, Caquetá (orientacyjnie)"
+    },
+    "center": [
+      1.84,
+      -75.61
+    ]
+  },
+  "gb-ambreen-gul-waqas-malik-2008-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Hackney, Londyn (orientacyjnie)"
+    },
+    "center": [
+      51.545,
+      -0.055
+    ]
+  },
+  "gb-ajay-kaushal-burnley-2005-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Preston – miejsce procesu (orientacyjnie)"
+    },
+    "center": [
+      53.76,
+      -2.7
+    ]
+  },
+  "us-francisco-severo-torres-2023-city": {
+    "country": "US",
+    "name": {
+      "pl": "Boston, lotnisko Logan (orientacyjnie)"
+    },
+    "center": [
+      42.365,
+      -71.01
+    ]
+  },
+  "us-adam-seymour-alaska-49-2023-city": {
+    "country": "US",
+    "name": {
+      "pl": "Anchorage – cel lotu (orientacyjnie)"
+    },
+    "center": [
+      61.174,
+      -149.996
+    ]
+  },
+  "us-alton-james-johnson-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "Albuquerque – cel lotu (orientacyjnie)"
+    },
+    "center": [
+      35.04,
+      -106.61
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-abduwali-muse-maersk-alabama-2009",
+    "place": "us-abduwali-muse-maersk-alabama-2009-city",
+    "years": [
+      2009,
+      2011
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie kapitana kontenerowca Maersk Alabama",
+        "summary": "8 kwietnia 2009 r. piraci opanowali statek na Oceanie Indyjskim i wzięli kapitana jako zakładnika. Abduwali Muse przyznał się do winy. W 2011 r. sąd na Manhattanie skazał go na 405 miesięcy więzienia za udział w porwaniach trzech statków i przetrzymywanie zakładników."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/nys/pressreleases/February11/museabduwalisentencingpr.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-sv-quest-salad-beyle-abrar-2011",
+    "place": "us-sv-quest-salad-beyle-abrar-2011-city",
+    "years": [
+      2011,
+      2013
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Cztery osoby zamordowane na jachcie Quest",
+        "summary": "18 lutego 2011 r. napastnicy weszli na jacht, gdy czworo Amerykanów spało. Chcieli uprowadzić ich do Somalii dla okupu. Podczas negocjacji zakładnicy zginęli. W 2013 r. w Norfolk na dożywocie skazano trzech piratów, wśród nich Ahmeda Muse Salada, pseudonim Afmagalo."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edva/pr/three-somali-pirates-sentenced-life-prison-murder-four-americans-aboard-sv-quest"
+    ]
+  },
+  {
+    "id": "us-uss-nicholas-hasan-2010",
+    "place": "us-uss-nicholas-hasan-2010-city",
+    "years": [
+      2010,
+      2011
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Piraci pomylili USS Nicholas ze statkiem handlowym",
+        "summary": "1 kwietnia 2010 r. uzbrojeni napastnicy zaatakowali amerykański okręt. Ława przysięgłych uznała pięciu Somalijczyków, w tym Mohammeda Modina Hasana, za winnych piractwa i innych przestępstw. W marcu 2011 r. w Norfolk każdy otrzymał dożywocie i dodatkowe 80 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/vae/news/2011/03/20110314hasannr.html"
+    ]
+  },
+  {
+    "id": "us-uss-ashland-mohamed-farah-2010",
+    "place": "us-uss-ashland-mohamed-farah-2010-city",
+    "years": [
+      2010,
+      2013,
+      2017
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak sześciu piratów na USS Ashland",
+        "summary": "10 kwietnia 2010 r. Mohamed Farah i pięciu wspólników zaatakowali okręt amerykańskiej marynarki wojennej. W lutym 2013 r. ława przysięgłych uznała Faraha za winnego. W kwietniu 2017 r. sąd w Norfolk wymierzył mu dożywocie i dodatkowe dziesięć lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edva/pr/somali-pirate-sentenced-life-2010-attack-uss-ashland"
+    ]
+  },
+  {
+    "id": "so-michael-scott-moore-2012",
+    "place": "so-michael-scott-moore-2012-city",
+    "years": [
+      2012,
+      2024
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "977 dni w niewoli. Porwanie Michaela Scotta Moore’a",
+        "summary": "Amerykański dziennikarz badał piractwo w Somalii. 21 stycznia 2012 r. uzbrojeni napastnicy wyciągnęli go z samochodu pod Galkayo. Przez część niewoli przebywał na uprowadzonym kutrze Naham III. W 2024 r. Abdi Yusuf Hassan i Mohamed Tahlil Mohamed dostali po 30 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/two-somali-pirates-sentenced-30-years-each-prison-armed-hostage-taking-american"
+    ]
+  },
+  {
+    "id": "nl-samanyolu-aden-2009",
+    "place": "nl-samanyolu-aden-2009-city",
+    "years": [
+      2009,
+      2010
+    ],
+    "category": "robbery",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Próba porwania statku Samanyolu w Zatoce Adeńskiej",
+        "summary": "W styczniu 2009 r. turecka załoga odparła atak za pomocą rac. Duńscy żołnierze zatrzymali pięciu napastników. W czerwcu 2010 r. sąd w Rotterdamie skazał każdego z nich na pięć lat więzienia za rozbój na morzu."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2010/jun/17/somali-pirates-jailed-netherlands"
+    ]
+  },
+  {
+    "id": "cu-william-potts-piedmont-1984",
+    "place": "cu-william-potts-piedmont-1984-city",
+    "years": [
+      1984,
+      2014
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "William Potts zmusił pilota do lądowania na Kubie",
+        "summary": "W 1984 r. samolot Piedmont Airlines zbliżał się do Miami, gdy pasażer zagroził wysadzeniem maszyny. Pilot skierował ją do Hawany. William Potts, znany też jako William Freeman i Lieutenant Spartacus, spędził w kubańskim więzieniu około 13 lat. W 2014 r. w USA usłyszał wyrok 20 lat za uprowadzenie."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdfl/pr/us-citizen-sentenced-20-years-prison-1984-hijacking-case"
+    ]
+  },
+  {
+    "id": "us-richard-floyd-mccoy-1972",
+    "place": "us-richard-floyd-mccoy-1972-city",
+    "years": [
+      1972
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Richard McCoy wyskoczył z samolotu z okupem",
+        "summary": "W 1972 r. porywacz samolotu United Airlines wyskoczył ze spadochronem nad stanem Utah. W domu Richarda Floyda McCoya w Provo agenci znaleźli sprzęt spadochronowy, maszynę do pisania i 499 970 dolarów. Sąd skazał go na 45 lat więzienia."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/richard-floyd-mccoy-jr"
+    ]
+  },
+  {
+    "id": "in-verdi-lakshadweep-2011",
+    "place": "in-verdi-lakshadweep-2011-city",
+    "years": [
+      2011,
+      2017
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Sygnał ze statku Verdi i proces piętnastu piratów",
+        "summary": "28 stycznia 2011 r. załoga statku Verdi zgłosiła próbę ataku na południe od archipelagu Lakszadiwy. W 2017 r. sąd w Mumbaju skazał 15 mężczyzn na siedem lat więzienia każdego m.in. za uprowadzenie i usiłowanie zabójstwa. Uniewinnił ich od zarzutu porwania dla okupu."
+      }
+    },
+    "source": [
+      "The Indian Express",
+      "https://indianexpress.com/article/cities/mumbai/15-somali-pirates-get-7-year-prison-term-4779767/"
+    ]
+  },
+  {
+    "id": "kr-samho-jewelry-arai-2011",
+    "place": "kr-samho-jewelry-arai-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie statku Samho Jewelry i postrzelenie kapitana",
+        "summary": "Mahomed Arai strzelił do kapitana Seoka Hae-kyuna. Kapitan przeżył. W grudniu 2011 r. południowokoreański Sąd Najwyższy utrzymał dożywocie dla Araia za rozbój na morzu i usiłowanie zabójstwa. Czterech pozostałych skazanych otrzymało od 12 do 15 lat więzienia."
+      }
+    },
+    "source": [
+      "The Korea Times",
+      "https://www.koreatimes.co.kr/southkorea/20111222/supreme-court-confirms-life-sentence-for-somali-pirate-1"
+    ]
+  },
+  {
+    "id": "ch-air-afrique-hussein-hariri-1987",
+    "place": "ch-air-afrique-hussein-hariri-1987-city",
+    "years": [
+      1987,
+      1989
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć pasażera porwanego samolotu Air Afrique",
+        "summary": "W 1987 r. Hussein Hariri przejął kontrolę nad samolotem lecącym z Brazzaville do Paryża. Podczas postoju w Genewie zastrzelił 28-letniego Francuza. W 1989 r. za zabójstwo pasażera i ciężkie zranienie członkini załogi został skazany na dożywocie."
+      }
+    },
+    "source": [
+      "SWI swissinfo.ch",
+      "https://www.swissinfo.ch/eng/demographics/hijacker-on-the-run-from-swiss-prison/2920682"
+    ]
+  },
+  {
+    "id": "cu-pan-am-281-pena-soltren-1968",
+    "place": "cu-pan-am-281-pena-soltren-1968-city",
+    "years": [
+      1968,
+      2011
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Lot Pan Am 281. Zamiast do San Juan samolot trafił do Hawany",
+        "summary": "24 listopada 1968 r. trzej uzbrojeni mężczyźni zmusili załogę do zmiany kursu. Luis Armando Peña Soltren przez niemal 41 lat pozostawał poza zasięgiem amerykańskiego wymiaru sprawiedliwości. W styczniu 2011 r. został skazany na 15 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/nys/pressreleases/January11/penasoltrenluisarmandosentencingprpdf.pdf#page=1"
+    ]
+  },
+  {
+    "id": "ph-trankini-haipe-1995",
+    "place": "ph-trankini-haipe-1995-city",
+    "years": [
+      1995,
+      2010
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Szesnastu zakładników w pobliżu wodospadu Trankini",
+        "summary": "27 grudnia 1995 r. członkowie grupy Abu Sayyaf uprowadzili 16 osób, w tym sześcioro dzieci. Cztery osoby zwolnili, żeby zebrały okup. Madhatta Asagal Haipe przyznał się do udziału w porwaniu. W grudniu 2010 r. amerykański sąd skazał go na 23 lata więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/founding-member-abu-sayyaf-group-sentenced-23-years-prison-1995-hostage-taking-involving-us"
+    ]
+  },
+  {
+    "id": "ht-joly-germine-400-mawozo-2021",
+    "place": "ht-joly-germine-400-mawozo-2021-city",
+    "years": [
+      2021,
+      2025
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Gang 400 Mawozo uprowadził grupę misjonarzy na Haiti",
+        "summary": "16 października 2021 r. uzbrojeni ludzie zatrzymali grupę wracającą z domu dziecka. Wśród 17 zakładników było pięcioro dzieci. W grudniu 2025 r. sąd w Waszyngtonie skazał przywódcę gangu Joly’ego Germine’a na dożywocie za udział w porwaniu."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-dc/pr/king-violent-haitian-gang-sentenced-life-prison-hostage-taking-16-american-christian"
+    ]
+  },
+  {
+    "id": "co-farc-beltran-herrera-2003",
+    "place": "co-farc-beltran-herrera-2003-city",
+    "years": [
+      2003,
+      2008,
+      2014
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ponad pięć lat w niewoli FARC po awaryjnym lądowaniu",
+        "summary": "13 lutego 2003 r. po awaryjnym lądowaniu w Kolumbii partyzanci zabili dwie osoby. Marc Gonsalves, Thomas Howes i Keith Stansell odzyskali wolność w lipcu 2008 r. Alexander Beltrán Herrera, znany jako Rodrigo Pirinolo, odpowiadał przez pewien czas za pilnowanie zakładników. W 2014 r. został skazany na 27 lat więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-dc/pr/member-farc-terrorist-organization-sentenced-27-years-prison"
+    ]
+  },
+  {
+    "id": "gb-ambreen-gul-waqas-malik-2008",
+    "place": "gb-ambreen-gul-waqas-malik-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie byłego szefa w londyńskim Hackney",
+        "summary": "Po zwolnieniu z pracy Ambreen Gul zwabiła byłego szefa do mieszkania. Waqas Malik został pobity i zmuszony do telefonowania do żony w sprawie okupu. W czerwcu 2008 r. sąd skazał Gul na dziesięć lat więzienia."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2008/jun/24/ukcrime"
+    ]
+  },
+  {
+    "id": "gb-ajay-kaushal-burnley-2005",
+    "place": "gb-ajay-kaushal-burnley-2005-city",
+    "years": [
+      2005,
+      2009
+    ],
+    "category": "kidnapping",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Porwanie przedsiębiorcy z Burnley i okup w wysokości 100 tys. funtów",
+        "summary": "Ajay Kaushal uciekł z Wielkiej Brytanii przed procesem. W styczniu 2005 r. sąd w Preston pod jego nieobecność skazał go na 15 lat więzienia za porwanie. Cztery lata później został zatrzymany w indyjskim stanie Goa."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2009/oct/27/ajay-kaushal-lancashire-kidnap-arrested"
+    ]
+  },
+  {
+    "id": "us-francisco-severo-torres-2023",
+    "place": "us-francisco-severo-torres-2023-city",
+    "years": [
+      2023,
+      2025
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Próba otwarcia wyjścia awaryjnego podczas lotu do Bostonu",
+        "summary": "Francisco Severo Torres próbował otworzyć drzwi samolotu i zaatakować członka załogi złamaną metalową łyżką. Zatrzymano go na lotnisku Logan. W lipcu 2025 r. sąd wymierzył mu karę równą około 26 miesiącom już spędzonym w więzieniu i pięć lat nadzoru z zakazem lotów komercyjnych."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ma/pr/man-who-attempted-stab-flight-attendant-and-open-airplane-door-mid-flight-sentenced"
+    ]
+  },
+  {
+    "id": "us-adam-seymour-alaska-49-2023",
+    "place": "us-adam-seymour-alaska-49-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Groźby i napaść podczas lotu Alaska Airlines 49",
+        "summary": "W kwietniu 2023 r. w samolocie z Seattle do Anchorage Adam Seymour napastował pasażerkę, innemu podróżnemu groził śmiercią, a kolejnego zaatakował. W grudniu za utrudnianie pracy załodze sąd orzekł rok aresztu domowego i dwa lata nadzoru."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-ak/pr/washington-man-sentenced-interfering-flight-crew-anchorage-flight"
+    ]
+  },
+  {
+    "id": "us-alton-james-johnson-2019",
+    "place": "us-alton-james-johnson-2019-city",
+    "years": [
+      2019,
+      2021
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na dwie osoby z załogi samolotu do Albuquerque",
+        "summary": "23 grudnia 2019 r. podczas lotu z San Diego Alton James Johnson dotykał stewardesy mimo jej sprzeciwu. Gdy druga osoba z załogi zainterweniowała, chwycił ją mocno za ramię. Przyznał się do winy. W maju 2021 r. został skazany na sześć miesięcy więzienia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-nm/pr/california-man-sentenced-prison-flight-assault"
+    ]
+  }
+]);
