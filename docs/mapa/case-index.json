@@ -1,5 +1,5 @@
 {
-  "count": 1898,
+  "count": 1902,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -6730,6 +6730,19 @@
       ]
     },
     {
+      "id": "gb-josephine-pandit-2026",
+      "place": "gb-ealing-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć Josephine Pandit",
+      "source": [
+        "Metropolitan Police",
+        "https://news.met.police.uk/news/woman-due-in-court-following-ealing-murder-516299"
+      ]
+    },
+    {
       "id": "gb-julie-finley-1994",
       "place": "gb-julie-finley-1994-city",
       "country": "GB",
@@ -7035,6 +7048,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+      ]
+    },
+    {
+      "id": "gb-thomas-oduro-2026",
+      "place": "gb-tottenham-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Zabójstwo Thomasa Oduro",
+      "source": [
+        "Metropolitan Police",
+        "https://news.met.police.uk/news/man-due-in-court-charged-with-the-murder-of-thomas-oduro-516308"
       ]
     },
     {
@@ -21105,6 +21131,20 @@
       ]
     },
     {
+      "id": "us-brian-thompson-2024",
+      "place": "us-manhattan-midtown-2024-city",
+      "country": "US",
+      "years": [
+        2024,
+        2026
+      ],
+      "title": "Zabójstwo Briana Thompsona",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/luigi-mangione-pleads-guilty-connection-his-murder-united-healthcare-ceo-brian"
+      ]
+    },
+    {
       "id": "us-brianna-maitland-2004",
       "place": "us-brianna-maitland-2004-city",
       "country": "US",
@@ -21466,6 +21506,19 @@
       "source": [
         "Honolulu Police Department",
         "https://www.honolulupd.org/information/cold-cases/page/4/"
+      ]
+    },
+    {
+      "id": "us-jacky-liang-2026",
+      "place": "us-brooklyn-2026-city",
+      "country": "US",
+      "years": [
+        2026
+      ],
+      "title": "Śmiertelne pobicie Jie Cai Lianga",
+      "source": [
+        "Brooklyn District Attorney",
+        "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
       ]
     },
     {

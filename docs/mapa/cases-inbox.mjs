@@ -13302,3 +13302,162 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Aktualizacja 20 grudnia 2026 – potwierdzone sprawy i miejsca orientacyjne
+Object.assign(inboxPlaces, {
+  "us-manhattan-midtown-2024-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork – Manhattan",
+      "en": "New York – Manhattan"
+    },
+    "center": [
+      40.754,
+      -73.984
+    ]
+  },
+  "gb-tottenham-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn – Tottenham",
+      "en": "London – Tottenham"
+    },
+    "center": [
+      51.595,
+      -0.071
+    ]
+  },
+  "gb-ealing-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Londyn – Ealing",
+      "en": "London – Ealing"
+    },
+    "center": [
+      51.513,
+      -0.307
+    ]
+  },
+  "us-brooklyn-2026-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork – Brooklyn",
+      "en": "New York – Brooklyn"
+    },
+    "center": [
+      40.64,
+      -73.994
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-brian-thompson-2024",
+    "place": "us-manhattan-midtown-2024-city",
+    "years": [
+      2024,
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Briana Thompsona",
+        "summary": "4 grudnia 2024 r. w Nowym Jorku zginął Brian Thompson, prezes UnitedHealthcare. W sierpniu 2026 r. Luigi Mangione przyznał się do zarzutów federalnych. 18 grudnia sąd federalny skazał go na 35 lat i 5 miesięcy więzienia. Sprawa stanowa pozostaje w toku."
+      },
+      "en": {
+        "title": "Killing of Brian Thompson",
+        "summary": "UnitedHealthcare CEO Brian Thompson was killed in New York on 4 December 2024. Luigi Mangione pleaded guilty to federal charges in August 2026 and was sentenced to 35 years and five months on 18 December. A separate state case remains pending."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/luigi-mangione-pleads-guilty-connection-his-murder-united-healthcare-ceo-brian"
+    ],
+    "statusSource": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-jamie-mcdonald-sentencing-luigi-mangione"
+    ]
+  },
+  {
+    "id": "gb-thomas-oduro-2026",
+    "place": "gb-tottenham-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Thomasa Oduro",
+        "summary": "21-letni Thomas Oduro zginął 13 listopada 2026 r. w Tottenhamie. 17 grudnia podejrzany został wydany Wielkiej Brytanii przez Irlandię i usłyszał zarzut zabójstwa. Śledztwo trwa."
+      },
+      "en": {
+        "title": "Killing of Thomas Oduro",
+        "summary": "Thomas Oduro, 21, died in Tottenham on 13 November 2026. A suspect was extradited from Ireland on 17 December and charged with murder. The investigation continues."
+      }
+    },
+    "source": [
+      "Metropolitan Police",
+      "https://news.met.police.uk/news/man-due-in-court-charged-with-the-murder-of-thomas-oduro-516308"
+    ],
+    "statusSource": [
+      "Metropolitan Police",
+      "https://news.met.police.uk/news/five-arrests-made-in-connection-with-the-murder-of-thomas-oduro-515571"
+    ]
+  },
+  {
+    "id": "gb-josephine-pandit-2026",
+    "place": "gb-ealing-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć Josephine Pandit",
+        "summary": "90-letnia Josephine Pandit zmarła 9 grudnia 2026 r. w Ealing. Po sekcji zwłok policja postawiła 56-letniej kobiecie zarzut zabójstwa. Nie zapadł wyrok."
+      },
+      "en": {
+        "title": "Death of Josephine Pandit",
+        "summary": "Josephine Pandit, 90, died in Ealing on 9 December 2026. After a post-mortem examination police charged a 56-year-old woman with murder. The case is pending."
+      }
+    },
+    "source": [
+      "Metropolitan Police",
+      "https://news.met.police.uk/news/woman-due-in-court-following-ealing-murder-516299"
+    ],
+    "statusSource": [
+      "Metropolitan Police",
+      "https://news.met.police.uk/news/woman-arrested-following-death-of-90-year-old-in-ealing-516292"
+    ]
+  },
+  {
+    "id": "us-jacky-liang-2026",
+    "place": "us-brooklyn-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmiertelne pobicie Jie Cai Lianga",
+        "summary": "Jie Cai „Jacky” Liang został pobity 25 listopada 2026 r. w metrze w Brooklynie i zmarł 4 grudnia. Prokuratura poinformowała o postawieniu 17-latkowi zarzutów, w tym zabójstwa. Sprawa sądowa trwa."
+      },
+      "en": {
+        "title": "Fatal beating of Jie Cai Liang",
+        "summary": "Jie Cai “Jacky” Liang was assaulted on the Brooklyn subway on 25 November 2026 and died on 4 December. A 17-year-old was charged with murder and other offences. Proceedings are ongoing."
+      }
+    },
+    "source": [
+      "Brooklyn District Attorney",
+      "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+    ],
+    "statusSource": [
+      "Associated Press",
+      "https://apnews.com/article/9a58db442ec9fdb63732806414518516"
+    ]
+  }
+]);
