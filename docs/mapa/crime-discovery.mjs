@@ -1,4 +1,4 @@
-import {catalog} from './data.mjs?v=20261217-map0830';
+import {catalog} from './data.mjs?v=20261221-news-map';
 const root=document.getElementById('crime-discovery');
 if(root){
 const pl=o=>o?.pl||Object.values(o||{})[0]||{};
@@ -45,15 +45,96 @@ const dateParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',year:'
 let chosen=new Date(Date.UTC(Number(dateParts[2]),Number(dateParts[1])-1,Number(dateParts[0]),12));
 const events=[];
 for(const c of entries){const text=c.summary+' '+c.title;const re=/\b(\d{1,2})\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+(\d{4})\s*(?:r\.)?/gi;let m;while((m=re.exec(text))!==null){const d=Number(m[1]),mon=monthNum[m[2].toLowerCase()],year=Number(m[3]);if(d>=1&&d<=31&&new Date(Date.UTC(year,mon,d)).getUTCDate()===d)events.push({...c,day:d,month:mon,eventYear:year});}}
-function renderDay(){
-const d=chosen.getUTCDate(),m=chosen.getUTCMonth();dayLabel.textContent=d+' '+months[m];
-const found=events.filter(e=>e.day===d&&e.month===m).sort((a,b)=>a.eventYear-b.eventYear);
-if(!found.length){dayCard.innerHTML='<p class="day-empty">Na ten dzień nie mamy jeszcze spraw z potwierdzoną datą w opisach. Wybierz inny dzień strzałkami.</p>';return;}
-const c=found[0],years=new Date().getUTCFullYear()-c.eventYear;
-dayCard.innerHTML='<div class="day-visual" aria-hidden="true"><div class="day-paper"><span>ARCHIWUM</span><b>'+c.eventYear+'</b><div class="day-stamp">'+d+' '+months[m].toUpperCase()+'</div></div></div><div><div class="day-meta">'+safe(c.place.name?.pl||c.place.country)+' · '+safe(c.place.country)+' · '+(years>0?years+' lat temu':c.eventYear)+'</div><h3>'+safe(c.title)+'</h3><p>'+safe(c.summary.slice(0,320))+(c.summary.length>320?'…':'')+'</p><div class="day-bottom"><a class="text-action" href="'+link(c)+'">Czytaj więcej ↓</a><span>Źródło: '+safe(Array.isArray(c.source)?c.source[0]:'materiały sprawy')+'</span></div></div>';
-if(found.length>1){const extra=document.createElement('p');extra.style.marginTop='12px';extra.textContent='Inne sprawy z tego dnia: '+(found.length-1);dayCard.after(extra);extra.className='crime-extra-count';}document.querySelectorAll('.crime-extra-count').forEach((el,i)=>{if(i>0)el.remove();});
+const story=dayCard.querySelector('.day-copy');
+const empty=dayCard.querySelector('.day-empty');
+const nextEntry=empty.querySelector('button');
+const more=story.querySelector('[aria-controls="past-extra"]');
+const extra=story.querySelector('#past-extra');
+const plurals=new Intl.PluralRules('pl');
+function expand(on) {
+  extra.hidden=!on;
+  more.setAttribute('aria-expanded',String(on));
+  more.textContent=on?'Zwiń ↑':'Czytaj więcej ↓';
 }
-document.querySelectorAll('[data-day-shift]').forEach(b=>b.addEventListener('click',()=>{chosen.setUTCDate(chosen.getUTCDate()+Number(b.dataset.dayShift));document.querySelectorAll('.crime-extra-count').forEach(x=>x.remove());renderDay();}));
+more.addEventListener('click',()=>expand(extra.hidden));
+nextEntry.addEventListener('click',()=>{
+  chosen.setUTCDate(chosen.getUTCDate()+Number(nextEntry.dataset.offset));
+  renderDay();
+  more.focus({preventScroll:true});
+});
+
+function renderDay() {
+  const d=chosen.getUTCDate(),m=chosen.getUTCMonth();
+  dayLabel.textContent=d+' '+months[m];
+  dayLabel.dateTime=chosen.toISOString().slice(0,10);
+  const found=events.filter(e=>e.day===d&&e.month===m).sort((a,b)=>a.eventYear-b.eventYear);
+  const [c,...others]=found.filter((e,i)=>found.findIndex(x=>x.id===e.id)===i);
+  dayCard.querySelector('.day-loading').hidden=true;
+  dayCard.querySelector('.story').hidden=false;
+  expand(false);
+  story.hidden=!c;
+  empty.hidden=!!c;
+  dayCard.querySelector('#past-year').textContent=c?.eventYear ?? d;
+  const stamp=dayCard.querySelector('#past-stamp');
+  stamp.textContent=(c?dayLabel.textContent:months[m]).toLocaleUpperCase('pl');
+  stamp.setAttribute('font-size',stamp.textContent.length>11?'16':'21');
+  if(!c) {
+    empty.querySelector('h3').textContent=dayLabel.textContent;
+    nextEntry.hidden=true;
+    const next=new Date(chosen);
+    for(let offset=1; offset<=366; offset++) {
+      next.setUTCDate(next.getUTCDate()+1);
+      if(events.some(e=>e.day===next.getUTCDate() && e.month===next.getUTCMonth())) {
+        nextEntry.dataset.offset=offset;
+        nextEntry.textContent='Następny wpis · '+next.getUTCDate()+' '+months[next.getUTCMonth()]+' →';
+        nextEntry.hidden=false;
+        break;
+      }
+    }
+    return;
+  }
+  const years=Number(dateParts[2])-c.eventYear;
+  const unit={one:'rok',few:'lata',many:'lat'}[plurals.select(years)];
+  const country=catalog.countries[c.place.country]?.pl || c.place.country;
+  const place=c.place.name?.pl;
+  story.querySelector('.day-meta').textContent=[
+    place, country!==place && country, years>0?years+' '+unit+' temu':c.eventYear
+  ].filter(Boolean).join(' · ');
+  story.querySelector('h3').textContent=c.title;
+
+  // Dziel opis między zdaniami. Nie urywaj dat, inicjałów ani słów.
+  const text=c.summary.trim();
+  const cut=text.search(/(?<=\p{Ll}{2}[.!?])\s+(?=[\p{Lu}\d„])/u);
+  story.querySelector('.day-intro').textContent=cut>0?text.slice(0,cut):text;
+  extra.querySelector('p').textContent=cut>0?text.slice(cut).trim():'';
+  extra.querySelector('.day-map').href=link(c);
+  const related=extra.querySelector('.day-others');
+  related.replaceChildren();
+  if(others.length) {
+    related.textContent='Inne sprawy z tego dnia';
+    for(const entry of others) {
+      const a=document.createElement('a');
+      a.href=link(entry);
+      a.textContent=entry.eventYear+' · '+entry.title+' →';
+      related.append(a);
+    }
+  }
+  const source=story.querySelector('.day-source');
+  const [name,url]=Array.isArray(c.source)?c.source:[];
+  source.textContent='Źródło: ';
+  if(name && /^https?:\/\//i.test(url)) {
+    const a=document.createElement('a');
+    a.href=url;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+    a.textContent=name+' ↗';
+    source.append(a);
+  } else source.append(name||'materiały ze sprawy');
+}
+document.querySelectorAll('[data-day-shift]').forEach(button=>button.addEventListener('click',()=>{
+  chosen.setUTCDate(chosen.getUTCDate()+Number(button.dataset.dayShift));
+  renderDay();
+}));
 renderDay();
 const start=()=>{if(!window.L){setTimeout(start,350);return;}try{renderNear();}catch(error){console.error('Nearby map:',error);document.getElementById('crime-near-map').textContent='Nie udało się uruchomić podglądu. Odśwież stronę.';}};window.addEventListener('load',()=>setTimeout(start,1200),{once:true});if(document.readyState==='complete')setTimeout(start,1200);
 }
