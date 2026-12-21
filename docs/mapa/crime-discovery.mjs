@@ -2,42 +2,8 @@ import {catalog} from './data.mjs?v=20261221-news-map';
 const root=document.getElementById('crime-discovery');
 if(root){
 const pl=o=>o?.pl||Object.values(o||{})[0]||{};
-const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const entries=catalog.cases.map(c=>({id:c.id,place:catalog.places[c.place],title:pl(c.text)?.title||'',summary:pl(c.text)?.summary||'',years:c.years||[],source:c.source})).filter(c=>c.place?.center&&c.title);
 const link=c=>'./?sprawa='+encodeURIComponent(c.id);
-const places=Object.entries(catalog.places).filter(([,p])=>Array.isArray(p.center)&&p.name?.pl);
-const normalize=s=>String(s).toLocaleLowerCase('pl').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ł','l');
-const citySelect=document.getElementById('crime-city-select');
-const unique=new Map();
-for(const [id,p] of places){const key=normalize(p.name.pl)+'|'+p.country;if(!unique.has(key))unique.set(key,{id,...p});}
-const cities=[...unique.values()].sort((a,b)=>a.name.pl.localeCompare(b.name.pl,'pl'));
-for(const p of cities){const opt=document.createElement('option');opt.value=p.id;opt.textContent=p.name.pl+(p.country==='PL'?'':' · '+p.country);citySelect.append(opt);}
-const selected=cities.find(p=>normalize(p.name.pl)==='nowa sol')||cities.find(p=>normalize(p.name.pl)==='warszawa')||cities[0];
-if(selected)citySelect.value=selected.id;
-const rad=n=>n*Math.PI/180;
-const distance=(a,b)=>{const dl=rad(b[0]-a[0]),dn=rad(b[1]-a[1]);const h=Math.sin(dl/2)**2+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dn/2)**2;return 12742*Math.atan2(Math.sqrt(h),Math.sqrt(1-h));};
-let radius=50,map,circle,layer,nearby=[];
-const counter=document.getElementById('crime-near-count'),results=document.getElementById('crime-nearby-results');
-function renderNear(){
-const p=cities.find(x=>x.id===citySelect.value);if(!p)return;
-nearby=entries.map(c=>({...c,km:distance(p.center,c.place.center)})).filter(c=>c.km<=radius).sort((a,b)=>a.km-b.km);
-const grouped=new Map();
-for(const c of nearby){const key=c.place.center.join(',');if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(c);}
-counter.textContent=nearby.length+' spraw · '+grouped.size+' miejscowości';
-results.innerHTML='<ol>'+nearby.map(c=>'<li><a href="'+link(c)+'">'+safe(c.title)+'</a> <small> · '+Math.round(c.km)+' km · '+safe(c.place.name?.pl||'')+'</small></li>').join('')+'</ol>';
-if(!nearby.length)results.textContent='Brak spraw w wybranym promieniu. Zwiększ odległość.';
-if(!window.L){document.getElementById('crime-near-map').textContent='Podgląd mapy jest chwilowo niedostępny.';return;}
-if(!map){map=L.map('crime-near-map',{scrollWheelZoom:false,zoomControl:true,attributionControl:true});map.setView(p.center,Math.max(4,Math.min(12,Math.round(11-Math.log2(radius/10)))));L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);layer=L.layerGroup().addTo(map);}
-layer.clearLayers();if(circle)circle.remove();
-circle=L.circle(p.center,{radius:radius*1000,color:'#9bb8d7',weight:1.6,dashArray:'5 5',fillColor:'#6984a1',fillOpacity:.05}).addTo(map);
-const marker=(center,n,isCenter=false)=>L.marker(center,{icon:L.divIcon({className:'',html:'<div class="crime-pin'+(isCenter?' center':'')+'" style="width:29px;height:29px">'+n+'</div>',iconSize:[33,33],iconAnchor:[16,16]})}).addTo(layer);
-marker(p.center,grouped.get(p.center.join(','))?.length||0,true).bindPopup(safe(p.name.pl));
-for(const [key,cases] of grouped){if(key===p.center.join(','))continue;marker(cases[0].place.center,cases.length).bindPopup('<strong>'+safe(cases[0].place.name?.pl||'')+'</strong><p>'+cases.length+' spraw</p><a href="'+link(cases[0])+'">Zobacz sprawę</a>');}
-map.fitBounds(circle.getBounds(),{padding:[15,15],animate:false});setTimeout(()=>map.invalidateSize(),150);
-}
-citySelect.addEventListener('change',renderNear);
-document.querySelectorAll('#crime-discovery [data-radius]').forEach(button=>button.addEventListener('click',()=>{radius=Number(button.dataset.radius);document.querySelectorAll('#crime-discovery [data-radius]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));renderNear();}));
-document.getElementById('crime-show-results').addEventListener('click',()=>{const show=results.hidden;results.hidden=!show;document.getElementById('crime-show-results').textContent=show?'Ukryj sprawy ↑':'Pokaż sprawy ↓';});
 const months=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
 const monthNum={};months.forEach((m,i)=>monthNum[m]=i);
 const dayCard=document.getElementById('crime-day-card'),dayLabel=document.getElementById('crime-day-label');
@@ -123,5 +89,10 @@ function syncToday() {
 window.addEventListener('pageshow',syncToday);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden) syncToday();});
 syncToday();
-const start=()=>{if(!window.L){setTimeout(start,350);return;}try{renderNear();}catch(error){console.error('Nearby map:',error);document.getElementById('crime-near-map').textContent='Nie udało się uruchomić podglądu. Odśwież stronę.';}};window.addEventListener('load',()=>setTimeout(start,1200),{once:true});if(document.readyState==='complete')setTimeout(start,1200);
+import('./nearby.mjs?v=near-20261221')
+  .then(({initNearby})=>initNearby(catalog.places,entries,link))
+  .catch(error=>{
+    console.error('Mapa okolicy:',error);
+    document.getElementById('crime-near-count').textContent='Nie udało się wczytać mapy okolicy. Odśwież stronę.';
+  });
 }
