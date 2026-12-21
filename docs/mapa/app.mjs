@@ -1,5 +1,5 @@
 import {newsTranslation} from './news-i18n.mjs?v=20261221-news-map';
-import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=3';
+import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=redakcja-21';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
 import { catalog } from './data.mjs?v=css-20261221-7';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
@@ -409,7 +409,7 @@ function groupIcon(cluster) {
   const caseCount = children.reduce((total, marker) => total + marker.options.caseCount, 0);
   const hasEpisode = children.some(marker => marker.options.hasEpisode);
   const recent = children.reduce((mask, marker) => mask | marker.options.recent, 0);
-  const size = caseCount >= 100 ? 50 : caseCount >= 10 ? 42 : 36;
+  const size = (caseCount >= 100 ? 50 : caseCount >= 10 ? 42 : 36) - (map.getSize().x < 430 ? 6 : 0);
   const badge = markerBadge(caseCount, hasEpisode);
   const label = hasEpisode ? ' · grupa spraw z odcinkiem CSS' : ' · grupa spraw';
   badge.append(node('span', label + ringText[recent] + ' · przybliż mapę', 'group-label'));
@@ -540,7 +540,15 @@ function render() {
   const n = results.length, m = new Set(results.map(e => e.location.country)).size;
   const counts = {en:['cases','countries and territories'],fr:['affaires','pays et territoires'],de:['Fälle','Länder und Gebiete'],es:['casos','países y territorios'],ru:['дел','стран и территорий'],zh:['起案件','个国家和地区'],ja:['件','の国・地域']};
   const labels = counts[uiLanguage()];
-  byId('tally').textContent = labels ? n+' '+labels[0]+' · '+m+' '+labels[1] : n + ' ' + plural(n,'sprawa','sprawy','spraw') + ' · ' + m + ' ' + plural(m,'państwo lub terytorium','państwa i terytoria','państw i terytoriów');
+  const units = labels || [plural(n,'sprawa','sprawy','spraw'),plural(m,'państwo lub terytorium','państwa i terytoria','państw i terytoriów')];
+  const format = new Intl.NumberFormat(uiLanguage(), {useGrouping: 'always'});
+  byId('tally').replaceChildren(...[n,m].map((value,i) => {
+    const stat = document.createElement('span');
+    const number = document.createElement('strong');
+    number.textContent = format.format(value);
+    stat.append(number,' '+units[i]);
+    return stat;
+  }));
   const active = [country,region,category,year,status].filter(el=>el.value).length
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
@@ -590,7 +598,7 @@ if (leaflet) {
   tileLayer.on('tileload', () => { mapStatus.hidden = true; });
   markers = (leaflet.markerClusterGroup?.({
     iconCreateFunction: groupIcon,
-    maxClusterRadius: zoom => zoom === 0 ? 54 : zoom <= 3 ? 85 : 55,
+    maxClusterRadius: zoom => zoom === 0 ? 54 : zoom === 1 ? 56 : zoom <= 3 ? 85 : 55,
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
   language.addEventListener('input', () => renderMarkers(displayedCases));
@@ -698,3 +706,27 @@ function scheduleExpiry() {
   if (next) expiryTimer = setTimeout(()=>{ render(); scheduleExpiry(); }, Math.min(next-now+50,2147483647));
 }
 scheduleExpiry();
+
+// Keep the navigation underline in step with the section being read.
+const navLinks = [...document.querySelectorAll('.map-masthead nav a')];
+for (const link of navLinks) {
+  // Resolve anchors on the current document, including its filters and version.
+  link.href = location.pathname + location.search + link.hash;
+}
+function markSection() {
+  const active = navLinks.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= innerHeight * .35).at(-1) || navLinks[0];
+  for (const link of navLinks) {
+    if (link === active) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll',markSection,{passive:true});
+markSection();
+
+const compactSearch = matchMedia('(max-width: 470px)');
+function updateSearchHint() {
+  query.placeholder = translate(compactSearch.matches ? 'Szukaj' : 'Sprawa, miejsce, nazwisko');
+}
+compactSearch.addEventListener('change', updateSearchHint);
+document.addEventListener('css-ui-language',updateSearchHint);
+updateSearchHint();
