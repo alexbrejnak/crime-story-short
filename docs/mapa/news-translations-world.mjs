@@ -122,3 +122,36 @@ Object.assign(translations, {
     ]
   }
 });
+
+Object.assign(translations, {
+  "nz-roadblock-auckland-2026": {
+    "en": [
+      "Auckland police arrest 14 in alleged bank impersonation scam",
+      "Police say callers posed as bank fraud investigators. They identified 40 victims who lost about NZ$237,000 in total."
+    ],
+    "fr": [
+      "Auckland. 14 arrestations pour une fraude présumée au faux conseiller bancaire",
+      "Selon la police, les appelants se faisaient passer pour des agents antifraude d’une banque. Les 40 victimes ont perdu environ 237 000 dollars néo-zélandais."
+    ],
+    "de": [
+      "Auckland. 14 Festnahmen wegen mutmaßlichen Telefonbetrugs",
+      "Laut Polizei gaben sich Anrufer als Mitarbeiter der Betrugsabteilung einer Bank aus. 40 Betroffene verloren insgesamt rund 237.000 Neuseeland-Dollar."
+    ],
+    "es": [
+      "Auckland. 14 detenidos por presunta estafa telefónica",
+      "Según la policía, quienes llamaban se hacían pasar por agentes antifraude de un banco. Las 40 víctimas perdieron unos 237.000 dólares neozelandeses en total."
+    ],
+    "ru": [
+      "В Окленде задержали 14 человек по делу о телефонном мошенничестве",
+      "По данным полиции, звонившие представлялись сотрудниками службы безопасности банка. 40 потерпевших лишились в общей сложности около 237 тысяч новозеландских долларов."
+    ],
+    "zh": [
+      "奥克兰警方拘捕14名涉嫌冒充银行职员行骗的人员",
+      "警方表示，来电者冒充银行反欺诈部门职员。40名受害人共损失约23.7万新西兰元。"
+    ],
+    "ja": [
+      "オークランドで銀行員を装う電話詐欺の疑い、14人を逮捕",
+      "警察によると、電話の相手は銀行の不正対策担当者を名乗った。被害者は40人で、被害総額は約23万7000ニュージーランドドル。"
+    ]
+  }
+});
