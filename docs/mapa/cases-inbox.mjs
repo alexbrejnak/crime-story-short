@@ -13461,3 +13461,723 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "pl-zmigrod-nauczycielka-2026-city": {
+    "country": "PL",
+    "region": "PL-02",
+    "name": {
+      "pl": "Żmigród (orientacyjnie)"
+    },
+    "center": [
+      51.47,
+      16.905
+    ]
+  },
+  "pl-ozimek-hurtownia-2026-city": {
+    "country": "PL",
+    "region": "PL-16",
+    "name": {
+      "pl": "Gmina Ozimek (orientacyjnie)"
+    },
+    "center": [
+      50.68,
+      18.21
+    ]
+  },
+  "pl-opole-falszywi-policjanci-2023-city": {
+    "country": "PL",
+    "region": "PL-16",
+    "name": {
+      "pl": "Opole (orientacyjnie)"
+    },
+    "center": [
+      50.675,
+      17.921
+    ]
+  },
+  "pl-sliwniki-pozar-2025-city": {
+    "country": "PL",
+    "region": "PL-30",
+    "name": {
+      "pl": "Śliwniki, powiat ostrowski (orientacyjnie)"
+    },
+    "center": [
+      51.68848,
+      17.99117
+    ]
+  },
+  "pl-wroclaw-53-zarzuty-2026-city": {
+    "country": "PL",
+    "region": "PL-02",
+    "name": {
+      "pl": "Wrocław, Stare Miasto (orientacyjnie)"
+    },
+    "center": [
+      51.11,
+      17.032
+    ]
+  },
+  "nz-roadblock-auckland-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Papakura, Auckland – miejsce zatrzymania (orientacyjnie)"
+    },
+    "center": [
+      -37.064,
+      174.943
+    ]
+  },
+  "nz-nelson-killer-beez-bear-2023-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Nelson (orientacyjnie)"
+    },
+    "center": [
+      -41.27,
+      173.284
+    ]
+  },
+  "vn-michael-sestak-wizy-2013-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Ho Chi Minh (orientacyjnie)"
+    },
+    "center": [
+      10.78,
+      106.7
+    ]
+  },
+  "jm-david-rainsberger-2009-city": {
+    "country": "JM",
+    "name": {
+      "pl": "Kingston (orientacyjnie)"
+    },
+    "center": [
+      17.998,
+      -76.79
+    ]
+  },
+  "do-luis-santos-wizy-2018-city": {
+    "country": "DO",
+    "name": {
+      "pl": "Santo Domingo (orientacyjnie)"
+    },
+    "center": [
+      18.48,
+      -69.94
+    ]
+  },
+  "ht-jean-saint-joy-2003-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Port-au-Prince (orientacyjnie)"
+    },
+    "center": [
+      18.55,
+      -72.31
+    ]
+  },
+  "af-patrick-boyd-bagram-2008-city": {
+    "country": "AF",
+    "name": {
+      "pl": "Bagram (orientacyjnie)"
+    },
+    "center": [
+      34.945,
+      69.266
+    ]
+  },
+  "kw-derrick-shoemake-2004-city": {
+    "country": "KW",
+    "name": {
+      "pl": "Camp Arifjan (orientacyjnie)"
+    },
+    "center": [
+      28.89,
+      48.18
+    ]
+  },
+  "dj-colas-djibouti-2021-city": {
+    "country": "DJ",
+    "name": {
+      "pl": "Dżibuti, rejon Camp Lemonnier (orientacyjnie)"
+    },
+    "center": [
+      11.547,
+      43.15
+    ]
+  },
+  "de-steven-potoski-1998-city": {
+    "country": "DE",
+    "name": {
+      "pl": "Garmisch-Partenkirchen (orientacyjnie)"
+    },
+    "center": [
+      47.49,
+      11.09
+    ]
+  },
+  "kr-tyrone-ellis-2005-city": {
+    "country": "KR",
+    "name": {
+      "pl": "Pyeongtaek, Camp Humphreys (orientacyjnie)"
+    },
+    "center": [
+      36.96,
+      127.03
+    ]
+  },
+  "mh-cary-yan-rongelap-2016-city": {
+    "country": "MH",
+    "name": {
+      "pl": "Atol Rongelap – obszar objęty projektem (orientacyjnie)"
+    },
+    "center": [
+      11.36,
+      166.89
+    ]
+  },
+  "ng-kbr-bonny-lng-2009-city": {
+    "country": "NG",
+    "name": {
+      "pl": "Wyspa Bonny (orientacyjnie)"
+    },
+    "center": [
+      4.43,
+      7.17
+    ]
+  },
+  "th-gerald-patricia-green-2009-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Bangkok (orientacyjnie)"
+    },
+    "center": [
+      13.756,
+      100.5
+    ]
+  },
+  "za-abb-eskom-kusile-2022-city": {
+    "country": "ZA",
+    "name": {
+      "pl": "Elektrownia Kusile, Mpumalanga (orientacyjnie)"
+    },
+    "center": [
+      -25.91,
+      28.92
+    ]
+  },
+  "id-marubeni-tarahan-2014-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Tarahan, Sumatra (orientacyjnie)"
+    },
+    "center": [
+      -5.521,
+      105.353
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pl-zmigrod-nauczycielka-2026",
+    "place": "pl-zmigrod-nauczycielka-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć nauczycielki w Żmigrodzie",
+        "summary": "W nocy z 18 na 19 grudnia w Żmigrodzie zginęła 45-letnia nauczycielka ze szkoły w Powidzku. Według prokuratury jej mąż przyznał się do zarzucanego mu zabójstwa. Śledczy wystąpili o tymczasowy areszt. Motyw pozostaje przedmiotem śledztwa."
+      },
+      "en": {
+        "title": "Death of a teacher in Żmigród",
+        "summary": "Prosecutors said the teacher’s husband admitted killing her. They requested pretrial detention. The investigation continues."
+      }
+    },
+    "source": [
+      "Polskie Radio 24",
+      "https://polskieradio24.pl/polska/zabojstwo-nauczycielki-w-zmigrodzie-maz-przyznal-sie-do-winy"
+    ]
+  },
+  {
+    "id": "pl-ozimek-hurtownia-2026",
+    "place": "pl-ozimek-hurtownia-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "robbery",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Włamanie do hurtowni budowlanej w gminie Ozimek",
+        "summary": "Z hurtowni zginęło 5 tys. zł. Koszt uszkodzenia okna przekroczył 2,5 tys. zł. Według policji 37-latek przyznał się do kradzieży z włamaniem i dwóch zarzutów posiadania narkotyków."
+      },
+      "en": {
+        "title": "Burglary at an Ozimek building supplier",
+        "summary": "Police said a 37-year-old admitted burglary and two drug possession charges. The business lost PLN 5,000 in cash."
+      }
+    },
+    "source": [
+      "Policja Opolska",
+      "https://opolska.policja.gov.pl/op/kwp-opole/aktualnosci/191543,Zatrzymany-37-latek-podejrzany-o-wlamanie-do-hurtownii-budowlanej-i-posiadanie-n.html"
+    ]
+  },
+  {
+    "id": "pl-opole-falszywi-policjanci-2023",
+    "place": "pl-opole-falszywi-policjanci-2023-city",
+    "years": [
+      2023,
+      2026
+    ],
+    "category": "fraud",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Osiem osób oskarżonych o oszustwa „na policjanta”",
+        "summary": "Prokuratura w Opolu powiązała osiem osób z 21 oszustwami z pierwszych czterech miesięcy 2023 r. Rozmówcy mieli podszywać się pod policjantów lub prokuratorów i przekonywać ofiary, że ich oszczędności są zagrożone. W grudniu 2026 r. prokuratura poinformowała o skierowaniu aktu oskarżenia do sądu."
+      },
+      "en": {
+        "title": "Eight indicted in police impersonation case",
+        "summary": "Prosecutors in Opole linked eight defendants to 21 alleged scams in 2023. Callers allegedly posed as police or prosecutors."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Opolu",
+      "https://www.gov.pl/web/po-opole/akt-oskarzenia-w-sprawie-oszustw-metoda-na-policjanta"
+    ]
+  },
+  {
+    "id": "pl-sliwniki-pozar-2025",
+    "place": "pl-sliwniki-pozar-2025-city",
+    "years": [
+      2025,
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Próba zabójstwa i pożar w Śliwnikach",
+        "summary": "7 października 2025 r. kobieta uciekła przed atakiem męża. Potem ogień objął dom, budynek gospodarczy i samochód. Sąd Okręgowy w Kaliszu skazał mężczyznę na 14 lat więzienia i zakazał mu zbliżania się do żony na mniej niż 100 metrów. Według komunikatu z 18 grudnia wyrok był nieprawomocny."
+      },
+      "en": {
+        "title": "Attempted murder and fire in Śliwniki",
+        "summary": "A court in Kalisz sentenced a man to 14 years for attempting to kill his wife and starting a fire. The judgment was subject to appeal."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
+      "https://www.gov.pl/web/po-ostrow-wielkopolski/14-lat-wiezienia-za-usilowanie-zabojstwa-zony-i-podpalenie-posesji"
+    ]
+  },
+  {
+    "id": "pl-wroclaw-53-zarzuty-2026",
+    "place": "pl-wroclaw-53-zarzuty-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "series",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "53 zarzuty w sprawie kradzieży we Wrocławiu",
+        "summary": "Policjanci ze Starego Miasta zatrzymali 33-latka. Zarzuty obejmują kradzieże, włamania i uszkodzenie mienia. Według policji firmy i osoby prywatne straciły ponad 110 tys. zł, a podejrzany przyznał się do zarzucanych czynów."
+      },
+      "en": {
+        "title": "53 charges in Wrocław theft investigation",
+        "summary": "Police reported losses exceeding PLN 110,000 and said a suspect admitted the alleged offences."
+      }
+    },
+    "source": [
+      "Policja we Wrocławiu",
+      "https://wroclaw.policja.gov.pl/dwr/aktualnosci/bieza/191346,53-zarzuty-za-serie-kradziezy-ponad-110-tysiecy-zlotych-strat-Wroclawscy-krymina.html"
+    ]
+  },
+  {
+    "id": "nz-roadblock-auckland-2026",
+    "place": "nz-roadblock-auckland-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "fraud",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Operacja Roadblock. Telefony od fałszywych pracowników banku",
+        "summary": "Nowozelandzka policja powiązała 40 zgłoszeń z grupą, która miała podszywać się pod bankowy zespół do walki z oszustwami. Straty oszacowano na ok. 237 tys. dolarów nowozelandzkich. W Papakurze zatrzymano 29-latkę podejrzaną o kierowanie grupą. Trzynaście innych osób usłyszało zarzuty prania pieniędzy."
+      },
+      "en": {
+        "title": "Operation Roadblock in Auckland",
+        "summary": "Police reported 40 victims and 14 arrests in a suspected bank impersonation scam. Estimated losses were NZ$237,000."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/police-give-homegrown-phone-scam-wake-call?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "nz-nelson-killer-beez-bear-2023",
+    "place": "nz-nelson-killer-beez-bear-2023-city",
+    "years": [
+      2023,
+      2026
+    ],
+    "category": "series",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Operacja Bear i handel metamfetaminą na Wyspie Południowej",
+        "summary": "Od lipca 2023 r. policja badała działalność grupy Southern Swarm związanej z gangiem Killer Beez. Śledztwo objęło m.in. Nelson i Marlborough. 21 grudnia 2026 r. policja poinformowała o 20 skazaniach. Trzy osoby uznane za winne czekały jeszcze na wymiar kary."
+      },
+      "en": {
+        "title": "Operation Bear on the South Island",
+        "summary": "Police reported 20 convictions in an investigation into methamphetamine supply. Three defendants were still awaiting sentencing."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/killer-beez-feel-sting-operation-bear-delivers-57-years-behind-bars?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "vn-michael-sestak-wizy-2013",
+    "place": "vn-michael-sestak-wizy-2013-city",
+    "years": [
+      2013,
+      2015
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ponad trzy miliony dolarów za wizy w Ho Chi Minh",
+        "summary": "Michael T. Sestak wykorzystywał stanowisko w amerykańskim konsulacie, by w zamian za łapówki rozpatrywać wnioski wizowe. Zatrzymano go w maju 2013 r. W 2015 r. sąd skazał go na 64 miesiące więzienia."
+      },
+      "en": {
+        "title": "Visa bribery in Ho Chi Minh City",
+        "summary": "Former consular officer Michael Sestak was sentenced to 64 months in prison for accepting more than $3 million in bribes."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-dc/pr/former-us-consulate-official-sentenced-64-months-prison-receiving-over-3-million-bribes"
+    ]
+  },
+  {
+    "id": "jm-david-rainsberger-2009",
+    "place": "jm-david-rainsberger-2009-city",
+    "years": [
+      2009,
+      2011,
+      2013
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Dwa zegarki za pomoc w sprawie wizy w Kingston",
+        "summary": "David J. Rainsberger pracował w ambasadzie USA na Jamajce. Za pomoc w sprawie wizowej przyjął od muzyka m.in. dwa luksusowe zegarki. W 2013 r. za przyjęcie niedozwolonych korzyści i podanie nieprawdy w ankiecie bezpieczeństwa został skazany na 366 dni więzienia."
+      },
+      "en": {
+        "title": "Gifts for visa assistance in Kingston",
+        "summary": "David Rainsberger received a 366-day prison sentence for unlawful gratuities and false statements."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edva/pr/former-federal-law-enforcement-officer-sentenced-one-year-and-one-day-prison-receiving"
+    ]
+  },
+  {
+    "id": "do-luis-santos-wizy-2018",
+    "place": "do-luis-santos-wizy-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówka za rozpatrzenie wniosków wizowych w Santo Domingo",
+        "summary": "Luis Santos zapłacił 2381 dolarów urzędnikowi amerykańskiego konsulatu, by ten przychylnie rozpatrzył wnioski o wizy nieimigracyjne. W 2018 r. Santos przyznał się przed sądem federalnym w Trenton do przekupienia funkcjonariusza publicznego."
+      },
+      "en": {
+        "title": "Visa payments in Santo Domingo",
+        "summary": "Luis Santos pleaded guilty to bribing a US consular official over nonimmigrant visas."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-nj/pr/bergen-county-new-jersey-man-admits-bribing-state-department-employee"
+    ]
+  },
+  {
+    "id": "ht-jean-saint-joy-2003",
+    "place": "ht-jean-saint-joy-2003-city",
+    "years": [
+      2003,
+      2008,
+      2009
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ponad 800 tys. dolarów zniknęło z kasy ambasady na Haiti",
+        "summary": "Jean G. Saint-Joy, znany też jako Gary lub Garry Saint-Joy, pracował jako kasjer w ambasadzie USA w Port-au-Prince. Przyznał się do przywłaszczenia pieniędzy. W 2009 r. sąd skazał go na 18 miesięcy więzienia i nakazał zwrot skradzionej kwoty."
+      },
+      "en": {
+        "title": "Theft at the US Embassy in Haiti",
+        "summary": "Former cashier Jean Saint-Joy was sentenced to 18 months and ordered to repay more than $800,000."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-employee-us-embassy-haiti-sentenced-18-months-prison-theft-more-800000"
+    ]
+  },
+  {
+    "id": "af-patrick-boyd-bagram-2008",
+    "place": "af-patrick-boyd-bagram-2008-city",
+    "years": [
+      2008,
+      2011
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za kontrakty na lotnisku w Bagram",
+        "summary": "Patrick W. Boyd i jego wspólnicy uzgodnili z trzema wykonawcami, że każdy zapłaci 30 tys. dolarów za przyznanie kontraktu. Boyd przyznał się do winy w 2008 r. W 2011 r. otrzymał karę 40 miesięcy więzienia."
+      },
+      "en": {
+        "title": "Bribes for contracts at Bagram Airfield",
+        "summary": "Patrick Boyd pleaded guilty to bribery and conspiracy charges and received a 40-month prison term."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-us-air-force-master-sergeant-sentenced-40-months-prison-receiving-bribes-return-award"
+    ]
+  },
+  {
+    "id": "kw-derrick-shoemake-2004",
+    "place": "kw-derrick-shoemake-2004-city",
+    "years": [
+      2004,
+      2006,
+      2012
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ćwierć miliona dolarów łapówek za dostawy wody w Kuwejcie",
+        "summary": "Derrick L. Shoemake odpowiadał w Camp Arifjan za odbiór dostaw wody butelkowanej. Przyjął 250 tys. dolarów łapówek. W 2012 r. sąd skazał go na 41 miesięcy więzienia i orzekł zwrot pieniędzy oraz przepadek części środków."
+      },
+      "en": {
+        "title": "Bribes over bottled water contracts in Kuwait",
+        "summary": "Derrick Shoemake received a 41-month sentence for accepting $250,000 in bribes."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/retired-us-army-lieutenant-colonel-sentenced-41-months-prison-bribery-related-contracting"
+    ]
+  },
+  {
+    "id": "dj-colas-djibouti-2021",
+    "place": "dj-colas-djibouti-2021-city",
+    "years": [
+      2021
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Wyniki badań wody butelkowanej w dokumentacji betonu",
+        "summary": "Firma Colas Djibouti przyznała, że fałszowała wyniki badań betonu dla amerykańskiej marynarki. Zamiast analizy wody użytej w mieszance przedstawiła m.in. wyniki badania wody ze sklepu. W 2021 r. zgodziła się zapłacić łącznie ponad 12,5 mln dolarów."
+      },
+      "en": {
+        "title": "False concrete test results in Djibouti",
+        "summary": "Colas Djibouti admitted falsifying tests and agreed to pay more than $12.5 million."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdca/pr/us-navy-concrete-contractor-djibouti-admits-fraudulent-conduct-and-will-pay-more-125"
+    ]
+  },
+  {
+    "id": "de-steven-potoski-1998",
+    "place": "de-steven-potoski-1998-city",
+    "years": [
+      1998,
+      2005,
+      2006
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za zamówienia w ośrodku Edelweiss",
+        "summary": "Steven G. Potoski kierował zamówieniami w ośrodku wypoczynkowym amerykańskiej armii w Garmisch. W grudniu 2006 r. przyznał się do przyjmowania łapówek w zamian za kontrakty i do złożenia trzech fałszywych zeznań podatkowych."
+      },
+      "en": {
+        "title": "Bribery at the Edelweiss resort",
+        "summary": "Steven Potoski pleaded guilty to bribery and filing three false tax returns."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/opa/pr/2006/December/06_crm_811.html"
+    ]
+  },
+  {
+    "id": "kr-tyrone-ellis-2005",
+    "place": "kr-tyrone-ellis-2005-city",
+    "years": [
+      2005,
+      2006,
+      2011
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pieniądze z funduszu pomocy dla żołnierzy w Korei Południowej",
+        "summary": "Tyrone L. Ellis zatwierdzał zapomogi wyższe od potrzeb żołnierzy, a następnie nakłaniał ich do oddania mu części pieniędzy. W 2011 r. przyznał się do przywłaszczenia środków. Sąd skazał go na dziewięć miesięcy więzienia."
+      },
+      "en": {
+        "title": "Army relief funds diverted at Camp Humphreys",
+        "summary": "Tyrone Ellis was sentenced to nine months in prison for diverting aid intended for soldiers."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-department-defense-employee-sentenced-prison-stealing-financial-assistance-funds"
+    ]
+  },
+  {
+    "id": "mh-cary-yan-rongelap-2016",
+    "place": "mh-cary-yan-rongelap-2016-city",
+    "years": [
+      2016,
+      2020,
+      2023
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za specjalny status atolu Rongelap",
+        "summary": "Cary Yan płacił przedstawicielom władz Wysp Marshalla za poparcie projektu utworzenia na atolu regionu ze znaczną autonomią. Projekt miał służyć jego interesom gospodarczym. W maju 2023 r. Yan został skazany w USA na trzy lata i sześć miesięcy więzienia."
+      },
+      "en": {
+        "title": "Bribes over a proposed special region on Rongelap",
+        "summary": "Cary Yan received a 42-month sentence for bribing Marshall Islands officials to support the proposal."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/former-head-non-governmental-organization-sentenced-bribing-officials-republic-marshall"
+    ]
+  },
+  {
+    "id": "ng-kbr-bonny-lng-2009",
+    "place": "ng-kbr-bonny-lng-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kontrakty na instalacje gazowe na wyspie Bonny",
+        "summary": "Firma Kellogg Brown & Root przyznała się do udziału w procederze przekupywania nigeryjskich urzędników. Stawką były kontrakty na budowę instalacji do skraplania gazu warte ponad 6 mld dolarów. W 2009 r. spółka zgodziła się na 402 mln dolarów grzywny."
+      },
+      "en": {
+        "title": "Bonny Island gas contracts",
+        "summary": "KBR pleaded guilty over bribes paid to win Nigerian gas contracts and agreed to a $402 million criminal fine."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/kellogg-brown-root-llc-pleads-guilty-foreign-bribery-charges-and-agrees-pay-402-million"
+    ]
+  },
+  {
+    "id": "th-gerald-patricia-green-2009",
+    "place": "th-gerald-patricia-green-2009-city",
+    "years": [
+      2009
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za organizację festiwalu filmowego w Bangkoku",
+        "summary": "Gerald i Patricia Green zabiegali o kontrakty na organizację międzynarodowego festiwalu filmowego w Bangkoku. W 2009 r. amerykańska ława przysięgłych uznała ich za winnych m.in. przekupstwa i prania pieniędzy."
+      },
+      "en": {
+        "title": "Bangkok film festival bribery",
+        "summary": "A US jury convicted Gerald and Patricia Green of bribery and money laundering in a case involving festival contracts."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/film-executive-and-spouse-found-guilty-paying-bribes-senior-thai-tourism-official-obtain"
+    ]
+  },
+  {
+    "id": "za-abb-eskom-kusile-2022",
+    "place": "za-abb-eskom-kusile-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Korupcja przy kontraktach na budowę elektrowni Kusile",
+        "summary": "W sprawie kontraktów z południowoafrykańską firmą energetyczną Eskom śledczy ustalili, że łapówki miały zapewnić dostęp do poufnych informacji. W 2022 r. dwie spółki zależne ABB przyznały się do zmowy w celu naruszenia amerykańskich przepisów antykorupcyjnych."
+      },
+      "en": {
+        "title": "Kusile power station contracts",
+        "summary": "Two ABB subsidiaries pleaded guilty to conspiracy in a South African power contract bribery case."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/abb-agrees-pay-over-315-million-resolve-coordinated-global-foreign-bribery-case"
+    ]
+  },
+  {
+    "id": "id-marubeni-tarahan-2014",
+    "place": "id-marubeni-tarahan-2014-city",
+    "years": [
+      2014
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za kontrakt energetyczny Tarahan",
+        "summary": "Żeby zdobyć kontrakt wart 118 mln dolarów, przedstawiciele Marubeni i ich partnerzy przekupywali m.in. indonezyjskiego parlamentarzystę. W 2014 r. japońska spółka przyznała się do winy. Amerykański sąd wymierzył jej 88 mln dolarów grzywny."
+      },
+      "en": {
+        "title": "Tarahan power project bribery",
+        "summary": "Marubeni pleaded guilty and was fined $88 million for bribery connected with a power project in Indonesia."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/marubeni-corporation-sentenced-foreign-bribery-violations"
+    ]
+  }
+]);
