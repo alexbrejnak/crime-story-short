@@ -1,3 +1,4 @@
+import { cssPlaces, cssCases, cssEpisodes } from './cases-css.mjs?v=css-20261221-7';
 import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261221-news-map';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
@@ -293,6 +294,7 @@ export const catalog = {
     ...polishPlaces,
     ...newsPlaces,
     ...internationalPlaces,
+    ...cssPlaces,
     'pl-bilgoraj': { country: 'PL', region: 'PL-06', name: { pl: 'Biłgoraj' }, center: [50.54, 22.72] },
     'pl-czestochowa': { country: 'PL', region: 'PL-24', name: { pl: 'Częstochowa' }, center: [50.81, 19.12] },
     'pl-chorzow': { country: 'PL', region: 'PL-24', name: { pl: 'Chorzów' }, center: [50.30, 18.95] },
@@ -328,7 +330,11 @@ export const catalog = {
     ...haitiCases,
     ...newsCases,
     ...polishCases,
-    ...internationalCases,
+    ...internationalCases.map(entry => {
+      const episode = cssEpisodes[entry.id];
+      return episode && !entry.episode ? {...entry, episode} : entry;
+    }),
+    ...cssCases,
     {
       id: 'cyklop', place: 'pl-katowice', category: 'series', years: [2023],
       status: "resolved",
