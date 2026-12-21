@@ -43,12 +43,7 @@
 }
 #crime-history svg {display:block;flex-shrink:0}
 #crime-history h2 svg {color:#ff706c;width:21px;height:21px}
-#crime-history .day-nav {display:flex;align-items:center;gap:3px;margin-left:auto}
-#crime-history .day-nav button {
-  display:grid;place-items:center;width:34px;min-height:34px;padding:0;
-  border:1px solid var(--archive-line);background:#141b23;border-radius:7px;
-}
-#crime-history .date {min-width:95px;font-size:14px;font-weight:600;text-align:center;white-space:nowrap}
+#crime-history .date {font-size:14px;font-weight:600;white-space:nowrap;color:#cbd6df}
 #crime-history .day-card {margin-top:17px;border-block:1px solid var(--archive-line);padding:19px 0 23px}
 #crime-history .story {
   display:grid;grid-template-columns:min(30%,255px) minmax(0,1fr);
@@ -93,9 +88,8 @@
   #crime-history .paper {float:left;width:92px;height:96px;margin:0 14px 10px 0}
   #crime-history p {clear:both;font-size:14px}
   #crime-history .day-meta {font-size:10px}
-  #crime-history .day-nav {margin:0;width:100%;justify-content:space-between}
+  #crime-history .date {margin-left:30px}
 }
 @media(pointer:coarse){
-  #crime-history .day-nav button {width:44px;min-height:44px}
   #crime-history .day-bottom button, #crime-history .day-map {min-height:44px}
 }

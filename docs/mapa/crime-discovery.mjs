@@ -41,13 +41,11 @@ document.getElementById('crime-show-results').addEventListener('click',()=>{cons
 const months=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
 const monthNum={};months.forEach((m,i)=>monthNum[m]=i);
 const dayCard=document.getElementById('crime-day-card'),dayLabel=document.getElementById('crime-day-label');
-const dateParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('/');
-let chosen=new Date(Date.UTC(Number(dateParts[2]),Number(dateParts[1])-1,Number(dateParts[0]),12));
+const warsawDate=new Intl.DateTimeFormat('pl-PL',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'});
 const events=[];
 for(const c of entries){const text=c.summary+' '+c.title;const re=/\b(\d{1,2})\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+(\d{4})\s*(?:r\.)?/gi;let m;while((m=re.exec(text))!==null){const d=Number(m[1]),mon=monthNum[m[2].toLowerCase()],year=Number(m[3]);if(d>=1&&d<=31&&new Date(Date.UTC(year,mon,d)).getUTCDate()===d)events.push({...c,day:d,month:mon,eventYear:year});}}
 const story=dayCard.querySelector('.day-copy');
 const empty=dayCard.querySelector('.day-empty');
-const nextEntry=empty.querySelector('button');
 const more=story.querySelector('[aria-controls="past-extra"]');
 const extra=story.querySelector('#past-extra');
 const plurals=new Intl.PluralRules('pl');
@@ -57,16 +55,13 @@ function expand(on) {
   more.textContent=on?'Zwiń ↑':'Czytaj więcej ↓';
 }
 more.addEventListener('click',()=>expand(extra.hidden));
-nextEntry.addEventListener('click',()=>{
-  chosen.setUTCDate(chosen.getUTCDate()+Number(nextEntry.dataset.offset));
-  renderDay();
-  more.focus({preventScroll:true});
-});
-
-function renderDay() {
-  const d=chosen.getUTCDate(),m=chosen.getUTCMonth();
+function renderToday(now) {
+  const parts=Object.fromEntries(warsawDate.formatToParts(now).map(p=>[p.type,p.value]));
+  const today=[parts.year,parts.month,parts.day].join('-');
+  if(dayLabel.dateTime===today) return;
+  const year=Number(parts.year),m=Number(parts.month)-1,d=Number(parts.day);
   dayLabel.textContent=d+' '+months[m];
-  dayLabel.dateTime=chosen.toISOString().slice(0,10);
+  dayLabel.dateTime=today;
   const found=events.filter(e=>e.day===d&&e.month===m).sort((a,b)=>a.eventYear-b.eventYear);
   const [c,...others]=found.filter((e,i)=>found.findIndex(x=>x.id===e.id)===i);
   dayCard.querySelector('.day-loading').hidden=true;
@@ -78,22 +73,8 @@ function renderDay() {
   const stamp=dayCard.querySelector('#past-stamp');
   stamp.textContent=(c?dayLabel.textContent:months[m]).toLocaleUpperCase('pl');
   stamp.setAttribute('font-size',stamp.textContent.length>11?'16':'21');
-  if(!c) {
-    empty.querySelector('h3').textContent=dayLabel.textContent;
-    nextEntry.hidden=true;
-    const next=new Date(chosen);
-    for(let offset=1; offset<=366; offset++) {
-      next.setUTCDate(next.getUTCDate()+1);
-      if(events.some(e=>e.day===next.getUTCDate() && e.month===next.getUTCMonth())) {
-        nextEntry.dataset.offset=offset;
-        nextEntry.textContent='Następny wpis · '+next.getUTCDate()+' '+months[next.getUTCMonth()]+' →';
-        nextEntry.hidden=false;
-        break;
-      }
-    }
-    return;
-  }
-  const years=Number(dateParts[2])-c.eventYear;
+  if(!c) return;
+  const years=year-c.eventYear;
   const unit={one:'rok',few:'lata',many:'lat'}[plurals.select(years)];
   const country=catalog.countries[c.place.country]?.pl || c.place.country;
   const place=c.place.name?.pl;
@@ -131,10 +112,16 @@ function renderDay() {
     source.append(a);
   } else source.append(name||'materiały ze sprawy');
 }
-document.querySelectorAll('[data-day-shift]').forEach(button=>button.addEventListener('click',()=>{
-  chosen.setUTCDate(chosen.getUTCDate()+Number(button.dataset.dayShift));
-  renderDay();
-}));
-renderDay();
+// W Warszawie północ wypada o pełnej godzinie UTC zarówno zimą, jak i latem.
+let dateTimer;
+function syncToday() {
+  clearTimeout(dateTimer);
+  const now=Date.now(),hour=3600000;
+  renderToday(now);
+  dateTimer=setTimeout(syncToday,hour-now%hour+50);
+}
+window.addEventListener('pageshow',syncToday);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden) syncToday();});
+syncToday();
 const start=()=>{if(!window.L){setTimeout(start,350);return;}try{renderNear();}catch(error){console.error('Nearby map:',error);document.getElementById('crime-near-map').textContent='Nie udało się uruchomić podglądu. Odśwież stronę.';}};window.addEventListener('load',()=>setTimeout(start,1200),{once:true});if(document.readyState==='complete')setTimeout(start,1200);
 }
