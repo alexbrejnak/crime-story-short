@@ -1,5 +1,5 @@
 {
-  "count": 1923,
+  "count": 1928,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -8731,6 +8731,33 @@
       ]
     },
     {
+      "id": "int-5X4ddeiPVXI",
+      "place": "us-mineola",
+      "country": "US",
+      "years": [
+        1993,
+        1994
+      ],
+      "title": "Joel Rifkin i zabójstwo Tiffany Bresciani",
+      "source": [
+        "Associated Press w „Los Angeles Times” – proces w Mineoli i werdykt ławy przysięgłych",
+        "https://www.latimes.com/archives/la-xpm-1994-05-10-mn-55924-story.html"
+      ]
+    },
+    {
+      "id": "int-6nBRf2362m4",
+      "place": "mx-san-francisco-del-rincon",
+      "country": "MX",
+      "years": [
+        1964
+      ],
+      "title": "Las Poquianchis – sprawa sióstr González Valenzuela",
+      "source": [
+        "UNAM – przebieg procesu i wyroki (PDF)",
+        "https://transgresionycrimen.historicas.unam.mx/sites/default/files/2025-03/CJ015_CapLibro_Bailon_Vasquez_Caso_Las_Poquianchis.pdf#page=18"
+      ]
+    },
+    {
       "id": "int-6ny4-i3W5QA",
       "place": "gb-salford",
       "country": "GB",
@@ -8874,6 +8901,20 @@
       "source": [
         "The Day – wyrok sądu w Żytomierzu",
         "https://old.day.kyiv.ua/en/article/day-after-day/what-will-president-do"
+      ]
+    },
+    {
+      "id": "int-cIxqce3-RJE",
+      "place": "us-elmore-city",
+      "country": "US",
+      "years": [
+        2012,
+        2017
+      ],
+      "title": "Zabójstwo Brandona Durana",
+      "source": [
+        "KOCO – okoliczności zabójstwa i odnalezienia szczątków",
+        "https://www.koco.com/article/jury-selection-set-for-oklahoma-man-in-fatal-shooting/4298963"
       ]
     },
     {
@@ -9265,6 +9306,19 @@
       ]
     },
     {
+      "id": "int-MCrqECiMg4k",
+      "place": "ca-burnt-river",
+      "country": "CA",
+      "years": [
+        1989
+      ],
+      "title": "Dzieci z Mrowiska – przemoc w grupie Rocha Thériaulta",
+      "source": [
+        "Global News – ucieczka Gabrielle Lavallée",
+        "https://globalnews.ca/news/5168566/dark-poutine-podcast-recap-roch-theriault-ant-hill-kids/"
+      ]
+    },
+    {
       "id": "int-mHtHs8Q1Zfg",
       "place": "jp-amagasaki",
       "country": "JP",
@@ -9276,6 +9330,19 @@
       "source": [
         "Jiken DB – miejsca i orzeczenia",
         "https://jiken-db.com/en/cases/amagasaki-suspicious-deaths/"
+      ]
+    },
+    {
+      "id": "int-Mta_FhTkSO8",
+      "place": "gb-reading",
+      "country": "GB",
+      "years": [
+        1896
+      ],
+      "title": "Amelia Dyer i zabójstwa dzieci w Reading",
+      "source": [
+        "Reading Museum – śledztwo w Reading i wyrok w Old Bailey",
+        "https://collections.readingmuseum.org.uk/index.asp?filename=REDMG&hitsStart=1967&mwsquery=%7Bcollection%7D%3D%7Bhistory%7D&page=record"
       ]
     },
     {
