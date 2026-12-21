@@ -1,5 +1,5 @@
 {
-  "count": 1902,
+  "count": 1923,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -93,6 +93,20 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/malalai-maiwand/"
+      ]
+    },
+    {
+      "id": "af-patrick-boyd-bagram-2008",
+      "place": "af-patrick-boyd-bagram-2008-city",
+      "country": "AF",
+      "years": [
+        2008,
+        2011
+      ],
+      "title": "Łapówki za kontrakty na lotnisku w Bagram",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-us-air-force-master-sergeant-sentenced-40-months-prison-receiving-bribes-return-award"
       ]
     },
     {
@@ -4635,6 +4649,21 @@
       ]
     },
     {
+      "id": "de-steven-potoski-1998",
+      "place": "de-steven-potoski-1998-city",
+      "country": "DE",
+      "years": [
+        1998,
+        2005,
+        2006
+      ],
+      "title": "Łapówki za zamówienia w ośrodku Edelweiss",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/opa/pr/2006/December/06_crm_811.html"
+      ]
+    },
+    {
       "id": "de-weiden-robbery-1971",
       "place": "de-weiden-oberpfalz",
       "country": "DE",
@@ -4684,6 +4713,19 @@
       "source": [
         "Le Monde",
         "https://www.lemonde.fr/archives/article/1997/06/08/le-deces-a-djibouti-du-juge-borrel-demeure-mysterieux_3759528_1819218.html"
+      ]
+    },
+    {
+      "id": "dj-colas-djibouti-2021",
+      "place": "dj-colas-djibouti-2021-city",
+      "country": "DJ",
+      "years": [
+        2021
+      ],
+      "title": "Wyniki badań wody butelkowanej w dokumentacji betonu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdca/pr/us-navy-concrete-contractor-djibouti-admits-fraudulent-conduct-and-will-pay-more-125"
       ]
     },
     {
@@ -4749,6 +4791,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/jose-agustin-silvestre-de-los-santos/"
+      ]
+    },
+    {
+      "id": "do-luis-santos-wizy-2018",
+      "place": "do-luis-santos-wizy-2018-city",
+      "country": "DO",
+      "years": [
+        2018
+      ],
+      "title": "Łapówka za rozpatrzenie wniosków wizowych w Santo Domingo",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-nj/pr/bergen-county-new-jersey-man-admits-bribing-state-department-employee"
       ]
     },
     {
@@ -7973,6 +8028,21 @@
       ]
     },
     {
+      "id": "ht-jean-saint-joy-2003",
+      "place": "ht-jean-saint-joy-2003-city",
+      "country": "HT",
+      "years": [
+        2003,
+        2008,
+        2009
+      ],
+      "title": "Ponad 800 tys. dolarów zniknęło z kasy ambasady na Haiti",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-employee-us-embassy-haiti-sentenced-18-months-prison-theft-more-800000"
+      ]
+    },
+    {
       "id": "ht-joly-germine-400-mawozo-2021",
       "place": "ht-joly-germine-400-mawozo-2021-city",
       "country": "HT",
@@ -8140,6 +8210,19 @@
       "source": [
         "ABC News – ustalenia sądu w Dżakarcie",
         "https://www.abc.net.au/news/2016-10-27/cyanide-coffee-murder-jessica-wongso-found-guilty/7971498"
+      ]
+    },
+    {
+      "id": "id-marubeni-tarahan-2014",
+      "place": "id-marubeni-tarahan-2014-city",
+      "country": "ID",
+      "years": [
+        2014
+      ],
+      "title": "Łapówki za kontrakt energetyczny Tarahan",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/marubeni-corporation-sentenced-foreign-bribery-violations"
       ]
     },
     {
@@ -10034,6 +10117,21 @@
       ]
     },
     {
+      "id": "jm-david-rainsberger-2009",
+      "place": "jm-david-rainsberger-2009-city",
+      "country": "JM",
+      "years": [
+        2009,
+        2011,
+        2013
+      ],
+      "title": "Dwa zegarki za pomoc w sprawie wizy w Kingston",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edva/pr/former-federal-law-enforcement-officer-sentenced-one-year-and-one-day-prison-receiving"
+      ]
+    },
+    {
       "id": "jm-havendale-clive-williams-2011",
       "place": "jm-havendale",
       "country": "JM",
@@ -11557,6 +11655,21 @@
       ]
     },
     {
+      "id": "kr-tyrone-ellis-2005",
+      "place": "kr-tyrone-ellis-2005-city",
+      "country": "KR",
+      "years": [
+        2005,
+        2006,
+        2011
+      ],
+      "title": "Pieniądze z funduszu pomocy dla żołnierzy w Korei Południowej",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-department-defense-employee-sentenced-prison-stealing-financial-assistance-funds"
+      ]
+    },
+    {
       "id": "kradziez-gotowki-w-lodzkim-kantorze-w-2023-r",
       "place": "pl-lodz",
       "country": "PL",
@@ -11723,6 +11836,21 @@
       "source": [
         "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
         "https://www.gov.pl/web/po-ostrow-wielkopolski/zgodny-z-wnioskiem-prokuratora-wyrok-dla-41-letniej-mieszkanki-krotoszyna-oskarzonej-o-zabojstwo-partnera"
+      ]
+    },
+    {
+      "id": "kw-derrick-shoemake-2004",
+      "place": "kw-derrick-shoemake-2004-city",
+      "country": "KW",
+      "years": [
+        2004,
+        2006,
+        2012
+      ],
+      "title": "Ćwierć miliona dolarów łapówek za dostawy wody w Kuwejcie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/retired-us-army-lieutenant-colonel-sentenced-41-months-prison-bribery-related-contracting"
       ]
     },
     {
@@ -12688,6 +12816,21 @@
       ]
     },
     {
+      "id": "mh-cary-yan-rongelap-2016",
+      "place": "mh-cary-yan-rongelap-2016-city",
+      "country": "MH",
+      "years": [
+        2016,
+        2020,
+        2023
+      ],
+      "title": "Łapówki za specjalny status atolu Rongelap",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/former-head-non-governmental-organization-sentenced-bribing-officials-republic-marshall"
+      ]
+    },
+    {
       "id": "mh-chinmei-wang-2016",
       "place": "mh-chinmei-wang-2016-city",
       "country": "MH",
@@ -13558,6 +13701,19 @@
       ]
     },
     {
+      "id": "ng-kbr-bonny-lng-2009",
+      "place": "ng-kbr-bonny-lng-2009-city",
+      "country": "NG",
+      "years": [
+        2009
+      ],
+      "title": "Kontrakty na instalacje gazowe na wyspie Bonny",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/kellogg-brown-root-llc-pleads-guilty-foreign-bribery-charges-and-agrees-pay-402-million"
+      ]
+    },
+    {
       "id": "ng-lagos-kudirat-abiola-1996",
       "place": "ng-lagos",
       "country": "NG",
@@ -14085,6 +14241,20 @@
       ]
     },
     {
+      "id": "nz-nelson-killer-beez-bear-2023",
+      "place": "nz-nelson-killer-beez-bear-2023-city",
+      "country": "NZ",
+      "years": [
+        2023,
+        2026
+      ],
+      "title": "Operacja Bear i handel metamfetaminą na Wyspie Południowej",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/killer-beez-feel-sting-operation-bear-delivers-57-years-behind-bars?cmax=&cmin=&search="
+      ]
+    },
+    {
       "id": "nz-richard-brosnan-2022",
       "place": "nz-richard-brosnan-2022-city",
       "country": "NZ",
@@ -14096,6 +14266,19 @@
       "source": [
         "Department of Conservation",
         "https://www.doc.govt.nz/news/media-releases/2023-media-releases/geckos-returned-to-wild-as-court-case-culminates/"
+      ]
+    },
+    {
+      "id": "nz-roadblock-auckland-2026",
+      "place": "nz-roadblock-auckland-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Operacja Roadblock. Telefony od fałszywych pracowników banku",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/police-give-homegrown-phone-scam-wake-call?cmax=&cmin=&search="
       ]
     },
     {
@@ -15184,6 +15367,73 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
+      ]
+    },
+    {
+      "id": "pl-opole-falszywi-policjanci-2023",
+      "place": "pl-opole-falszywi-policjanci-2023-city",
+      "country": "PL",
+      "years": [
+        2023,
+        2026
+      ],
+      "title": "Osiem osób oskarżonych o oszustwa „na policjanta”",
+      "source": [
+        "Prokuratura Okręgowa w Opolu",
+        "https://www.gov.pl/web/po-opole/akt-oskarzenia-w-sprawie-oszustw-metoda-na-policjanta"
+      ]
+    },
+    {
+      "id": "pl-ozimek-hurtownia-2026",
+      "place": "pl-ozimek-hurtownia-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Włamanie do hurtowni budowlanej w gminie Ozimek",
+      "source": [
+        "Policja Opolska",
+        "https://opolska.policja.gov.pl/op/kwp-opole/aktualnosci/191543,Zatrzymany-37-latek-podejrzany-o-wlamanie-do-hurtownii-budowlanej-i-posiadanie-n.html"
+      ]
+    },
+    {
+      "id": "pl-sliwniki-pozar-2025",
+      "place": "pl-sliwniki-pozar-2025-city",
+      "country": "PL",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Próba zabójstwa i pożar w Śliwnikach",
+      "source": [
+        "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
+        "https://www.gov.pl/web/po-ostrow-wielkopolski/14-lat-wiezienia-za-usilowanie-zabojstwa-zony-i-podpalenie-posesji"
+      ]
+    },
+    {
+      "id": "pl-wroclaw-53-zarzuty-2026",
+      "place": "pl-wroclaw-53-zarzuty-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "53 zarzuty w sprawie kradzieży we Wrocławiu",
+      "source": [
+        "Policja we Wrocławiu",
+        "https://wroclaw.policja.gov.pl/dwr/aktualnosci/bieza/191346,53-zarzuty-za-serie-kradziezy-ponad-110-tysiecy-zlotych-strat-Wroclawscy-krymina.html"
+      ]
+    },
+    {
+      "id": "pl-zmigrod-nauczycielka-2026",
+      "place": "pl-zmigrod-nauczycielka-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć nauczycielki w Żmigrodzie",
+      "source": [
+        "Polskie Radio 24",
+        "https://polskieradio24.pl/polska/zabojstwo-nauczycielki-w-zmigrodzie-maz-przyznal-sie-do-winy"
       ]
     },
     {
@@ -20179,6 +20429,19 @@
       ]
     },
     {
+      "id": "th-gerald-patricia-green-2009",
+      "place": "th-gerald-patricia-green-2009-city",
+      "country": "TH",
+      "years": [
+        2009
+      ],
+      "title": "Łapówki za organizację festiwalu filmowego w Bangkoku",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/film-executive-and-spouse-found-guilty-paying-bribes-senior-thai-tourism-official-obtain"
+      ]
+    },
+    {
       "id": "thomas-rung",
       "place": "de-thomas-rung",
       "country": "DE",
@@ -22620,6 +22883,20 @@
       ]
     },
     {
+      "id": "vn-michael-sestak-wizy-2013",
+      "place": "vn-michael-sestak-wizy-2013-city",
+      "country": "VN",
+      "years": [
+        2013,
+        2015
+      ],
+      "title": "Ponad trzy miliony dolarów za wizy w Ho Chi Minh",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-dc/pr/former-us-consulate-official-sentenced-64-months-prison-receiving-over-3-million-bribes"
+      ]
+    },
+    {
       "id": "vu-may-stalin-wotlenaq-2021",
       "place": "vu-may-stalin-wotlenaq-2021-city",
       "country": "VU",
@@ -22949,6 +23226,19 @@
       "source": [
         "Korea JoongAng Daily",
         "https://www.koreajoongangdaily.com/korea/court-sentences-serial-killer-to-death/10993110"
+      ]
+    },
+    {
+      "id": "za-abb-eskom-kusile-2022",
+      "place": "za-abb-eskom-kusile-2022-city",
+      "country": "ZA",
+      "years": [
+        2022
+      ],
+      "title": "Korupcja przy kontraktach na budowę elektrowni Kusile",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/abb-agrees-pay-over-315-million-resolve-coordinated-global-foreign-bribery-case"
       ]
     },
     {
