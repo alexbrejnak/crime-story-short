@@ -62,3 +62,36 @@ Object.assign(translations, {
     ]
   }
 });
+
+Object.assign(translations, {
+  "pl-zmigrod-nauczycielka-2026": {
+    "en": [
+      "Teacher killed in Żmigród. Prosecutors seek pretrial detention",
+      "Prosecutors say the husband of the 45-year-old teacher admitted killing her. The court is due to consider the request on 21 December."
+    ],
+    "fr": [
+      "Enseignante tuée à Żmigród. Le parquet demande la détention provisoire",
+      "Selon le parquet, le mari de l’enseignante de 45 ans a reconnu l’avoir tuée. Le tribunal doit examiner la demande le 21 décembre."
+    ],
+    "de": [
+      "Lehrerin in Żmigród getötet. Staatsanwaltschaft beantragt Untersuchungshaft",
+      "Laut Staatsanwaltschaft gestand der Ehemann, die 45-jährige Lehrerin getötet zu haben. Das Gericht soll den Antrag am 21. Dezember prüfen."
+    ],
+    "es": [
+      "Muerte de una profesora en Żmigród. La fiscalía pide prisión provisional",
+      "Según la fiscalía, el marido de la profesora de 45 años admitió haberla matado. El tribunal prevé examinar la solicitud el 21 de diciembre."
+    ],
+    "ru": [
+      "Убийство учительницы в Жмигруде. Прокуратура просит об аресте",
+      "По данным прокуратуры, муж 45-летней учительницы признался в её убийстве. Суд должен рассмотреть ходатайство 21 декабря."
+    ],
+    "zh": [
+      "日米格鲁德教师遇害，检方申请羁押嫌疑人",
+      "据检方称，45岁女教师的丈夫承认杀害了她。法院定于12月21日审议羁押申请。"
+    ],
+    "ja": [
+      "ジュミグルトの教師殺害事件で検察が勾留を請求",
+      "検察によると、45歳の教師の夫は妻を殺害したと認めた。裁判所は12月21日に請求を審理する予定。"
+    ]
+  }
+});
