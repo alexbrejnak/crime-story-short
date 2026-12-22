@@ -51,7 +51,8 @@ html[lang=pl] .intro h1::first-letter { text-transform:uppercase }
 .map-controls:has(+ .explorer .map-unavailable) :is(.settings,.map-views) { display:none }
 .explorer { border-radius:0 0 18px 18px }
 .map-stage { border:0 }
-#map { height:clamp(370px,39vw,625px) }
+/* Native 2:1 atlas proportions fill the desktop map without cropping the poles. */
+#map { height:auto; aspect-ratio:2 / 1 }
 #map .leaflet-control-zoom { margin:0 16px 18px 0 }
 .map-footer { padding:3px 18px 5px; border:0; font-size:.8rem }
 .key { width:100% }
