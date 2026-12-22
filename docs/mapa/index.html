@@ -223,42 +223,6 @@
       <button id="older-news" type="button" aria-controls="news-list" hidden>Pokaż starsze wiadomości ↓</button>
       <a class="archive-link" href="./wiadomosci.html">Zobacz archiwum wiadomości</a>
     </section>
-<section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne">
-  <section class="discovery-panel" id="crime-nearby" aria-label="Zbrodnie w Twojej okolicy">
-  <div class="bar">
-   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg><span data-accent-title="Zbrodnie w Twojej okolicy">Zbrodnie w Twojej <span class="section-accent">okolicy</span></span></h2>
-   <button id="near-clear" class="action" type="button" hidden>Wyczyść wybór ×</button>
-  </div>
-  <p id="near-welcome">Sprawdź, jakie sprawy kryminalne wydarzyły się w Twojej okolicy.</p>
-  <div class="near-controls">
-   <button type="button" id="near-locate" aria-describedby="near-privacy" disabled>
-    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-    <span>Użyj mojej lokalizacji</span>
-   </button>
-   <span class="near-or">lub</span>
-   <div class="citybox"><select id="crime-city-select" aria-label="Wybierz miejscowość" disabled><option value="">Wybierz miejscowość</option></select></div>
-   <div class="ranges"><span>Promień</span><div class="segments" role="group" aria-label="Promień wyszukiwania"><button type="button" data-radius="10" aria-pressed="false">10 km</button><button type="button" data-radius="25" aria-pressed="false">25 km</button><button type="button" data-radius="50" aria-pressed="true">50 km</button><button type="button" data-radius="100" aria-pressed="false">100 km</button></div></div>
-  </div>
-  <p id="near-privacy" class="sub">Odległości obliczamy na Twoim urządzeniu. Zapamiętujemy tylko miejscowość wybraną z listy.</p>
-  <p id="near-country-hint" class="sub" hidden></p>
-  <p id="near-status" role="status" aria-live="polite"></p>
-  <div class="chart" id="crime-near-map" data-view="country">
-   <canvas role="img" aria-label="Mapa miejscowości z archiwum"></canvas>
-   <div class="pins"></div>
-   <div class="maplabel" id="crime-near-count" aria-live="polite">Ładowanie spraw…</div>
-   <div class="geo">
-    <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> ·
-    <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a><span id="near-credits"> · <a href="https://github.com/ppatrzyk/polska-geojson" target="_blank" rel="noopener">P. Patrzyk</a></span>
-   </div>
-  </div>
-  <div class="base">
-   <span class="sub">Widok kraju. Wybierz miejscowość lub użyj lokalizacji, aby zobaczyć sprawy w okolicy.</span>
-   <button id="crime-show-results" class="action" type="button" aria-expanded="false" aria-controls="crime-nearby-results">Pokaż sprawy ↓</button>
-  </div>
-  <div id="crime-nearby-results" class="results" hidden></div>
-  </section>
-
-</section>
   <section id="crime-week" aria-labelledby="crime-week-title">
     <style>
       #crime-week{margin:34px auto;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:#14181e;color:#f2f2f2}
@@ -481,6 +445,42 @@
     </div>
     <p class="films-note">Dostępność zależy od kraju i może się zmieniać. Plakaty: JustWatch, AlloCiné i Crime+Investigation Polsat.</p>
   </section>
+<section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne">
+  <section class="discovery-panel" id="crime-nearby" aria-label="Zbrodnie w Twojej okolicy">
+  <div class="bar">
+   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg><span data-accent-title="Zbrodnie w Twojej okolicy">Zbrodnie w Twojej <span class="section-accent">okolicy</span></span></h2>
+   <button id="near-clear" class="action" type="button" hidden>Wyczyść wybór ×</button>
+  </div>
+  <p id="near-welcome">Sprawdź, jakie sprawy kryminalne wydarzyły się w Twojej okolicy.</p>
+  <div class="near-controls">
+   <button type="button" id="near-locate" aria-describedby="near-privacy" disabled>
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    <span>Użyj mojej lokalizacji</span>
+   </button>
+   <span class="near-or">lub</span>
+   <div class="citybox"><select id="crime-city-select" aria-label="Wybierz miejscowość" disabled><option value="">Wybierz miejscowość</option></select></div>
+   <div class="ranges"><span>Promień</span><div class="segments" role="group" aria-label="Promień wyszukiwania"><button type="button" data-radius="10" aria-pressed="false">10 km</button><button type="button" data-radius="25" aria-pressed="false">25 km</button><button type="button" data-radius="50" aria-pressed="true">50 km</button><button type="button" data-radius="100" aria-pressed="false">100 km</button></div></div>
+  </div>
+  <p id="near-privacy" class="sub">Odległości obliczamy na Twoim urządzeniu. Zapamiętujemy tylko miejscowość wybraną z listy.</p>
+  <p id="near-country-hint" class="sub" hidden></p>
+  <p id="near-status" role="status" aria-live="polite"></p>
+  <div class="chart" id="crime-near-map" data-view="country">
+   <canvas role="img" aria-label="Mapa miejscowości z archiwum"></canvas>
+   <div class="pins"></div>
+   <div class="maplabel" id="crime-near-count" aria-live="polite">Ładowanie spraw…</div>
+   <div class="geo">
+    <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> ·
+    <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a><span id="near-credits"> · <a href="https://github.com/ppatrzyk/polska-geojson" target="_blank" rel="noopener">P. Patrzyk</a></span>
+   </div>
+  </div>
+  <div class="base">
+   <span class="sub">Widok kraju. Wybierz miejscowość lub użyj lokalizacji, aby zobaczyć sprawy w okolicy.</span>
+   <button id="crime-show-results" class="action" type="button" aria-expanded="false" aria-controls="crime-nearby-results">Pokaż sprawy ↓</button>
+  </div>
+  <div id="crime-nearby-results" class="results" hidden></div>
+  </section>
+
+</section>
   </main>
   <button id="back-to-top" type="button" aria-label="Wróć na górę strony" title="Wróć na górę strony" hidden>↑</button>
   <style>
