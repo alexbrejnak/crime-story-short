@@ -89,10 +89,10 @@ function syncToday() {
 window.addEventListener('pageshow',syncToday);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden) syncToday();});
 syncToday();
-import('./nearby.mjs?v=near-20261221')
+import('./nearby.mjs?v=near-20261222')
   .then(({initNearby})=>initNearby(catalog.places,entries,link))
   .catch(error=>{
     console.error('Mapa okolicy:',error);
-    document.getElementById('crime-near-count').textContent='Nie udało się wczytać mapy okolicy. Odśwież stronę.';
+    document.getElementById('near-status').textContent='Nie udało się wczytać mapy okolicy. Odśwież stronę.';
   });
 }

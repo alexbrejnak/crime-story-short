@@ -43,7 +43,7 @@ function decodeRing(line,scale){
   return ring;
 }
 
-async function background(lat,lon,poland,paint){
+async function background(lat,lon,poland,paint,includeWorld=false){
   const atlasRequest=readMap('atlas',10);
   let counties=[],local=[],cities=[];
   const geo=[];
@@ -70,7 +70,7 @@ async function background(lat,lon,poland,paint){
   }
   // Najpierw rysuj kraje, następnie dokładniejsze granice polskich powiatów.
   if(!show())return;
-  if(poland)return;
+  if(poland&&!includeWorld)return;
   const index=await readMap('world-towns-index');
   const cells=new Map();
   for(let y=Math.floor(lat)-2;y<=Math.floor(lat)+2;y++){
@@ -105,18 +105,54 @@ export function initNearby(places,entries,link){
    seen.add(key);
    cityBox.add(new Option(p.name.pl+(p.country==='PL'?'':' · '+p.country),id));
  }
- const initial=cities.find(([,p])=>normalize(p.name.pl)==='nowa sol')||cities[0];
- cityBox.value=initial[0];
+ const locate=$('#near-locate'),clear=$('#near-clear'),status=$('#near-status');
+ const savedCityKey='css.mapa.nearby.city';
+ let devicePlace=null,locationRequest=0,pending=false;
  let radius=50,selected=null,opened=false,points=[],groups=[],town=[],geo=[];
  let city,lat,lon,poland,revision=0;
+ function message(text,error=false){
+   status.toggleAttribute('data-error',error);
+   status.textContent=text;
+ }
+ function busy(value){
+   pending=value;
+   locate.setAttribute('aria-busy',String(value));
+   locate.querySelector('span').textContent=value?'Anuluj ustalanie pozycji':devicePlace?'Odśwież lokalizację':'Użyj mojej lokalizacji';
+ }
+ function reset(){
+   locationRequest++;
+   revision++;
+   devicePlace=city=lat=lon=null;
+   selected=null;
+   points=[];groups=[];town=[];geo=[];
+   opened=false;
+   cityBox.value='';
+   try{localStorage.removeItem(savedCityKey)}catch{}
+   busy(false);
+   message('');
+   pins.replaceChildren();
+   counter.replaceChildren();
+   canvas.removeAttribute('aria-label');
+   canvas.width=0;
+   list();
+   update();
+   locate.focus({preventScroll:true});
+ }
  function update(){
    selected=null;
    for(const b of segments.children)b.setAttribute('aria-pressed',String(Number(b.dataset.radius)===radius));
-   const place=places[cityBox.value];
+   const place=devicePlace||places[cityBox.value];
+   $('#near-welcome').hidden=Boolean(place);
+   clear.hidden=$('.chart').hidden=$('.base').hidden=!place;
+   if(!place)return;
+   $('.base .sub').textContent=devicePlace
+     ?'Odległości w linii prostej od Twojej pozycji do centrów miejscowości.'
+     :'Odległości w linii prostej między centrami miejscowości.';
    if(city!==place){
      city=place;
      [lat,lon]=city.center;
-     poland=city.country==='PL';
+     // Near borders, layer Polish counties over the international basemap.
+     poland=devicePlace ? lat>=48 && lat<=56 && lon>=12 && lon<=26 : city.country==='PL';
      $('#near-credits').hidden=!poland;
      geo=[];town=[];
      const request=++revision;
@@ -125,7 +161,7 @@ export function initNearby(places,entries,link){
        geo=rings;town=labels;
        draw();
        return true;
-     });
+     },Boolean(devicePlace));
    }
    points=entries.map(c=>{
      const [la,lo]=c.place.center;
@@ -142,12 +178,54 @@ export function initNearby(places,entries,link){
    canvas.setAttribute('aria-label',city.name.pl+', '+radius+' km, '+total(points.length));
    draw();list();
  }
- cityBox.addEventListener('change',update);
+ // Only a manually chosen catalogue ID can be persisted. GPS is used once
+ // in memory; no reverse geocoding or coordinate-based service is needed.
+ cityBox.addEventListener('change',()=>{
+   if(!cityBox.value){reset();return}
+   locationRequest++;
+   devicePlace=null;
+   busy(false);
+   message('');
+   try{localStorage.setItem(savedCityKey,cityBox.value)}catch{
+     message('W tej przeglądarce wybór miasta będzie ważny tylko do odświeżenia strony.');
+   }
+   update();
+ });
+ clear.onclick=reset;
+ locate.onclick=()=>{
+   const request=++locationRequest;
+   if(pending){busy(false);message('Anulowano ustalanie pozycji.');return}
+   busy(true);
+   message('Ustalamy Twoją pozycję. Jeśli przeglądarka zapyta o dostęp, wybierz „Zezwól”.');
+   const failed=error=>{
+     if(request!==locationRequest)return;
+     busy(false);
+     const reason=error?.code===1?'Brak zgody na lokalizację. Zezwól na dostęp w ustawieniach przeglądarki lub wybierz miejscowość z listy.'
+       :error?.code===3?'Upłynął czas oczekiwania na lokalizację. Spróbuj ponownie lub wybierz miejscowość z listy.'
+       :'Lokalizacja jest niedostępna. Sprawdź ustawienia urządzenia lub wybierz miejscowość z listy.';
+     message(reason+(city?' Mapa nadal pokazuje poprzedni wybór.':''),true);
+   };
+   try{
+     if(!navigator.geolocation){failed();return}
+     navigator.geolocation.getCurrentPosition(({coords})=>{
+       if(request!==locationRequest)return;
+       const {latitude,longitude,accuracy}=coords;
+       if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||Math.abs(latitude)>90||Math.abs(longitude)>180){failed();return}
+       devicePlace={name:{pl:'Twoja lokalizacja'},center:[latitude,longitude]};
+       cityBox.value='';
+       busy(false);
+       const precision=accuracy>=1000?Math.ceil(accuracy/1000)+' km':Math.ceil(accuracy)+' m';
+       message('Twoja lokalizacja'+(Number.isFinite(accuracy)&&accuracy>0?' · dokładność około '+precision:'')+'.');
+       update();
+     },failed,{enableHighAccuracy:false,maximumAge:0,timeout:15000});
+   }catch(error){failed(error)}
+ };
  for(const button of segments.children)button.addEventListener('click',()=>{
    radius=Number(button.dataset.radius);
    update();
  });
 function draw(){
+ if(!city)return;
  const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
  const ratio=Math.min(2,window.devicePixelRatio||1);canvas.width=w*ratio;canvas.height=h*ratio;
  const ctx=canvas.getContext('2d');ctx.scale(ratio,ratio);
@@ -211,7 +289,7 @@ function draw(){
 
  function caseRow(p){
    const detail=node('details'),head=node('summary');
-   const km=p.km<.1?'centrum':p.km.toLocaleString('pl-PL',{maximumFractionDigits:1})+' km';
+   const km=p.km<.1?(devicePlace?'< 0,1 km':'centrum'):p.km.toLocaleString('pl-PL',{maximumFractionDigits:1})+' km';
    head.append(node('small','',[p.name,km,p.years.join(', ')].filter(Boolean).join(' · ')),node('strong','',p.title));
    const links=node('span','sub');
    const [label,url]=Array.isArray(p.source)?p.source:[];
@@ -259,6 +337,12 @@ function draw(){
    appendBatch(4);
  }
  action.onclick=()=>{opened=!opened;selected=null;draw();list()};
+ cityBox.value='';
+ try{
+   const saved=localStorage.getItem(savedCityKey);
+   if(saved&&Object.hasOwn(places,saved))cityBox.value=saved;
+ }catch{}
+ cityBox.disabled=locate.disabled=false;
  update();
  new ResizeObserver(draw).observe(canvas);
  document.fonts.ready.then(draw);

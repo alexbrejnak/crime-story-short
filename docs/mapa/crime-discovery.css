@@ -17,8 +17,16 @@
 #crime-nearby h2 svg{color:var(--red);width:21px;height:21px}
 #crime-nearby .sub{font-size:12px;line-height:1.45;color:var(--muted)}
 #crime-nearby .action{color:#ff9790;font-size:13px;font-weight:650;display:inline-flex;align-items:center;gap:6px;min-height:30px}
-#crime-nearby .demo{font-size:12px;color:#b8c5d3;display:flex;align-items:center;gap:6px}
-#crime-nearby .near-controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:17px 0 12px}
+#crime-nearby #near-welcome{margin-top:8px;color:#dce4ee;line-height:1.45}
+#crime-nearby .near-controls{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:12px;margin:17px 0 10px}
+#crime-nearby #near-locate{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;background:#b92b28;color:white;padding:10px 16px;border-radius:9px;font-weight:700;font-size:14px}
+#crime-nearby #near-locate:hover{background:#a62221}
+#crime-nearby #near-locate[aria-busy=true]{background:#35475e}
+#crime-nearby .near-or{color:var(--muted);font-size:13px;text-align:center}
+#crime-nearby #near-status:not(:empty){font-size:14px;margin-top:12px;color:#deebff}
+#crime-nearby #near-status[data-error]{color:#ffb5af}
+#crime-nearby #near-clear{min-height:34px}
+#crime-nearby .chart{margin-top:14px}
 #crime-nearby .citybox{display:flex;min-width:0;align-items:center;gap:9px;flex:1}
 #crime-nearby .citybox select{background:#18222d;border:1px solid #344250;font-weight:600;padding:9px 10px;width:100%;min-height:42px}
 #crime-nearby .near-controls label,#crime-nearby .ranges>span{font-size:13px;color:var(--muted)}
@@ -58,7 +66,16 @@
 #crime-nearby .results .sub a{color:inherit}
 #crime-nearby .results .case-link{margin-left:12px;color:#ff9790;font-weight:650}
 #crime-nearby .more{padding:8px 0}
+@container(max-width:890px){
+  #crime-nearby .near-controls{grid-template-columns:auto auto minmax(0,1fr)}
+  #crime-nearby .ranges{grid-column:1/-1}
+  #crime-nearby .segments{flex:1}
+}
 @container(max-width:620px){
+  #crime-nearby .near-controls{grid-template-columns:minmax(0,1fr);gap:8px}
+  #crime-nearby .near-or{display:flex;align-items:center;gap:12px}
+  #crime-nearby .near-or::before,#crime-nearby .near-or::after{content:"";flex:1;border-top:1px solid var(--line)}
+  #crime-nearby .citybox select{font-size:16px;min-height:44px}
   #crime-nearby .bar{gap:9px}
   #crime-nearby .near-controls .citybox,#crime-nearby .ranges{flex:1 0 100%}
   #crime-nearby .segments{flex:1}
@@ -66,7 +83,8 @@
   #crime-nearby .segments button{padding:0 4px;font-size:12px}
 }
 @container(max-width:470px){
-  #crime-nearby .demo{font-size:11px}
+  #crime-nearby .ranges{flex-wrap:wrap;gap:5px}
+  #crime-nearby .ranges>span{flex-basis:100%}
   #crime-nearby .chart{height:310px}
   #crime-nearby .segments button{font-size:11px}
 }
