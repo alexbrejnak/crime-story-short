@@ -158,3 +158,14 @@
 @media(pointer:coarse){
   #crime-history .day-bottom button, #crime-history .day-map {min-height:44px}
 }
+
+/* The country overview uses the same pins and results as the radius view. */
+#crime-nearby .chart[data-view="country"] { height:clamp(355px,55cqw,500px) }
+#crime-nearby .chart[data-view="country"] .maplabel { max-width:calc(100% - 22px); flex-wrap:wrap; gap:4px 7px }
+#crime-nearby .chart[data-view="country"] .maplabel b { color:#fff }
+#crime-nearby #near-country-hint { margin-top:5px }
+#crime-nearby:has(.chart[data-view="country"]) .ranges { display:none }
+#crime-nearby:has(.chart[data-view="country"]) .near-controls { grid-template-columns:auto auto minmax(0,1fr) }
+@container(max-width:620px){
+  #crime-nearby:has(.chart[data-view="country"]) .near-controls { grid-template-columns:minmax(0,1fr) }
+}

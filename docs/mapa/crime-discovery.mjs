@@ -89,7 +89,7 @@ function syncToday() {
 window.addEventListener('pageshow',syncToday);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden) syncToday();});
 syncToday();
-import('./nearby.mjs?v=near-20261222')
+import('./nearby.mjs?v=country-20261222')
   .then(({initNearby})=>initNearby(catalog.places,entries,link))
   .catch(error=>{
     console.error('Mapa okolicy:',error);

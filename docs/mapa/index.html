@@ -41,10 +41,10 @@
     });
   </script>
   <script type="module" src="./news-standalone.mjs?v=redakcja-21"></script>
-  <script type="module" src="./app.mjs?v=redakcja-21"></script>
+  <script type="module" src="./app.mjs?v=country-20261222"></script>
   <script defer src="./analytics-consent-localized.js?v=1"></script>
-<link rel="stylesheet" href="./crime-discovery.css?v=near-20261222">
-<script type="module" src="./crime-discovery.mjs?v=near-20261222"></script>
+<link rel="stylesheet" href="./crime-discovery.css?v=country-20261222">
+<script type="module" src="./crime-discovery.mjs?v=country-20261222"></script>
   <link rel="stylesheet" href="./redakcja.css?v=21a">
 </head>
 <body>
@@ -239,8 +239,9 @@
    <div class="ranges"><span>Promień</span><div class="segments" role="group" aria-label="Promień wyszukiwania"><button type="button" data-radius="10" aria-pressed="false">10 km</button><button type="button" data-radius="25" aria-pressed="false">25 km</button><button type="button" data-radius="50" aria-pressed="true">50 km</button><button type="button" data-radius="100" aria-pressed="false">100 km</button></div></div>
   </div>
   <p id="near-privacy" class="sub">Odległości obliczamy na Twoim urządzeniu. Zapamiętujemy tylko miejscowość wybraną z listy.</p>
+  <p id="near-country-hint" class="sub" hidden></p>
   <p id="near-status" role="status" aria-live="polite"></p>
-  <div class="chart" id="crime-near-map" hidden>
+  <div class="chart" id="crime-near-map" data-view="country">
    <canvas role="img" aria-label="Mapa miejscowości z archiwum"></canvas>
    <div class="pins"></div>
    <div class="maplabel" id="crime-near-count" aria-live="polite">Ładowanie spraw…</div>
@@ -249,8 +250,8 @@
     <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a><span id="near-credits"> · <a href="https://github.com/ppatrzyk/polska-geojson" target="_blank" rel="noopener">P. Patrzyk</a></span>
    </div>
   </div>
-  <div class="base" hidden>
-   <span class="sub">Odległości w linii prostej między centrami miejscowości.</span>
+  <div class="base">
+   <span class="sub">Widok kraju. Wybierz miejscowość lub użyj lokalizacji, aby zobaczyć sprawy w okolicy.</span>
    <button id="crime-show-results" class="action" type="button" aria-expanded="false" aria-controls="crime-nearby-results">Pokaż sprawy ↓</button>
   </div>
   <div id="crime-nearby-results" class="results" hidden></div>

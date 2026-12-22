@@ -53,6 +53,14 @@ const placeLabel = id => placeName(id, catalog.places[id]?.name ? local(catalog.
 const countryName = id => catalog.countries[id] ? local(catalog.countries[id]) : new Intl.DisplayNames([locale || 'pl'], {type:'region'}).of(id);
 let visitorCountry = 'PL';
 let visitorBounds;
+// The nearby panel may load before or after country detection finishes.
+function publishVisitorCountry(code, bounds) {
+  const panel = byId('crime-nearby');
+  if (!panel) return;
+  panel.dataset.country = code;
+  if (bounds) panel.dataset.bounds = JSON.stringify(bounds);
+  panel.dispatchEvent(new Event('visitor-country'));
+}
 async function detectVisitorCountry() {
   try {
     const button = byId('poland-view');
@@ -77,9 +85,11 @@ async function detectVisitorCountry() {
     if (!id) {
       button.title = 'Nie udało się rozpoznać kraju IP – widok domyślny: Polska';
       button.dataset.geoSource = 'fallback';
+      publishVisitorCountry('');
       return;
     }
     visitorCountry = id;
+    publishVisitorCountry(id);
     detectedCountry = id;
     detectLanguage();
     if (language.value === 'auto') { renderMarkers(displayedCases); language.dispatchEvent(new Event('change')); }
@@ -94,6 +104,7 @@ async function detectVisitorCountry() {
         const b = data[id]?.[1];
         if (Array.isArray(b) && b.length === 4 && b.every(Number.isFinite)) {
           visitorBounds = [[Math.max(-85,b[1]),b[0]],[Math.min(85,b[3]),b[2]]];
+          publishVisitorCountry(id,visitorBounds);
           if (country.value === id) showCountryView();
         }
       } catch {}
@@ -675,7 +686,7 @@ render();
 updateMapControls();
 observeUI();
 language.addEventListener('change', updateMapControls);
-if (map) detectVisitorCountry();
+detectVisitorCountry();
 
 function formatNewsDate(date) {
   return new Date(date+'T12:00:00Z').toLocaleDateString('pl-PL',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Warsaw'});
@@ -689,7 +700,7 @@ function openNewsCase(entry) {
   render();
   map?.setView(entry.location.center, 10, {animate:false});
   showCase(entry, null, document.activeElement);
-  bubble.scrollIntoView({block:'center'});
+  if (!location.hash) bubble.scrollIntoView({block:'center'});
 }
 // News feed is initialized before the first full-world render.
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
