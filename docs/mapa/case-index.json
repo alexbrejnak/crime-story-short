@@ -1,5 +1,5 @@
 {
-  "count": 1928,
+  "count": 1948,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1384,6 +1384,19 @@
       ]
     },
     {
+      "id": "ba-brcko-jelisic-1992",
+      "place": "ba-brcko-jelisic-1992-city",
+      "country": "BA",
+      "years": [
+        1992
+      ],
+      "title": "Zabójstwa na komisariacie i w obozie Luka",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/x/cases/jelisic/cis/en/cis_jelisic.pdf"
+      ]
+    },
+    {
       "id": "ba-jozo-leutar-1999",
       "place": "ba-jozo-leutar-1999-city",
       "country": "BA",
@@ -1394,6 +1407,34 @@
       "source": [
         "Biuro Wysokiego Przedstawiciela w Bośni i Hercegowinie",
         "https://www.ohr.int/ohr_archive/human-rights-report-march-1999/?print=pdf#page=1"
+      ]
+    },
+    {
+      "id": "ba-prijedor-stakic-1992",
+      "place": "ba-prijedor-stakic-1992-city",
+      "country": "BA",
+      "years": [
+        1992
+      ],
+      "title": "Milomir Stakić i obozy w rejonie Prijedoru",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/en/press/milomir-staki%C4%87-transferred-serve-sentence-france"
+      ]
+    },
+    {
+      "id": "ba-sarajewo-galic-1992",
+      "place": "ba-sarajewo-galic-1992-city",
+      "country": "BA",
+      "years": [
+        1992,
+        1993,
+        1994
+      ],
+      "title": "Ostrzał ludności cywilnej Sarajewa",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/en/press/stanislav-gali%C4%87-sentenced-life-imprisonment-appeals-chamber-crimes-committed-during-siege"
       ]
     },
     {
@@ -2959,6 +3000,20 @@
       "source": [
         "Human Rights Watch",
         "https://www.hrw.org/news/2016/12/16/dr-congo-profiles-individuals-sanctioned-eu-and-us"
+      ]
+    },
+    {
+      "id": "cd-ituri-lubanga-2002",
+      "place": "cd-ituri-lubanga-2002-city",
+      "country": "CD",
+      "years": [
+        2002,
+        2003
+      ],
+      "title": "Werbowanie dzieci w Ituri",
+      "source": [
+        "Rada Bezpieczeństwa ONZ",
+        "https://main.un.org/securitycouncil/en/sanctions/1533/materials/summaries/individual/thomas-lubanga"
       ]
     },
     {
@@ -6609,6 +6664,19 @@
       ]
     },
     {
+      "id": "gb-elizabeth-colligan-2026",
+      "place": "gb-elizabeth-colligan-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Zabójstwo Elizabeth Colligan",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-pleads-guilty-to-the-murder-of-elizabeth-colligan-in-glasgow/"
+      ]
+    },
+    {
       "id": "gb-emma-caldwell-iain-packer-2005",
       "place": "gb-emma-caldwell-iain-packer-2005-city",
       "country": "GB",
@@ -7937,6 +8005,32 @@
       ]
     },
     {
+      "id": "hr-dubrownik-strugar-1991",
+      "place": "hr-dubrownik-strugar-1991-city",
+      "country": "HR",
+      "years": [
+        1991
+      ],
+      "title": "Ostrzał starego miasta w Dubrowniku",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/en/press/appeals-chamber-expands-scope-strugar%E2%80%99s-responsibility-dubrovnik-shelling"
+      ]
+    },
+    {
+      "id": "hr-ovcara-mrksic-1991",
+      "place": "hr-ovcara-mrksic-1991-city",
+      "country": "HR",
+      "years": [
+        1991
+      ],
+      "title": "Więźniowie wywiezieni ze szpitala w Vukovarze",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/x/cases/mrksic/cis/en/cis_mrksic_al_en.pdf"
+      ]
+    },
+    {
       "id": "hr-pukanic-2008",
       "place": "hr-pukanic-2008-city",
       "country": "HR",
@@ -7947,6 +8041,19 @@
       "source": [
         "CPJ",
         "https://cpj.org/data/people/ivo-pukanic/"
+      ]
+    },
+    {
+      "id": "hr-zagrzeb-martic-1995",
+      "place": "hr-zagrzeb-martic-1995-city",
+      "country": "HR",
+      "years": [
+        1995
+      ],
+      "title": "Ataki rakietowe na Zagrzeb",
+      "source": [
+        "MTKJ (ONZ)",
+        "https://www.icty.org/en/sid/10173"
       ]
     },
     {
@@ -12371,6 +12478,19 @@
       ]
     },
     {
+      "id": "lv-ryga-tavi-draugi-2026",
+      "place": "lv-ryga-tavi-draugi-2026-city",
+      "country": "LV",
+      "years": [
+        2026
+      ],
+      "title": "Pożar w obiekcie organizacji Tavi Draugi w Rydze",
+      "source": [
+        "Prokuratura Krajowa",
+        "https://www.gov.pl/web/prokuratura-krajowa/zarzuty-dla-czterech-obywateli-polski-za-dzialania-dywersyjne-na-rzecz-rosyjskiego-wywiadu"
+      ]
+    },
+    {
       "id": "ly-abu-salim-1996",
       "place": "ly-place-abu-salim-1996",
       "country": "LY",
@@ -14282,6 +14402,19 @@
       ]
     },
     {
+      "id": "nz-kauri-richie-vallender-2026",
+      "place": "nz-kauri-richie-vallender-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć Richiego Vallendera w Kauri",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/manslaughter-charge-following-fatal-crash"
+      ]
+    },
+    {
       "id": "nz-kayo-matsuzawa-1998",
       "place": "nz-kayo-matsuzawa-1998-city",
       "country": "NZ",
@@ -14305,6 +14438,19 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/ten-one-magazine/remembering-kirsa-%E2%80%93-40-years"
+      ]
+    },
+    {
+      "id": "nz-mangere-dolbel-2026",
+      "place": "nz-mangere-dolbel-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Broń podczas bójki w Māngere",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/tis-season-trouble?cmax=&cmin=&search="
       ]
     },
     {
@@ -15437,6 +15583,19 @@
       ]
     },
     {
+      "id": "pl-legnica-taksowkarz-2026",
+      "place": "pl-legnica-taksowkarz-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Ucieczka z mieszkania w Legnicy",
+      "source": [
+        "Prokuratura Okręgowa w Legnicy",
+        "https://www.gov.pl/web/po-legnica/brutalne-pozbawienie-wolnosci-20-latka-ze-szczegolnym-udreczeniem-akt-oskarzenia-przeciwko-dwojgu-sprawcom"
+      ]
+    },
+    {
       "id": "pl-opole-falszywi-policjanci-2023",
       "place": "pl-opole-falszywi-policjanci-2023-city",
       "country": "PL",
@@ -15461,6 +15620,19 @@
       "source": [
         "Policja Opolska",
         "https://opolska.policja.gov.pl/op/kwp-opole/aktualnosci/191543,Zatrzymany-37-latek-podejrzany-o-wlamanie-do-hurtownii-budowlanej-i-posiadanie-n.html"
+      ]
+    },
+    {
+      "id": "pl-raciborowice-noz-2026",
+      "place": "pl-raciborowice-noz-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Atak w Raciborowicach Dolnych",
+      "source": [
+        "Prokuratura Okręgowa w Jeleniej Górze",
+        "https://www.gov.pl/web/po-jelenia-gora/zaatakowal-nozem-partnera-bylej-dziewczyny-grozil-mu-zabojstwem---trafil-do-aresztu"
       ]
     },
     {
@@ -15500,7 +15672,7 @@
       "title": "Śmierć nauczycielki w Żmigrodzie",
       "source": [
         "Polskie Radio 24",
-        "https://polskieradio24.pl/polska/zabojstwo-nauczycielki-w-zmigrodzie-maz-przyznal-sie-do-winy"
+        "https://polskieradio24.pl/polska/przyznal-sie-do-zabojstwa-zony-jest-decyzja-sadu-ws-meza-nauczycielki-z-powidzka"
       ]
     },
     {
@@ -17985,6 +18157,32 @@
       ]
     },
     {
+      "id": "rw-gikomero-kamuhanda-1994",
+      "place": "rw-gikomero-kamuhanda-1994-city",
+      "country": "RW",
+      "years": [
+        1994
+      ],
+      "title": "Atak na kościół i szkołę w Gikomero",
+      "source": [
+        "Międzynarodowy Trybunał Karny dla Rwandy",
+        "https://unictr.irmct.org/en/news/appeals-chamber-confirms-conviction-kamuhanda"
+      ]
+    },
+    {
+      "id": "rw-gishyita-muhimana-1994",
+      "place": "rw-gishyita-muhimana-1994-city",
+      "country": "RW",
+      "years": [
+        1994
+      ],
+      "title": "Zbrodnie Mikaeliego Muhimany w regionie Kibuye",
+      "source": [
+        "Międzynarodowy Trybunał Karny dla Rwandy",
+        "https://unictr.irmct.org/en/news/appeals-chamber-confirms-muhimana%E2%80%99s-sentences-life-imprisonment-genocide-rape-and-murder"
+      ]
+    },
+    {
       "id": "rw-kazungu-2023",
       "place": "rw-kazungu-2023-place",
       "country": "RW",
@@ -18008,6 +18206,32 @@
       "source": [
         "Human Rights Watch",
         "https://www.hrw.org/world-report/2021/country-chapters/rwanda"
+      ]
+    },
+    {
+      "id": "rw-mugonero-ntakirutimana-1994",
+      "place": "rw-mugonero-ntakirutimana-1994-city",
+      "country": "RW",
+      "years": [
+        1994
+      ],
+      "title": "Atak na kompleks w Mugonero",
+      "source": [
+        "Międzynarodowy Trybunał Karny dla Rwandy",
+        "https://unictr.irmct.org/en/news/appeals-chamber-upholds-ntakirutimanas%E2%80%99-sentence"
+      ]
+    },
+    {
+      "id": "rw-nyange-seromba-1994",
+      "place": "rw-nyange-seromba-1994-city",
+      "country": "RW",
+      "years": [
+        1994
+      ],
+      "title": "Zburzenie kościoła w Nyange",
+      "source": [
+        "Międzynarodowy Trybunał Karny dla Rwandy",
+        "https://unictr.irmct.org/en/news/appeals-chamber-increases-athanase-seromba-sentence-life-imprisonment"
       ]
     },
     {
@@ -21245,6 +21469,21 @@
       ]
     },
     {
+      "id": "ug-kampala-kromah-2012",
+      "place": "ug-kampala-kromah-2012-city",
+      "country": "UG",
+      "years": [
+        2012,
+        2019,
+        2022
+      ],
+      "title": "Moazu Kromah i przemyt kości słoniowej",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/wildlife-trafficker-uganda-sentenced-63-months-large-scale-trafficking-rhinoceros-horns"
+      ]
+    },
+    {
       "id": "ug-paul-kiggundu-2010",
       "place": "ug-paul-kiggundu-2010-city",
       "country": "UG",
@@ -21904,6 +22143,20 @@
       ]
     },
     {
+      "id": "us-jesus-banguera-diaz-1990",
+      "place": "us-jesus-banguera-diaz-1990-city",
+      "country": "US",
+      "years": [
+        1990,
+        2026
+      ],
+      "title": "Zabójstwo Jesusa Antonio Banguery Diaza na Bronksie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/spanish-national-extradited-united-states-face-charges-1990-execution-style-murder"
+      ]
+    },
+    {
       "id": "us-john-slattery-2019",
       "place": "us-john-slattery-2019-city",
       "country": "US",
@@ -22009,6 +22262,19 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/wanted/vicap/missing-persons/maura-murray---haverhill-new-hampshire/"
+      ]
+    },
+    {
+      "id": "us-mdc-brooklyn-cele-2026",
+      "place": "us-mdc-brooklyn-cele-2026-city",
+      "country": "US",
+      "years": [
+        2026
+      ],
+      "title": "Atak w areszcie federalnym na Brooklynie",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edny/pr/seven-inmates-indicted-violent-ambush-metropolitan-detention-center-brooklyn"
       ]
     },
     {
