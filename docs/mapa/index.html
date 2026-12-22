@@ -328,7 +328,7 @@
       #crime-books{margin:34px auto;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:#14181e;color:#f2f2f2}
       #crime-books h2{margin:0 0 7px;font-size:clamp(24px,3vw,34px);font-weight:800}
       #crime-books .books-intro{margin:0 0 22px;color:#b9c0c8}
-      #crime-books .books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+      #crime-books .books-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
       #crime-books .book-card{min-width:0;padding:16px;background:#1e242c;border:1px solid #343b45;border-radius:12px}
       #crime-books .book-art{height:170px;max-width:125px;display:flex;flex-direction:column;justify-content:center;gap:12px;align-items:center;margin:0 auto 15px;padding:13px;background:linear-gradient(145deg,#333943,#101216);border-left:7px solid #9c2025;box-shadow:5px 8px 14px #0007;text-align:center;font-size:16px;font-weight:800;line-height:1.15}
       #crime-books .book-cover{display:flex;align-items:center;justify-content:center;margin:0 auto 15px;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;height:195px;max-width:100%;overflow:visible}#crime-books .book-cover img{display:block;width:auto!important;max-width:100%!important;height:195px!important;object-fit:contain!important;background:none!important;border:0!important;box-shadow:none!important}#crime-books .book-art span{color:#e1a3a3;font-size:10px;letter-spacing:.15em}
@@ -337,10 +337,11 @@
       #crime-books .book-desc{font-size:14px;line-height:1.55;color:#d3d7dd}
       #crime-books .book-link{display:inline-block;margin-top:8px;color:#fff;text-decoration:underline;text-decoration-color:#df4449;text-underline-offset:4px;font-weight:700}
       #crime-books .books-note{margin:18px 0 0;font-size:12px;color:#aab1bb}
-      @media(max-width:700px){#crime-books{padding:18px 14px}#crime-books .books-grid{grid-template-columns:1fr}#crime-books .book-card{display:grid;grid-template-columns:100px 1fr;gap:0 16px}#crime-books .book-art{grid-row:1/5;width:90px;height:135px;font-size:12px}#crime-books .book-card h3{font-size:17px}#crime-books .book-desc{margin:6px 0}}
+      @media(min-width:701px) and (max-width:1000px){#crime-books .books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:700px){#crime-books{padding:18px 14px}#crime-books .books-grid{grid-template-columns:1fr}#crime-books .book-card{display:grid;grid-template-columns:100px 1fr;gap:0 16px}#crime-books .book-art{grid-row:1/5;width:90px;height:135px;font-size:12px}#crime-books .book-cover{grid-row:1/5;width:100%;height:145px;margin:0}#crime-books .book-cover img{height:145px!important}#crime-books .book-card h3{font-size:17px}#crime-books .book-desc{margin:6px 0}}
     </style>
     <h2 id="crime-books-title">Kryminalna biblioteczka</h2>
-    <p class="books-intro">Trzy książki o prawdziwych zbrodniach. Sprawdź opinie czytelników.</p>
+    <p class="books-intro">Cztery książki o prawdziwych zbrodniach. Sprawdź opinie czytelników.</p>
     <div class="books-grid">
       <article class="book-card">
         <div class="book-cover"><img src="https://a.allegroimg.com/original/112d42/2660f6a84e52a8a8a1bb7ace48a7/POLSKIE-MORDERCZYNIE-KATARZYNA-BONDA?v=20261222b" alt="Okładka książki" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.parentElement.textContent='Okładka niedostępna'"></div>
@@ -359,6 +360,12 @@
         <h3>Żeby nie było śladów</h3><p class="book-author">Cezary Łazarewicz</p>
         <p class="book-desc">Śmierć Grzegorza Przemyka stała się symbolem przemocy i bezkarności w PRL. Cezary Łazarewicz rekonstruuje wydarzenia oraz mechanizm ukrywania prawdy.</p>
         <a class="book-link" href="https://lubimyczytac.pl/ksiazka/288167/zeby-nie-bylo-sladow-sprawa-grzegorza-przemyka" target="_blank" rel="noopener noreferrer">Zobacz na Lubimyczytać.pl ↗</a>
+      </article>
+      <article class="book-card">
+        <div class="book-cover"><img src="https://cdn.swiatksiazki.pl/media/catalog/product/9/7/9799907137897.jpg?height=650&amp;image-type=small_image&amp;store=default&amp;width=650" alt="Okładka książki Z zimną krwią" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.textContent='Okładka niedostępna'"></div>
+        <h3>Z zimną krwią</h3><p class="book-author">Truman Capote</p>
+        <p class="book-desc">Klasyka literatury true crime. Capote przedstawia sprawę zabójstwa rodziny Clutterów w Kansas oraz jej następstwa, łącząc reportaż z literacką narracją.</p>
+        <a class="book-link" href="https://lubimyczytac.pl/ksiazka/5102066/z-zimna-krwia" target="_blank" rel="noopener noreferrer">Zobacz na Lubimyczytać.pl ↗</a>
       </article>
     </div>
     <p class="books-note">Wybór redakcyjny, nie ranking nowości. Okładki pochodzą z katalogów książkowych i stron wydawców.</p>
