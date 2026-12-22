@@ -281,7 +281,9 @@
       #crime-week .week-story{color:#e1e3e7;font-size:15px;line-height:1.7;max-width:85ch;padding-top:8px}
       #crime-week .week-story p{margin:10px 0}
       #crime-week .week-sources{margin:15px 0 0;font-size:13px;line-height:1.5;color:#b9c0c8;display:flex;gap:8px 12px;flex-wrap:wrap}
-      #crime-week a:not(.week-map){color:inherit;text-decoration:underline;text-decoration-color:#b92b28;text-underline-offset:3px}
+      #crime-week a:not(.week-map):not(.week-archive){color:inherit;text-decoration:underline;text-decoration-color:#b92b28;text-underline-offset:3px}
+      #crime-week .week-archive{display:block;width:fit-content;max-width:100%;margin:24px auto 0;padding:12px 20px;border:1px solid #49515d;border-radius:8px;background:transparent;color:#fff;text-decoration:none;font-weight:800;text-align:center;transition:background .15s,border-color .15s}
+      #crime-week .week-archive:hover{background:#292126;border-color:#b92b28}
       #crime-week a:focus-visible,#crime-week summary:focus-visible{outline:2px solid #f2f2f2;outline-offset:3px}
       @media(max-width:700px){#crime-week{padding:18px 14px}#crime-week .week-grid{grid-template-columns:1fr;gap:18px}#crime-week .week-photo{max-height:300px}}
     </style>
@@ -310,6 +312,7 @@
         </div>
       </div>
     </article>
+    <a class="week-archive" href="./archiwum-spraw-tygodnia.html">Zobacz archiwum spraw tygodnia →</a>
   </section>
   <section id="crime-cold" aria-labelledby="crime-cold-title">
 <style>
