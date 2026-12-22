@@ -299,7 +299,25 @@
     <p class="books-note">Wybór redakcyjny, nie ranking nowości. Okładki pochodzą z katalogów książkowych i stron wydawców.</p>
   </section>
   </main>
+  <button id="back-to-top" type="button" aria-label="Wróć na górę strony" title="Wróć na górę strony" hidden>↑</button>
+  <style>
+    #back-to-top{position:fixed;right:24px;bottom:24px;z-index:1100;width:48px;height:48px;border:1px solid #536474;border-radius:50%;background:#14202c;color:#fff;box-shadow:0 5px 22px #0006;font:700 27px/1 system-ui;cursor:pointer;display:grid;place-items:center;transition:opacity .2s,transform .2s}
+    #back-to-top[hidden]{display:none!important}
+    #back-to-top:hover{background:#263b4d;transform:translateY(-3px)}
+    #back-to-top:focus-visible{outline:3px solid #ff817a;outline-offset:3px}
+    @media(max-width:700px){#back-to-top{right:14px;bottom:16px;width:44px;height:44px}}
+    @media(prefers-reduced-motion:reduce){#back-to-top{transition:none}}
+  </style>
   <footer class="map-site-footer"><span>Crime Story Short © <span id="copyright-year">2026</span></span><div class="social-links map-footer-links"><a href="./regulamin.html">Regulamin</a> <a href="./polityka-prywatnosci.html">Polityka prywatności</a> <a href="./zasady-redakcyjne.html">Zasady redakcyjne</a> <span aria-label="Adres kontaktowy">Kontakt: <span style="user-select:all">crimestoryshort@gmail.com</span></span></div></footer>
+  <script>
+    (() => {
+      const button = document.getElementById('back-to-top');
+      const update = () => { button.hidden = window.scrollY < 450; };
+      window.addEventListener('scroll', update, {passive:true});
+      button.addEventListener('click', () => window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
+      update();
+    })();
+  </script>
   <script>
     document.getElementById('copyright-year').textContent = new Intl.DateTimeFormat('pl-PL', {year:'numeric', timeZone:'Europe/Warsaw'}).format(new Date());
     const warning = document.getElementById('load-warning');
