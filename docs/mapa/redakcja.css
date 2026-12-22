@@ -90,7 +90,7 @@ html[lang=pl] .intro h1::first-letter { text-transform:uppercase }
 #news-list .news-card-featured .news-actions a:hover { text-decoration:underline }
 #news-list .news-card-compact .news-meta span,#news-list .news-meta span,#news-list .news-photo-credit { color:#536373 }
 #news-list .news-featured-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px }
-#news-list article.news-card { border:1px solid var(--line); border-radius:14px; background:#fff; padding:0; color:var(--ink); box-shadow:0 2px 3px #16283a04 }
+#news-list article.news-card { border:1px solid var(--line); border-radius:14px; background:rgba(60,73,86,.075); padding:0; color:var(--ink); box-shadow:0 2px 3px #16283a04 }
 #news-list article.news-card:hover,#news-top .news-lead:hover { border-color:#9caeb9 }
 #news-list .news-card-featured .news-visual { border:0; aspect-ratio:2.1 }
 #news-list .news-card-featured h3 { font-size:clamp(1rem,1.4vw,1.23rem) }
