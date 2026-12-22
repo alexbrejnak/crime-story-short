@@ -63,35 +63,66 @@ Object.assign(translations, {
   }
 });
 
+
 Object.assign(translations, {
   "pl-zmigrod-nauczycielka-2026": {
     "en": [
-      "Teacher killed in Żmigród. Prosecutors seek pretrial detention",
-      "Prosecutors say the husband of the 45-year-old teacher admitted killing her. The court is due to consider the request on 21 December."
+      "Żmigród teacher’s husband remanded for three months",
+      "The court in Trzebnica granted the prosecution’s request. Prosecutors say the 45-year-old admitted killing his wife."
     ],
     "fr": [
-      "Enseignante tuée à Żmigród. Le parquet demande la détention provisoire",
-      "Selon le parquet, le mari de l’enseignante de 45 ans a reconnu l’avoir tuée. Le tribunal doit examiner la demande le 21 décembre."
+      "Żmigród. Le mari de l’enseignante placé en détention provisoire pour trois mois",
+      "Le tribunal de Trzebnica a fait droit à la demande du parquet. Selon celui-ci, le suspect de 45 ans a reconnu avoir tué sa femme."
     ],
     "de": [
-      "Lehrerin in Żmigród getötet. Staatsanwaltschaft beantragt Untersuchungshaft",
-      "Laut Staatsanwaltschaft gestand der Ehemann, die 45-jährige Lehrerin getötet zu haben. Das Gericht soll den Antrag am 21. Dezember prüfen."
+      "Żmigród. Drei Monate Untersuchungshaft für den Ehemann der Lehrerin",
+      "Das Gericht in Trzebnica gab dem Antrag der Staatsanwaltschaft statt. Laut Anklagebehörde räumte der 45-Jährige ein, seine Frau getötet zu haben."
     ],
     "es": [
-      "Muerte de una profesora en Żmigród. La fiscalía pide prisión provisional",
-      "Según la fiscalía, el marido de la profesora de 45 años admitió haberla matado. El tribunal prevé examinar la solicitud el 21 de diciembre."
+      "Żmigród. Tres meses de prisión provisional para el marido de la profesora",
+      "El tribunal de Trzebnica aceptó la petición de la fiscalía. Según esta, el sospechoso de 45 años admitió haber matado a su esposa."
     ],
     "ru": [
-      "Убийство учительницы в Жмигруде. Прокуратура просит об аресте",
-      "По данным прокуратуры, муж 45-летней учительницы признался в её убийстве. Суд должен рассмотреть ходатайство 21 декабря."
+      "Жмигруд. Мужа учительницы арестовали на три месяца",
+      "Суд в Тшебнице удовлетворил ходатайство прокуратуры. По её данным, 45-летний подозреваемый признался в убийстве жены."
     ],
     "zh": [
-      "日米格鲁德教师遇害，检方申请羁押嫌疑人",
-      "据检方称，45岁女教师的丈夫承认杀害了她。法院定于12月21日审议羁押申请。"
+      "日米格鲁德遇害教师的丈夫被裁定羁押三个月",
+      "特热布尼察法院批准了检方的申请。据检方称，这名45岁的嫌疑人承认杀害了妻子。"
     ],
     "ja": [
-      "ジュミグルトの教師殺害事件で検察が勾留を請求",
-      "検察によると、45歳の教師の夫は妻を殺害したと認めた。裁判所は12月21日に請求を審理する予定。"
+      "ジュミグルトの教師殺害事件で夫を3カ月間勾留へ",
+      "トシェブニツァの裁判所が検察の請求を認めた。検察によると、45歳の夫は妻を殺害したと認めている。"
+    ]
+  },
+  "pl-legnica-taksowkarz-2026": {
+    "en": [
+      "Legnica. Taxi driver shelters man and calls police",
+      "Two people were indicted for allegedly holding a 20-year-old captive with particular cruelty. He escaped from a flat on 28 September."
+    ],
+    "fr": [
+      "Legnica. Un chauffeur de taxi met un homme à l’abri et appelle la police",
+      "Deux personnes sont poursuivies pour avoir séquestré avec une cruauté particulière un jeune homme de 20 ans. Il a fui l’appartement le 28 septembre."
+    ],
+    "de": [
+      "Legnica. Taxifahrer bringt Mann in Sicherheit und ruft die Polizei",
+      "Zwei Personen sind wegen besonders grausamer Freiheitsberaubung angeklagt. Der 20-Jährige entkam am 28. September aus der Wohnung."
+    ],
+    "es": [
+      "Legnica. Un taxista protege a un joven y llama a la policía",
+      "Dos personas están acusadas de privar de libertad con especial crueldad a un joven de 20 años. Escapó del piso el 28 de septiembre."
+    ],
+    "ru": [
+      "Легница. Таксист укрыл молодого человека и вызвал полицию",
+      "Двоих обвиняют в незаконном лишении свободы 20-летнего мужчины с особой жестокостью. 28 сентября он сбежал из квартиры."
+    ],
+    "zh": [
+      "莱格尼察出租车司机保护逃出的男子并报警",
+      "两人被控以特别残忍的方式非法拘禁一名20岁男子。9月28日，男子从公寓逃出。"
+    ],
+    "ja": [
+      "レグニツァでタクシー運転手が男性を保護し通報",
+      "20歳の男性を特に残酷な方法で監禁した罪で2人が起訴された。男性は9月28日に部屋から逃げ出した。"
     ]
   }
 });
