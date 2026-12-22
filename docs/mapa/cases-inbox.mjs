@@ -13691,16 +13691,16 @@ inboxCases.push(...[
     "text": {
       "pl": {
         "title": "Śmierć nauczycielki w Żmigrodzie",
-        "summary": "W nocy z 18 na 19 grudnia w Żmigrodzie zginęła 45-letnia nauczycielka ze szkoły w Powidzku. Według prokuratury jej mąż przyznał się do zarzucanego mu zabójstwa. Śledczy wystąpili o tymczasowy areszt. Motyw pozostaje przedmiotem śledztwa."
+        "summary": "19 grudnia w Żmigrodzie zginęła 45-letnia nauczycielka ze szkoły w Powidzku. Według prokuratury jej mąż przyznał się do zarzucanego mu zabójstwa. 21 grudnia sąd w Trzebnicy zastosował wobec niego trzymiesięczny areszt."
       },
       "en": {
         "title": "Death of a teacher in Żmigród",
-        "summary": "Prosecutors said the teacher’s husband admitted killing her. They requested pretrial detention. The investigation continues."
+        "summary": "A 45-year-old teacher was killed in Żmigród. On 21 December the court in Trzebnica ordered three months of pretrial detention for her husband, who is charged with murder."
       }
     },
     "source": [
       "Polskie Radio 24",
-      "https://polskieradio24.pl/polska/zabojstwo-nauczycielki-w-zmigrodzie-maz-przyznal-sie-do-winy"
+      "https://polskieradio24.pl/polska/przyznal-sie-do-zabojstwa-zony-jest-decyzja-sadu-ws-meza-nauczycielki-z-powidzka"
     ]
   },
   {
@@ -14178,6 +14178,679 @@ inboxCases.push(...[
     "source": [
       "Departament Sprawiedliwości USA",
       "https://www.justice.gov/archives/opa/pr/marubeni-corporation-sentenced-foreign-bribery-violations"
+    ]
+  }
+]);
+
+Object.assign(inboxPlaces, {
+  "pl-legnica-taksowkarz-2026-city": {
+    "country": "PL",
+    "region": "PL-02",
+    "name": {
+      "pl": "Legnica (orientacyjnie)"
+    },
+    "center": [
+      51.207,
+      16.16
+    ]
+  },
+  "pl-raciborowice-noz-2026-city": {
+    "country": "PL",
+    "region": "PL-02",
+    "name": {
+      "pl": "Raciborowice Dolne (orientacyjnie)"
+    },
+    "center": [
+      51.2,
+      15.7
+    ]
+  },
+  "lv-ryga-tavi-draugi-2026-city": {
+    "country": "LV",
+    "name": {
+      "pl": "Ryga (orientacyjnie)"
+    },
+    "center": [
+      56.95,
+      24.11
+    ]
+  },
+  "nz-mangere-dolbel-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Māngere, Auckland (orientacyjnie)"
+    },
+    "center": [
+      -36.97,
+      174.8
+    ]
+  },
+  "nz-kauri-richie-vallender-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Kauri, Northland (orientacyjnie)"
+    },
+    "center": [
+      -35.646,
+      174.296
+    ]
+  },
+  "gb-elizabeth-colligan-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Glasgow (orientacyjnie)"
+    },
+    "center": [
+      55.864,
+      -4.25
+    ]
+  },
+  "us-jesus-banguera-diaz-1990-city": {
+    "country": "US",
+    "name": {
+      "pl": "Bronks, Nowy Jork (orientacyjnie)"
+    },
+    "center": [
+      40.845,
+      -73.865
+    ]
+  },
+  "us-mdc-brooklyn-cele-2026-city": {
+    "country": "US",
+    "name": {
+      "pl": "Brooklyn, Nowy Jork (orientacyjnie)"
+    },
+    "center": [
+      40.66,
+      -74
+    ]
+  },
+  "ba-brcko-jelisic-1992-city": {
+    "country": "BA",
+    "name": {
+      "pl": "Brčko (orientacyjnie)"
+    },
+    "center": [
+      44.87,
+      18.81
+    ]
+  },
+  "ba-prijedor-stakic-1992-city": {
+    "country": "BA",
+    "name": {
+      "pl": "Prijedor (orientacyjnie)"
+    },
+    "center": [
+      44.98,
+      16.71
+    ]
+  },
+  "hr-dubrownik-strugar-1991-city": {
+    "country": "HR",
+    "name": {
+      "pl": "Dubrownik (orientacyjnie)"
+    },
+    "center": [
+      42.641,
+      18.11
+    ]
+  },
+  "hr-zagrzeb-martic-1995-city": {
+    "country": "HR",
+    "name": {
+      "pl": "Zagrzeb (orientacyjnie)"
+    },
+    "center": [
+      45.81,
+      15.98
+    ]
+  },
+  "hr-ovcara-mrksic-1991-city": {
+    "country": "HR",
+    "name": {
+      "pl": "Vukovar, okolice Ovčary (orientacyjnie)"
+    },
+    "center": [
+      45.32,
+      19.05
+    ]
+  },
+  "ba-sarajewo-galic-1992-city": {
+    "country": "BA",
+    "name": {
+      "pl": "Sarajewo (orientacyjnie)"
+    },
+    "center": [
+      43.86,
+      18.41
+    ]
+  },
+  "rw-gikomero-kamuhanda-1994-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Gikomero, rejon Kigali (orientacyjnie)"
+    },
+    "center": [
+      -1.875,
+      30.229
+    ]
+  },
+  "rw-nyange-seromba-1994-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Nyange, Ngororero (orientacyjnie)"
+    },
+    "center": [
+      -2.054,
+      29.59
+    ]
+  },
+  "rw-gishyita-muhimana-1994-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Gishyita, dawny region Kibuye (orientacyjnie)"
+    },
+    "center": [
+      -2.15,
+      29.29
+    ]
+  },
+  "rw-mugonero-ntakirutimana-1994-city": {
+    "country": "RW",
+    "name": {
+      "pl": "Mugonero (orientacyjnie)"
+    },
+    "center": [
+      -2.181,
+      29.293
+    ]
+  },
+  "cd-ituri-lubanga-2002-city": {
+    "country": "CD",
+    "name": {
+      "pl": "Ituri, region (orientacyjnie)"
+    },
+    "center": [
+      1.6,
+      30
+    ]
+  },
+  "ug-kampala-kromah-2012-city": {
+    "country": "UG",
+    "name": {
+      "pl": "Kampala, miasto zamieszkania skazanego (orientacyjnie)"
+    },
+    "center": [
+      0.347,
+      32.58
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pl-legnica-taksowkarz-2026",
+    "place": "pl-legnica-taksowkarz-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "kidnapping",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Ucieczka z mieszkania w Legnicy",
+        "summary": "28 września 20-latek uciekł z mieszkania i schronił się w taksówce. Kierowca wezwał policję. Prokuratura oskarżyła dwie osoby o pozbawienie mężczyzny wolności ze szczególnym udręczeniem. Sprawą 15-latki zajmuje się osobno sąd rodzinny."
+      },
+      "en": {
+        "title": "Escape in Legnica",
+        "summary": "A taxi driver called police after a 20-year-old fled a flat on 28 September. Two adults were indicted for unlawful confinement involving particular cruelty."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Legnicy",
+      "https://www.gov.pl/web/po-legnica/brutalne-pozbawienie-wolnosci-20-latka-ze-szczegolnym-udreczeniem-akt-oskarzenia-przeciwko-dwojgu-sprawcom"
+    ]
+  },
+  {
+    "id": "pl-raciborowice-noz-2026",
+    "place": "pl-raciborowice-noz-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Atak w Raciborowicach Dolnych",
+        "summary": "Według prokuratury 14 grudnia 35-latek zranił nożem partnera byłej dziewczyny. Pokrzywdzony miał obrażenia głowy i dłoni. Podejrzany częściowo przyznał się do zarzutów. Sąd w Bolesławcu zastosował trzymiesięczny areszt."
+      },
+      "en": {
+        "title": "Knife attack in Raciborowice Dolne",
+        "summary": "A man allegedly wounded his former partner’s boyfriend on 14 December. The court ordered three months of pretrial detention."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Jeleniej Górze",
+      "https://www.gov.pl/web/po-jelenia-gora/zaatakowal-nozem-partnera-bylej-dziewczyny-grozil-mu-zabojstwem---trafil-do-aresztu"
+    ]
+  },
+  {
+    "id": "lv-ryga-tavi-draugi-2026",
+    "place": "lv-ryga-tavi-draugi-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "series",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Pożar w obiekcie organizacji Tavi Draugi w Rydze",
+        "summary": "Polska prokuratura zarzuca jednemu z czterech podejrzanych o działania na rzecz rosyjskiego wywiadu współudział w lipcowym podpaleniu obiektu organizacji pomagającej Ukrainie. 21 listopada warszawski sąd tymczasowo aresztował wszystkich czterech."
+      },
+      "en": {
+        "title": "Tavi Draugi aid facility in Riga",
+        "summary": "Polish prosecutors allege that one of four suspects in a sabotage investigation took part in a July arson attack. All four were remanded in custody."
+      }
+    },
+    "source": [
+      "Prokuratura Krajowa",
+      "https://www.gov.pl/web/prokuratura-krajowa/zarzuty-dla-czterech-obywateli-polski-za-dzialania-dywersyjne-na-rzecz-rosyjskiego-wywiadu"
+    ]
+  },
+  {
+    "id": "nz-mangere-dolbel-2026",
+    "place": "nz-mangere-dolbel-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Broń podczas bójki w Māngere",
+        "summary": "Przy Dolbel Place jeden z uczestników zajścia miał podejść do grupy z bronią. Nie padł strzał. Policja znalazła jedną sztukę broni pod domem, drugą w bagażniku. Trzem mężczyznom postawiono zarzuty nielegalnego posiadania broni i amunicji."
+      },
+      "en": {
+        "title": "Firearms recovered in Māngere",
+        "summary": "Police recovered two firearms after a fight on Dolbel Place. No shots were fired. Three men face firearms and ammunition charges."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/tis-season-trouble?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "nz-kauri-richie-vallender-2026",
+    "place": "nz-kauri-richie-vallender-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć Richiego Vallendera w Kauri",
+        "summary": "3 sierpnia na drodze nr 1 samochód 20-latka uderzył w drzewo. Kierowca zginął. Policja ustaliła, że wcześniej doszło do konfliktu między osobami z dwóch aut. 22 grudnia poinformowała o postawieniu innemu 20-latkowi zarzutu spowodowania śmierci."
+      },
+      "en": {
+        "title": "Death of Richie Vallender in Kauri",
+        "summary": "A 20-year-old driver died on State Highway 1 on 3 August. On 22 December police reported a manslaughter charge against another man."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/manslaughter-charge-following-fatal-crash"
+    ]
+  },
+  {
+    "id": "gb-elizabeth-colligan-2026",
+    "place": "gb-elizabeth-colligan-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Elizabeth Colligan",
+        "summary": "18 kwietnia na Cardowan Road znaleziono ranną 82-letnią Elizabeth Colligan. Zmarła na miejscu. 21 grudnia Grant McKinnon przyznał się przed sądem do zabójstwa. Sąd uznał go za winnego. Wymiar kary ma ogłosić 15 lutego 2027 r."
+      },
+      "en": {
+        "title": "Murder of Elizabeth Colligan",
+        "summary": "The 82-year-old was found injured on Cardowan Road in April. Grant McKinnon pleaded guilty to murder on 21 December. Sentencing is scheduled for 15 February 2027."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-pleads-guilty-to-the-murder-of-elizabeth-colligan-in-glasgow/"
+    ]
+  },
+  {
+    "id": "us-jesus-banguera-diaz-1990",
+    "place": "us-jesus-banguera-diaz-1990-city",
+    "years": [
+      1990,
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Jesusa Antonio Banguery Diaza na Bronksie",
+        "summary": "Po ponad 36 latach od zabójstwa z 1 listopada 1990 r. Hiszpania wydała USA Robina Antonio Rivasa Fernandeza, znanego jako Kadafy. Prokuratura federalna zarzuca mu zabójstwo w związku z handlem narkotykami."
+      },
+      "en": {
+        "title": "Death of Jesus Antonio Banguera Diaz",
+        "summary": "Spain extradited Robin Antonio Rivas Fernandez in December 2026. He faces a federal charge over a killing in the Bronx on 1 November 1990."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/spanish-national-extradited-united-states-face-charges-1990-execution-style-murder"
+    ]
+  },
+  {
+    "id": "us-mdc-brooklyn-cele-2026",
+    "place": "us-mdc-brooklyn-cele-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Atak w areszcie federalnym na Brooklynie",
+        "summary": "Według aktu oskarżenia 6 września siedmiu osadzonych podzieliło się na grupy i zaatakowało innych więźniów w trzech celach MDC Brooklyn. Mieli użyć samodzielnie wykonanych ostrzy. Prokuratura ogłosiła zarzuty 21 grudnia."
+      },
+      "en": {
+        "title": "Assault at MDC Brooklyn",
+        "summary": "Seven inmates were indicted over an alleged coordinated attack with makeshift blades in three cells on 6 September."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edny/pr/seven-inmates-indicted-violent-ambush-metropolitan-detention-center-brooklyn"
+    ]
+  },
+  {
+    "id": "ba-brcko-jelisic-1992",
+    "place": "ba-brcko-jelisic-1992-city",
+    "years": [
+      1992
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwa na komisariacie i w obozie Luka",
+        "summary": "Trybunał ustalił, że Goran Jelisić zabił pięć osób na komisariacie w Brčku i osiem w obozie Luka. W lipcu 2001 r. izba odwoławcza utrzymała karę 40 lat więzienia."
+      },
+      "en": {
+        "title": "Killings in Brčko and Luka camp",
+        "summary": "Goran Jelisić killed five people at the police station and eight at Luka camp. His 40-year sentence was upheld in 2001."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/x/cases/jelisic/cis/en/cis_jelisic.pdf"
+    ]
+  },
+  {
+    "id": "ba-prijedor-stakic-1992",
+    "place": "ba-prijedor-stakic-1992-city",
+    "years": [
+      1992
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Milomir Stakić i obozy w rejonie Prijedoru",
+        "summary": "Były burmistrz Prijedoru odpowiadał m.in. za prześladowania i zabójstwa bośniackich muzułmanów i Chorwatów. Sprawa objęła obozy Omarska, Keraterm i Trnopolje. W 2006 r. po apelacji karę obniżono do 40 lat więzienia."
+      },
+      "en": {
+        "title": "Milomir Stakić and the Prijedor camps",
+        "summary": "The former mayor was convicted of crimes including murder and persecution in 1992. His sentence was reduced to 40 years on appeal."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/en/press/milomir-staki%C4%87-transferred-serve-sentence-france"
+    ]
+  },
+  {
+    "id": "hr-dubrownik-strugar-1991",
+    "place": "hr-dubrownik-strugar-1991-city",
+    "years": [
+      1991
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ostrzał starego miasta w Dubrowniku",
+        "summary": "Generał Pavle Strugar nie zapobiegł ostrzałowi zabytkowej części miasta. Izba odwoławcza rozszerzyła zakres jego odpowiedzialności, ale ze względu na stan zdrowia obniżyła karę do siedmiu i pół roku więzienia."
+      },
+      "en": {
+        "title": "Shelling of Dubrovnik’s Old Town",
+        "summary": "Appeal judges held Pavle Strugar responsible for failing to prevent the shelling and reduced his sentence to seven and a half years on health grounds."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/en/press/appeals-chamber-expands-scope-strugar%E2%80%99s-responsibility-dubrovnik-shelling"
+    ]
+  },
+  {
+    "id": "hr-zagrzeb-martic-1995",
+    "place": "hr-zagrzeb-martic-1995-city",
+    "years": [
+      1995
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ataki rakietowe na Zagrzeb",
+        "summary": "2 i 3 maja w ostrzale Zagrzebia zginęło siedem osób. Trybunał ustalił, że rozkaz wydał Milan Martić. W 2008 r. izba odwoławcza utrzymała karę 35 lat więzienia za te ataki i inne zbrodnie."
+      },
+      "en": {
+        "title": "Rocket attacks on Zagreb",
+        "summary": "Seven people died in attacks ordered by Milan Martić on 2 and 3 May. His 35-year sentence for these and other crimes was upheld in 2008."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/en/sid/10173"
+    ]
+  },
+  {
+    "id": "hr-ovcara-mrksic-1991",
+    "place": "hr-ovcara-mrksic-1991-city",
+    "years": [
+      1991
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Więźniowie wywiezieni ze szpitala w Vukovarze",
+        "summary": "20 listopada w rejonie Ovčary zamordowano więźniów wywiezionych ze szpitala. Trybunał uznał Mile Mrkšicia za winnego m.in. pomocnictwa w zabójstwie 194 osób. Po apelacji w 2009 r. kara wyniosła 20 lat więzienia."
+      },
+      "en": {
+        "title": "Ovčara killings near Vukovar",
+        "summary": "Mile Mrkšić was convicted of aiding and abetting the murder of 194 prisoners. His 20-year sentence was upheld on appeal."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/x/cases/mrksic/cis/en/cis_mrksic_al_en.pdf"
+    ]
+  },
+  {
+    "id": "ba-sarajewo-galic-1992",
+    "place": "ba-sarajewo-galic-1992-city",
+    "years": [
+      1992,
+      1993,
+      1994
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Ostrzał ludności cywilnej Sarajewa",
+        "summary": "Od września 1992 r. do sierpnia 1994 r. mieszkańcy byli celem snajperów i artylerii. Za udział w tej kampanii izba odwoławcza skazała dowódcę Stanislava Galicia na dożywotnie więzienie."
+      },
+      "en": {
+        "title": "Attacks on civilians in Sarajevo",
+        "summary": "Stanislav Galić was sentenced to life on appeal for his role in a campaign of sniping and shelling against civilians from 1992 to 1994."
+      }
+    },
+    "source": [
+      "MTKJ (ONZ)",
+      "https://www.icty.org/en/press/stanislav-gali%C4%87-sentenced-life-imprisonment-appeals-chamber-crimes-committed-during-siege"
+    ]
+  },
+  {
+    "id": "rw-gikomero-kamuhanda-1994",
+    "place": "rw-gikomero-kamuhanda-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na kościół i szkołę w Gikomero",
+        "summary": "Jean de Dieu Kamuhanda kierował atakami na kościół i sąsiednią szkołę, gdzie zginęły tysiące cywilów Tutsi. Izba odwoławcza utrzymała wyrok dożywocia za ludobójstwo i eksterminację."
+      },
+      "en": {
+        "title": "Attacks in Gikomero",
+        "summary": "Jean de Dieu Kamuhanda led attacks at a church and school. His life sentences for genocide and extermination were upheld on appeal."
+      }
+    },
+    "source": [
+      "Międzynarodowy Trybunał Karny dla Rwandy",
+      "https://unictr.irmct.org/en/news/appeals-chamber-confirms-conviction-kamuhanda"
+    ]
+  },
+  {
+    "id": "rw-nyange-seromba-1994",
+    "place": "rw-nyange-seromba-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zburzenie kościoła w Nyange",
+        "summary": "W kościele schronili się uchodźcy Tutsi. Gdy budynek zburzono, zginęło około 1500 osób. Za udział w zbrodni izba odwoławcza skazała księdza Athanase’a Serombę na dożywocie, podwyższając wcześniejszą karę 15 lat."
+      },
+      "en": {
+        "title": "Destruction of Nyange church",
+        "summary": "About 1,500 Tutsi refugees died in the destruction of the church. Athanase Seromba’s sentence was increased to life on appeal."
+      }
+    },
+    "source": [
+      "Międzynarodowy Trybunał Karny dla Rwandy",
+      "https://unictr.irmct.org/en/news/appeals-chamber-increases-athanase-seromba-sentence-life-imprisonment"
+    ]
+  },
+  {
+    "id": "rw-gishyita-muhimana-1994",
+    "place": "rw-gishyita-muhimana-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zbrodnie Mikaeliego Muhimany w regionie Kibuye",
+        "summary": "Sprawa dotyczyła wydarzeń od kwietnia do czerwca w kilku miejscach prefektury Kibuye. Mikaeli Muhimana, zwany Miką, pełnił funkcję radnego w Gishyita. Trybunał utrzymał karę dożywocia za ludobójstwo, gwałty i zabójstwa."
+      },
+      "en": {
+        "title": "Mikaeli Muhimana in Kibuye",
+        "summary": "The Gishyita councillor’s life sentences for genocide, rape and murder in Kibuye prefecture were upheld on appeal."
+      }
+    },
+    "source": [
+      "Międzynarodowy Trybunał Karny dla Rwandy",
+      "https://unictr.irmct.org/en/news/appeals-chamber-confirms-muhimana%E2%80%99s-sentences-life-imprisonment-genocide-rape-and-murder"
+    ]
+  },
+  {
+    "id": "rw-mugonero-ntakirutimana-1994",
+    "place": "rw-mugonero-ntakirutimana-1994-city",
+    "years": [
+      1994
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Atak na kompleks w Mugonero",
+        "summary": "Lekarz Gérard Ntakirutimana pomógł sprowadzić żandarmów i amunicję do ataku na kompleks w Mugonero. Izba odwoławcza uznała go także za winnego zabójstwa Charlesa Ukobizaby. Utrzymała karę 25 lat więzienia."
+      },
+      "en": {
+        "title": "Attack on the Mugonero complex",
+        "summary": "Gérard Ntakirutimana procured gendarmes and ammunition for the attack. The appeals chamber confirmed his 25-year sentence."
+      }
+    },
+    "source": [
+      "Międzynarodowy Trybunał Karny dla Rwandy",
+      "https://unictr.irmct.org/en/news/appeals-chamber-upholds-ntakirutimanas%E2%80%99-sentence"
+    ]
+  },
+  {
+    "id": "cd-ituri-lubanga-2002",
+    "place": "cd-ituri-lubanga-2002-city",
+    "years": [
+      2002,
+      2003
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Werbowanie dzieci w Ituri",
+        "summary": "Thomas Lubanga odpowiadał za rekrutowanie dzieci i wykorzystywanie ich w walkach w latach 2002–2003. Międzynarodowy Trybunał Karny skazał go na 14 lat więzienia. W 2014 r. wyrok utrzymano po apelacji."
+      },
+      "en": {
+        "title": "Child recruitment in Ituri",
+        "summary": "Thomas Lubanga was sentenced to 14 years for recruiting and using children in conflict. The ICC upheld the conviction and sentence in 2014."
+      }
+    },
+    "source": [
+      "Rada Bezpieczeństwa ONZ",
+      "https://main.un.org/securitycouncil/en/sanctions/1533/materials/summaries/individual/thomas-lubanga"
+    ]
+  },
+  {
+    "id": "ug-kampala-kromah-2012",
+    "place": "ug-kampala-kromah-2012-city",
+    "years": [
+      2012,
+      2019,
+      2022
+    ],
+    "category": "series",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Moazu Kromah i przemyt kości słoniowej",
+        "summary": "Moazu Kromah, znany jako Kampala Man, uczestniczył w międzynarodowym handlu kością słoniową i rogami nosorożców. Grupa uzgodniła ukrywanie towaru m.in. w maskach i rzeźbach. W 2022 r. amerykański sąd skazał Kromaha na 63 miesiące więzienia."
+      },
+      "en": {
+        "title": "Moazu Kromah and wildlife trafficking",
+        "summary": "Kampala resident Moazu Kromah was sentenced to 63 months in the US in 2022 for trafficking rhinoceros horns and elephant ivory."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/wildlife-trafficker-uganda-sentenced-63-months-large-scale-trafficking-rhinoceros-horns"
     ]
   }
 ]);
