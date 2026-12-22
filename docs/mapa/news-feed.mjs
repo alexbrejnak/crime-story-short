@@ -1,4 +1,4 @@
-import {newsTranslation} from './news-i18n.mjs?v=20261221-news-map';
+import {newsTranslation} from './news-i18n.mjs?v=20261222-news-map';
 import {translate,localize} from './ui-i18n.mjs?v=redakcja-21';
 const uiLanguage = () => document.documentElement.lang || 'pl';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
