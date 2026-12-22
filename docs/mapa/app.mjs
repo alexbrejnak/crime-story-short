@@ -581,13 +581,18 @@ function render({keepBubble=false}={}) {
 
 function worldZoom() {
   const {x:w,y:h} = map.getSize();
-  const size = map.getPixelWorldBounds(0).getSize();
-  // Fit the entire world closely to the map frame. Keep a small inset
-  // so coastline edges and edge markers are not clipped.
+  // Compute the projected dimensions of the actual geographic bounds.
+  // getPixelWorldBounds() assumes a square projected world and was leaving
+  // excessive blank space around the 2:1 vector atlas.
+  const bounds = map.options.crs === atlasCRS ? atlasBounds : worldBounds;
+  const nw = map.project([bounds[1][0],bounds[0][1]],0);
+  const se = map.project([bounds[0][0],bounds[1][1]],0);
+  const projectedWidth = Math.abs(se.x - nw.x);
+  const projectedHeight = Math.abs(se.y - nw.y);
   const inset = matchMedia('(max-width: 700px)').matches ? 12 : 16;
   const width = Math.max(1, w - inset * 2);
   const height = Math.max(1, h - inset * 2);
-  return Math.max(0,Math.log2(Math.max(.01,Math.min(width/size.x,height/size.y))));
+  return Math.max(0,Math.log2(Math.max(.01,Math.min(width/projectedWidth,height/projectedHeight))));
 }
 
 function useProjection(simple) {
