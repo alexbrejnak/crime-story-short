@@ -20,7 +20,7 @@ main,.map-masthead,body>footer.map-site-footer { max-width:1512px; padding-inlin
 .map-masthead .podcast svg { display:block }
 .intro { padding-block:clamp(18px,2.2vw,34px); gap:14px }
 .intro h1 { font:800 clamp(1.95rem,4.7vw,4.3rem)/1.04 "DM Sans",system-ui,sans-serif; text-transform:none; letter-spacing:-.065em; text-wrap:balance }
-.intro h1 em,html[lang=pl] #news-list .news-section-heading em { font:italic 400 1.07em/1 "DM Serif Display",Georgia,serif; color:var(--red); letter-spacing:-.045em }
+.intro h1 em { font:inherit; font-style:normal; color:var(--red); letter-spacing:inherit }\nhtml[lang=pl] #news-list .news-section-heading em { font:italic 400 1.07em/1 "DM Serif Display",Georgia,serif; color:var(--red); letter-spacing:-.045em }
 html[lang=pl] .intro h1 { text-transform:lowercase }
 html[lang=pl] .intro h1::first-letter { text-transform:uppercase }
 #tally { display:flex; align-items:center; gap:18px; color:var(--muted); font-size:.85rem; line-height:1.28 }
