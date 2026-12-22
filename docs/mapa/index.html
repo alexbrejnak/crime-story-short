@@ -47,6 +47,18 @@
 <script type="module" src="./crime-discovery.mjs?v=country-20261222"></script>
   <link rel="stylesheet" href="./redakcja.css?v=soft-news-grey-20261222">
   <style>main h2 .section-accent{color:#b92b28;font:inherit}#crime-nearby #crime-show-results{color:#b92b28}#crime-nearby h2,#crime-nearby h2 [data-accent-title],#crime-nearby h2 .section-accent{font-weight:800}</style>
+  <style>
+    /* Ciemne kalendarium, odrębne od jasnej sekcji wiadomości. */
+    #crime-history{background:#14181e;border:1px solid #343b45;border-radius:16px;padding:clamp(16px,1.5vw,22px);color:#f2f2f2;color-scheme:dark;--muted:#b9c0c8;--archive-line:#343b45;--red:#ff817a}
+    #crime-history h2,#crime-history h3{color:#f2f2f2}
+    #crime-history h2 svg{color:#b92b28}
+    #crime-history p{color:#e1e3e7}
+    #crime-history .date,#crime-history .day-source,#crime-history .day-others{color:#b9c0c8}
+    #crime-history .day-source a,#crime-history .day-others a{color:inherit;text-decoration-color:#b92b28;text-underline-offset:3px}
+    #crime-history :is(button,a):hover{color:#fff;text-decoration-color:#b92b28}
+    #crime-history :is(button,a):focus-visible{outline:2px solid #ff817a;outline-offset:3px}
+    @media(max-width:800px){#crime-history{padding:18px 16px}}
+  </style>
 </head>
 <body>
   <header class="masthead map-masthead">
