@@ -258,6 +258,46 @@
   </section>
 
 </section>
+  <section id="crime-books" aria-labelledby="crime-books-title">
+    <style>
+      #crime-books{margin:34px auto;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:#14181e;color:#f2f2f2}
+      #crime-books h2{margin:0 0 7px;font-size:clamp(24px,3vw,34px);font-weight:800}
+      #crime-books .books-intro{margin:0 0 22px;color:#b9c0c8}
+      #crime-books .books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+      #crime-books .book-card{min-width:0;padding:16px;background:#1e242c;border:1px solid #343b45;border-radius:12px}
+      #crime-books .book-art{height:170px;max-width:125px;display:flex;flex-direction:column;justify-content:center;gap:12px;align-items:center;margin:0 auto 15px;padding:13px;background:linear-gradient(145deg,#333943,#101216);border-left:7px solid #9c2025;box-shadow:5px 8px 14px #0007;text-align:center;font-size:16px;font-weight:800;line-height:1.15}
+      #crime-books .book-art span{color:#e1a3a3;font-size:10px;letter-spacing:.15em}
+      #crime-books h3{margin:0 0 6px;font-size:19px;line-height:1.25}
+      #crime-books .book-author{color:#c3c8cf;margin:0 0 10px;font-size:14px}
+      #crime-books .book-desc{font-size:14px;line-height:1.55;color:#d3d7dd}
+      #crime-books .book-link{display:inline-block;margin-top:8px;color:#fff;text-decoration:underline;text-decoration-color:#df4449;text-underline-offset:4px;font-weight:700}
+      #crime-books .books-note{margin:18px 0 0;font-size:12px;color:#aab1bb}
+      @media(max-width:700px){#crime-books{padding:18px 14px}#crime-books .books-grid{grid-template-columns:1fr}#crime-books .book-card{display:grid;grid-template-columns:100px 1fr;gap:0 16px}#crime-books .book-art{grid-row:1/5;width:90px;height:135px;font-size:12px}#crime-books .book-card h3{font-size:17px}#crime-books .book-desc{margin:6px 0}}
+    </style>
+    <h2 id="crime-books-title">Kryminalna biblioteczka</h2>
+    <p class="books-intro">Trzy książki o prawdziwych zbrodniach. Sprawdź opinie czytelników.</p>
+    <div class="books-grid">
+      <article class="book-card">
+        <div class="book-art" aria-label="Grafika zastępcza, nie oryginalna okładka"><span>TRUE CRIME</span>POLSKIE MORDERCZYNIE</div>
+        <h3>Polskie morderczynie</h3><p class="book-author">Katarzyna Bonda</p>
+        <p class="book-desc">Reportaż poświęcony kobietom uwikłanym w sprawy zabójstw i ich historiom.</p>
+        <a class="book-link" href="https://lubimyczytac.pl/ksiazka/206851/polskie-morderczynie" target="_blank" rel="noopener noreferrer">Zobacz na Lubimyczytać.pl ↗</a>
+      </article>
+      <article class="book-card">
+        <div class="book-art" aria-label="Grafika zastępcza, nie oryginalna okładka"><span>TRUE CRIME</span>WAMPIR Z ZAGŁĘBIA</div>
+        <h3>Wampir z Zagłębia</h3><p class="book-author">Przemysław Semczuk</p>
+        <p class="book-desc">Reportaż o śledztwie i procesie Zdzisława Marchwickiego oraz pytaniach wokół tej sprawy.</p>
+        <a class="book-link" href="https://lubimyczytac.pl/ksiazka/273995/wampir-z-zaglebia" target="_blank" rel="noopener noreferrer">Zobacz na Lubimyczytać.pl ↗</a>
+      </article>
+      <article class="book-card">
+        <div class="book-art" aria-label="Grafika zastępcza, nie oryginalna okładka"><span>REPORTAŻ</span>ŻEBY NIE BYŁO ŚLADÓW</div>
+        <h3>Żeby nie było śladów</h3><p class="book-author">Cezary Łazarewicz</p>
+        <p class="book-desc">Reportaż o śmierci Grzegorza Przemyka i próbach zatuszowania odpowiedzialności.</p>
+        <a class="book-link" href="https://lubimyczytac.pl/ksiazka/288167/zeby-nie-bylo-sladow-sprawa-grzegorza-przemyka" target="_blank" rel="noopener noreferrer">Zobacz na Lubimyczytać.pl ↗</a>
+      </article>
+    </div>
+    <p class="books-note">Wybór redakcyjny, nie ranking nowości. Grafiki są autorskimi oznaczeniami zastępczymi, a nie okładkami wydawców.</p>
+  </section>
   </main>
   <footer class="map-site-footer"><span>Crime Story Short © <span id="copyright-year">2026</span></span><div class="social-links map-footer-links"><a href="mailto:crimestoryshort@gmail.com">Kontakt</a></div></footer>
   <script>
