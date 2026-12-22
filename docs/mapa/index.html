@@ -369,7 +369,7 @@
       #crime-films{margin:34px auto;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:#14181e;color:#f2f2f2}
       #crime-films h2{margin:0 0 7px;font-size:clamp(24px,3vw,34px);font-weight:800}
       #crime-films .films-intro{margin:0 0 22px;color:#b9c0c8}
-      #crime-films .films-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+      #crime-films .films-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
       #crime-films .film-card{min-width:0;padding:16px;background:#1e242c;border:1px solid #343b45;border-radius:12px;display:flex;flex-direction:column;align-items:flex-start}
       #crime-films .film-poster{display:flex;align-items:center;justify-content:center;align-self:stretch;margin:0 auto 15px;height:195px;max-width:100%;background:none;border:0;box-shadow:none}
       #crime-films .film-poster img{display:block;width:auto;max-width:100%;height:195px;object-fit:contain;background:none;border:0;box-shadow:none}
@@ -380,12 +380,20 @@
       #crime-films .film-actions a{color:#fff;text-decoration:underline;text-decoration-color:#df4449;text-underline-offset:4px;font-weight:700;font-size:14px}
       #crime-films .film-actions a:focus-visible{outline:2px solid #df4449;outline-offset:4px}
       #crime-films .films-note{margin:18px 0 0;font-size:12px;color:#aab1bb}
+      @media(min-width:701px) and (max-width:1000px){#crime-films .films-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:700px){#crime-films{padding:18px 14px}#crime-films .films-grid{grid-template-columns:1fr}#crime-films .film-card{display:grid;grid-template-columns:100px minmax(0,1fr);gap:0 16px;align-items:start}#crime-films .film-poster{grid-row:1/5;width:100%;height:145px;margin:0}#crime-films .film-poster img{height:145px;max-width:100%}#crime-films h3{font-size:17px}#crime-films .film-desc{margin:6px 0 12px}}
       @media(max-width:380px){#crime-films .film-card{grid-template-columns:80px minmax(0,1fr);gap:0 10px}#crime-films .film-poster,#crime-films .film-poster img{height:120px}}
     </style>
     <h2 id="crime-films-title">Filmy i seriale true crime</h2>
     <p class="films-intro">Dokumenty o prawdziwych sprawach kryminalnych wybrane przez redakcję.</p>
     <div class="films-grid">
+      <article class="film-card">
+        <div class="film-poster"><img src="https://images.justwatch.com/poster/242603749/s166/dozywotniacy.jpg" alt="Plakat serialu Dożywotniacy" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.textContent='Plakat niedostępny'"></div>
+        <h3>Dożywotniacy</h3>
+        <p class="film-meta">Od 2019 · Polski serial dokumentalny · Crime+Investigation Polsat</p>
+        <p class="film-desc">Rozmowy z osobami skazanymi na dożywocie, uzupełnione komentarzami psychologów, prawników i funkcjonariuszy więziennych. Serial przybliża sprawy kryminalne i konsekwencje popełnionych zbrodni.</p>
+        <div class="film-actions"><a href="https://crimeinvestigation.pl/program/dozywotniacy-2/" target="_blank" rel="noopener noreferrer">Crime+Investigation Polsat ↗</a><a href="https://www.justwatch.com/pl/serial/dozywotniacy" target="_blank" rel="noopener noreferrer">Sprawdź dostępność ↗</a></div>
+      </article>
       <article class="film-card">
         <div class="film-poster"><img src="https://images.justwatch.com/poster/66514464/s718" alt="Plakat serialu Schody (The Staircase)" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove();this.parentElement.textContent='Plakat niedostępny'"></div>
         <h3>Schody (The Staircase)</h3>
