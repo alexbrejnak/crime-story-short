@@ -582,10 +582,11 @@ function render({keepBubble=false}={}) {
 function worldZoom() {
   const {x:w,y:h} = map.getSize();
   const size = map.getPixelWorldBounds(0).getSize();
-  // Leave room for badges at the date line and above the attribution.
-  const mobile = matchMedia('(max-width: 700px)').matches;
-  const width = w - (mobile ? 52 : 136);
-  const height = h - (mobile ? 132 : 76);
+  // Fit the entire world closely to the map frame. Keep a small inset
+  // so coastline edges and edge markers are not clipped.
+  const inset = matchMedia('(max-width: 700px)').matches ? 12 : 16;
+  const width = Math.max(1, w - inset * 2);
+  const height = Math.max(1, h - inset * 2);
   return Math.max(0,Math.log2(Math.max(.01,Math.min(width/size.x,height/size.y))));
 }
 
