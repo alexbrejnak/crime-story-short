@@ -14,8 +14,16 @@ const rows={
 'Przyznanie się do winy':['Guilty plea','Plaidoyer de culpabilité','Schuldeingeständnis','Declaración de culpabilidad','Признание вины','认罪','有罪答弁']
 };
 const langs=['en','fr','de','es','ru','zh','ja'];
+import {localizeEditorial,normalizeContentLanguage} from './content-i18n.mjs?v=20261223';
 export function newsTranslation(report,lang){
- const index=langs.indexOf(lang);
- const pair=(pl[report.id||report.place]||world[report.id||report.place])?.[lang];
- return {...report,title:pair?.[0]??report.title,summary:pair?.[1]??report.summary,stage:rows[report.stage]?.[index]??report.stage,translated:Boolean(pair)};
+ const normalized = normalizeContentLanguage(lang);
+ const index=langs.indexOf(normalized);
+ const entry=pl[report.id||report.place]||world[report.id||report.place];
+ // Existing entries use [title, summary]; new entries may use named fields.
+ const translations=Object.fromEntries(langs.map(code=>{
+   const value=entry?.[code] ?? report.translations?.[code];
+   return [code,Array.isArray(value)?{title:value[0],summary:value[1]}:value];
+ }));
+ const localized=localizeEditorial(report,translations,normalized,['title','summary']);
+ return {...localized,stage:rows[report.stage]?.[index]??report.stage};
 }
