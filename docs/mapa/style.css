@@ -229,8 +229,8 @@ button:disabled { opacity:.5; cursor:default }
 /* Editorial news layout: six feature cards, then twenty compact stories. */
 #news-list.feed { display:block; }
 #news-list .news-featured-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
-#news-list article.news-card { display:flex; min-width:0; padding:0; overflow:hidden; background:#19212b; border:1px solid #394655; border-radius:12px; transition:border-color .15s,background .15s; }
-#news-list article.news-card:hover { border-color:#a95b5b; background:#1d2732; }
+#news-list article.news-card { display:flex; min-width:0; padding:0; overflow:hidden; background:#19212b; border:1px solid #394655; border-radius:12px; transition:border-color .15s; }
+#news-list article.news-card:hover { border-color:#a95b5b; }
 #news-list .news-card-body { display:flex; flex:1; flex-direction:column; min-width:0; padding:18px; }
 #news-list .news-place { font-weight:750; }
 #news-list .news-meta { margin:.45rem 0 .25rem; justify-content:flex-start; font-size:.78rem; }
