@@ -589,9 +589,10 @@ function worldZoom() {
   const se = map.project([bounds[0][0],bounds[1][1]],0);
   const projectedWidth = Math.abs(se.x - nw.x);
   const projectedHeight = Math.abs(se.y - nw.y);
-  const inset = matchMedia('(max-width: 700px)').matches ? 12 : 16;
-  const width = Math.max(1, w - inset * 2);
-  const height = Math.max(1, h - inset * 2);
+  // Match the projected world to the full map viewport, without extra inset.
+  // The desktop atlas panel is 2:1, so both axes fit without clipping.
+  const width = Math.max(1, w);
+  const height = Math.max(1, h);
   return Math.max(0,Math.log2(Math.max(.01,Math.min(width/projectedWidth,height/projectedHeight))));
 }
 
