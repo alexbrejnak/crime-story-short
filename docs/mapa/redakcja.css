@@ -102,18 +102,25 @@ html[lang=pl] .intro h1::first-letter { text-transform:uppercase }
 #news-list .news-card-compact .news-visual,#news-top .news-visual { display:none }
 #news-list .news-card-compact h3,#news-top h3 { margin:0; font:750 clamp(1.05rem,1.6vw,1.32rem)/1.23 "DM Sans",system-ui,sans-serif; letter-spacing:-.03em }
 #news-top h3 { font-size:clamp(1.12rem,1.72vw,1.48rem); padding-right:32px }
-#news-top .news-meta,#news-list .news-card-compact .news-meta { gap:3px 8px; font-size:.78rem; min-height:22px; color:var(--muted); margin:auto 0 0; padding-right:28px; justify-content:start }
+#news-top .news-meta,#news-list .news-card-compact .news-meta { gap:3px 8px; font-size:.78rem; min-height:22px; color:var(--muted); margin:auto 0 0; padding-right:var(--arrow-space); justify-content:start }
 #news-list .news-card-compact .news-meta a,#news-top .news-meta a { color:var(--muted); position:relative; text-decoration:none; overflow-wrap:anywhere }
 #news-top .news-meta a:hover,#news-list .news-meta a:hover { color:var(--red); text-decoration:underline }
 #news-top .news-toggle,#news-list .news-toggle { display:block; background:none; border:none; padding:0; text-align:left; font:inherit; letter-spacing:inherit; min-height:0; text-wrap:pretty; overflow-wrap:anywhere }
 #news-top .news-toggle::before { content:""; position:absolute; inset:0 }
-#news-top .news-toggle::after,#news-list .news-toggle::after { display:block; content:""; position:absolute; top:auto; bottom:30px; right:24px; width:9px; height:9px; border:solid var(--red); border-width:0 2px 2px 0; transform:rotate(45deg) }
-#news-top .news-toggle::after { right:7px; bottom:26px }
-#news-top .news-toggle[aria-expanded=true]::after,#news-list .news-toggle[aria-expanded=true]::after { transform:rotate(225deg); top:auto; bottom:24px }
+/* Keep the arrow above the expanded story, with room beside its links. */
+#news-top { --arrow-space:48px }
+#news-list { --arrow-space:36px }
+#news-top .news-toggle::after,#news-list .news-toggle::after {
+  display:block; content:""; position:absolute; z-index:1; top:auto; bottom:12px; right:6px;
+  width:44px; height:44px; border:0; transform:none; cursor:pointer;
+  background:center / 16px 16px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 5l7 7 7-7' fill='none' stroke='%23b92b28' stroke-width='2'/%3E%3C/svg%3E");
+}
+#news-top .news-toggle::after { right:0; bottom:5px }
+#news-top .news-toggle[aria-expanded=true]::after,#news-list .news-toggle[aria-expanded=true]::after { transform:rotate(180deg); top:auto }
 #news-list .news-toggle:hover,#news-top .news-toggle:hover { color:inherit }
-#news-list .news-detail,#news-top .news-detail { position:relative; padding:12px 0 0; border-top:1px solid var(--line); margin-top:12px; max-width:none }
-.news .news-detail p { font-size:.93rem; margin:0 20px 8px 0; line-height:1.55 }
-.news .news-detail .news-actions { border:0; padding:0 22px 0 0 }
+#news-list .news-detail,#news-top .news-detail { position:relative; padding:12px var(--arrow-space) 0 0; border-top:1px solid var(--line); margin-top:12px; max-width:none }
+.news .news-detail p { font-size:.93rem; margin:0 0 8px; line-height:1.55 }
+.news .news-detail .news-actions { border:0; padding:0 }
 .news .news-detail .news-actions a { padding:3px 0; font-size:.83rem }
 #older-news { background:white; border-radius:30px; border-color:#ccd2d7; font-size:.89rem; padding:.75rem 1.5rem }
 .news .archive-link { border:none; font-size:.84rem }
@@ -133,7 +140,7 @@ body>footer.map-site-footer { padding-block:20px; border-top:1px solid var(--lin
   .editorial-lead { grid-template-columns:1fr; gap:14px }
   #crime-history { border:none; padding:0 }
   #news-list .news-journal { gap:12px }
-  #news-list .news-toggle::after { bottom:24px; right:18px }
+  #news-list .news-toggle::after { bottom:6px; right:0 }
 }
 @media (max-width:700px) {
   .map-masthead nav { order:3; width:100%; justify-content:center; gap:8px 24px }
