@@ -60,6 +60,42 @@
     #crime-discovery #crime-nearby{background:#3b444e;border-color:#505b67}
     @media(max-width:800px){#crime-history{padding:18px 16px}}
   </style>
+  <style>
+    /* Full-bleed map: controls remain outside Leaflet's draggable layers. */
+    .map-frame{position:relative;isolation:isolate;border-radius:18px;background:var(--night);color:#f4f5f6}
+    .map-frame .explorer{border-radius:18px;background:transparent}
+    .map-frame .map-stage{isolation:auto;border-radius:18px}
+    .map-frame #map{border-radius:18px;height:auto;aspect-ratio:2/1}
+    .map-frame .map-controls{position:absolute;inset:0 0 auto;z-index:4;background:transparent;border-radius:0;padding:16px 18px 0;pointer-events:none;align-items:start}
+    .map-frame .toolbar{pointer-events:none}
+    .map-frame .toolbar>*,
+    .map-frame .map-views,.map-frame .settings,.map-frame #filter-panel{pointer-events:auto}
+    .map-frame #filter-panel{background:#101923f5;border:1px solid #536474;box-shadow:0 6px 24px #0005;border-radius:12px;padding:12px;max-height:min(350px,48vh);overflow:auto;overscroll-behavior:contain}
+    .map-frame #case-bubble{z-index:6}
+    .map-frame .map-footer{position:absolute;z-index:2;inset:auto 16px 24px;display:flex;padding:0;gap:6px;pointer-events:none}
+    .map-frame .key{gap:7px;align-items:center;justify-content:flex-start;pointer-events:none}
+    .map-frame .key>span,.map-frame .legend{background:#101923df;border:1px solid #526171;border-radius:9px;color:#f4f5f6;padding:6px 10px;box-shadow:0 2px 6px #0002}
+    .map-frame .legend{padding:0 10px;pointer-events:auto}
+    .map-frame .legend summary{padding:6px 0}
+    .map-frame .legend>div{pointer-events:auto}
+    .map-frame #toggle-cases{pointer-events:auto;background:#101923df;padding:5px 10px;border-radius:9px}
+    .map-frame #map .leaflet-control-zoom{margin:0 16px 74px 0}
+    .map-frame:has(.map-unavailable) .map-controls{position:relative;inset:auto;pointer-events:auto;padding-bottom:12px}
+    .map-frame:has(.map-unavailable) .map-footer{position:static;padding:8px 16px 16px;pointer-events:auto}
+    .map-frame:has(.map-unavailable) .key{pointer-events:auto}
+    @media(max-width:800px){
+      .map-frame .map-controls{padding:12px 12px 0}
+      .map-frame #map{height:clamp(390px,85vw,540px);aspect-ratio:auto}
+      .map-frame .map-footer{inset:auto 10px 24px}
+      .map-frame #map .leaflet-control-zoom{margin:0 10px 86px 0}
+      .map-frame #filter-panel{max-height:min(260px,43vh)}
+    }
+    @media(max-width:390px){
+      .map-frame .key{gap:4px}
+      .map-frame .key>span{padding:5px 6px}
+      .map-frame .legend{padding:0 6px}
+    }
+  </style>
 </head>
 <body>
   <header class="masthead map-masthead">
@@ -85,6 +121,7 @@
       <h1>Kryminalna Mapa <em>Świata</em></h1>
           <span id="tally" aria-live="polite">Ładowanie…</span>
     </div>
+    <div class="map-frame">
     <div class="map-controls">
       <form id="filters" autocomplete="off" aria-label="Filtry spraw">
         <div class="toolbar">
@@ -149,9 +186,6 @@
             </header>
             <div id="bubble-content" tabindex="0"></div>
           </section>
-        </div>
-        <p id="language-message" role="status" hidden></p>
-        <p id="map-status" role="status" hidden></p>
         <div class="map-footer">
           <button type="button" id="toggle-cases" aria-controls="case-bubble" aria-haspopup="dialog" aria-expanded="false" hidden><b>Otwórz listę awaryjną ↑</b></button>
           <div class="key">
@@ -167,7 +201,11 @@
             </details>
           </div>
         </div>
+        </div>
+        <p id="language-message" role="status" hidden></p>
+        <p id="map-status" role="status" hidden></p>
       </section>
+    </div>
     </div>
     <section id="wiadomosci" class="news" aria-labelledby="news-title">
       <div class="news-heading">
