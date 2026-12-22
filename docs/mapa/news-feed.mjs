@@ -1,5 +1,5 @@
 import {newsTranslation} from './news-i18n.mjs?v=20261222-news-map';
-import {translate,localize} from './ui-i18n.mjs?v=redakcja-21';
+import {translate,localize} from './ui-i18n.mjs?v=heading-accent-20261222';
 const uiLanguage = () => document.documentElement.lang || 'pl';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
 // Each entry links to the original file page for provenance and license.

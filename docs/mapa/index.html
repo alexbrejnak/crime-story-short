@@ -40,12 +40,13 @@
       if (status) { status.hidden = false; status.textContent = 'Błąd ładowania mapy: ' + String(event.reason?.message || event.reason); }
     });
   </script>
-  <script type="module" src="./news-standalone.mjs?v=20261222-news-map"></script>
-  <script type="module" src="./app.mjs?v=20261222-new-york-11"></script>
+  <script type="module" src="./news-standalone.mjs?v=heading-accent-20261222"></script>
+  <script type="module" src="./app.mjs?v=20261222-heading-accent"></script>
   <script defer src="./analytics-consent-localized.js?v=1"></script>
 <link rel="stylesheet" href="./crime-discovery.css?v=country-20261222">
 <script type="module" src="./crime-discovery.mjs?v=country-20261222"></script>
   <link rel="stylesheet" href="./redakcja.css?v=collapse-20261222">
+  <style>main h2 .section-accent{color:#ff817a;font:inherit}</style>
 </head>
 <body>
   <header class="masthead map-masthead">
@@ -157,7 +158,7 @@
     </div>
     <section id="wiadomosci" class="news" aria-labelledby="news-title">
       <div class="news-heading">
-        <h2 id="news-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h15v14a2 2 0 0 0 4 0V8h-4M3 4v14q0 2 2 2h15M6 8h9M6 12h4m2 0h3m-9 4h9"/></svg>Wiadomości kryminalne</h2>
+        <h2 id="news-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h15v14a2 2 0 0 0 4 0V8h-4M3 4v14q0 2 2 2h15M6 8h9M6 12h4m2 0h3m-9 4h9"/></svg><span data-accent-title="Wiadomości kryminalne">Wiadomości <span class="section-accent">kryminalne</span></span></h2>
         <label>Kraj wiadomości
           <select id="news-country" aria-controls="news-top news-list"><option value="">Wszystkie kraje</option></select>
         </label>
@@ -166,7 +167,7 @@
         <div id="news-top"></div>
   <section class="discovery-panel day-panel" aria-label="Tego dnia w historii kryminalnej" id="crime-history">
   <div class="day-head">
-   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></svg>Tego dnia w historii kryminalnej</h2>
+   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></svg><span data-accent-title="Tego dnia w historii kryminalnej">Tego dnia w historii <span class="section-accent">kryminalnej</span></span></h2>
    <time class="date" id="crime-day-label"></time>
   </div>
   <div id="crime-day-card" class="day-card" aria-live="polite" aria-atomic="true">
@@ -225,7 +226,7 @@
 <section id="crime-discovery" aria-label="Odkrywaj sprawy kryminalne">
   <section class="discovery-panel" id="crime-nearby" aria-label="Zbrodnie w Twojej okolicy">
   <div class="bar">
-   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg>Zbrodnie w Twojej okolicy</h2>
+   <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg><span data-accent-title="Zbrodnie w Twojej okolicy">Zbrodnie w Twojej <span class="section-accent">okolicy</span></span></h2>
    <button id="near-clear" class="action" type="button" hidden>Wyczyść wybór ×</button>
   </div>
   <p id="near-welcome">Sprawdź, jakie sprawy kryminalne wydarzyły się w Twojej okolicy.</p>
@@ -284,7 +285,7 @@
 #crime-cold a:focus-visible{outline:2px solid #ff948d;outline-offset:3px}
 @media(max-width:700px){#crime-cold{padding:18px 14px}#crime-cold .cold-grid{grid-template-columns:1fr;gap:24px}#crime-cold .cold-photo{aspect-ratio:4/3;max-height:300px}#crime-cold .cold-copy{padding:9px 0 0}#crime-cold h3{font-size:18px}}
 </style>
-<h2 id="crime-cold-title">Kryminalne Archiwum X</h2>
+<h2 id="crime-cold-title"><span data-accent-title="Kryminalne Archiwum X">Kryminalne Archiwum <span class="section-accent">X</span></span></h2>
 <p class="cold-intro">Niewyjaśnione zbrodnie i zaginięcia z Polski i świata.</p>
 <div class="cold-grid">
 <article class="cold-card"><div class="cold-photo"><img src="https://bi.im-g.pl/im/15/c1/1c/z30151957Q%2CIwona-Wieczorek-zaginela-15-lat--W-sprawie-pojawil.jpg" alt="Iwona Wieczorek – fotografia archiwalna" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove();this.parentElement.textContent='Fotografia niedostępna'"></div><div class="cold-copy"><span class="cold-type">Niewyjaśnione zaginięcie</span><h3>Iwona Wieczorek</h3><span class="cold-meta">Gdańsk · Polska · 2010</span><p>19-letnia Iwona Wieczorek zaginęła w lipcu 2010 r. w Trójmieście. Jej los nadal pozostaje nieustalony.</p><span class="cold-credit">Fot.: <a href="https://wiadomosci.gazeta.pl/polska/7%2C198073%2C32537485%2Cpojawily-sie-nowe-fakty-ws-zaginiecia-iwony-wieczorek-prokuratura.html" target="_blank" rel="noopener noreferrer">Gazeta.pl ↗</a></span><div class="cold-actions"><a href="./archiwum-x.html#zaginiecie-iwony-wieczorek">Czytaj więcej →</a><a href="./?sprawa=zaginiecie-iwony-wieczorek#atlas">Mapa →</a></div></div></article>
@@ -315,7 +316,7 @@
 #crime-facts a:focus-visible{outline:2px solid #ff948d;outline-offset:3px}
 @media(max-width:700px){#crime-facts{padding:18px 14px}#crime-facts .facts-grid{grid-template-columns:1fr;gap:24px}#crime-facts .facts-photo{aspect-ratio:4/3;max-height:300px}#crime-facts .facts-copy{padding:9px 0 0}#crime-facts h3{font-size:18px}}
 </style>
-<h2 id="crime-facts-title">Kryminalne ciekawostki</h2>
+<h2 id="crime-facts-title"><span data-accent-title="Kryminalne ciekawostki">Kryminalne <span class="section-accent">ciekawostki</span></span></h2>
 <p class="facts-intro">Prawdziwe historie i mało znane fakty ze świata kryminalistyki.</p>
 <div class="facts-grid">
 <article class="facts-card"><div class="facts-photo"><img src="https://www.fbi.gov/image-repository/cjis-fingerprints-two-examiners.png" alt="Archiwalne zdjęcie dwóch pracowników FBI przeglądających papierowe karty" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.textContent='Fotografia niedostępna'"></div><div class="facts-copy"><span class="facts-type">Historia kryminalistyki</span><h3>Gdy FBI przechowywało odciski palców na papierze</h3><p>Zanim powstały cyfrowe bazy danych, FBI musiało uporządkować setki tysięcy kart. Jak wyglądała identyfikacja przed erą komputerów?</p><span class="facts-credit">Fot.: <a href="https://www.fbi.gov/news/stories/fbi-marks-100-years-of-fingerprints-and-criminal-history-records" target="_blank" rel="noopener noreferrer">FBI – fotografia archiwalna ↗</a></span><div class="facts-actions"><a href="./ciekawostki.html#odciski-palcow-fbi">Czytaj więcej →</a></div></div></article>
@@ -340,7 +341,7 @@
       @media(min-width:701px) and (max-width:1000px){#crime-books .books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:700px){#crime-books{padding:18px 14px}#crime-books .books-grid{grid-template-columns:1fr}#crime-books .book-card{display:grid;grid-template-columns:100px 1fr;gap:0 16px}#crime-books .book-art{grid-row:1/5;width:90px;height:135px;font-size:12px}#crime-books .book-cover{grid-row:1/5;width:100%;height:145px;margin:0}#crime-books .book-cover img{height:145px!important}#crime-books .book-card h3{font-size:17px}#crime-books .book-desc{margin:6px 0}#crime-books .book-link{grid-column:2;margin-top:0}}
     </style>
-    <h2 id="crime-books-title">Kryminalna biblioteczka</h2>
+    <h2 id="crime-books-title"><span data-accent-title="Kryminalna biblioteczka">Kryminalna <span class="section-accent">biblioteczka</span></span></h2>
     <p class="books-intro">Książki o prawdziwych zbrodniach. Sprawdź opinie czytelników.</p>
     <div class="books-grid">
       <article class="book-card">
@@ -391,7 +392,7 @@
       @media(max-width:700px){#crime-films{padding:18px 14px}#crime-films .films-grid{grid-template-columns:1fr}#crime-films .film-card{display:grid;grid-template-columns:100px minmax(0,1fr);gap:0 16px;align-items:start}#crime-films .film-poster{grid-row:1/5;width:100%;height:145px;margin:0}#crime-films .film-poster img{height:145px;max-width:100%}#crime-films h3{font-size:17px}#crime-films .film-desc{margin:6px 0 12px}}
       @media(max-width:380px){#crime-films .film-card{grid-template-columns:80px minmax(0,1fr);gap:0 10px}#crime-films .film-poster,#crime-films .film-poster img{height:120px}}
     </style>
-    <h2 id="crime-films-title">Filmy i seriale true crime</h2>
+    <h2 id="crime-films-title"><span data-accent-title="Filmy i seriale true crime">Filmy i seriale true <span class="section-accent">crime</span></span></h2>
     <p class="films-intro">Dokumenty o prawdziwych sprawach kryminalnych wybrane przez redakcję.</p>
     <div class="films-grid">
       <article class="film-card">
