@@ -155,3 +155,36 @@ Object.assign(translations, {
     ]
   }
 });
+
+Object.assign(translations, {
+  "gb-elizabeth-colligan-2026": {
+    "en": [
+      "Glasgow. Grant McKinnon pleads guilty to murdering Elizabeth Colligan",
+      "The 82-year-old was found injured on Cardowan Road in April and died at the scene. McKinnon was convicted and is due to be sentenced on 15 February 2027."
+    ],
+    "fr": [
+      "Glasgow. Grant McKinnon plaide coupable du meurtre d’Elizabeth Colligan",
+      "La victime de 82 ans, retrouvée blessée en avril sur Cardowan Road, est morte sur place. La peine de McKinnon sera prononcée le 15 février 2027."
+    ],
+    "de": [
+      "Glasgow. Grant McKinnon gesteht Mord an Elizabeth Colligan",
+      "Die 82-Jährige wurde im April verletzt auf der Cardowan Road gefunden und starb vor Ort. Nach dem Schuldspruch soll am 15. Februar 2027 das Strafmaß folgen."
+    ],
+    "es": [
+      "Glasgow. Grant McKinnon se declara culpable del asesinato de Elizabeth Colligan",
+      "La mujer de 82 años fue hallada herida en abril en Cardowan Road y murió allí. Está previsto que se anuncie la pena el 15 de febrero de 2027."
+    ],
+    "ru": [
+      "Глазго. Грант Маккиннон признал вину в убийстве Элизабет Коллиган",
+      "В апреле 82-летнюю женщину нашли раненой на Кардуэн-роуд. Она умерла на месте. Суд признал Маккиннона виновным и назначил оглашение наказания на 15 февраля 2027 года."
+    ],
+    "zh": [
+      "格拉斯哥：格兰特·麦金农承认谋杀伊丽莎白·科利根",
+      "今年4月，82岁的科利根在卡多万路被发现受伤，当场死亡。法院已裁定麦金农有罪，定于2027年2月15日量刑。"
+    ],
+    "ja": [
+      "グラスゴーでグラント・マッキノンがエリザベス・コリガンさん殺害の罪を認める",
+      "4月にカーダワン通りで負傷した状態で発見された82歳の女性は現場で死亡した。裁判所は有罪とし、2027年2月15日に刑を言い渡す予定。"
+    ]
+  }
+});
