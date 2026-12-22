@@ -747,7 +747,9 @@ function clearCaseLink() {
   url.searchParams.delete('sprawa');
   history.replaceState(history.state,'',url);
 }
-if (location.hash) clearCaseLink();
+// Case deep links may include #atlas to scroll to the map.
+// Other section anchors must not reopen an old case.
+if (location.hash && location.hash !== '#atlas') clearCaseLink();
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
 if (selectedNews) openNewsCase(selectedNews);
