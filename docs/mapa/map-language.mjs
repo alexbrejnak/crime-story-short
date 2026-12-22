@@ -142,7 +142,7 @@ export function effectiveLanguage(select) {
   return select.value === 'auto' ? select.dataset.detected : select.value;
 }
 
-export function setupMapLanguage(map, raster, select, message, getMarkers) {
+export function setupMapLanguage(map, raster, select, message, getMarkers, useProjection) {
   const L = window.L;
   let vector;
   let originalStyle;
@@ -174,6 +174,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   function restoreLocal(notice) {
     clearTimeout(timer);
     status(notice);
+    useProjection(false);
     if (!map.hasLayer(raster)) raster.addTo(map);
     discardVector();
   }
@@ -306,6 +307,8 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
   async function showAtlas(request) {
     clearTimeout(timer);
     discardVector();
+    map.removeLayer(raster);
+    useProjection(true);
     try {
       pending ??= fetch('./atlas.json?v=10').then(r=>r.json());
       atlas = await pending;
@@ -339,6 +342,7 @@ export function setupMapLanguage(map, raster, select, message, getMarkers) {
       return showAtlas(request);
     }
     stopAtlas();
+    useProjection(false);
     if (language === 'local') {
       stopAtlas();
       restoreLocal('');

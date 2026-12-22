@@ -1,6 +1,6 @@
 import {newsTranslation} from './news-i18n.mjs?v=20261222-news-map';
 import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=redakcja-21';
-import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=country-label-color-20261215';
+import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=world-20261222';
 import { catalog } from './data.mjs?v=20261222-news-map';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
 
@@ -92,9 +92,9 @@ async function detectVisitorCountry() {
     publishVisitorCountry(id);
     detectedCountry = id;
     detectLanguage();
-    if (language.value === 'auto') { renderMarkers(displayedCases); language.dispatchEvent(new Event('change')); }
     if (![...country.options].some(o => o.value === id)) country.add(new Option(countryName(id), id));
-    updateMapControls();
+    if (language.value === 'auto') language.dispatchEvent(new Event('change'));
+    else updateMapControls();
     button.setAttribute('aria-pressed', String(country.value === id));
     if (id !== 'PL') {
       try {
@@ -105,7 +105,7 @@ async function detectVisitorCountry() {
         if (Array.isArray(b) && b.length === 4 && b.every(Number.isFinite)) {
           visitorBounds = [[Math.max(-85,b[1]),b[0]],[Math.min(85,b[3]),b[2]]];
           publishVisitorCountry(id,visitorBounds);
-          if (country.value === id) showCountryView();
+          if (country.value === id && bubble.hidden) showCountryView();
         }
       } catch {}
     }
@@ -151,7 +151,7 @@ function updateMapControls() {
   byId('overview').setAttribute('aria-label', overview);
   for (const option of country.options) if(option.value) { try { option.textContent = new Intl.DisplayNames([uiLanguage()],{type:'region'}).of(option.value); } catch {} }
   localize();
-  if (map) render();
+  if (map) render({keepBubble:true});
 }
 function detectLanguage() {
   const detected = detectedCountry ? (countryLanguages[detectedCountry] || 'local') : browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || 'pl']);
@@ -183,6 +183,12 @@ const status = byId('status');
 const episodeOnly = byId('episode-only');
 const mapStatus = byId('map-status');
 const leaflet = window.L;
+// The vector atlas has no tile grid. Use a 2:1 plate carrée world for it,
+// including both poles. Street tiles always use their native Web Mercator.
+const atlasCRS = leaflet && Object.assign(Object.create(leaflet.CRS.EPSG4326), {
+  transformation: new leaflet.Transformation(1/360, .5, -1/360, .5),
+});
+const atlasBounds = [[-90,-180],[90,180]];
 const polandBounds = [[49.0, 14.1], [54.85, 24.15]];
 const worldBounds = [[-85.05112878, -180], [85.05112878, 180]];
 const tiles = {
@@ -259,7 +265,7 @@ function refreshCountryOptions() {
 function showCountryView() {
   if (!map) return;
   if (!country.value) {
-    map.fitBounds([[-58, -170], [78, 170]], { padding: [12, 12], maxZoom: 2, animate: false });
+    map.setView([0,0],map.getMinZoom(),{animate:false});
     return;
   }
   const centers = countryCases().map(entry => entry.location.center);
@@ -482,8 +488,8 @@ function cardFor(entry) {
   return card;
 }
 
-function renderMarkers(results) {
-  closeBubble(false);
+function renderMarkers(results, {keepBubble=false}={}) {
+  if (!keepBubble) closeBubble(false);
   if (!markers) return;
   markers.clearLayers();
   const byPlace = new Map();
@@ -532,7 +538,7 @@ function plural(n, one, few, many) {
   if (n === 1) return one;
   return n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many;
 }
-function render() {
+function render({keepBubble=false}={}) {
   const words = searchWords(query.value);
   const available = countryCases();
   const results = available.filter(entry => {
@@ -564,7 +570,7 @@ function render() {
     + Number(episodeOnly.checked) + Number(recentOnly.checked);
   toggleFilters.querySelector('span').textContent = active ? 'Filtry (' + active + ')' : 'Filtry';
   try {
-    renderMarkers(results);
+    renderMarkers(results,{keepBubble});
   } catch (error) {
     console.error('Map markers failed', error);
     mapStatus.hidden = false;
@@ -573,20 +579,39 @@ function render() {
   map?.fire('casesupdated');
 }
 
-function fitMinimumZoom() {
-  const size = map.getSize();
-  const worldSize = map.getPixelWorldBounds(0).getSize().x;
-  // Keep the entire world width available, including on narrow screens.
-  map.setMinZoom(Math.max(0, Math.log2(size.x / worldSize)));
+function worldZoom() {
+  const {x:w,y:h} = map.getSize();
+  const size = map.getPixelWorldBounds(0).getSize();
+  // Leave room for badges at the date line and above the attribution.
+  const mobile = matchMedia('(max-width: 700px)').matches;
+  const width = w - (mobile ? 52 : 136);
+  const height = h - (mobile ? 132 : 76);
+  return Math.max(0,Math.log2(Math.max(.01,Math.min(width/size.x,height/size.y))));
+}
+
+function useProjection(simple) {
+  const crs = simple ? atlasCRS : leaflet.CRS.EPSG3857;
+  if (map.options.crs === crs) return;
+  const world = !country.value && Math.abs(map.getZoom()-map.getMinZoom())<.01;
+  const center = map.getCenter(), zoom = map.getZoom();
+  markers.clearLayers();
+  map.setMaxBounds(null);
+  map.options.crs = crs;
+  map.setMinZoom(worldZoom());
+  map.setView(world ? [0,0] : center,world ? map.getMinZoom() : zoom,{reset:true,animate:false});
+  map.setMaxBounds(simple ? atlasBounds : worldBounds);
+  renderMarkers(displayedCases);
 }
 
 if (leaflet) {
+  const simple = byId('map-style').value === 'simple';
   map = leaflet.map('map', {
+    crs: simple ? atlasCRS : leaflet.CRS.EPSG3857,
     zoomControl: false,
     maxZoom: 19,
     scrollWheelZoom: false,
     zoomSnap: 0,
-    maxBounds: worldBounds,
+    maxBounds: simple ? atlasBounds : worldBounds,
     maxBoundsViscosity: 1,
   });
   leaflet.control.zoom({position:'bottomright', zoomInTitle:'Przybliż', zoomOutTitle:'Oddal'}).addTo(map);
@@ -594,11 +619,16 @@ if (leaflet) {
   map.on('move resize', positionBubble);
   map.attributionControl.setPrefix(false);
   map.attributionControl.setPosition('bottomleft');
-  fitMinimumZoom();
+  map.setMinZoom(worldZoom());
   map.on('resize', () => {
     const world = !country.value && Math.abs(map.getZoom() - map.getMinZoom()) < .01;
-    fitMinimumZoom();
-    if (world) showCountryView();
+    map.setMinZoom(worldZoom());
+    if (world) {
+      showCountryView();
+      // MarkerCluster builds its distance grids down to the initial minimum
+      // zoom. Rebuild them when crossing a zoom level on resize.
+      if (markers) renderMarkers(displayedCases);
+    }
   });
   showCountryView();
   const tileLayer = leaflet.tileLayer(tiles.url, tiles.options);
@@ -609,11 +639,11 @@ if (leaflet) {
   tileLayer.on('tileload', () => { mapStatus.hidden = true; });
   markers = (leaflet.markerClusterGroup?.({
     iconCreateFunction: groupIcon,
-    maxClusterRadius: zoom => zoom === 0 ? 54 : zoom === 1 ? 56 : zoom <= 3 ? 85 : 55,
+    maxClusterRadius: zoom => zoom === 0 ? 45 : zoom === 1 ? 56 : zoom <= 3 ? 85 : 55,
     showCoverageOnHover: false,
   }) ?? leaflet.layerGroup()).addTo(map);
   language.addEventListener('input', () => renderMarkers(displayedCases));
-  setupMapLanguage(map, tileLayer, language, byId('language-message'), () => markers.getLayers());
+  setupMapLanguage(map, tileLayer, language, byId('language-message'), () => markers.getLayers(),useProjection);
   window.addEventListener('languagechange', () => {
     const previous = effectiveLanguage(language);
     detectLanguage();
@@ -665,6 +695,7 @@ form.addEventListener('submit', event => {
   focusSearchResults();
 });
 function updateCountryView() {
+  clearCaseLink();
   // Region selections are scoped to a country; clear them when changing view.
   region.value = '';
   refreshCountryOptions();
@@ -702,7 +733,15 @@ function openNewsCase(entry) {
   showCase(entry, null, document.activeElement);
   if (!location.hash) bubble.scrollIntoView({block:'center'});
 }
-// News feed is initialized before the first full-world render.
+// Explicit links from case cards still open that case. Section links and
+// returning to the atlas must not restore a previous country's filter.
+function clearCaseLink() {
+  const url = new URL(location.href);
+  if (!url.searchParams.has('sprawa')) return;
+  url.searchParams.delete('sprawa');
+  history.replaceState(history.state,'',url);
+}
+if (location.hash) clearCaseLink();
 const requestedCase = new URLSearchParams(location.search).get('sprawa');
 const selectedNews = cases.find(entry=>entry.id===requestedCase);
 if (selectedNews) openNewsCase(selectedNews);
@@ -721,8 +760,15 @@ scheduleExpiry();
 // Keep the navigation underline in step with the section being read.
 const navLinks = [...document.querySelectorAll('.map-masthead nav a')];
 for (const link of navLinks) {
-  // Resolve anchors on the current document, including its filters and version.
-  link.href = location.pathname + location.search + link.hash;
+  const target = new URL(location.href);
+  target.searchParams.delete('sprawa');
+  target.hash = link.hash;
+  link.href = target.href;
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    clearCaseLink();
+    if(link.hash==='#atlas')byId('world-view').click();
+  });
 }
 function markSection() {
   const active = navLinks.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= innerHeight * .35).at(-1) || navLinks[0];
