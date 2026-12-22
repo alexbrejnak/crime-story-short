@@ -40,7 +40,9 @@ document.querySelector('.up').setAttribute('aria-label','Back to top');
 import {archiveTranslations} from './archive-translations.mjs?v=20261223';
 const requested=new URLSearchParams(location.search).get('lang');
 let saved;try{saved=localStorage.getItem('css.mapa.map-language')}catch{}
-const lang=requested||saved||(navigator.language||'pl').split('-')[0];
+const valid=['pl','en','fr','de','es','ru','zh','ja'];
+const normalize=value=>{const code=String(value||'').toLowerCase().split('-')[0];return valid.includes(code)?code:null};
+const lang=normalize(requested)||normalize(saved)||normalize(navigator.language)||'pl';
 const t=archiveTranslations[lang];
 if(t){
  document.documentElement.lang=lang;
@@ -56,5 +58,7 @@ if(t){
   article.querySelector('.sources h3').textContent=t.sources;
  });
  document.querySelector('.up').setAttribute('aria-label',t.top);
+ const dates={fr:'22 déc. 2026 · env. 1 min de lecture',es:'22 dic. 2026 · aprox. 1 min de lectura',de:'22.12.2026 · ca. 1 Min. Lesezeit',ru:'22.12.2026 · около 1 мин чтения',zh:'2026年12月22日 · 约1分钟阅读',ja:'2026年12月22日 · 読了目安1分'};
+ document.querySelectorAll('time.meta').forEach(el=>{el.textContent=dates[lang]||el.textContent});
 }
 </script></body></html>
