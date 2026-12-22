@@ -592,7 +592,7 @@ function worldZoom() {
   const inset = matchMedia('(max-width: 700px)').matches ? 12 : 16;
   const width = Math.max(1, w - inset * 2);
   const height = Math.max(1, h - inset * 2);
-  return Math.max(0,Math.log2(Math.max(.01,Math.min(width/projectedWidth,height/projectedHeight))));
+  return Math.max(0,Math.log2(Math.max(.01,Math.min(width/projectedWidth,height/projectedHeight))) + 0.22);
 }
 
 function useProjection(simple) {
