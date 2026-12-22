@@ -20,7 +20,7 @@
     window['ga-disable-' + ID] = false;
     window.gtag('consent', 'default', {analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     window.gtag('js', new Date());
-    window.gtag('config', ID, {allow_google_signals:false,allow_ad_personalization_signals:false,cookie_domain:location.hostname,page_location:location.origin+location.pathname});
+    window.gtag('config', ID, {allow_google_signals:false,allow_ad_personalization_signals:false,cookie_domain:location.hostname,page_location:location.origin+location.pathname+(new URLSearchParams(location.search).has('lang')?'?lang='+encodeURIComponent(new URLSearchParams(location.search).get('lang')):'')});
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
