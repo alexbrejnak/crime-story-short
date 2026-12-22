@@ -161,6 +161,9 @@ function detectLanguage() {
 }
 detectLanguage();
 language.value = 'auto';
+// A language explicitly requested in the URL takes precedence over saved preferences.
+const requestedLanguage = new URLSearchParams(location.search).get('lang');
+const supportedLanguages = ['pl', 'en', 'fr', 'de', 'es', 'ru', 'zh', 'ja'];
 for (const control of [language, document.getElementById('map-style')]) {
   const key = 'css.mapa.' + control.id;
   try {
@@ -170,6 +173,10 @@ for (const control of [language, document.getElementById('map-style')]) {
   control.addEventListener('change', () => {
     try { localStorage.setItem(key, control.value); } catch {}
   });
+}
+if (supportedLanguages.includes(requestedLanguage)) {
+  language.value = requestedLanguage;
+  try { localStorage.setItem('css.mapa.map-language', requestedLanguage); } catch {}
 }
 const categoryName = id => catalog.categories[id] ? local(catalog.categories[id]) : String(id || 'Inne');
 const yearLabel = years => years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`;
