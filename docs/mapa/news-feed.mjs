@@ -1,4 +1,4 @@
-import {newsTranslation} from './news-i18n.mjs?v=20261222-news-map';
+import {newsTranslation} from './news-i18n.mjs?v=20261223-news-map';
 import {translate,localize} from './ui-i18n.mjs?v=heading-accent-20261222';
 const uiLanguage = () => document.documentElement.lang || 'pl';
 // Editorial fallback photographs: CC0, not photographs of the reported events.
@@ -105,7 +105,7 @@ export function showNews(catalog,onCase) {
   const lead = document.getElementById('news-top');
   const more = document.getElementById('older-news');
   const batch = 6;
-  let shown = batch;
+  let shown = compactCount;
   const cards = [];
   const usedPhotos = new Set();
   const countryCodes = new Map();
@@ -364,7 +364,7 @@ export function showNews(catalog,onCase) {
       archiveLink.href = url.href;
     }
   }
-  function resetPage() { page=1; shown=batch; applyFilter(); }
+  function resetPage() { page=1; shown=compactCount; applyFilter(); }
   more?.addEventListener('click',()=>{
     const firstNew = shown;
     shown += batch;
