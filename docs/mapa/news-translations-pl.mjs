@@ -126,3 +126,36 @@ Object.assign(translations, {
     ]
   }
 });
+
+Object.assign(translations, {
+  "pl-szczecin-jacht-odra-2026": {
+    "en": [
+      "Szczecin. Two indicted after yacht fire",
+      "A man with burns jumped into the Oder and others helped a woman off the yacht. One defendant faces an attempted murder charge, the other assault and threats. Both deny the charges."
+    ],
+    "fr": [
+      "Szczecin. Deux hommes poursuivis après l’incendie d’un voilier",
+      "Un homme brûlé a sauté dans l’Oder. Une femme a été secourue. L’un des prévenus est accusé de tentative de meurtre, l’autre de violences et de menaces. Tous deux contestent les faits."
+    ],
+    "de": [
+      "Stettin. Zwei Männer nach Yachtbrand angeklagt",
+      "Ein Mann mit Verbrennungen sprang in die Oder. Helfer retteten eine Frau. Die Anklage wirft einem Mann versuchten Mord vor, dem anderen Beteiligung an einem Angriff und Bedrohung. Beide bestreiten die Vorwürfe."
+    ],
+    "es": [
+      "Szczecin. Dos acusados tras el incendio de un yate",
+      "Un hombre con quemaduras saltó al Óder y otras personas ayudaron a una mujer a salir del yate. Uno está acusado de tentativa de asesinato y el otro de agresión y amenazas. Ambos niegan los cargos."
+    ],
+    "ru": [
+      "Щецин. Двум мужчинам предъявлены обвинения после пожара на яхте",
+      "Мужчина с ожогами прыгнул в Одру, женщине помогли покинуть яхту. Одного обвиняют в покушении на убийство, другого в избиении и угрозах. Оба отрицают вину."
+    ],
+    "zh": [
+      "什切青游艇起火案，两人被起诉",
+      "一名烧伤男子跳入奥得河，另有一名女子获救。两名被告分别被控谋杀未遂和参与殴打及威胁，两人均否认指控。"
+    ],
+    "ja": [
+      "シュチェチンのヨット火災で2人を起訴",
+      "やけどを負った男性はオドラ川に飛び込み、女性は救助された。検察は1人を殺人未遂、もう1人を暴行への関与と脅迫で起訴した。2人とも否認している。"
+    ]
+  }
+});
