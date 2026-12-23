@@ -1,5 +1,5 @@
-import {translations as pl} from './news-translations-pl.mjs?v=20261222-news-map';
-import {translations as world} from './news-translations-world.mjs?v=20261222-news-map';
+import {translations as pl} from './news-translations-pl.mjs?v=20261223-news-map';
+import {translations as world} from './news-translations-world.mjs?v=20261223-news-map';
 const rows={
 'Apelacja':['Appeal','Appel','Berufung','Apelación','Апелляция','上诉','控訴'],
 'Tymczasowy areszt':['Pretrial detention','Détention provisoire','Untersuchungshaft','Prisión provisional','Предварительное заключение','审前羁押','勾留'],
