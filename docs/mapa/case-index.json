@@ -1,5 +1,5 @@
 {
-  "count": 1959,
+  "count": 1980,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -452,6 +452,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2010/09/angolan-radio-presenter-gunned-down/"
+      ]
+    },
+    {
+      "id": "ao-luanda-simao-roberto-1998",
+      "place": "ao-luanda-simao-roberto-1998-city",
+      "country": "AO",
+      "years": [
+        1998
+      ],
+      "title": "Śmierć reportera Simao Roberto",
+      "source": [
+        "Committee to Protect Journalists / Refworld",
+        "https://www.refworld.org/reference/annualreport/cpj/1999/81515"
       ]
     },
     {
@@ -4362,6 +4375,21 @@
       ]
     },
     {
+      "id": "cz-praga-meerovich-2000",
+      "place": "cz-praga-meerovich-2000-city",
+      "country": "CZ",
+      "years": [
+        2000,
+        2001,
+        2003
+      ],
+      "title": "Łapówki za wizy w Pradze",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/opa/pr/2003/June/03_crm_379.htm"
+      ]
+    },
+    {
       "id": "cz-prague-g4s-2007",
       "place": "cz-ivan-roubal",
       "country": "CZ",
@@ -4545,6 +4573,21 @@
       "source": [
         "Niemieckie Stowarzyszenie Obrońców w Sprawach Karnych",
         "https://www.deutscher-strafverteidigerverband.de/verurteilung-wegen-diebstahls-einer-goldmuenze-aus-dem-berliner-bode-museum-rechtskraeftig/"
+      ]
+    },
+    {
+      "id": "de-berlin-matthew-victor-2005",
+      "place": "de-berlin-matthew-victor-2005-city",
+      "country": "DE",
+      "years": [
+        2005,
+        2006,
+        2008
+      ],
+      "title": "Opłaty wizowe, które nie trafiły do kasy ambasady",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/usao/md/news/archive/FormerStateDepartmentOfficialSentencedforTheft.html"
       ]
     },
     {
@@ -6150,6 +6193,21 @@
       ]
     },
     {
+      "id": "fm-palikir-frank-lyon-2006",
+      "place": "fm-palikir-frank-lyon-2006-city",
+      "country": "FM",
+      "years": [
+        2006,
+        2016,
+        2019
+      ],
+      "title": "Kontrakty inżynieryjne w Mikronezji",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/us-executive-sentenced-prison-role-conspiracy-violate-foreign-corrupt-practices-act"
+      ]
+    },
+    {
       "id": "fm-rachelle-bergeron-2019",
       "place": "fm-rachelle-bergeron-2019-city",
       "country": "FM",
@@ -7147,6 +7205,19 @@
       ]
     },
     {
+      "id": "gb-south-queensferry-stewart-clark-2026",
+      "place": "gb-south-queensferry-stewart-clark-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Przeszukanie przy Stewart Clark Avenue",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-arrested-and-charged-after-warrant-executed-in-south-queensferry/"
+      ]
+    },
+    {
       "id": "gb-stefan-kiszko-lesley-molseed-1975",
       "place": "gb-stefan-kiszko-lesley-molseed-1975-city",
       "country": "GB",
@@ -7278,6 +7349,19 @@
       "source": [
         "Ghana News Agency – decyzja sądu w Madinie",
         "https://gna.org.gh/2025/10/suales-murder-case-court-discharges-accused-based-on-ags-advice/"
+      ]
+    },
+    {
+      "id": "gh-akra-mona-montrage-2024",
+      "place": "gh-akra-mona-montrage-2024-city",
+      "country": "GH",
+      "years": [
+        2024
+      ],
+      "title": "Pieniądze od ofiar oszustw matrymonialnych",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/prominent-ghanaian-influencer-sentenced-one-year-prison-receiving-romance-scam"
       ]
     },
     {
@@ -7499,6 +7583,21 @@
       "source": [
         "Media Foundation for West Africa",
         "https://mfwa.org/judge-delivers-controversial-judgment-in-case-of-murdered-journalist/"
+      ]
+    },
+    {
+      "id": "gn-konakry-mahmoud-thiam-2009",
+      "place": "gn-konakry-mahmoud-thiam-2009-city",
+      "country": "GN",
+      "years": [
+        2009,
+        2010,
+        2017
+      ],
+      "title": "Prawa do inwestycji w Gwinei za łapówki",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-sdny/pr/former-minister-mines-republic-guinea-sentenced-7-years-prison-receiving-and-laundering"
       ]
     },
     {
@@ -7811,6 +7910,21 @@
       "source": [
         "Human Rights Watch – okoliczności zabójstwa biskupa",
         "https://www.hrw.org/legacy/worldreport99/americas/guatemala2.html"
+      ]
+    },
+    {
+      "id": "gt-romeo-ramos-cruz-2022",
+      "place": "gt-romeo-ramos-cruz-2022-city",
+      "country": "GT",
+      "years": [
+        2022,
+        2023,
+        2026
+      ],
+      "title": "Kokaina pod pozorem darowizny cementu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/opa/pr/corrupt-guatemalan-mayor-sentenced-drug-trafficking-conspiracy-part-homeland-security-task"
       ]
     },
     {
@@ -12279,6 +12393,21 @@
       ]
     },
     {
+      "id": "lk-kolombo-lee-johnson-1997",
+      "place": "lk-kolombo-lee-johnson-1997-city",
+      "country": "LK",
+      "years": [
+        1997,
+        2003,
+        2004
+      ],
+      "title": "Łapówki za amerykańskie wizy w trzech krajach",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archive/opa/pr/2004/October/04_crm_715.htm"
+      ]
+    },
+    {
       "id": "lk-lasantha-wickrematunge-2009",
       "place": "lk-lasantha-wickrematunge-2009-city",
       "country": "LK",
@@ -13706,6 +13835,21 @@
       ]
     },
     {
+      "id": "mz-maputo-manuel-chang-2013",
+      "place": "mz-maputo-manuel-chang-2013-city",
+      "country": "MZ",
+      "years": [
+        2013,
+        2016,
+        2025
+      ],
+      "title": "Gwarancje kredytowe za siedem milionów dolarów",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-edny/pr/former-finance-minister-mozambique-sentenced-102-months-imprisonment-his-role-2"
+      ]
+    },
+    {
       "id": "mz-paulo-machava-2015",
       "place": "mz-paulo-machava-2015-city",
       "country": "MZ",
@@ -14333,6 +14477,19 @@
       ]
     },
     {
+      "id": "nz-dallington-christchurch-2026",
+      "place": "nz-dallington-christchurch-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Ciężko ranny mężczyzna w Dallington",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/further-arrests-over-dallington-incident"
+      ]
+    },
+    {
       "id": "nz-david-ross-asset-management-2012",
       "place": "nz-david-ross-asset-management-2012-city",
       "country": "NZ",
@@ -14465,6 +14622,19 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/release/killer-beez-feel-sting-operation-bear-delivers-57-years-behind-bars?cmax=&cmin=&search="
+      ]
+    },
+    {
+      "id": "nz-new-lynn-rata-street-2026",
+      "place": "nz-new-lynn-rata-street-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Próba włamania do sklepu przy Rata Street",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/three-not-so-wise-males?cmax=&cmin=&search="
       ]
     },
     {
@@ -15583,6 +15753,46 @@
       ]
     },
     {
+      "id": "pl-gdynia-golf-kluczyki-2026",
+      "place": "pl-gdynia-golf-kluczyki-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Z mieszkania zniknęły kluczyki, potem samochód",
+      "source": [
+        "Policja Pomorska",
+        "https://pomorska.policja.gov.pl/pom/informacje/wiadomosci/161505%2CKryminalni-z-Gdyni-Redlowa-odzyskali-skradziony-samochod-warty-200-tysiecy-zloty.html"
+      ]
+    },
+    {
+      "id": "pl-gorzow-platna-protekcja-2025",
+      "place": "pl-gorzow-platna-protekcja-2025-city",
+      "country": "PL",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Obietnica korzystnego orzeczenia w sprawie dziecka",
+      "source": [
+        "Prokuratura Okręgowa w Gorzowie Wielkopolskim",
+        "https://www.gov.pl/web/po-gorzow-wielkopolski/akt-oskarzenia-przeciwko-sylwestrowi-l-za-oszustwo-i-platna-protekcje"
+      ]
+    },
+    {
+      "id": "pl-ignatki-seria-wlaman-2026",
+      "place": "pl-ignatki-seria-wlaman-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Włamanie w Ignatkach i śledztwo w czterech województwach",
+      "source": [
+        "Policja Podlaska",
+        "https://podlaska.policja.gov.pl/pod/aktualnosci/115309%2CWLAMYWACZE-ZATRZYMANI-PO-RAZ-DRUGI-PRZEZ-PODLASKICH-KRYMINALNYCH.html"
+      ]
+    },
+    {
       "id": "pl-legnica-taksowkarz-2026",
       "place": "pl-legnica-taksowkarz-2026-city",
       "country": "PL",
@@ -15593,6 +15803,19 @@
       "source": [
         "Prokuratura Okręgowa w Legnicy",
         "https://www.gov.pl/web/po-legnica/brutalne-pozbawienie-wolnosci-20-latka-ze-szczegolnym-udreczeniem-akt-oskarzenia-przeciwko-dwojgu-sprawcom"
+      ]
+    },
+    {
+      "id": "pl-nowy-sacz-salon-fryzjerski-2026",
+      "place": "pl-nowy-sacz-salon-fryzjerski-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Włamanie do salonu fryzjerskiego w Nowym Sączu",
+      "source": [
+        "Policja Małopolska",
+        "https://malopolska.policja.gov.pl/krk/aktualnosci/aktualnosci/78561%2CZarzuty-i-tymczasowe-aresztowania-za-dewastacje-salonu-fryzjerskiego-w-Nowym-Sac.html"
       ]
     },
     {
@@ -15623,6 +15846,20 @@
       ]
     },
     {
+      "id": "pl-piekna-gora-taksowka-2025",
+      "place": "pl-piekna-gora-taksowka-2025-city",
+      "country": "PL",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Śmierć taksówkarza z Giżycka",
+      "source": [
+        "Prokuratura Okręgowa w Olsztynie",
+        "https://www.gov.pl/web/po-olsztyn/akt-oskarzenia-wobec-sprawcy-zabojstwa-mieszkanca-gizycka"
+      ]
+    },
+    {
       "id": "pl-raciborowice-noz-2026",
       "place": "pl-raciborowice-noz-2026-city",
       "country": "PL",
@@ -15647,6 +15884,19 @@
       "source": [
         "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
         "https://www.gov.pl/web/po-ostrow-wielkopolski/14-lat-wiezienia-za-usilowanie-zabojstwa-zony-i-podpalenie-posesji"
+      ]
+    },
+    {
+      "id": "pl-szczecin-jacht-odra-2026",
+      "place": "pl-szczecin-jacht-odra-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Pożar jachtu przy Bulwarze Piastowskim",
+      "source": [
+        "Prokuratura Okręgowa w Szczecinie",
+        "https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa-ze-szczegolnym-okrucienstwem-oraz-innych-przestepstw-popelnionych-na-jachcie-w-szczecinie-4304-4ds12742026"
       ]
     },
     {
@@ -22463,6 +22713,20 @@
       ]
     },
     {
+      "id": "us-oklahoma-hartfield-2025",
+      "place": "us-oklahoma-hartfield-2025-city",
+      "country": "US",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Łuska w samochodzie i śledztwo w Oklahoma City",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-wdok/pr/oklahoma-city-man-sentenced-more-12-years-federal-prison-illegal-firearm-possession"
+      ]
+    },
+    {
       "id": "us-peregrine-russell-wasendorf-2013",
       "place": "us-peregrine-russell-wasendorf-2013-city",
       "country": "US",
@@ -22473,6 +22737,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ndia/pr/peregrine-financial-group-ceo-sentenced-50-years-fraud-embezzlement-and-lying"
+      ]
+    },
+    {
+      "id": "us-pittsburgh-drew-gordon-2024",
+      "place": "us-pittsburgh-drew-gordon-2024-city",
+      "country": "US",
+      "years": [
+        2024,
+        2026
+      ],
+      "title": "Osiemnaście strzałów w kierunku agenta DEA",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/usao-wdpa/pr/overbrook-man-who-fired-nearly-20-shots-dea-agent-sentenced-two-decades-prison"
       ]
     },
     {
@@ -23070,6 +23348,21 @@
       "source": [
         "Radio Free Europe/Radio Liberty",
         "https://www.rferl.org/amp/1079618.html"
+      ]
+    },
+    {
+      "id": "uz-taszkent-coscom-telia-2007",
+      "place": "uz-taszkent-coscom-telia-2007-city",
+      "country": "UZ",
+      "years": [
+        2007,
+        2010,
+        2017
+      ],
+      "title": "Łapówki na rynku telekomunikacyjnym Uzbekistanu",
+      "source": [
+        "Departament Sprawiedliwości USA",
+        "https://www.justice.gov/archives/opa/pr/telia-company-ab-and-its-uzbek-subsidiary-enter-global-foreign-bribery-resolution-more-965"
       ]
     },
     {
