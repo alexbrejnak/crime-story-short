@@ -14854,3 +14854,727 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "pl-szczecin-jacht-odra-2026-city": {
+    "country": "PL",
+    "region": "PL-32",
+    "name": {
+      "pl": "Szczecin, Bulwar Piastowski (orientacyjnie)"
+    },
+    "center": [
+      53.422,
+      14.559
+    ]
+  },
+  "pl-piekna-gora-taksowka-2025-city": {
+    "country": "PL",
+    "region": "PL-28",
+    "name": {
+      "pl": "Piękna Góra koło Giżycka (orientacyjnie)"
+    },
+    "center": [
+      54.0315,
+      21.716
+    ]
+  },
+  "pl-gorzow-platna-protekcja-2025-city": {
+    "country": "PL",
+    "region": "PL-08",
+    "name": {
+      "pl": "Gorzów Wielkopolski (orientacyjnie)"
+    },
+    "center": [
+      52.733,
+      15.237
+    ]
+  },
+  "pl-nowy-sacz-salon-fryzjerski-2026-city": {
+    "country": "PL",
+    "region": "PL-12",
+    "name": {
+      "pl": "Nowy Sącz (orientacyjnie)"
+    },
+    "center": [
+      49.624,
+      20.692
+    ]
+  },
+  "pl-gdynia-golf-kluczyki-2026-city": {
+    "country": "PL",
+    "region": "PL-22",
+    "name": {
+      "pl": "Gdynia, rejon działania komisariatu Redłowo (orientacyjnie)"
+    },
+    "center": [
+      54.49,
+      18.54
+    ]
+  },
+  "pl-ignatki-seria-wlaman-2026-city": {
+    "country": "PL",
+    "region": "PL-20",
+    "name": {
+      "pl": "Ignatki pod Białymstokiem (orientacyjnie)"
+    },
+    "center": [
+      53.069,
+      23.101
+    ]
+  },
+  "nz-dallington-christchurch-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Dallington, Christchurch (orientacyjnie)"
+    },
+    "center": [
+      -43.52,
+      172.68
+    ]
+  },
+  "nz-new-lynn-rata-street-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "New Lynn, Auckland (orientacyjnie)"
+    },
+    "center": [
+      -36.906,
+      174.68
+    ]
+  },
+  "us-pittsburgh-drew-gordon-2024-city": {
+    "country": "US",
+    "name": {
+      "pl": "Pittsburgh, Overbrook (orientacyjnie)"
+    },
+    "center": [
+      40.385,
+      -79.993
+    ]
+  },
+  "us-oklahoma-hartfield-2025-city": {
+    "country": "US",
+    "name": {
+      "pl": "Oklahoma City (orientacyjnie)"
+    },
+    "center": [
+      35.47,
+      -97.516
+    ]
+  },
+  "gb-south-queensferry-stewart-clark-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "South Queensferry (orientacyjnie)"
+    },
+    "center": [
+      55.99,
+      -3.4
+    ]
+  },
+  "ao-luanda-simao-roberto-1998-city": {
+    "country": "AO",
+    "name": {
+      "pl": "Luanda (orientacyjnie)"
+    },
+    "center": [
+      -8.839,
+      13.29
+    ]
+  },
+  "gh-akra-mona-montrage-2024-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Akra, miasto zamieszkania skazanej (orientacyjnie)"
+    },
+    "center": [
+      5.56,
+      -0.205
+    ]
+  },
+  "gt-romeo-ramos-cruz-2022-city": {
+    "country": "GT",
+    "name": {
+      "pl": "Santa Lucía Cotzumalguapa, Escuintla (orientacyjnie)"
+    },
+    "center": [
+      14.335,
+      -91.023
+    ]
+  },
+  "lk-kolombo-lee-johnson-1997-city": {
+    "country": "LK",
+    "name": {
+      "pl": "Kolombo, placówka USA (orientacyjnie)"
+    },
+    "center": [
+      6.927,
+      79.86
+    ]
+  },
+  "cz-praga-meerovich-2000-city": {
+    "country": "CZ",
+    "name": {
+      "pl": "Praga, placówka USA (orientacyjnie)"
+    },
+    "center": [
+      50.088,
+      14.403
+    ]
+  },
+  "de-berlin-matthew-victor-2005-city": {
+    "country": "DE",
+    "name": {
+      "pl": "Berlin, placówka USA (orientacyjnie)"
+    },
+    "center": [
+      52.52,
+      13.405
+    ]
+  },
+  "uz-taszkent-coscom-telia-2007-city": {
+    "country": "UZ",
+    "name": {
+      "pl": "Taszkent, siedziba Coscom (orientacyjnie)"
+    },
+    "center": [
+      41.3,
+      69.25
+    ]
+  },
+  "mz-maputo-manuel-chang-2013-city": {
+    "country": "MZ",
+    "name": {
+      "pl": "Maputo, siedziba ministerstwa finansów (orientacyjnie)"
+    },
+    "center": [
+      -25.966,
+      32.58
+    ]
+  },
+  "gn-konakry-mahmoud-thiam-2009-city": {
+    "country": "GN",
+    "name": {
+      "pl": "Konakry, siedziba ministerstwa górnictwa (orientacyjnie)"
+    },
+    "center": [
+      9.51,
+      -13.71
+    ]
+  },
+  "fm-palikir-frank-lyon-2006-city": {
+    "country": "FM",
+    "name": {
+      "pl": "Palikir, siedziba resortu infrastruktury (orientacyjnie)"
+    },
+    "center": [
+      6.915,
+      158.16
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pl-szczecin-jacht-odra-2026",
+    "place": "pl-szczecin-jacht-odra-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Pożar jachtu przy Bulwarze Piastowskim",
+        "summary": "27 maja poparzony mężczyzna wskoczył do Odry, a inne osoby pomogły kobiecie wydostać się z jachtu. Prokuratura oskarżyła jednego z mężczyzn m.in. o usiłowanie zabójstwa ze szczególnym okrucieństwem, drugiego o udział w pobiciu i groźby. Obaj nie przyznali się do winy."
+      },
+      "en": {
+        "title": "Yacht fire on the Oder in Szczecin",
+        "summary": "On 27 May a man suffering burns jumped into the river and a woman was rescued. One defendant faces an attempted murder charge, the other assault and threats. Both deny the charges."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Szczecinie",
+      "https://www.gov.pl/web/po-szczecin/akt-oskarzenia-za-usilowanie-zabojstwa-ze-szczegolnym-okrucienstwem-oraz-innych-przestepstw-popelnionych-na-jachcie-w-szczecinie-4304-4ds12742026"
+    ]
+  },
+  {
+    "id": "pl-piekna-gora-taksowka-2025",
+    "place": "pl-piekna-gora-taksowka-2025-city",
+    "years": [
+      2025,
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć taksówkarza z Giżycka",
+        "summary": "31 grudnia 2025 r. ranny 78-letni kierowca zdołał wrócić z Pięknej Góry do Giżycka. Przechodnie wezwali pomoc, ale mężczyzna zmarł. Prokuratura oskarżyła o zabójstwo 37-letniego pasażera. Oskarżony nie przyznał się do winy."
+      },
+      "en": {
+        "title": "Death of a taxi driver near Giżycko",
+        "summary": "A wounded driver made it back to Giżycko on 31 December 2025 but died there. His passenger was indicted for murder and denies the charge."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Olsztynie",
+      "https://www.gov.pl/web/po-olsztyn/akt-oskarzenia-wobec-sprawcy-zabojstwa-mieszkanca-gizycka"
+    ]
+  },
+  {
+    "id": "pl-gorzow-platna-protekcja-2025",
+    "place": "pl-gorzow-platna-protekcja-2025-city",
+    "years": [
+      2025,
+      2026
+    ],
+    "category": "fraud",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Obietnica korzystnego orzeczenia w sprawie dziecka",
+        "summary": "Według prokuratury 35-latek miał przekonać ojca, że ma wpływy w sądzie. Zarzut płatnej protekcji dotyczy kwoty 60 tys. zł. Osobny zarzut oszustwa dotyczy 10 840 zł. Akt oskarżenia trafił do sądu 21 grudnia 2026 r. Oskarżony zaprzecza zarzutom."
+      },
+      "en": {
+        "title": "Alleged influence peddling in Gorzów",
+        "summary": "Prosecutors say a man offered to influence a custody ruling for PLN 60,000. He denies the charges of fraud and influence peddling."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Gorzowie Wielkopolskim",
+      "https://www.gov.pl/web/po-gorzow-wielkopolski/akt-oskarzenia-przeciwko-sylwestrowi-l-za-oszustwo-i-platna-protekcje"
+    ]
+  },
+  {
+    "id": "pl-nowy-sacz-salon-fryzjerski-2026",
+    "place": "pl-nowy-sacz-salon-fryzjerski-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "robbery",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Włamanie do salonu fryzjerskiego w Nowym Sączu",
+        "summary": "13 października policja dostała zgłoszenie o włamaniu. Z salonu zniknęła gotówka, a właściciel wycenił straty na ponad 107 tys. zł. Dwóch podejrzanych zatrzymano w Krakowie. Sąd zastosował wobec nich tymczasowy areszt."
+      },
+      "en": {
+        "title": "Hair salon burglary in Nowy Sącz",
+        "summary": "The owner reported losses of over PLN 107,000. Two men arrested in Kraków were charged with burglary and property damage and remanded in custody."
+      }
+    },
+    "source": [
+      "Policja Małopolska",
+      "https://malopolska.policja.gov.pl/krk/aktualnosci/aktualnosci/78561%2CZarzuty-i-tymczasowe-aresztowania-za-dewastacje-salonu-fryzjerskiego-w-Nowym-Sac.html"
+    ]
+  },
+  {
+    "id": "pl-gdynia-golf-kluczyki-2026",
+    "place": "pl-gdynia-golf-kluczyki-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "robbery",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Z mieszkania zniknęły kluczyki, potem samochód",
+        "summary": "30 listopada skradziono volkswagena golfa wartego według policji 200 tys. zł. Kryminalni z Gdyni Redłowa odzyskali auto. 19 grudnia zatrzymali 28-latka, który usłyszał zarzut kradzieży."
+      },
+      "en": {
+        "title": "Stolen Volkswagen recovered by Gdynia police",
+        "summary": "Officers recovered a car valued at PLN 200,000 after its keys were taken from a flat. A man arrested on 19 December faces a theft charge."
+      }
+    },
+    "source": [
+      "Policja Pomorska",
+      "https://pomorska.policja.gov.pl/pom/informacje/wiadomosci/161505%2CKryminalni-z-Gdyni-Redlowa-odzyskali-skradziony-samochod-warty-200-tysiecy-zloty.html"
+    ]
+  },
+  {
+    "id": "pl-ignatki-seria-wlaman-2026",
+    "place": "pl-ignatki-seria-wlaman-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "series",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Włamanie w Ignatkach i śledztwo w czterech województwach",
+        "summary": "Po włamaniu w Ignatkach policja zatrzymała dwóch mężczyzn. Śledczy łączą ich z serią włamań do domów, z których zniknęły m.in. zegarki, monety i biżuteria. Obaj usłyszeli zarzuty kradzieży z włamaniem. Sąd zastosował trzymiesięczny areszt."
+      },
+      "en": {
+        "title": "Ignatki burglary investigation",
+        "summary": "Police linked two suspects to break-ins across four provinces. Both were charged with burglary and remanded for three months."
+      }
+    },
+    "source": [
+      "Policja Podlaska",
+      "https://podlaska.policja.gov.pl/pod/aktualnosci/115309%2CWLAMYWACZE-ZATRZYMANI-PO-RAZ-DRUGI-PRZEZ-PODLASKICH-KRYMINALNYCH.html"
+    ]
+  },
+  {
+    "id": "nz-dallington-christchurch-2026",
+    "place": "nz-dallington-christchurch-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Ciężko ranny mężczyzna w Dallington",
+        "summary": "Po niedzielnym zajściu mężczyzna był w stanie krytycznym. 23 grudnia policja poinformowała o zatrzymaniu kolejnych dwóch osób. Kobiecie i mężczyźnie zarzucono zranienie pokrzywdzonego z zamiarem spowodowania ciężkich obrażeń."
+      },
+      "en": {
+        "title": "Two more arrests in Dallington",
+        "summary": "A man was critically injured in Christchurch. On 23 December police reported two further arrests and charges of wounding with intent to cause grievous bodily harm."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/further-arrests-over-dallington-incident"
+    ]
+  },
+  {
+    "id": "nz-new-lynn-rata-street-2026",
+    "place": "nz-new-lynn-rata-street-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "robbery",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Próba włamania do sklepu przy Rata Street",
+        "summary": "Po północy do sklepu, w którym wciąż byli pracownicy, próbowano się dostać siłą. Świadek zapisał numer rejestracyjny auta. Policja zatrzymała trzy młode osoby. Dwóm czternastolatkom postawiono zarzuty."
+      },
+      "en": {
+        "title": "Attempted break-in in New Lynn",
+        "summary": "Workers were still inside when a group allegedly tried to force the shop door. A witness noted the car registration. Police detained three youths and charged two."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/three-not-so-wise-males?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "us-pittsburgh-drew-gordon-2024",
+    "place": "us-pittsburgh-drew-gordon-2024-city",
+    "years": [
+      2024,
+      2026
+    ],
+    "category": "violence",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Osiemnaście strzałów w kierunku agenta DEA",
+        "summary": "30 sierpnia 2024 r. Drew Gordon pojechał za samochodem agenta prowadzącego obserwację w innej sprawie. Oddał 18 strzałów. Pociski trafiły w auto, a agent nie odniósł obrażeń. W grudniu 2026 r. sąd skazał Gordona m.in. za usiłowanie zabójstwa na 20 lat więzienia."
+      },
+      "en": {
+        "title": "Shots fired at a DEA agent in Pittsburgh",
+        "summary": "Drew Gordon fired 18 shots at an agent on 30 August 2024. The vehicle was hit but the agent escaped injury. Gordon received 20 years for attempted murder and related offences."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-wdpa/pr/overbrook-man-who-fired-nearly-20-shots-dea-agent-sentenced-two-decades-prison"
+    ]
+  },
+  {
+    "id": "us-oklahoma-hartfield-2025",
+    "place": "us-oklahoma-hartfield-2025-city",
+    "years": [
+      2025,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łuska w samochodzie i śledztwo w Oklahoma City",
+        "summary": "Po trzech strzelaninach z listopada 2025 r. policja znalazła w aucie łuskę pasującą do materiału z miejsc zdarzeń. Wahid Rauf Omar Hartfield przyznał się do nielegalnego posiadania broni i amunicji po wcześniejszym skazaniu. Za to przestępstwo 16 grudnia 2026 r. otrzymał karę 150 miesięcy więzienia."
+      },
+      "en": {
+        "title": "Firearm conviction in Oklahoma City",
+        "summary": "After three shootings police recovered a matching cartridge case. Wahid Rauf Omar Hartfield pleaded guilty to unlawful possession of a firearm and ammunition and was sentenced to 150 months."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-wdok/pr/oklahoma-city-man-sentenced-more-12-years-federal-prison-illegal-firearm-possession"
+    ]
+  },
+  {
+    "id": "gb-south-queensferry-stewart-clark-2026",
+    "place": "gb-south-queensferry-stewart-clark-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "justice",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Przeszukanie przy Stewart Clark Avenue",
+        "summary": "21 grudnia szkocka policja zabezpieczyła substancję, którą wstępnie uznała za diamorfinę. Jej szacunkową wartość uliczną określiła na 480 tys. funtów. Funkcjonariusze zatrzymali 63-latka i postawili mu zarzut."
+      },
+      "en": {
+        "title": "Search in South Queensferry",
+        "summary": "Police seized suspected diamorphine with an estimated street value of £480,000 on 21 December. A 63-year-old man was arrested and charged."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-arrested-and-charged-after-warrant-executed-in-south-queensferry/"
+    ]
+  },
+  {
+    "id": "ao-luanda-simao-roberto-1998",
+    "place": "ao-luanda-simao-roberto-1998-city",
+    "years": [
+      1998
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć reportera Simao Roberto",
+        "summary": "5 czerwca dziennikarz wracał z posiedzenia rządu. Zginął od strzałów w swoim samochodzie przed redakcją w Luandzie. Według Komitetu Ochrony Dziennikarzy policja wskazała trzech podejrzanych. Jeden z nich później twierdził, że wymuszono na nim przyznanie się do winy."
+      },
+      "en": {
+        "title": "Killing of Simao Roberto",
+        "summary": "The reporter was shot in his car outside his newspaper’s offices on 5 June. CPJ reported that one of three suspects later alleged a coerced confession."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists / Refworld",
+      "https://www.refworld.org/reference/annualreport/cpj/1999/81515"
+    ]
+  },
+  {
+    "id": "gh-akra-mona-montrage-2024",
+    "place": "gh-akra-mona-montrage-2024-city",
+    "years": [
+      2024
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Pieniądze od ofiar oszustw matrymonialnych",
+        "summary": "Mona Faiz Montrage, znana jako Hajia4Reall, przyjęła pieniądze od około 40 osób oszukanych przez ludzi podszywających się w sieci pod potencjalnych partnerów. Przyznała się do udziału w zmowie w celu przyjmowania skradzionych pieniędzy. 28 czerwca sąd w USA skazał ją na rok i jeden dzień więzienia."
+      },
+      "en": {
+        "title": "Romance scam proceeds received by Mona Montrage",
+        "summary": "Mona Faiz Montrage received funds from about 40 victims. She pleaded guilty to conspiracy to receive stolen money and was sentenced to a year and a day in prison in June 2024."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/prominent-ghanaian-influencer-sentenced-one-year-prison-receiving-romance-scam"
+    ]
+  },
+  {
+    "id": "gt-romeo-ramos-cruz-2022",
+    "place": "gt-romeo-ramos-cruz-2022-city",
+    "years": [
+      2022,
+      2023,
+      2026
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kokaina pod pozorem darowizny cementu",
+        "summary": "Burmistrz Romeo Ramos Cruz zgodził się pomóc w ukryciu transportu kokainy pod pozorem darowizny cementu dla gminy. W lipcu 2026 r. przyznał się do udziału w zmowie. 2 grudnia amerykański sąd skazał go na 80 miesięcy więzienia."
+      },
+      "en": {
+        "title": "Mayor’s role in a cocaine shipment",
+        "summary": "Romeo Ramos Cruz agreed to disguise a cocaine shipment as donated cement. After pleading guilty in July 2026, the former mayor was sentenced to 80 months on 2 December."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/opa/pr/corrupt-guatemalan-mayor-sentenced-drug-trafficking-conspiracy-part-homeland-security-task"
+    ]
+  },
+  {
+    "id": "lk-kolombo-lee-johnson-1997",
+    "place": "lk-kolombo-lee-johnson-1997-city",
+    "years": [
+      1997,
+      2003,
+      2004
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za amerykańskie wizy w trzech krajach",
+        "summary": "Long N. Lee i Acey R. Johnson uczestniczyli w procederze, w którym za łapówki wydano około 200 wiz w placówkach USA na Sri Lance, Fidżi i w Wietnamie. W 2004 r. sąd w Sacramento skazał Lee na 60 miesięcy więzienia, a Johnsona na 63 miesiące."
+      },
+      "en": {
+        "title": "Visa fraud involving three embassies",
+        "summary": "About 200 visas were unlawfully issued in Sri Lanka, Fiji and Vietnam. In 2004 Long N. Lee and Acey R. Johnson received prison terms of 60 and 63 months respectively."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/opa/pr/2004/October/04_crm_715.htm"
+    ]
+  },
+  {
+    "id": "cz-praga-meerovich-2000",
+    "place": "cz-praga-meerovich-2000-city",
+    "years": [
+      2000,
+      2001,
+      2003
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki za wizy w Pradze",
+        "summary": "Od kwietnia 2000 r. do maja 2001 r. Alexander J. Meerovich przyjmował od pośrednika pieniądze za obchodzenie procedur wizowych w ambasadzie USA. Były zastępca konsula generalnego przyznał się do winy. W 2003 r. sąd skazał go na dwa lata więzienia."
+      },
+      "en": {
+        "title": "Visa fraud at the US Embassy in Prague",
+        "summary": "Alexander J. Meerovich took bribes to bypass visa procedures in 2000 and 2001. He pleaded guilty and received two years in prison in 2003."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/opa/pr/2003/June/03_crm_379.htm"
+    ]
+  },
+  {
+    "id": "de-berlin-matthew-victor-2005",
+    "place": "de-berlin-matthew-victor-2005-city",
+    "years": [
+      2005,
+      2006,
+      2008
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Opłaty wizowe, które nie trafiły do kasy ambasady",
+        "summary": "Od wiosny 2005 r. do lata 2006 r. Matthew Charles Victor zatrzymał dla siebie 29 500 dolarów pobranych od osób ubiegających się o wizy. W 2008 r. został skazany na trzy miesiące więzienia. Zwrócił całą kwotę."
+      },
+      "en": {
+        "title": "Missing visa fees in Berlin",
+        "summary": "Matthew Charles Victor kept $29,500 in visa fees. He repaid the money and received a three-month prison sentence in 2008."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archive/usao/md/news/archive/FormerStateDepartmentOfficialSentencedforTheft.html"
+    ]
+  },
+  {
+    "id": "uz-taszkent-coscom-telia-2007",
+    "place": "uz-taszkent-coscom-telia-2007-city",
+    "years": [
+      2007,
+      2010,
+      2017
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Łapówki na rynku telekomunikacyjnym Uzbekistanu",
+        "summary": "Telia i Coscom przyznały, że za pośrednictwem swoich przedstawicieli przekazały osobie mającej wpływ na regulatora rynku około 331 mln dolarów łapówek. W 2017 r. Coscom przyznał się przed sądem w USA do zmowy w celu naruszenia przepisów antykorupcyjnych."
+      },
+      "en": {
+        "title": "Telecom bribery in Uzbekistan",
+        "summary": "Telia and Coscom admitted paying about $331 million in bribes through intermediaries and staff. Coscom pleaded guilty to a conspiracy charge in 2017."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/telia-company-ab-and-its-uzbek-subsidiary-enter-global-foreign-bribery-resolution-more-965"
+    ]
+  },
+  {
+    "id": "mz-maputo-manuel-chang-2013",
+    "place": "mz-maputo-manuel-chang-2013-city",
+    "years": [
+      2013,
+      2016,
+      2025
+    ],
+    "category": "fraud",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Gwarancje kredytowe za siedem milionów dolarów",
+        "summary": "Manuel Chang, były minister finansów Mozambiku, przyjął 7 mln dolarów za podpisanie gwarancji dla trzech kredytów na projekty morskie. 17 stycznia 2025 r. sąd w Nowym Jorku skazał go na 102 miesiące więzienia i orzekł przepadek 7 mln dolarów."
+      },
+      "en": {
+        "title": "Mozambique’s maritime loan guarantees",
+        "summary": "Former finance minister Manuel Chang received $7 million for signing loan guarantees. In January 2025 he was sentenced to 102 months and ordered to forfeit $7 million."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-edny/pr/former-finance-minister-mozambique-sentenced-102-months-imprisonment-his-role-2"
+    ]
+  },
+  {
+    "id": "gn-konakry-mahmoud-thiam-2009",
+    "place": "gn-konakry-mahmoud-thiam-2009-city",
+    "years": [
+      2009,
+      2010,
+      2017
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Prawa do inwestycji w Gwinei za łapówki",
+        "summary": "Minister górnictwa Mahmoud Thiam ułatwił chińskiemu koncernowi uzyskanie wyłącznych praw do inwestycji. Otrzymał w zamian 8,5 mln dolarów. W sierpniu 2017 r. amerykański sąd skazał go za pranie pieniędzy na siedem lat więzienia."
+      },
+      "en": {
+        "title": "Guinea investment rights and bribes",
+        "summary": "Former mining minister Mahmoud Thiam received $8.5 million in bribes for helping a company secure investment rights. A US court sentenced him to seven years for money laundering."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/usao-sdny/pr/former-minister-mines-republic-guinea-sentenced-7-years-prison-receiving-and-laundering"
+    ]
+  },
+  {
+    "id": "fm-palikir-frank-lyon-2006",
+    "place": "fm-palikir-frank-lyon-2006-city",
+    "years": [
+      2006,
+      2016,
+      2019
+    ],
+    "category": "justice",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Kontrakty inżynieryjne w Mikronezji",
+        "summary": "W latach 2006–2016 Frank James Lyon i jego wspólnicy przekupywali urzędników Mikronezji oraz Hawajów. Stawką były kontrakty warte łącznie ponad 10 mln dolarów. W 2019 r. sąd na Hawajach skazał Lyona na 30 miesięcy więzienia."
+      },
+      "en": {
+        "title": "Engineering contracts in Micronesia",
+        "summary": "Frank James Lyon and others bribed officials in Micronesia and Hawaii for contracts worth over $10 million. Lyon was sentenced to 30 months in 2019."
+      }
+    },
+    "source": [
+      "Departament Sprawiedliwości USA",
+      "https://www.justice.gov/archives/opa/pr/us-executive-sentenced-prison-role-conspiracy-violate-foreign-corrupt-practices-act"
+    ]
+  }
+]);
