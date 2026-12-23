@@ -188,3 +188,66 @@ Object.assign(translations, {
     ]
   }
 });
+
+Object.assign(translations, {
+  "nz-dallington-christchurch-2026": {
+    "en": [
+      "Christchurch. Two more arrests after Dallington attack",
+      "A man was critically injured on Sunday. Police charged a woman aged 38 and a man aged 54 with wounding with intent to cause grievous bodily harm."
+    ],
+    "fr": [
+      "Christchurch. Deux nouvelles arrestations après une agression à Dallington",
+      "Un homme a été grièvement blessé dimanche. Une femme de 38 ans et un homme de 54 ans sont accusés de l’avoir blessé avec l’intention de lui causer des lésions graves."
+    ],
+    "de": [
+      "Christchurch. Zwei weitere Festnahmen nach Angriff in Dallington",
+      "Ein Mann wurde am Sonntag lebensgefährlich verletzt. Einer 38-Jährigen und einem 54-Jährigen wird vorgeworfen, ihn in der Absicht verletzt zu haben, ihm schweren körperlichen Schaden zuzufügen."
+    ],
+    "es": [
+      "Christchurch. Dos detenciones más tras la agresión en Dallington",
+      "Un hombre quedó en estado crítico el domingo. La policía acusa a una mujer de 38 años y a un hombre de 54 de herirlo con intención de causarle lesiones graves."
+    ],
+    "ru": [
+      "Крайстчерч. Ещё два задержания после нападения в Даллингтоне",
+      "В воскресенье мужчина получил ранения и оказался в критическом состоянии. Женщину 38 лет и мужчину 54 лет обвиняют в нанесении ранений с намерением причинить тяжкий вред здоровью."
+    ],
+    "zh": [
+      "基督城达灵顿袭击案再有两人被捕",
+      "一名男子周日受伤后情况危急。警方指控一名38岁女子和一名54岁男子意图造成严重身体伤害而致其受伤。"
+    ],
+    "ja": [
+      "クライストチャーチのダリントンで起きた襲撃事件でさらに2人逮捕",
+      "日曜日に男性が負傷し、重体となった。警察は38歳の女と54歳の男を、重傷を負わせる意図で男性を傷つけた罪で訴追した。"
+    ]
+  },
+  "us-pittsburgh-drew-gordon-2024": {
+    "en": [
+      "Pittsburgh. 20 years in prison for attack on DEA agent and related crimes",
+      "Drew Gordon fired 18 shots at an agent. The vehicle was hit but the agent was unhurt. The sentence covers attempted murder, drug and firearms offences."
+    ],
+    "fr": [
+      "Pittsburgh. 20 ans de prison pour une attaque contre un agent de la DEA et d’autres infractions",
+      "Drew Gordon a tiré 18 fois en direction de l’agent. Le véhicule a été touché, mais l’agent est indemne. La peine couvre la tentative de meurtre et des infractions liées aux stupéfiants et aux armes."
+    ],
+    "de": [
+      "Pittsburgh. 20 Jahre Haft für Angriff auf DEA-Beamten und weitere Delikte",
+      "Drew Gordon schoss 18-mal auf einen Beamten. Der Wagen wurde getroffen, der Beamte blieb unverletzt. Das Urteil umfasst versuchten Mord sowie Drogen- und Waffendelikte."
+    ],
+    "es": [
+      "Pittsburgh. 20 años de prisión por atacar a un agente de la DEA y otros delitos",
+      "Drew Gordon disparó 18 veces contra un agente. Las balas alcanzaron el vehículo, pero el agente salió ileso. La condena incluye tentativa de asesinato y delitos de drogas y armas."
+    ],
+    "ru": [
+      "Питтсбург. 20 лет тюрьмы за нападение на агента DEA и другие преступления",
+      "Дрю Гордон 18 раз выстрелил в сторону агента. Пули попали в машину, агент не пострадал. Приговор вынесен за покушение на убийство и преступления, связанные с наркотиками и оружием."
+    ],
+    "zh": [
+      "匹兹堡男子因袭击缉毒局特工等罪被判监禁20年",
+      "德鲁·戈登向特工连开18枪，车辆中弹，特工没有受伤。判决涉及谋杀未遂以及毒品和枪支犯罪。"
+    ],
+    "ja": [
+      "ピッツバーグで米麻薬取締局の捜査官を襲撃した男に禁錮20年",
+      "ドリュー・ゴードンは捜査官に向けて18発を発砲した。車に命中したが捜査官は無傷だった。殺人未遂や薬物、銃器関連の罪で判決を受けた。"
+    ]
+  }
+});
