@@ -1,6 +1,6 @@
 import { nyExtraPlaces, nyExtraCases } from './cases-new-york-extra.mjs?v=20261222';
 import { cssPlaces, cssCases, cssEpisodes } from './cases-css.mjs?v=css-20261221-7';
-import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261222-news-map';
+import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261223-news-map';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
@@ -23,8 +23,8 @@ import { trinidadTobagoCases, trinidadTobagoPlaces } from './cases-trinidad-toba
 import { barbadosCases, barbadosPlaces } from './cases-barbados.mjs?v=20261215';
 import { puertoRicoCases, puertoRicoPlaces } from './cases-puerto-rico.mjs?v=20261215';
 import { haitiCases, haitiPlaces } from './cases-haiti.mjs?v=20261215';
-import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=20261222-news-map';
-import {worldReports} from './news-world.mjs?v=20261222-news-map';
+import {newsCases, newsPlaces, reports} from './news-pl.mjs?v=20261223-news-map';
+import {worldReports} from './news-world.mjs?v=20261223-news-map';
 import { internationalCases, internationalPlaces } from './cases-world.mjs?v=20261216-map0830';
 import { polishCases, polishPlaces } from './cases-pl.mjs?v=20261222-news-map';
 
