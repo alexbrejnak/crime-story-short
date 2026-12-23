@@ -171,7 +171,6 @@ export function showNews(catalog,onCase) {
     const picture = candidate && !usedPhotos.has(photoKey) ? candidate : null;
     if(picture) usedPhotos.add(photoKey);
     let credit;
-    let compactCredit;
     if(picture) {
       const img = node('img',null,'news-photo');
       img.alt = picture.alt;
@@ -185,7 +184,6 @@ export function showNews(catalog,onCase) {
       img.addEventListener('error',()=>{
         visual.hidden=true;
         credit.hidden=true;
-        if (compactCredit) compactCredit.hidden=true;
       },{once:true});
       visual.append(img);
       if(label) visual.append(label);
@@ -193,8 +191,6 @@ export function showNews(catalog,onCase) {
       info.className = 'news-photo-info';
       info.title = credit.textContent;
       visual.append(info);
-      compactCredit = newTabLink('Fot. '+picture.credit,picture.source,'news-compact-credit');
-      compactCredit.title = (picture.kind==='case'?'Zdjęcie ze sprawy':'Zdjęcie ilustracyjne')+' · '+picture.alt+' · Fot. '+picture.credit;
       img.src = picture.url;
     }
     const body = node('div',null,'news-card-body');
@@ -209,7 +205,6 @@ export function showNews(catalog,onCase) {
     };
     toggle.addEventListener('click',()=>expand(detail.hidden));
     if(picture) article.append(visual);
-    if(compactCredit) article.append(compactCredit);
     article.append(body);
     // Filtering can move a story between the lead grid and the daily list.
     const setLayout = (featured,leadStory=false) => {
@@ -235,7 +230,7 @@ export function showNews(catalog,onCase) {
         } else body.replaceChildren(placeLabel,headline,meta);
         if (sourceLink) meta.append(sourceLink);
         detail.replaceChildren(summary);
-        if (credit && isArchive) detail.append(credit);
+        if (credit) detail.append(credit);
         if (actions.childElementCount) detail.append(actions);
         expand(false);
         article.append(detail);
