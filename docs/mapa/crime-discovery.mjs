@@ -17,7 +17,7 @@ const editorialEvents=[{
  summary:'24 grudnia 2008 roku Bruce Pardo, ubrany w strój Świętego Mikołaja, zaatakował uczestników rodzinnego przyjęcia w Covinie w Kalifornii. Zastrzelił dziewięć osób i podpalił dom. Następnie odebrał sobie życie.',
  place:{name:{pl:'Covina'},country:'US'},
  source:['Los Angeles Times','https://www.latimes.com/archives/blogs/the-homicide-report-blog/story/2009-02-21/covina-woman-70-and-husband-among-nine-family-members-slain'],
- podcastSearch:'https://www.youtube.com/results?search_query='+encodeURIComponent('Crime Story Short Przebrany za mikołaja zabił 9 osób i podpalił dom')
+ podcastSearch:'https://music.amazon.com/es-co/podcasts/ef638b75-7969-4e12-a94a-31fa79f9bdc1/episodes/a14eb30f-ff25-4df5-b71d-614c858155b6/podcast-kryminalny-przebrany-za-miko%C5%82aja-zabi%C5%82-9-os%C3%B3b-i-podpali%C5%82-dom-%F0%9F%8E%A7-podcast-kryminalny'
 }];
 const story=dayCard.querySelector('.day-copy');
 const empty=dayCard.querySelector('.day-empty');
