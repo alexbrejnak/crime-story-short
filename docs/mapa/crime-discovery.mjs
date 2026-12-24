@@ -10,6 +10,15 @@ const dayCard=document.getElementById('crime-day-card'),dayLabel=document.getEle
 const warsawDate=new Intl.DateTimeFormat('pl-PL',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'});
 const events=[];
 for(const c of entries){const text=c.summary+' '+c.title;const re=/\b(\d{1,2})\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+(\d{4})\s*(?:r\.)?/gi;let m;while((m=re.exec(text))!==null){const d=Number(m[1]),mon=monthNum[m[2].toLowerCase()],year=Number(m[3]);if(d>=1&&d<=31&&new Date(Date.UTC(year,mon,d)).getUTCDate()===d)events.push({...c,day:d,month:mon,eventYear:year});}}
+// Zweryfikowane rocznice redakcyjne, niezależne od opisów spraw na mapie.
+const editorialEvents=[{
+ id:'editorial-covina-2008',day:24,month:11,eventYear:2008,
+ title:'Przebrany za Mikołaja zabił dziewięć osób i podpalił dom',
+ summary:'24 grudnia 2008 roku Bruce Pardo, ubrany w strój Świętego Mikołaja, zaatakował uczestników rodzinnego przyjęcia w Covinie w Kalifornii. Zastrzelił dziewięć osób i podpalił dom. Następnie odebrał sobie życie.',
+ place:{name:{pl:'Covina'},country:'US'},
+ source:['Los Angeles Times','https://www.latimes.com/archives/blogs/the-homicide-report-blog/story/2009-02-21/covina-woman-70-and-husband-among-nine-family-members-slain'],
+ podcastSearch:'https://www.youtube.com/results?search_query='+encodeURIComponent('Crime Story Short Przebrany za mikołaja zabił 9 osób i podpalił dom')
+}];
 const story=dayCard.querySelector('.day-copy');
 const empty=dayCard.querySelector('.day-empty');
 const more=story.querySelector('[aria-controls="past-extra"]');
@@ -28,7 +37,7 @@ function renderToday(now) {
   const year=Number(parts.year),m=Number(parts.month)-1,d=Number(parts.day);
   dayLabel.textContent=d+' '+months[m];
   dayLabel.dateTime=today;
-  const found=events.filter(e=>e.day===d&&e.month===m).sort((a,b)=>a.eventYear-b.eventYear);
+  const found=[...editorialEvents,...events].filter(e=>e.day===d&&e.month===m).sort((a,b)=>Number(!!b.podcastSearch)-Number(!!a.podcastSearch)||a.eventYear-b.eventYear);
   const [c,...others]=found.filter((e,i)=>found.findIndex(x=>x.id===e.id)===i);
   dayCard.querySelector('.day-loading').hidden=true;
   dayCard.querySelector('.story').hidden=false;
@@ -54,7 +63,18 @@ function renderToday(now) {
   const cut=text.search(/(?<=\p{Ll}{2}[.!?])\s+(?=[\p{Lu}\d„])/u);
   story.querySelector('.day-intro').textContent=cut>0?text.slice(0,cut):text;
   extra.querySelector('p').textContent=cut>0?text.slice(cut).trim():'';
-  extra.querySelector('.day-map').href=link(c);
+  const mapLink=extra.querySelector('.day-map');
+  if(c.podcastSearch){
+    mapLink.href=c.podcastSearch;
+    mapLink.textContent='Posłuchaj podcastu Crime Story Short →';
+    mapLink.target='_blank';
+    mapLink.rel='noopener noreferrer';
+  } else {
+    mapLink.href=link(c);
+    mapLink.textContent='Zobacz sprawę na mapie →';
+    mapLink.removeAttribute('target');
+    mapLink.removeAttribute('rel');
+  }
   const related=extra.querySelector('.day-others');
   related.replaceChildren();
   if(others.length) {
