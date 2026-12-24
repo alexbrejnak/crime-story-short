@@ -74,7 +74,7 @@ html[lang=pl] .intro h1::first-letter { text-transform:uppercase }
 #crime-history .date,#crime-history p,#crime-history .day-source,#crime-history .day-others { color:var(--muted) }
 #crime-history .date { font-size:.82rem }
 #crime-history .day-card { padding:16px 0 0; border:none; margin:0 }
-#crime-history h3 { font:400 clamp(1.4rem,4.7cqw,2rem)/1.1 'DM Serif Display',Georgia,serif; letter-spacing:-.025em }
+#crime-history h3 { font:750 clamp(1.4rem,4.7cqw,2rem)/1.15 "DM Sans",system-ui,sans-serif; letter-spacing:-.03em }
 #crime-history :is(.day-meta,.day-map,.day-bottom button) { color:var(--red) }
 #crime-history :is(button,a):hover { color:#901c19; text-decoration:underline }
 #crime-history .paper { aspect-ratio:1/1.1; height:auto; width:100%; align-self:start }
