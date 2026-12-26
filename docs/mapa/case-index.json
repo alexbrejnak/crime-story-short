@@ -1,5 +1,5 @@
 {
-  "count": 1989,
+  "count": 1994,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2588,6 +2588,19 @@
       ]
     },
     {
+      "id": "ca-colton-crowshoe-2014",
+      "place": "ca-calgary-historic-approx",
+      "country": "CA",
+      "years": [
+        2014
+      ],
+      "title": "Zabójstwo Coltona Crowshoe’a",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/arrest-made-in-relation-to-the-murder-of-colton-crowshoe/"
+      ]
+    },
+    {
       "id": "ca-conception-bay-casas-2001",
       "place": "ca-conception-bay-south",
       "country": "CA",
@@ -2670,6 +2683,19 @@
       ]
     },
     {
+      "id": "ca-florence-parkkari-1997",
+      "place": "ca-calgary-historic-approx",
+      "country": "CA",
+      "years": [
+        1997
+      ],
+      "title": "Zabójstwo Florence Marie Parkkari",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/homicide-information-appeal--17-year-anniversary/"
+      ]
+    },
+    {
       "id": "ca-greg-rayfuse-1982",
       "place": "ca-saskatoon-historic-approx",
       "country": "CA",
@@ -2693,6 +2719,19 @@
       "source": [
         "Environment and Climate Change Canada",
         "https://www.canada.ca/en/news/archive/2013/10/ivory-smuggler-guilty-narwhal-tusk-trafficking-case-ends-385-000-penalty-conditional-sentence-court-orders.html"
+      ]
+    },
+    {
+      "id": "ca-hussam-ismail-2017",
+      "place": "ca-calgary-historic-approx",
+      "country": "CA",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Hussama Ismaila",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/looking-for-public-assistance-in-unsolved-cold-case-investigations/"
       ]
     },
     {
@@ -2804,6 +2843,19 @@
       ]
     },
     {
+      "id": "ca-paul-hepher-2001",
+      "place": "ca-calgary-historic-approx",
+      "country": "CA",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Paula Hephera",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/calgary-police-charge-man-in-2001-homicide/"
+      ]
+    },
+    {
       "id": "ca-quebec-bissonnette-2017",
       "place": "ca-quebec-bissonnette-2017-city",
       "country": "CA",
@@ -2896,6 +2948,19 @@
       "source": [
         "Death Penalty Information Center",
         "https://deathpenaltyinfo.org/canadian-man-who-once-faced-death-penalty-acquitted-after-48-years"
+      ]
+    },
+    {
+      "id": "ca-tara-landgraf-2007",
+      "place": "ca-calgary-historic-approx",
+      "country": "CA",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Tary-Anne Landgraf",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/police-solve-13-year-old-murder/"
       ]
     },
     {
