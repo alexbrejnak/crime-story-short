@@ -1,5 +1,5 @@
 {
-  "count": 1999,
+  "count": 2001,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15912,6 +15912,19 @@
       ]
     },
     {
+      "id": "pl-gorki-leon-2022",
+      "place": "pl-gorki-leon-approx",
+      "country": "PL",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć czteroletniego Leona",
+      "source": [
+        "Prokuratura Okręgowa",
+        "https://www.gov.pl/web/po-siedlce/komunikat-o-wyroku-sadu-okregowego-warszawa--praga-w-warszawie-w-sprawie-zabojstwa-4---letniego-leona"
+      ]
+    },
+    {
       "id": "pl-gorzow-platna-protekcja-2025",
       "place": "pl-gorzow-platna-protekcja-2025-city",
       "country": "PL",
@@ -16016,6 +16029,19 @@
       "source": [
         "Prokuratura Okręgowa w Jeleniej Górze",
         "https://www.gov.pl/web/po-jelenia-gora/zaatakowal-nozem-partnera-bylej-dziewczyny-grozil-mu-zabojstwem---trafil-do-aresztu"
+      ]
+    },
+    {
+      "id": "pl-senden-michal-2024",
+      "place": "pl-senden-michal-approx",
+      "country": "PL",
+      "years": [
+        2024
+      ],
+      "title": "Zabójstwo Michała K. w Sendeniu Dużym",
+      "source": [
+        "Prokuratura Okręgowa",
+        "https://www.gov.pl/web/po-plock/okolice-gostynina-zabojczyni-skazana"
       ]
     },
     {
