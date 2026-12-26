@@ -1,5 +1,5 @@
 {
-  "count": 1980,
+  "count": 1981,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15750,6 +15750,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
+      ]
+    },
+    {
+      "id": "pl-aneta-dymiszkiewicz-1995",
+      "place": "pl-pogorzel-otwocki",
+      "country": "PL",
+      "years": [
+        1995
+      ],
+      "title": "Zaginięcie Anety Dymiszkiewicz",
+      "source": [
+        "Wirtualna Polska – okoliczności zaginięcia",
+        "https://wiadomosci.wp.pl/policja-wraca-do-sprawy-26-lat-po-zbrodni-ustali-co-stalo-sie-z-aneta-dymiszkiewicz-6669684201667104a"
       ]
     },
     {
