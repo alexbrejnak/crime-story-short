@@ -1,7 +1,7 @@
 import {newsTranslation} from './news-i18n.mjs?v=20261223-news-map';
 import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=heading-accent-20261222';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=world-20261222';
-import { catalog } from './data.mjs?v=20261226-editorial-update';
+import { catalog } from './data.mjs?v=20261227-canada';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
 
 const locale = document.documentElement.lang;
