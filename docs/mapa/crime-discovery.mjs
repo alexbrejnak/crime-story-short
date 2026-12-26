@@ -1,4 +1,4 @@
-import {catalog} from './data.mjs?v=css-20261226-pl';
+import {catalog} from './data.mjs?v=20261226-editorial-update';
 const root=document.getElementById('crime-discovery');
 if(root){
 const pl=o=>o?.pl||Object.values(o||{})[0]||{};

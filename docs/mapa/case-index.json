@@ -1,5 +1,5 @@
 {
-  "count": 1981,
+  "count": 1984,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15900,6 +15900,19 @@
       ]
     },
     {
+      "id": "pl-strzelce-krajenskie-smierc-2026",
+      "place": "pl-strzelce-krajenskie-powiat-2026",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć 53-latka pod Strzelcami Krajeńskimi",
+      "source": [
+        "Fakt – wypowiedź rzecznika policji",
+        "https://www.fakt.pl/wydarzenia/strzelce-krajenskie-zabojstwo-53-letniego-mezczyzny-zatrzymano-jedna-osobe/qmkx6f2"
+      ]
+    },
+    {
       "id": "pl-szczecin-jacht-odra-2026",
       "place": "pl-szczecin-jacht-odra-2026-city",
       "country": "PL",
@@ -22019,6 +22032,19 @@
       ]
     },
     {
+      "id": "us-columbus-kristin-carnahan-2026",
+      "place": "us-columbus-georgia-2026-approx",
+      "country": "US",
+      "years": [
+        2026
+      ],
+      "title": "Columbus. Zarzut zabójstwa Kristin Carnahan",
+      "source": [
+        "Columbus Police Department",
+        "https://columbusga.gov/Portals/police/adam/PressReleases/XWnfzzpVc0mmBptxP2XQsQ/Link/12-24-2026%20Murder%2C%20Aggravated%20Assault%20Arrest.pdf"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -22431,6 +22457,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/irish-national-sentenced-prison-trafficking-rhinoceros-horns"
+      ]
+    },
+    {
+      "id": "us-jonbenet-ramsey-1996",
+      "place": "us-boulder-ramsey-1996-approx",
+      "country": "US",
+      "years": [
+        1996
+      ],
+      "title": "Niewyjaśnione zabójstwo JonBenét Ramsey",
+      "source": [
+        "City of Boulder – policja",
+        "https://bouldercolorado.gov/jonbenet-ramsey-homicide"
       ]
     },
     {
