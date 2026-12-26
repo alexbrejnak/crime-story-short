@@ -79,6 +79,12 @@ export const dailyPlaces = {
   }
 ,
   "ca-calgary-historic-approx": {"country":"CA","name":{"pl":"Calgary, Alberta (orientacyjnie)","en":"Calgary, Alberta (approximate)"},"center":[51.0447,-114.0719]}
+,
+"us-nancy-smith-city": {"country":"US","name":{"pl":"New Windsor, Nowy Jork (orientacyjnie)","en":"New Windsor, New York (approximate)"},"center":[41.4765,-74.0238]},
+"us-joan-rosenthal-city": {"country":"US","name":{"pl":"Tiburon, Kalifornia (orientacyjnie)","en":"Tiburon, California (approximate)"},"center":[37.8735,-122.4566]},
+"us-alexandra-anaya-city": {"country":"US","name":{"pl":"Chicago, Illinois (orientacyjnie)","en":"Chicago, Illinois (approximate)"},"center":[41.8781,-87.6298]},
+"us-linda-muegge-city": {"country":"US","name":{"pl":"Fredericksburg, Teksas (orientacyjnie)","en":"Fredericksburg, Texas (approximate)"},"center":[30.2752,-98.8719]},
+"us-mindy-clevidence-city": {"country":"US","name":{"pl":"Highland Park, Michigan (orientacyjnie)","en":"Highland Park, Michigan (approximate)"},"center":[42.4056,-83.0969]}
 };
 export const dailyCases = [
   {
@@ -594,6 +600,117 @@ export const dailyCases = [
   "source": [
     "Calgary Police Service",
     "https://newsroom.calgary.ca/looking-for-public-assistance-in-unsolved-cold-case-investigations/"
+  ]
+}
+,
+{
+  "id": "us-nancy-smith-2001",
+  "place": "us-nancy-smith-city",
+  "years": [
+    2001
+  ],
+  "category": "homicide",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Nancy Smith",
+      "summary": "W 2001 roku znaleziono ciało 32-letniej Nancy Smith. W grudniu 2025 roku FBI ponowiło apel o informacje."
+    },
+    "en": {
+      "title": "Homicide case: Nancy Smith",
+      "summary": "Nancy Smith, 32, was found dead in 2001. The FBI renewed its appeal for information in December 2025."
+    }
+  },
+  "source": [
+    "FBI",
+    "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-offering-reward-in-cold-case-homicide"
+  ]
+},
+{
+  "id": "us-joan-rosenthal-2009",
+  "place": "us-joan-rosenthal-city",
+  "years": [
+    2009
+  ],
+  "category": "homicide",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Joan Rosenthal",
+      "summary": "75-letnia Joan Rosenthal została zamordowana we wrześniu 2009 roku. FBI opublikowało apel o informacje."
+    },
+    "en": {
+      "title": "Homicide case: Joan Rosenthal",
+      "summary": "Joan Rosenthal, 75, was murdered in September 2009. The FBI published an appeal for information."
+    }
+  },
+  "source": [
+    "FBI",
+    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/victim---joan-rosenthal---tiburon-california/download.pdf"
+  ]
+},
+{
+  "id": "us-alexandra-anaya-2005",
+  "place": "us-alexandra-anaya-city",
+  "years": [
+    2005
+  ],
+  "category": "homicide",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Alexandry Anayi",
+      "summary": "13-letnia Alexandra Anaya zaginęła w sierpniu 2005 roku. Jej ciało odnaleziono w Chicago. W 2016 roku FBI apelowało o pomoc."
+    },
+    "en": {
+      "title": "Homicide case: Alexandra Anaya",
+      "summary": "Alexandra Anaya, 13, disappeared in August 2005. Her body was found in Chicago. The FBI appealed for assistance in 2016."
+    }
+  },
+  "source": [
+    "FBI",
+    "https://www.fbi.gov/news/stories/chicago-cold-case-seeking-justice-for-a-murdered-teenager"
+  ]
+},
+{
+  "id": "us-linda-muegge-2007",
+  "place": "us-linda-muegge-city",
+  "years": [
+    2007
+  ],
+  "category": "homicide",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Lindy Muegge",
+      "summary": "55-letnią Lindę Muegge znaleziono martwą po pożarze domu w maju 2007 roku. FBI opublikowało komunikat dotyczący niewyjaśnionego zabójstwa."
+    },
+    "en": {
+      "title": "Homicide case: Linda Muegge",
+      "summary": "Linda Muegge, 55, was found dead after a house fire in May 2007. The FBI issued an unsolved homicide alert."
+    }
+  },
+  "source": [
+    "FBI",
+    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/linda-muegge/vicap-linda-muegge-fredericksburg-tx-rev-may-2014.pdf"
+  ]
+},
+{
+  "id": "us-mindy-clevidence-1996",
+  "place": "us-mindy-clevidence-city",
+  "years": [
+    1996
+  ],
+  "category": "homicide",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Mindy Clevidence",
+      "summary": "Ciało Mindy Clevidence odnaleziono w 1996 roku. Jej tożsamość ustalono w 2023 roku dzięki genealogii genetycznej. Policja apelowała o informacje."
+    },
+    "en": {
+      "title": "Homicide case: Mindy Clevidence",
+      "summary": "Mindy Clevidence was found dead in 1996. Forensic genetic genealogy identified her in 2023. Police appealed for information."
+    }
+  },
+  "source": [
+    "FBI",
+    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
   ]
 }
 ];
