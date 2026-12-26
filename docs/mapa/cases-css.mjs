@@ -1,4 +1,16 @@
 export const cssPlaces = {
+  "pl-pogorzel-otwocki": {
+    "country": "PL",
+    "region": "PL-14",
+    "name": {
+      "pl": "Pogorzel",
+      "en": "Pogorzel"
+    },
+    "center": [
+      52.09881,
+      21.33633
+    ]
+  },
   "us-elmore-city": {
     "country": "US",
     "name": {
@@ -55,6 +67,33 @@ export const cssPlaces = {
 };
 
 export const cssCases = [
+  {
+    "id": "pl-aneta-dymiszkiewicz-1995",
+    "place": "pl-pogorzel-otwocki",
+    "years": [
+      1995
+    ],
+    "category": "missing",
+    "status": "unresolved",
+    "episode": {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=sI02ZjXvFoQ"
+    },
+    "text": {
+      "pl": {
+        "title": "Zaginięcie Anety Dymiszkiewicz",
+        "summary": "W nocy z 28 na 29 października 1995 r. do Pogorzeli pod Otwockiem przyjechała Monika S. w towarzystwie kilku mężczyzn. Według relacji matki zaginionej, gdy 24-letnia Aneta Dymiszkiewicz wyszła z domu, wciągnięto ją do samochodu i wywieziono. Jej dalsze losy pozostają nieznane."
+      }
+    },
+    "source": [
+      "Wirtualna Polska – okoliczności zaginięcia",
+      "https://wiadomosci.wp.pl/policja-wraca-do-sprawy-26-lat-po-zbrodni-ustali-co-stalo-sie-z-aneta-dymiszkiewicz-6669684201667104a"
+    ],
+    "statusSource": [
+      "Policja – rejestr osób zaginionych",
+      "https://zaginieni.policja.gov.pl/zag/form/r634520248171,DYMISZKIEWICZ-ANETA.html"
+    ]
+  },
   {
     "id": "int-cIxqce3-RJE",
     "place": "us-elmore-city",
