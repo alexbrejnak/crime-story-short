@@ -77,6 +77,8 @@ export const dailyPlaces = {
       -60.195727
     ]
   }
+,
+  "ca-calgary-historic-approx": {"country":"CA","name":{"pl":"Calgary, Alberta (orientacyjnie)","en":"Calgary, Alberta (approximate)"},"center":[51.0447,-114.0719]}
 };
 export const dailyCases = [
   {
@@ -478,4 +480,120 @@ export const dailyCases = [
       "https://www.courts.ns.ca/education/history-of-nova-scotia-courts"
     ]
   }
+,
+{
+  "id": "ca-florence-parkkari-1997",
+  "place": "ca-calgary-historic-approx",
+  "years": [
+    1997
+  ],
+  "category": "homicide",
+  "status": "unresolved",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Florence Marie Parkkari",
+      "summary": "Florence Marie Parkkari zginęła w Calgary w 1997 roku. W 2014 roku policja ponownie zaapelowała o informacje."
+    },
+    "en": {
+      "title": "Murder of Florence Marie Parkkari",
+      "summary": "Florence Marie Parkkari was killed in Calgary in 1997. Police renewed their appeal in 2014."
+    }
+  },
+  "source": [
+    "Calgary Police Service",
+    "https://newsroom.calgary.ca/homicide-information-appeal--17-year-anniversary/"
+  ]
+},
+{
+  "id": "ca-paul-hepher-2001",
+  "place": "ca-calgary-historic-approx",
+  "years": [
+    2001
+  ],
+  "category": "homicide",
+  "status": "ongoing",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Paula Hephera",
+      "summary": "Paul Hepher zginął w Calgary w 2001 roku. W 2017 roku policja poinformowała o postawieniu zarzutu zabójstwa."
+    },
+    "en": {
+      "title": "Murder of Paul Hepher",
+      "summary": "Paul Hepher was killed in Calgary in 2001. Police announced a murder charge in 2017."
+    }
+  },
+  "source": [
+    "Calgary Police Service",
+    "https://newsroom.calgary.ca/calgary-police-charge-man-in-2001-homicide/"
+  ]
+},
+{
+  "id": "ca-tara-landgraf-2007",
+  "place": "ca-calgary-historic-approx",
+  "years": [
+    2007
+  ],
+  "category": "homicide",
+  "status": "ongoing",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Tary-Anne Landgraf",
+      "summary": "Tara-Anne Landgraf zginęła w Calgary w 2007 roku. Badania kryminalistyczne doprowadziły do postawienia zarzutu w 2021 roku."
+    },
+    "en": {
+      "title": "Murder of Tara-Anne Landgraf",
+      "summary": "Tara-Anne Landgraf was killed in Calgary in 2007. Forensic work led to a murder charge in 2021."
+    }
+  },
+  "source": [
+    "Calgary Police Service",
+    "https://newsroom.calgary.ca/police-solve-13-year-old-murder/"
+  ]
+},
+{
+  "id": "ca-colton-crowshoe-2014",
+  "place": "ca-calgary-historic-approx",
+  "years": [
+    2014
+  ],
+  "category": "homicide",
+  "status": "ongoing",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Coltona Crowshoe’a",
+      "summary": "Colton Crowshoe zaginął w Calgary w 2014 roku. Jego śmierć uznano za zabójstwo. W 2022 roku policja poinformowała o zatrzymaniu podejrzanego."
+    },
+    "en": {
+      "title": "Murder of Colton Crowshoe",
+      "summary": "Colton Crowshoe disappeared in Calgary in 2014. His death was classified as homicide. Police announced an arrest in 2022."
+    }
+  },
+  "source": [
+    "Calgary Police Service",
+    "https://newsroom.calgary.ca/arrest-made-in-relation-to-the-murder-of-colton-crowshoe/"
+  ]
+},
+{
+  "id": "ca-hussam-ismail-2017",
+  "place": "ca-calgary-historic-approx",
+  "years": [
+    2017
+  ],
+  "category": "homicide",
+  "status": "unresolved",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Hussama Ismaila",
+      "summary": "Hussam Ismail zginął w Calgary w 2017 roku. W 2022 roku policja nadal apelowała o informacje."
+    },
+    "en": {
+      "title": "Murder of Hussam Ismail",
+      "summary": "Hussam Ismail was killed in Calgary in 2017. Police were still appealing for information in 2022."
+    }
+  },
+  "source": [
+    "Calgary Police Service",
+    "https://newsroom.calgary.ca/looking-for-public-assistance-in-unsolved-cold-case-investigations/"
+  ]
+}
 ];
