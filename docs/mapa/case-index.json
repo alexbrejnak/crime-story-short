@@ -1,5 +1,5 @@
 {
-  "count": 1984,
+  "count": 1989,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2521,6 +2521,33 @@
       ]
     },
     {
+      "id": "ca-alexandra-wiwcharuk-1962",
+      "place": "ca-saskatoon-historic-approx",
+      "country": "CA",
+      "years": [
+        1962
+      ],
+      "title": "Zabójstwo Alexandry Wiwcharuk",
+      "source": [
+        "Saskatoon Police Service",
+        "https://saskatoonpolice.ca/news/2024231"
+      ]
+    },
+    {
+      "id": "ca-amber-tuccaro-2010",
+      "place": "ca-nisku-approx",
+      "country": "CA",
+      "years": [
+        2010,
+        2012
+      ],
+      "title": "Zabójstwo Amber Tuccaro",
+      "source": [
+        "RCMP / Government of Canada",
+        "https://www.canada.ca/en/news/archive/2013/11/rcmp-seeking-public-assistance-solving-aboriginal-woman-murder.html"
+      ]
+    },
+    {
       "id": "ca-aurora-xuereb-2026",
       "place": "ca-aurora-on",
       "country": "CA",
@@ -2643,6 +2670,19 @@
       ]
     },
     {
+      "id": "ca-greg-rayfuse-1982",
+      "place": "ca-saskatoon-historic-approx",
+      "country": "CA",
+      "years": [
+        1982
+      ],
+      "title": "Zabójstwo Grega Rayfuse’a",
+      "source": [
+        "Saskatoon Police Service",
+        "https://saskatoonpolice.ca/news/2023517"
+      ]
+    },
+    {
       "id": "ca-gregory-logan-2013",
       "place": "ca-gregory-logan-2013-city",
       "country": "CA",
@@ -2724,6 +2764,20 @@
       ]
     },
     {
+      "id": "ca-madison-scott-2011",
+      "place": "ca-vanderhoof-approx",
+      "country": "CA",
+      "years": [
+        2011,
+        2023
+      ],
+      "title": "Zaginięcie i śmierć Madison Scott",
+      "source": [
+        "BC RCMP",
+        "https://bc-archives.rcmp.ca/ViewPage6afe.html?contentId=84140&detachmentDataId=43587&languageId=1&siteNodeId=2314"
+      ]
+    },
+    {
       "id": "ca-montreal-jun-lin-2012",
       "place": "ca-montreal-city",
       "country": "CA",
@@ -2786,6 +2840,20 @@
       "source": [
         "Ottawa Police Service",
         "https://www.ottawapolice.ca/en/news/posts/two-years-later-investigators-continue-to-seek-answers-in-the-murder-of-quentin-dorsainvil/"
+      ]
+    },
+    {
+      "id": "ca-sandy-seale-donald-marshall-1971",
+      "place": "ca-sydney-nova-scotia-approx",
+      "country": "CA",
+      "years": [
+        1971,
+        1983
+      ],
+      "title": "Śmierć Sandy’ego Seale’a i niesłuszne skazanie Donalda Marshalla",
+      "source": [
+        "Nova Scotia Archives – Royal Commission",
+        "https://archives.novascotia.ca/marshall/"
       ]
     },
     {
