@@ -1,5 +1,5 @@
 {
-  "count": 1994,
+  "count": 1999,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -21999,6 +21999,19 @@
       ]
     },
     {
+      "id": "us-alexandra-anaya-2005",
+      "place": "us-alexandra-anaya-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Zabójstwo Alexandry Anayi",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/news/stories/chicago-cold-case-seeking-justice-for-a-murdered-teenager"
+      ]
+    },
+    {
       "id": "us-alton-james-johnson-2019",
       "place": "us-alton-james-johnson-2019-city",
       "country": "US",
@@ -22579,6 +22592,19 @@
       ]
     },
     {
+      "id": "us-joan-rosenthal-2009",
+      "place": "us-joan-rosenthal-city",
+      "country": "US",
+      "years": [
+        2009
+      ],
+      "title": "Zabójstwo Joan Rosenthal",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/victim---joan-rosenthal---tiburon-california/download.pdf"
+      ]
+    },
+    {
       "id": "us-john-slattery-2019",
       "place": "us-john-slattery-2019-city",
       "country": "US",
@@ -22673,6 +22699,19 @@
       ]
     },
     {
+      "id": "us-linda-muegge-2007",
+      "place": "us-linda-muegge-city",
+      "country": "US",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo Lindy Muegge",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/linda-muegge/vicap-linda-muegge-fredericksburg-tx-rev-may-2014.pdf"
+      ]
+    },
+    {
       "id": "us-martin-shkreli-msmb-2017",
       "place": "us-martin-shkreli-msmb-2017-city",
       "country": "US",
@@ -22725,6 +22764,32 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-cdca/pr/orange-county-businessman-sentenced-over-10-years-federal-prison-defrauding-investors"
+      ]
+    },
+    {
+      "id": "us-mindy-clevidence-1996",
+      "place": "us-mindy-clevidence-city",
+      "country": "US",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo Mindy Clevidence",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
+      ]
+    },
+    {
+      "id": "us-nancy-smith-2001",
+      "place": "us-nancy-smith-city",
+      "country": "US",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Nancy Smith",
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-offering-reward-in-cold-case-homicide"
       ]
     },
     {
