@@ -32,6 +32,50 @@ export const dailyPlaces = {
       40.01499,
       -105.27055
     ]
+  },
+  "ca-nisku-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Nisku, Alberta (orientacyjnie)",
+      "en": "Nisku, Alberta (approximate)"
+    },
+    "center": [
+      53.33343,
+      -113.53531
+    ]
+  },
+  "ca-saskatoon-historic-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Saskatoon, Saskatchewan (orientacyjnie)",
+      "en": "Saskatoon, Saskatchewan (approximate)"
+    },
+    "center": [
+      52.13238,
+      -106.66892
+    ]
+  },
+  "ca-vanderhoof-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Vanderhoof, Kolumbia Brytyjska (orientacyjnie)",
+      "en": "Vanderhoof, British Columbia (approximate)"
+    },
+    "center": [
+      54.01657,
+      -124.01982
+    ]
+  },
+  "ca-sydney-nova-scotia-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Sydney, Nowa Szkocja (orientacyjnie)",
+      "en": "Sydney, Nova Scotia (approximate)"
+    },
+    "center": [
+      46.137925,
+      -60.195727
+    ]
   }
 };
 export const dailyCases = [
@@ -186,6 +230,252 @@ export const dailyCases = [
     "statusSource": [
       "City of Boulder – komunikat z grudnia 2026",
       "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
+    ]
+  },
+  {
+    "id": "ca-amber-tuccaro-2010",
+    "place": "ca-nisku-approx",
+    "years": [
+      2010,
+      2012
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Amber Tuccaro",
+        "summary": "W 2010 roku Amber Tuccaro zaginęła w Nisku w Albercie. Jej szczątki odnaleziono w 2012 roku. Królewska Kanadyjska Policja Konna apelowała o pomoc w ustaleniu sprawcy."
+      },
+      "en": {
+        "title": "Murder of Amber Tuccaro",
+        "summary": "Amber Tuccaro disappeared in Nisku, Alberta, in 2010. Her remains were found in 2012. The RCMP appealed for help identifying the perpetrator."
+      },
+      "fr": {
+        "title": "Meurtre d’Amber Tuccaro",
+        "summary": "Amber Tuccaro a disparu à Nisku, en Alberta, en 2010. Ses restes ont été découverts en 2012. La GRC a lancé un appel à témoins pour identifier l’auteur du crime."
+      },
+      "de": {
+        "title": "Mord an Amber Tuccaro",
+        "summary": "Amber Tuccaro verschwand 2010 in Nisku, Alberta. Ihre sterblichen Überreste wurden 2012 gefunden. Die kanadische Bundespolizei bat um Hinweise zur Ermittlung des Täters."
+      },
+      "es": {
+        "title": "Asesinato de Amber Tuccaro",
+        "summary": "Amber Tuccaro desapareció en Nisku, Alberta, en 2010. Sus restos fueron hallados en 2012. La policía federal canadiense solicitó ayuda para identificar al responsable."
+      },
+      "ru": {
+        "title": "Убийство Эмбер Туккаро",
+        "summary": "Эмбер Туккаро исчезла в Ниску, провинция Альберта, в 2010 году. Её останки нашли в 2012 году. Канадская конная полиция обратилась за помощью в установлении преступника."
+      },
+      "zh": {
+        "title": "安珀·图卡罗谋杀案",
+        "summary": "2010年，安珀·图卡罗在艾伯塔省尼斯库失踪。2012年发现其遗骸。加拿大皇家骑警呼吁公众协助查明凶手。"
+      },
+      "ja": {
+        "title": "アンバー・トゥカロ殺人事件",
+        "summary": "2010年、アンバー・トゥカロはアルバータ州ニスクで失踪した。2012年に遺骨が発見され、カナダ連邦警察は犯人特定への協力を呼びかけた。"
+      }
+    },
+    "source": [
+      "RCMP / Government of Canada",
+      "https://www.canada.ca/en/news/archive/2013/11/rcmp-seeking-public-assistance-solving-aboriginal-woman-murder.html"
+    ],
+    "statusSource": [
+      "Oświadczenie rodziny, 2019 / APTN News",
+      "https://www.aptnnews.ca/wp-content/uploads/2019/06/RCMP-and-Amber-Tuccaro-Press-Release-June-27.pdf"
+    ]
+  },
+  {
+    "id": "ca-greg-rayfuse-1982",
+    "place": "ca-saskatoon-historic-approx",
+    "years": [
+      1982
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Grega Rayfuse’a",
+        "summary": "26-letni Greg Rayfuse zginął w Saskatoon we wrześniu 1982 roku. W 2023 roku miejscowa policja ponownie zwróciła się o informacje, wskazując, że nie dokonano żadnego zatrzymania w tej sprawie."
+      },
+      "en": {
+        "title": "Murder of Greg Rayfuse",
+        "summary": "Greg Rayfuse, 26, was killed in Saskatoon in September 1982. In 2023, local police renewed their appeal for information, stating that no arrests had been made in the case."
+      },
+      "fr": {
+        "title": "Meurtre de Greg Rayfuse",
+        "summary": "Greg Rayfuse, âgé de 26 ans, a été tué à Saskatoon en septembre 1982. En 2023, la police locale a renouvelé son appel à témoins, précisant qu’aucune arrestation n’avait eu lieu."
+      },
+      "de": {
+        "title": "Mord an Greg Rayfuse",
+        "summary": "Der 26-jährige Greg Rayfuse wurde im September 1982 in Saskatoon getötet. 2023 bat die örtliche Polizei erneut um Hinweise und erklärte, dass es in dem Fall keine Festnahmen gegeben habe."
+      },
+      "es": {
+        "title": "Asesinato de Greg Rayfuse",
+        "summary": "Greg Rayfuse, de 26 años, fue asesinado en Saskatoon en septiembre de 1982. En 2023 la policía local renovó su solicitud de información y señaló que no se habían producido detenciones."
+      },
+      "ru": {
+        "title": "Убийство Грега Рейфьюза",
+        "summary": "26-летний Грег Рейфьюз погиб в Саскатуне в сентябре 1982 года. В 2023 году полиция вновь обратилась за информацией, сообщив, что по делу никого не задержали."
+      },
+      "zh": {
+        "title": "格雷格·雷富斯谋杀案",
+        "summary": "1982年9月，26岁的格雷格·雷富斯在萨斯卡通遇害。2023年，当地警方再次征集线索，并表示此案尚未有任何逮捕。"
+      },
+      "ja": {
+        "title": "グレッグ・レイフューズ殺人事件",
+        "summary": "1982年9月、26歳のグレッグ・レイフューズがサスカトゥーンで殺害された。2023年、地元警察は改めて情報提供を求め、逮捕者はいないと発表した。"
+      }
+    },
+    "source": [
+      "Saskatoon Police Service",
+      "https://saskatoonpolice.ca/news/2023517"
+    ]
+  },
+  {
+    "id": "ca-alexandra-wiwcharuk-1962",
+    "place": "ca-saskatoon-historic-approx",
+    "years": [
+      1962
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Alexandry Wiwcharuk",
+        "summary": "23-letnia Alexandra Wiwcharuk zaginęła w maju 1962 roku w Saskatoon. Jej ciało odnaleziono nad rzeką. W komunikacie z 2024 roku policja potwierdziła, że mimo wieloletniego śledztwa i badań DNA sprawa pozostawała nierozwiązana."
+      },
+      "en": {
+        "title": "Murder of Alexandra Wiwcharuk",
+        "summary": "Alexandra Wiwcharuk, 23, disappeared in Saskatoon in May 1962. Her body was found by the river. In 2024, police confirmed that the case remained unsolved despite years of investigation and DNA testing."
+      },
+      "fr": {
+        "title": "Meurtre d’Alexandra Wiwcharuk",
+        "summary": "Alexandra Wiwcharuk, 23 ans, a disparu à Saskatoon en mai 1962. Son corps a été retrouvé près de la rivière. En 2024, la police a confirmé que l’affaire restait non élucidée malgré des années d’enquête et des analyses ADN."
+      },
+      "de": {
+        "title": "Mord an Alexandra Wiwcharuk",
+        "summary": "Die 23-jährige Alexandra Wiwcharuk verschwand im Mai 1962 in Saskatoon. Ihre Leiche wurde am Fluss gefunden. 2024 bestätigte die Polizei, dass der Fall trotz jahrelanger Ermittlungen und DNA-Analysen ungeklärt blieb."
+      },
+      "es": {
+        "title": "Asesinato de Alexandra Wiwcharuk",
+        "summary": "Alexandra Wiwcharuk, de 23 años, desapareció en Saskatoon en mayo de 1962. Su cuerpo fue hallado junto al río. En 2024 la policía confirmó que el caso seguía sin resolverse pese a años de investigación y pruebas de ADN."
+      },
+      "ru": {
+        "title": "Убийство Александры Вивчарук",
+        "summary": "23-летняя Александра Вивчарук исчезла в Саскатуне в мае 1962 года. Её тело нашли у реки. В 2024 году полиция подтвердила, что дело не раскрыто, несмотря на многолетнее расследование и анализы ДНК."
+      },
+      "zh": {
+        "title": "亚历山德拉·维夫查鲁克谋杀案",
+        "summary": "1962年5月，23岁的亚历山德拉·维夫查鲁克在萨斯卡通失踪，其遗体在河边被发现。警方于2024年确认，尽管进行了多年调查和DNA检测，此案仍未侦破。"
+      },
+      "ja": {
+        "title": "アレクサンドラ・ウィフチャルク殺人事件",
+        "summary": "1962年5月、23歳のアレクサンドラ・ウィフチャルクがサスカトゥーンで失踪し、川の近くで遺体が発見された。2024年、警察は長年の捜査とDNA鑑定にもかかわらず未解決だと発表した。"
+      }
+    },
+    "source": [
+      "Saskatoon Police Service",
+      "https://saskatoonpolice.ca/news/2024231"
+    ]
+  },
+  {
+    "id": "ca-madison-scott-2011",
+    "place": "ca-vanderhoof-approx",
+    "years": [
+      2011,
+      2023
+    ],
+    "category": "missing",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zaginięcie i śmierć Madison Scott",
+        "summary": "Madison Scott zaginęła w 2011 roku w okolicach Vanderhoof. Jej szczątki odnaleziono w 2023 roku. W komunikacie z maja 2024 roku RCMP potwierdziła dalsze prowadzenie śledztwa, nie ujawniając przyczyny śmierci."
+      },
+      "en": {
+        "title": "Disappearance and death of Madison Scott",
+        "summary": "Madison Scott disappeared near Vanderhoof in 2011. Her remains were found in 2023. In May 2024, the RCMP confirmed the investigation was continuing without disclosing a cause of death."
+      },
+      "fr": {
+        "title": "Disparition et mort de Madison Scott",
+        "summary": "Madison Scott a disparu près de Vanderhoof en 2011. Ses restes ont été découverts en 2023. En mai 2024, la GRC a confirmé la poursuite de l’enquête sans révéler la cause du décès."
+      },
+      "de": {
+        "title": "Verschwinden und Tod von Madison Scott",
+        "summary": "Madison Scott verschwand 2011 nahe Vanderhoof. Ihre sterblichen Überreste wurden 2023 gefunden. Im Mai 2024 bestätigte die RCMP die Fortsetzung der Ermittlungen, ohne die Todesursache bekanntzugeben."
+      },
+      "es": {
+        "title": "Desaparición y muerte de Madison Scott",
+        "summary": "Madison Scott desapareció cerca de Vanderhoof en 2011. Sus restos fueron hallados en 2023. En mayo de 2024 la RCMP confirmó que la investigación continuaba, sin revelar la causa de la muerte."
+      },
+      "ru": {
+        "title": "Исчезновение и гибель Мэдисон Скотт",
+        "summary": "Мэдисон Скотт исчезла в 2011 году близ Вандерхуфа. Её останки обнаружили в 2023 году. В мае 2024 года полиция подтвердила продолжение расследования, не назвав причину смерти."
+      },
+      "zh": {
+        "title": "麦迪逊·斯科特失踪及死亡案",
+        "summary": "2011年，麦迪逊·斯科特在范德胡夫附近失踪。2023年发现其遗骸。2024年5月，加拿大皇家骑警确认调查仍在继续，未公布死因。"
+      },
+      "ja": {
+        "title": "マディソン・スコット失踪・死亡事件",
+        "summary": "2011年、マディソン・スコットがヴァンダーフーフ近郊で失踪した。2023年に遺骨が発見され、2024年5月に連邦警察は死因を公表せず捜査継続を確認した。"
+      }
+    },
+    "source": [
+      "BC RCMP",
+      "https://bc-archives.rcmp.ca/ViewPage6afe.html?contentId=84140&detachmentDataId=43587&languageId=1&siteNodeId=2314"
+    ]
+  },
+  {
+    "id": "ca-sandy-seale-donald-marshall-1971",
+    "place": "ca-sydney-nova-scotia-approx",
+    "years": [
+      1971,
+      1983
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Śmierć Sandy’ego Seale’a i niesłuszne skazanie Donalda Marshalla",
+        "summary": "W 1971 roku w Sydney w Nowej Szkocji zginął Sandy Seale. Donald Marshall Jr. został niesłusznie skazany i spędził ponad 11 lat w więzieniu. W 1983 roku został uniewinniony, a za spowodowanie śmierci Seale’a skazano później Roya Ebsary’ego."
+      },
+      "en": {
+        "title": "Death of Sandy Seale and wrongful conviction of Donald Marshall",
+        "summary": "Sandy Seale was killed in Sydney, Nova Scotia, in 1971. Donald Marshall Jr. was wrongfully convicted and spent over 11 years in prison. He was acquitted in 1983; Roy Ebsary was later convicted of manslaughter."
+      },
+      "fr": {
+        "title": "Mort de Sandy Seale et condamnation injustifiée de Donald Marshall",
+        "summary": "Sandy Seale a été tué à Sydney, en Nouvelle-Écosse, en 1971. Donald Marshall Jr. a été condamné à tort et a passé plus de onze ans en prison. Il a été acquitté en 1983 ; Roy Ebsary a ensuite été condamné pour homicide involontaire."
+      },
+      "de": {
+        "title": "Tod von Sandy Seale und Fehlurteil gegen Donald Marshall",
+        "summary": "Sandy Seale wurde 1971 in Sydney, Nova Scotia, getötet. Donald Marshall Jr. wurde zu Unrecht verurteilt und verbrachte mehr als elf Jahre im Gefängnis. 1983 wurde er freigesprochen; Roy Ebsary wurde später wegen Totschlags verurteilt."
+      },
+      "es": {
+        "title": "Muerte de Sandy Seale y condena injusta de Donald Marshall",
+        "summary": "Sandy Seale murió en Sydney, Nueva Escocia, en 1971. Donald Marshall Jr. fue condenado injustamente y pasó más de once años en prisión. Fue absuelto en 1983; Roy Ebsary fue posteriormente condenado por homicidio."
+      },
+      "ru": {
+        "title": "Гибель Сэнди Сила и ошибочное осуждение Дональда Маршалла",
+        "summary": "Сэнди Сил погиб в Сидни, Новая Шотландия, в 1971 году. Дональда Маршалла-младшего ошибочно осудили, и он провёл в заключении более 11 лет. В 1983 году его оправдали; позднее Роя Эбсери признали виновным в причинении смерти."
+      },
+      "zh": {
+        "title": "桑迪·西尔死亡案与唐纳德·马歇尔冤案",
+        "summary": "1971年，桑迪·西尔在新斯科舍省悉尼遇害。小唐纳德·马歇尔被错误定罪，服刑超过11年。1983年他获判无罪，罗伊·埃布萨里后来因过失杀人罪被定罪。"
+      },
+      "ja": {
+        "title": "サンディ・シール死亡事件とドナルド・マーシャルの冤罪",
+        "summary": "1971年、ノバスコシア州シドニーでサンディ・シールが死亡した。ドナルド・マーシャル・ジュニアは誤って有罪となり、11年以上服役した。1983年に無罪となり、後にロイ・エブサリーが故殺罪で有罪となった。"
+      }
+    },
+    "source": [
+      "Nova Scotia Archives – Royal Commission",
+      "https://archives.novascotia.ca/marshall/"
+    ],
+    "statusSource": [
+      "Courts of Nova Scotia",
+      "https://www.courts.ns.ca/education/history-of-nova-scotia-courts"
     ]
   }
 ];
