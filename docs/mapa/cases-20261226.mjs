@@ -85,6 +85,9 @@ export const dailyPlaces = {
 "us-alexandra-anaya-city": {"country":"US","name":{"pl":"Chicago, Illinois (orientacyjnie)","en":"Chicago, Illinois (approximate)"},"center":[41.8781,-87.6298]},
 "us-linda-muegge-city": {"country":"US","name":{"pl":"Fredericksburg, Teksas (orientacyjnie)","en":"Fredericksburg, Texas (approximate)"},"center":[30.2752,-98.8719]},
 "us-mindy-clevidence-city": {"country":"US","name":{"pl":"Highland Park, Michigan (orientacyjnie)","en":"Highland Park, Michigan (approximate)"},"center":[42.4056,-83.0969]}
+,
+"pl-gorki-leon-approx": {"country":"PL","name":{"pl":"Górki, gmina Garwolin (orientacyjnie)","en":"Górki, gmina Garwolin (approximate)"},"center":[51.9,21.6]},
+"pl-senden-michal-approx": {"country":"PL","name":{"pl":"Sendeń Duży, gmina Łąck (orientacyjnie)","en":"Sendeń Duży, gmina Łąck (approximate)"},"center":[52.45,19.55]}
 };
 export const dailyCases = [
   {
@@ -711,6 +714,53 @@ export const dailyCases = [
   "source": [
     "FBI",
     "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
+  ]
+}
+,
+{
+  "id": "pl-gorki-leon-2022",
+  "place": "pl-gorki-leon-approx",
+  "years": [
+    2022
+  ],
+  "category": "homicide",
+  "status": "ongoing",
+  "text": {
+    "pl": {
+      "title": "Śmierć czteroletniego Leona",
+      "summary": "W sierpniu 2022 r. zmarł czteroletni Leon. W marcu 2025 r. sąd skazał jego matkę i jej partnera na 10 lat więzienia za zabójstwo przez zaniechanie wezwania pomocy. Wyrok był nieprawomocny."
+    },
+    "en": {
+      "title": "Homicide in Górki, gmina Garwolin",
+      "summary": "Four-year-old Leon died in August 2022. In March 2025 his mother and her partner were sentenced to ten years each for murder by failing to seek help. The judgment was not final."
+    }
+  },
+  "source": [
+    "Prokuratura Okręgowa",
+    "https://www.gov.pl/web/po-siedlce/komunikat-o-wyroku-sadu-okregowego-warszawa--praga-w-warszawie-w-sprawie-zabojstwa-4---letniego-leona"
+  ]
+},
+{
+  "id": "pl-senden-michal-2024",
+  "place": "pl-senden-michal-approx",
+  "years": [
+    2024
+  ],
+  "category": "homicide",
+  "status": "ongoing",
+  "text": {
+    "pl": {
+      "title": "Zabójstwo Michała K. w Sendeniu Dużym",
+      "summary": "W sierpniu 2024 r. zginął Michał K. W kwietniu 2025 r. sąd skazał Amandę K. na 12 lat więzienia. Wyrok był nieprawomocny."
+    },
+    "en": {
+      "title": "Homicide in Sendeń Duży, gmina Łąck",
+      "summary": "Michał K. was killed in August 2024. In April 2025 Amanda K. was sentenced to 12 years in prison. The judgment was not final."
+    }
+  },
+  "source": [
+    "Prokuratura Okręgowa",
+    "https://www.gov.pl/web/po-plock/okolice-gostynina-zabojczyni-skazana"
   ]
 }
 ];
