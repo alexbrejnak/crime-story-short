@@ -1,4 +1,4 @@
-import { dailyPlaces, dailyCases } from './cases-20261226.mjs?v=20261226-editorial-update';
+import { dailyPlaces, dailyCases } from './cases-20261226.mjs?v=20261227-canada';
 import { nyExtraPlaces, nyExtraCases } from './cases-new-york-extra.mjs?v=20261222';
 import { cssPlaces, cssCases, cssEpisodes } from './cases-css.mjs?v=css-20261226-pl';
 import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=20261223-news-map';
