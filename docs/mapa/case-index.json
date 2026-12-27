@@ -1,5 +1,5 @@
 {
-  "count": 2001,
+  "count": 2004,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2558,6 +2558,45 @@
       "source": [
         "York Regional Police",
         "https://www.yrp.ca/news/man-charged-aurora-homicide"
+      ]
+    },
+    {
+      "id": "ca-calgary-anthony-delage-2024",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        2024
+      ],
+      "title": "Sprawa: Anthony Michel Delage",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/charges-laid-in-calgary-remand-centre-death/"
+      ]
+    },
+    {
+      "id": "ca-calgary-essembieng-2026",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        2026
+      ],
+      "title": "Sprawa: Lionel Fontem Essembieng",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/update-3-police-investigate-fatal-stabbing/"
+      ]
+    },
+    {
+      "id": "ca-calgary-mainland-2023",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        2023
+      ],
+      "title": "Sprawa: Robert Stanley Mainland",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/disappearance-of-man-in-2023-believed-to-be-a-homicide/"
       ]
     },
     {
