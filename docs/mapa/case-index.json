@@ -1,5 +1,5 @@
 {
-  "count": 2063,
+  "count": 2068,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1382,6 +1382,32 @@
       ]
     },
     {
+      "id": "au-pearce-stevenson-2008",
+      "place": "au-pearce-stevenson-2008-city",
+      "country": "AU",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo: Karlie Pearce-Stevenson i Khandalyce Pearce",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2018-07-31/daniel-james-holdom-pleads-guilty-to-murder/10055906?pfmredir=sm"
+      ]
+    },
+    {
+      "id": "au-rachel-antonio-1998",
+      "place": "au-rachel-antonio-1998-city",
+      "country": "AU",
+      "years": [
+        1998
+      ],
+      "title": "Zaginięcie: Rachel Antonio",
+      "source": [
+        "Queensland Police",
+        "https://www.police.qld.gov.au/sites/default/files/2018-09/antonio.pdf#page=1"
+      ]
+    },
+    {
       "id": "au-ratcliffe-gordon-1973",
       "place": "au-ratcliffe-gordon-1973-city",
       "country": "AU",
@@ -1501,6 +1527,32 @@
       ]
     },
     {
+      "id": "au-tegan-lane-1996",
+      "place": "au-tegan-lane-1996-city",
+      "country": "AU",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo: Tegan Lane",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2010-12-13/lane-collapses-after-guilty-verdict/2372440"
+      ]
+    },
+    {
+      "id": "au-thomas-kelly-2012",
+      "place": "au-thomas-kelly-2012-city",
+      "country": "AU",
+      "years": [
+        2012
+      ],
+      "title": "Śmierć: Thomas Kelly",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2013-06-18/thomas-kellys-attacker-pleads-guilty-to-manslaughter/4762208"
+      ]
+    },
+    {
       "id": "au-thornbury-maria-james-1980",
       "place": "au-thornbury-maria-james-1980-city",
       "country": "AU",
@@ -1511,6 +1563,19 @@
       "source": [
         "Victoria Police",
         "https://www.police.vic.gov.au/media/12773"
+      ]
+    },
+    {
+      "id": "au-tiahleigh-palmer-2015",
+      "place": "au-tiahleigh-palmer-2015-city",
+      "country": "AU",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo: Tiahleigh Palmer",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2018-05-25/court-tiahleigh-palmer-murder-rick-thorburn-life-sentence-jail/9791556"
       ]
     },
     {

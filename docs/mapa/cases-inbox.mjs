@@ -18479,3 +18479,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "au-tiahleigh-palmer-2015-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Chambers Flat (orientacyjnie)",
+      "en": "Chambers Flat (approximate)"
+    },
+    "center": [
+      -27.75,
+      153.08
+    ]
+  },
+  "au-tegan-lane-1996-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney (orientacyjnie)",
+      "en": "Sydney (approximate)"
+    },
+    "center": [
+      -33.87,
+      151.21
+    ]
+  },
+  "au-thomas-kelly-2012-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney (orientacyjnie)",
+      "en": "Sydney (approximate)"
+    },
+    "center": [
+      -33.87,
+      151.21
+    ]
+  },
+  "au-pearce-stevenson-2008-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Belanglo (orientacyjnie)",
+      "en": "Belanglo (approximate)"
+    },
+    "center": [
+      -34.52,
+      150.24
+    ]
+  },
+  "au-rachel-antonio-1998-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Bowen (orientacyjnie)",
+      "en": "Bowen (approximate)"
+    },
+    "center": [
+      -20.01,
+      148.25
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "au-tiahleigh-palmer-2015",
+    "place": "au-tiahleigh-palmer-2015-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Tiahleigh Palmer",
+        "summary": "Sprawa zabójstwa: Tiahleigh Palmer, związana z rejonem Chambers Flat w 2015 r. W 2018 r. zapadł wyrok skazujący za zabójstwo: Rick Thorburn. Wiek w chwili zdarzenia (lata): 12."
+      },
+      "en": {
+        "title": "Murder: Tiahleigh Palmer",
+        "summary": "The murder case involving Tiahleigh Palmer dates to 2015 and is linked to the Chambers Flat area. A murder conviction was recorded in 2018: Rick Thorburn. Age at the time (years): 12."
+      },
+      "de": {
+        "title": "Mordfall: Tiahleigh Palmer",
+        "summary": "Der Mordfall Tiahleigh Palmer aus dem Jahr 2015 steht mit dem Raum Chambers Flat in Verbindung. Im Jahr 2018 erfolgte eine Verurteilung wegen Mordes: Rick Thorburn. Alter zum Zeitpunkt des Geschehens (Jahre): 12."
+      },
+      "es": {
+        "title": "Asesinato: Tiahleigh Palmer",
+        "summary": "El caso del asesinato de Tiahleigh Palmer se remonta a 2015 y está relacionado con la zona de Chambers Flat. En 2018 hubo una condena por asesinato: Rick Thorburn. Edad en el momento de los hechos (años): 12."
+      },
+      "it": {
+        "title": "Omicidio: Tiahleigh Palmer",
+        "summary": "Il caso dell'omicidio di Tiahleigh Palmer risale al 2015 ed è legato alla zona di Chambers Flat. Nel 2018 fu emessa una condanna per omicidio: Rick Thorburn. Età al momento dei fatti (anni): 12."
+      },
+      "ja": {
+        "title": "殺人事件: Tiahleigh Palmer",
+        "summary": "Tiahleigh Palmerの殺人事件は2015年に発生し、Chambers Flat周辺に関連している。 2018年、殺人罪で有罪判決を受けたのはRick Thorburn。 事件当時の年齢（歳）：12。"
+      },
+      "ru": {
+        "title": "Убийство: Tiahleigh Palmer",
+        "summary": "Дело об убийстве (Tiahleigh Palmer) относится к 2015 году и связано с районом Chambers Flat. В 2018 году был вынесен обвинительный приговор за убийство: Rick Thorburn. Возраст на момент события (лет): 12."
+      },
+      "uk": {
+        "title": "Вбивство: Tiahleigh Palmer",
+        "summary": "Справа про вбивство (Tiahleigh Palmer) датується 2015 роком і пов'язана з районом Chambers Flat. У 2018 році винесено обвинувальний вирок за вбивство: Rick Thorburn. Вік на момент події (років): 12."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2018-05-25/court-tiahleigh-palmer-murder-rick-thorburn-life-sentence-jail/9791556"
+    ],
+    "statusSource": [
+      "Queensland Coroners Court",
+      "https://www.courts.qld.gov.au/__data/assets/pdf_file/0008/687131/cif-palmer-ta-20210618.pdf#page=15"
+    ]
+  },
+  {
+    "id": "au-tegan-lane-1996",
+    "place": "au-tegan-lane-1996-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1996
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Tegan Lane",
+        "summary": "Sprawa zabójstwa: Tegan Lane, związana z rejonem Sydney w 1996 r. W 2010 r. zapadł wyrok skazujący za zabójstwo: Keli Lane."
+      },
+      "en": {
+        "title": "Murder: Tegan Lane",
+        "summary": "The murder case involving Tegan Lane dates to 1996 and is linked to the Sydney area. A murder conviction was recorded in 2010: Keli Lane."
+      },
+      "de": {
+        "title": "Mordfall: Tegan Lane",
+        "summary": "Der Mordfall Tegan Lane aus dem Jahr 1996 steht mit dem Raum Sydney in Verbindung. Im Jahr 2010 erfolgte eine Verurteilung wegen Mordes: Keli Lane."
+      },
+      "es": {
+        "title": "Asesinato: Tegan Lane",
+        "summary": "El caso del asesinato de Tegan Lane se remonta a 1996 y está relacionado con la zona de Sydney. En 2010 hubo una condena por asesinato: Keli Lane."
+      },
+      "it": {
+        "title": "Omicidio: Tegan Lane",
+        "summary": "Il caso dell'omicidio di Tegan Lane risale al 1996 ed è legato alla zona di Sydney. Nel 2010 fu emessa una condanna per omicidio: Keli Lane."
+      },
+      "ja": {
+        "title": "殺人事件: Tegan Lane",
+        "summary": "Tegan Laneの殺人事件は1996年に発生し、Sydney周辺に関連している。 2010年、殺人罪で有罪判決を受けたのはKeli Lane。"
+      },
+      "ru": {
+        "title": "Убийство: Tegan Lane",
+        "summary": "Дело об убийстве (Tegan Lane) относится к 1996 году и связано с районом Sydney. В 2010 году был вынесен обвинительный приговор за убийство: Keli Lane."
+      },
+      "uk": {
+        "title": "Вбивство: Tegan Lane",
+        "summary": "Справа про вбивство (Tegan Lane) датується 1996 роком і пов'язана з районом Sydney. У 2010 році винесено обвинувальний вирок за вбивство: Keli Lane."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2010-12-13/lane-collapses-after-guilty-verdict/2372440"
+    ],
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2013/dec/13/keli-lane-appeal-against-conviction-dismissed"
+    ]
+  },
+  {
+    "id": "au-thomas-kelly-2012",
+    "place": "au-thomas-kelly-2012-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Śmierć: Thomas Kelly",
+        "summary": "Sprawa śmierci: Thomas Kelly, związana z rejonem Sydney w 2012 r. W 2013 r. Kieran Loveridge przyznał się do przestępstwa manslaughter (spowodowania śmierci w rozumieniu prawa australijskiego). Wiek w chwili zdarzenia (lata): 18."
+      },
+      "en": {
+        "title": "Death: Thomas Kelly",
+        "summary": "The death of Thomas Kelly is linked to the Sydney area in 2012. In 2013, Kieran Loveridge pleaded guilty to manslaughter. Age at the time (years): 18."
+      },
+      "de": {
+        "title": "Todesfall: Thomas Kelly",
+        "summary": "Der Tod von Thomas Kelly im Jahr 2012 steht mit dem Raum Sydney in Verbindung. Kieran Loveridge bekannte sich 2013 der fahrlässigen oder nicht als Mord eingestuften Tötung (manslaughter) schuldig. Alter zum Zeitpunkt des Geschehens (Jahre): 18."
+      },
+      "es": {
+        "title": "Muerte: Thomas Kelly",
+        "summary": "La muerte de Thomas Kelly en 2012 está relacionada con la zona de Sydney. En 2013, Kieran Loveridge se declaró culpable de homicidio no calificado como asesinato (manslaughter). Edad en el momento de los hechos (años): 18."
+      },
+      "it": {
+        "title": "Morte: Thomas Kelly",
+        "summary": "La morte di Thomas Kelly nel 2012 è legata alla zona di Sydney. Nel 2013, Kieran Loveridge si dichiarò colpevole di manslaughter, un reato di omicidio distinto dal murder nel diritto australiano. Età al momento dei fatti (anni): 18."
+      },
+      "ja": {
+        "title": "死亡事件: Thomas Kelly",
+        "summary": "Thomas Kellyの死亡事件は2012年に発生し、Sydney周辺に関連している。 2013年、Kieran Loveridgeは殺人罪とは区別される故殺罪（manslaughter）を認めた。 事件当時の年齢（歳）：18。"
+      },
+      "ru": {
+        "title": "Гибель: Thomas Kelly",
+        "summary": "Дело о гибели (Thomas Kelly) относится к 2012 году и связано с районом Sydney. В 2013 году Kieran Loveridge признал вину в преступлении manslaughter (причинение смерти, не квалифицированное как murder). Возраст на момент события (лет): 18."
+      },
+      "uk": {
+        "title": "Загибель: Thomas Kelly",
+        "summary": "Справа про загибель (Thomas Kelly) датується 2012 роком і пов'язана з районом Sydney. У 2013 році Kieran Loveridge визнав провину у злочині manslaughter (спричинення смерті, не кваліфіковане як murder). Вік на момент події (років): 18."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2013-06-18/thomas-kellys-attacker-pleads-guilty-to-manslaughter/4762208"
+    ],
+    "statusSource": [
+      "The Guardian",
+      "https://www.theguardian.com/world/2014/jul/04/kieran-loveridge-jailed-for-extra-three-years-for-thomas-kelly-manslaughter"
+    ]
+  },
+  {
+    "id": "au-pearce-stevenson-2008",
+    "place": "au-pearce-stevenson-2008-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Karlie Pearce-Stevenson i Khandalyce Pearce",
+        "summary": "Sprawa zabójstwa: Karlie Pearce-Stevenson i Khandalyce Pearce, związana z rejonem Belanglo w 2008 r. W 2018 r. zapadł wyrok skazujący za zabójstwo: Daniel Holdom. Wiek w chwili zdarzenia (lata): 20, 2."
+      },
+      "en": {
+        "title": "Murder: Karlie Pearce-Stevenson and Khandalyce Pearce",
+        "summary": "The murder case involving Karlie Pearce-Stevenson and Khandalyce Pearce dates to 2008 and is linked to the Belanglo area. A murder conviction was recorded in 2018: Daniel Holdom. Age at the time (years): 20, 2."
+      },
+      "de": {
+        "title": "Mordfall: Karlie Pearce-Stevenson und Khandalyce Pearce",
+        "summary": "Der Mordfall Karlie Pearce-Stevenson und Khandalyce Pearce aus dem Jahr 2008 steht mit dem Raum Belanglo in Verbindung. Im Jahr 2018 erfolgte eine Verurteilung wegen Mordes: Daniel Holdom. Alter zum Zeitpunkt des Geschehens (Jahre): 20, 2."
+      },
+      "es": {
+        "title": "Asesinato: Karlie Pearce-Stevenson y Khandalyce Pearce",
+        "summary": "El caso del asesinato de Karlie Pearce-Stevenson y Khandalyce Pearce se remonta a 2008 y está relacionado con la zona de Belanglo. En 2018 hubo una condena por asesinato: Daniel Holdom. Edad en el momento de los hechos (años): 20, 2."
+      },
+      "it": {
+        "title": "Omicidio: Karlie Pearce-Stevenson e Khandalyce Pearce",
+        "summary": "Il caso dell'omicidio di Karlie Pearce-Stevenson e Khandalyce Pearce risale al 2008 ed è legato alla zona di Belanglo. Nel 2018 fu emessa una condanna per omicidio: Daniel Holdom. Età al momento dei fatti (anni): 20, 2."
+      },
+      "ja": {
+        "title": "殺人事件: Karlie Pearce-Stevenson、Khandalyce Pearce",
+        "summary": "Karlie Pearce-Stevenson、Khandalyce Pearceの殺人事件は2008年に発生し、Belanglo周辺に関連している。 2018年、殺人罪で有罪判決を受けたのはDaniel Holdom。 事件当時の年齢（歳）：20, 2。"
+      },
+      "ru": {
+        "title": "Убийство: Karlie Pearce-Stevenson и Khandalyce Pearce",
+        "summary": "Дело об убийстве (Karlie Pearce-Stevenson и Khandalyce Pearce) относится к 2008 году и связано с районом Belanglo. В 2018 году был вынесен обвинительный приговор за убийство: Daniel Holdom. Возраст на момент события (лет): 20, 2."
+      },
+      "uk": {
+        "title": "Вбивство: Karlie Pearce-Stevenson і Khandalyce Pearce",
+        "summary": "Справа про вбивство (Karlie Pearce-Stevenson і Khandalyce Pearce) датується 2008 роком і пов'язана з районом Belanglo. У 2018 році винесено обвинувальний вирок за вбивство: Daniel Holdom. Вік на момент події (років): 20, 2."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2018-07-31/daniel-james-holdom-pleads-guilty-to-murder/10055906?pfmredir=sm"
+    ],
+    "statusSource": [
+      "NSW ODPP",
+      "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/ODPP%20Annual%20Report.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F76852%2FODPP+Annual+Report.pdf#page=25"
+    ]
+  },
+  {
+    "id": "au-rachel-antonio-1998",
+    "place": "au-rachel-antonio-1998-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1998
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Rachel Antonio",
+        "summary": "Sprawa zaginięcia: Rachel Antonio. Zgłoszenie dotyczyło rejonu Bowen w 1998 r. Policja badała podejrzenie zabójstwa; nie odnaleziono szczątków. Wiek w chwili zdarzenia (lata): 16."
+      },
+      "en": {
+        "title": "Disappearance: Rachel Antonio",
+        "summary": "The disappearance of Rachel Antonio was reported in the Bowen area in 1998. Police suspected murder; no remains have been recovered. Age at the time (years): 16."
+      },
+      "de": {
+        "title": "Vermisstenfall: Rachel Antonio",
+        "summary": "Im Jahr 1998 wurde im Raum Bowen das Verschwinden von Rachel Antonio gemeldet. Die Polizei vermutete ein Tötungsdelikt; sterbliche Überreste wurden nicht gefunden. Alter zum Zeitpunkt des Geschehens (Jahre): 16."
+      },
+      "es": {
+        "title": "Desaparición: Rachel Antonio",
+        "summary": "En 1998 se denunció la desaparición de Rachel Antonio en la zona de Bowen. La policía investigó un posible asesinato; no se han recuperado los restos. Edad en el momento de los hechos (años): 16."
+      },
+      "it": {
+        "title": "Scomparsa: Rachel Antonio",
+        "summary": "Nel 1998 fu segnalata la scomparsa di Rachel Antonio nella zona di Bowen. La polizia sospettò un omicidio; non sono stati ritrovati resti. Età al momento dei fatti (anni): 16."
+      },
+      "ja": {
+        "title": "失踪事件: Rachel Antonio",
+        "summary": "1998年、Bowen周辺でRachel Antonioの失踪が報告された。 警察は殺人の可能性を捜査したが、遺体は見つかっていない。 事件当時の年齢（歳）：16。"
+      },
+      "ru": {
+        "title": "Исчезновение: Rachel Antonio",
+        "summary": "В 1998 году в районе Bowen сообщили об исчезновении: Rachel Antonio. Полиция подозревала убийство; останки не найдены. Возраст на момент события (лет): 16."
+      },
+      "uk": {
+        "title": "Зникнення: Rachel Antonio",
+        "summary": "У 1998 році в районі Bowen повідомили про зникнення: Rachel Antonio. Поліція підозрювала вбивство; останки не знайдено. Вік на момент події (років): 16."
+      }
+    },
+    "source": [
+      "Queensland Police",
+      "https://www.police.qld.gov.au/sites/default/files/2018-09/antonio.pdf#page=1"
+    ],
+    "statusSource": [
+      "ABC News",
+      "https://www.abc.net.au/news/2016-07-28/rachel-antonio-inquest-findings-handed-down/7668028"
+    ]
+  }
+]);
