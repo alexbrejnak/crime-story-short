@@ -76,19 +76,108 @@ export const dailyPlaces = {
       46.137925,
       -60.195727
     ]
+  },
+  "ca-calgary-historic-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Calgary, Alberta (orientacyjnie)",
+      "en": "Calgary, Alberta (approximate)"
+    },
+    "center": [
+      51.0447,
+      -114.0719
+    ]
+  },
+  "us-nancy-smith-city": {
+    "country": "US",
+    "name": {
+      "pl": "New Windsor, Nowy Jork (orientacyjnie)",
+      "en": "New Windsor, New York (approximate)"
+    },
+    "center": [
+      41.4765,
+      -74.0238
+    ]
+  },
+  "us-joan-rosenthal-city": {
+    "country": "US",
+    "name": {
+      "pl": "Tiburon, Kalifornia (orientacyjnie)",
+      "en": "Tiburon, California (approximate)"
+    },
+    "center": [
+      37.8735,
+      -122.4566
+    ]
+  },
+  "us-alexandra-anaya-city": {
+    "country": "US",
+    "name": {
+      "pl": "Chicago, Illinois (orientacyjnie)",
+      "en": "Chicago, Illinois (approximate)"
+    },
+    "center": [
+      41.8781,
+      -87.6298
+    ]
+  },
+  "us-linda-muegge-city": {
+    "country": "US",
+    "name": {
+      "pl": "Fredericksburg, Teksas (orientacyjnie)",
+      "en": "Fredericksburg, Texas (approximate)"
+    },
+    "center": [
+      30.2752,
+      -98.8719
+    ]
+  },
+  "us-mindy-clevidence-city": {
+    "country": "US",
+    "name": {
+      "pl": "Highland Park, Michigan (orientacyjnie)",
+      "en": "Highland Park, Michigan (approximate)"
+    },
+    "center": [
+      42.4056,
+      -83.0969
+    ]
+  },
+  "pl-gorki-leon-approx": {
+    "country": "PL",
+    "name": {
+      "pl": "Górki, gmina Garwolin (orientacyjnie)",
+      "en": "Górki, gmina Garwolin (approximate)"
+    },
+    "center": [
+      51.9,
+      21.6
+    ]
+  },
+  "pl-senden-michal-approx": {
+    "country": "PL",
+    "name": {
+      "pl": "Sendeń Duży, gmina Łąck (orientacyjnie)",
+      "en": "Sendeń Duży, gmina Łąck (approximate)"
+    },
+    "center": [
+      52.45,
+      19.55
+    ]
+  },
+  "ca-calgary-approx": {
+    "country": "CA",
+    "name": {
+      "pl": "Calgary (orientacyjnie)",
+      "en": "Calgary (approximate)"
+    },
+    "center": [
+      51.0447,
+      -114.0719
+    ]
   }
-,
-  "ca-calgary-historic-approx": {"country":"CA","name":{"pl":"Calgary, Alberta (orientacyjnie)","en":"Calgary, Alberta (approximate)"},"center":[51.0447,-114.0719]}
-,
-"us-nancy-smith-city": {"country":"US","name":{"pl":"New Windsor, Nowy Jork (orientacyjnie)","en":"New Windsor, New York (approximate)"},"center":[41.4765,-74.0238]},
-"us-joan-rosenthal-city": {"country":"US","name":{"pl":"Tiburon, Kalifornia (orientacyjnie)","en":"Tiburon, California (approximate)"},"center":[37.8735,-122.4566]},
-"us-alexandra-anaya-city": {"country":"US","name":{"pl":"Chicago, Illinois (orientacyjnie)","en":"Chicago, Illinois (approximate)"},"center":[41.8781,-87.6298]},
-"us-linda-muegge-city": {"country":"US","name":{"pl":"Fredericksburg, Teksas (orientacyjnie)","en":"Fredericksburg, Texas (approximate)"},"center":[30.2752,-98.8719]},
-"us-mindy-clevidence-city": {"country":"US","name":{"pl":"Highland Park, Michigan (orientacyjnie)","en":"Highland Park, Michigan (approximate)"},"center":[42.4056,-83.0969]}
-,
-"pl-gorki-leon-approx": {"country":"PL","name":{"pl":"Górki, gmina Garwolin (orientacyjnie)","en":"Górki, gmina Garwolin (approximate)"},"center":[51.9,21.6]},
-"pl-senden-michal-approx": {"country":"PL","name":{"pl":"Sendeń Duży, gmina Łąck (orientacyjnie)","en":"Sendeń Duży, gmina Łąck (approximate)"},"center":[52.45,19.55]}
 };
+
 export const dailyCases = [
   {
     "id": "pl-strzelce-krajenskie-smierc-2026",
@@ -488,279 +577,345 @@ export const dailyCases = [
       "Courts of Nova Scotia",
       "https://www.courts.ns.ca/education/history-of-nova-scotia-courts"
     ]
+  },
+  {
+    "id": "ca-florence-parkkari-1997",
+    "place": "ca-calgary-historic-approx",
+    "years": [
+      1997
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Florence Marie Parkkari",
+        "summary": "Florence Marie Parkkari zginęła w Calgary w 1997 roku. W 2014 roku policja ponownie zaapelowała o informacje."
+      },
+      "en": {
+        "title": "Murder of Florence Marie Parkkari",
+        "summary": "Florence Marie Parkkari was killed in Calgary in 1997. Police renewed their appeal in 2014."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/homicide-information-appeal--17-year-anniversary/"
+    ]
+  },
+  {
+    "id": "ca-paul-hepher-2001",
+    "place": "ca-calgary-historic-approx",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Paula Hephera",
+        "summary": "Paul Hepher zginął w Calgary w 2001 roku. W 2017 roku policja poinformowała o postawieniu zarzutu zabójstwa."
+      },
+      "en": {
+        "title": "Murder of Paul Hepher",
+        "summary": "Paul Hepher was killed in Calgary in 2001. Police announced a murder charge in 2017."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/calgary-police-charge-man-in-2001-homicide/"
+    ]
+  },
+  {
+    "id": "ca-tara-landgraf-2007",
+    "place": "ca-calgary-historic-approx",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Tary-Anne Landgraf",
+        "summary": "Tara-Anne Landgraf zginęła w Calgary w 2007 roku. Badania kryminalistyczne doprowadziły do postawienia zarzutu w 2021 roku."
+      },
+      "en": {
+        "title": "Murder of Tara-Anne Landgraf",
+        "summary": "Tara-Anne Landgraf was killed in Calgary in 2007. Forensic work led to a murder charge in 2021."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/police-solve-13-year-old-murder/"
+    ]
+  },
+  {
+    "id": "ca-colton-crowshoe-2014",
+    "place": "ca-calgary-historic-approx",
+    "years": [
+      2014
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Coltona Crowshoe’a",
+        "summary": "Colton Crowshoe zaginął w Calgary w 2014 roku. Jego śmierć uznano za zabójstwo. W 2022 roku policja poinformowała o zatrzymaniu podejrzanego."
+      },
+      "en": {
+        "title": "Murder of Colton Crowshoe",
+        "summary": "Colton Crowshoe disappeared in Calgary in 2014. His death was classified as homicide. Police announced an arrest in 2022."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/arrest-made-in-relation-to-the-murder-of-colton-crowshoe/"
+    ]
+  },
+  {
+    "id": "ca-hussam-ismail-2017",
+    "place": "ca-calgary-historic-approx",
+    "years": [
+      2017
+    ],
+    "category": "homicide",
+    "status": "unresolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Hussama Ismaila",
+        "summary": "Hussam Ismail zginął w Calgary w 2017 roku. W 2022 roku policja nadal apelowała o informacje."
+      },
+      "en": {
+        "title": "Murder of Hussam Ismail",
+        "summary": "Hussam Ismail was killed in Calgary in 2017. Police were still appealing for information in 2022."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/looking-for-public-assistance-in-unsolved-cold-case-investigations/"
+    ]
+  },
+  {
+    "id": "us-nancy-smith-2001",
+    "place": "us-nancy-smith-city",
+    "years": [
+      2001
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Nancy Smith",
+        "summary": "W 2001 roku znaleziono ciało 32-letniej Nancy Smith. W grudniu 2025 roku FBI ponowiło apel o informacje."
+      },
+      "en": {
+        "title": "Homicide case: Nancy Smith",
+        "summary": "Nancy Smith, 32, was found dead in 2001. The FBI renewed its appeal for information in December 2025."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-offering-reward-in-cold-case-homicide"
+    ]
+  },
+  {
+    "id": "us-joan-rosenthal-2009",
+    "place": "us-joan-rosenthal-city",
+    "years": [
+      2009
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Joan Rosenthal",
+        "summary": "75-letnia Joan Rosenthal została zamordowana we wrześniu 2009 roku. FBI opublikowało apel o informacje."
+      },
+      "en": {
+        "title": "Homicide case: Joan Rosenthal",
+        "summary": "Joan Rosenthal, 75, was murdered in September 2009. The FBI published an appeal for information."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/victim---joan-rosenthal---tiburon-california/download.pdf"
+    ]
+  },
+  {
+    "id": "us-alexandra-anaya-2005",
+    "place": "us-alexandra-anaya-city",
+    "years": [
+      2005
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Alexandry Anayi",
+        "summary": "13-letnia Alexandra Anaya zaginęła w sierpniu 2005 roku. Jej ciało odnaleziono w Chicago. W 2016 roku FBI apelowało o pomoc."
+      },
+      "en": {
+        "title": "Homicide case: Alexandra Anaya",
+        "summary": "Alexandra Anaya, 13, disappeared in August 2005. Her body was found in Chicago. The FBI appealed for assistance in 2016."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/news/stories/chicago-cold-case-seeking-justice-for-a-murdered-teenager"
+    ]
+  },
+  {
+    "id": "us-linda-muegge-2007",
+    "place": "us-linda-muegge-city",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lindy Muegge",
+        "summary": "55-letnią Lindę Muegge znaleziono martwą po pożarze domu w maju 2007 roku. FBI opublikowało komunikat dotyczący niewyjaśnionego zabójstwa."
+      },
+      "en": {
+        "title": "Homicide case: Linda Muegge",
+        "summary": "Linda Muegge, 55, was found dead after a house fire in May 2007. The FBI issued an unsolved homicide alert."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/linda-muegge/vicap-linda-muegge-fredericksburg-tx-rev-may-2014.pdf"
+    ]
+  },
+  {
+    "id": "us-mindy-clevidence-1996",
+    "place": "us-mindy-clevidence-city",
+    "years": [
+      1996
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Mindy Clevidence",
+        "summary": "Ciało Mindy Clevidence odnaleziono w 1996 roku. Jej tożsamość ustalono w 2023 roku dzięki genealogii genetycznej. Policja apelowała o informacje."
+      },
+      "en": {
+        "title": "Homicide case: Mindy Clevidence",
+        "summary": "Mindy Clevidence was found dead in 1996. Forensic genetic genealogy identified her in 2023. Police appealed for information."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
+    ]
+  },
+  {
+    "id": "pl-gorki-leon-2022",
+    "place": "pl-gorki-leon-approx",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć czteroletniego Leona",
+        "summary": "W sierpniu 2022 r. zmarł czteroletni Leon. W marcu 2025 r. sąd skazał jego matkę i jej partnera na 10 lat więzienia za zabójstwo przez zaniechanie wezwania pomocy. Wyrok był nieprawomocny."
+      },
+      "en": {
+        "title": "Homicide in Górki, gmina Garwolin",
+        "summary": "Four-year-old Leon died in August 2022. In March 2025 his mother and her partner were sentenced to ten years each for murder by failing to seek help. The judgment was not final."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa",
+      "https://www.gov.pl/web/po-siedlce/komunikat-o-wyroku-sadu-okregowego-warszawa--praga-w-warszawie-w-sprawie-zabojstwa-4---letniego-leona"
+    ]
+  },
+  {
+    "id": "pl-senden-michal-2024",
+    "place": "pl-senden-michal-approx",
+    "years": [
+      2024
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Michała K. w Sendeniu Dużym",
+        "summary": "W sierpniu 2024 r. zginął Michał K. W kwietniu 2025 r. sąd skazał Amandę K. na 12 lat więzienia. Wyrok był nieprawomocny."
+      },
+      "en": {
+        "title": "Homicide in Sendeń Duży, gmina Łąck",
+        "summary": "Michał K. was killed in August 2024. In April 2025 Amanda K. was sentenced to 12 years in prison. The judgment was not final."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa",
+      "https://www.gov.pl/web/po-plock/okolice-gostynina-zabojczyni-skazana"
+    ]
+  },
+  {
+    "id": "ca-calgary-mainland-2023",
+    "place": "ca-calgary-approx",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Robert Stanley Mainland",
+        "summary": "Zaginął w styczniu 2023 r. w Calgary. Jego szczątki odnaleziono w maju 2024 r. poza miastem. W sierpniu 2025 r. policja poinformowała, że bada śmierć jako podejrzewane zabójstwo."
+      },
+      "en": {
+        "title": "Case: Robert Stanley Mainland",
+        "summary": "He disappeared in Calgary in January 2023. His remains were found outside the city in May 2024. In August 2025 police announced a suspected homicide investigation."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/disappearance-of-man-in-2023-believed-to-be-a-homicide/"
+    ]
+  },
+  {
+    "id": "ca-calgary-essembieng-2026",
+    "place": "ca-calgary-approx",
+    "years": [
+      2026
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Lionel Fontem Essembieng",
+        "summary": "31-letni mężczyzna zginął 2 października 2026 r. w Calgary. Policja poinformowała o postawieniu zarzutu zabójstwa drugiego stopnia."
+      },
+      "en": {
+        "title": "Case: Lionel Fontem Essembieng",
+        "summary": "The 31-year-old man died in Calgary on October 2, 2026. Police announced a second-degree murder charge."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/update-3-police-investigate-fatal-stabbing/"
+    ]
+  },
+  {
+    "id": "ca-calgary-anthony-delage-2024",
+    "place": "ca-calgary-approx",
+    "years": [
+      2024
+    ],
+    "category": "homicide",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Anthony Michel Delage",
+        "summary": "26-letni mężczyzna zmarł 8 maja 2024 r. w areszcie Calgary Remand Centre. Policja poinformowała o zarzucie zabójstwa drugiego stopnia wobec innego osadzonego."
+      },
+      "en": {
+        "title": "Case: Anthony Michel Delage",
+        "summary": "The 26-year-old man died at Calgary Remand Centre on May 8, 2024. Police announced a second-degree murder charge against another inmate."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/charges-laid-in-calgary-remand-centre-death/"
+    ]
   }
-,
-{
-  "id": "ca-florence-parkkari-1997",
-  "place": "ca-calgary-historic-approx",
-  "years": [
-    1997
-  ],
-  "category": "homicide",
-  "status": "unresolved",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Florence Marie Parkkari",
-      "summary": "Florence Marie Parkkari zginęła w Calgary w 1997 roku. W 2014 roku policja ponownie zaapelowała o informacje."
-    },
-    "en": {
-      "title": "Murder of Florence Marie Parkkari",
-      "summary": "Florence Marie Parkkari was killed in Calgary in 1997. Police renewed their appeal in 2014."
-    }
-  },
-  "source": [
-    "Calgary Police Service",
-    "https://newsroom.calgary.ca/homicide-information-appeal--17-year-anniversary/"
-  ]
-},
-{
-  "id": "ca-paul-hepher-2001",
-  "place": "ca-calgary-historic-approx",
-  "years": [
-    2001
-  ],
-  "category": "homicide",
-  "status": "ongoing",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Paula Hephera",
-      "summary": "Paul Hepher zginął w Calgary w 2001 roku. W 2017 roku policja poinformowała o postawieniu zarzutu zabójstwa."
-    },
-    "en": {
-      "title": "Murder of Paul Hepher",
-      "summary": "Paul Hepher was killed in Calgary in 2001. Police announced a murder charge in 2017."
-    }
-  },
-  "source": [
-    "Calgary Police Service",
-    "https://newsroom.calgary.ca/calgary-police-charge-man-in-2001-homicide/"
-  ]
-},
-{
-  "id": "ca-tara-landgraf-2007",
-  "place": "ca-calgary-historic-approx",
-  "years": [
-    2007
-  ],
-  "category": "homicide",
-  "status": "ongoing",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Tary-Anne Landgraf",
-      "summary": "Tara-Anne Landgraf zginęła w Calgary w 2007 roku. Badania kryminalistyczne doprowadziły do postawienia zarzutu w 2021 roku."
-    },
-    "en": {
-      "title": "Murder of Tara-Anne Landgraf",
-      "summary": "Tara-Anne Landgraf was killed in Calgary in 2007. Forensic work led to a murder charge in 2021."
-    }
-  },
-  "source": [
-    "Calgary Police Service",
-    "https://newsroom.calgary.ca/police-solve-13-year-old-murder/"
-  ]
-},
-{
-  "id": "ca-colton-crowshoe-2014",
-  "place": "ca-calgary-historic-approx",
-  "years": [
-    2014
-  ],
-  "category": "homicide",
-  "status": "ongoing",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Coltona Crowshoe’a",
-      "summary": "Colton Crowshoe zaginął w Calgary w 2014 roku. Jego śmierć uznano za zabójstwo. W 2022 roku policja poinformowała o zatrzymaniu podejrzanego."
-    },
-    "en": {
-      "title": "Murder of Colton Crowshoe",
-      "summary": "Colton Crowshoe disappeared in Calgary in 2014. His death was classified as homicide. Police announced an arrest in 2022."
-    }
-  },
-  "source": [
-    "Calgary Police Service",
-    "https://newsroom.calgary.ca/arrest-made-in-relation-to-the-murder-of-colton-crowshoe/"
-  ]
-},
-{
-  "id": "ca-hussam-ismail-2017",
-  "place": "ca-calgary-historic-approx",
-  "years": [
-    2017
-  ],
-  "category": "homicide",
-  "status": "unresolved",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Hussama Ismaila",
-      "summary": "Hussam Ismail zginął w Calgary w 2017 roku. W 2022 roku policja nadal apelowała o informacje."
-    },
-    "en": {
-      "title": "Murder of Hussam Ismail",
-      "summary": "Hussam Ismail was killed in Calgary in 2017. Police were still appealing for information in 2022."
-    }
-  },
-  "source": [
-    "Calgary Police Service",
-    "https://newsroom.calgary.ca/looking-for-public-assistance-in-unsolved-cold-case-investigations/"
-  ]
-}
-,
-{
-  "id": "us-nancy-smith-2001",
-  "place": "us-nancy-smith-city",
-  "years": [
-    2001
-  ],
-  "category": "homicide",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Nancy Smith",
-      "summary": "W 2001 roku znaleziono ciało 32-letniej Nancy Smith. W grudniu 2025 roku FBI ponowiło apel o informacje."
-    },
-    "en": {
-      "title": "Homicide case: Nancy Smith",
-      "summary": "Nancy Smith, 32, was found dead in 2001. The FBI renewed its appeal for information in December 2025."
-    }
-  },
-  "source": [
-    "FBI",
-    "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-offering-reward-in-cold-case-homicide"
-  ]
-},
-{
-  "id": "us-joan-rosenthal-2009",
-  "place": "us-joan-rosenthal-city",
-  "years": [
-    2009
-  ],
-  "category": "homicide",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Joan Rosenthal",
-      "summary": "75-letnia Joan Rosenthal została zamordowana we wrześniu 2009 roku. FBI opublikowało apel o informacje."
-    },
-    "en": {
-      "title": "Homicide case: Joan Rosenthal",
-      "summary": "Joan Rosenthal, 75, was murdered in September 2009. The FBI published an appeal for information."
-    }
-  },
-  "source": [
-    "FBI",
-    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/victim---joan-rosenthal---tiburon-california/download.pdf"
-  ]
-},
-{
-  "id": "us-alexandra-anaya-2005",
-  "place": "us-alexandra-anaya-city",
-  "years": [
-    2005
-  ],
-  "category": "homicide",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Alexandry Anayi",
-      "summary": "13-letnia Alexandra Anaya zaginęła w sierpniu 2005 roku. Jej ciało odnaleziono w Chicago. W 2016 roku FBI apelowało o pomoc."
-    },
-    "en": {
-      "title": "Homicide case: Alexandra Anaya",
-      "summary": "Alexandra Anaya, 13, disappeared in August 2005. Her body was found in Chicago. The FBI appealed for assistance in 2016."
-    }
-  },
-  "source": [
-    "FBI",
-    "https://www.fbi.gov/news/stories/chicago-cold-case-seeking-justice-for-a-murdered-teenager"
-  ]
-},
-{
-  "id": "us-linda-muegge-2007",
-  "place": "us-linda-muegge-city",
-  "years": [
-    2007
-  ],
-  "category": "homicide",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Lindy Muegge",
-      "summary": "55-letnią Lindę Muegge znaleziono martwą po pożarze domu w maju 2007 roku. FBI opublikowało komunikat dotyczący niewyjaśnionego zabójstwa."
-    },
-    "en": {
-      "title": "Homicide case: Linda Muegge",
-      "summary": "Linda Muegge, 55, was found dead after a house fire in May 2007. The FBI issued an unsolved homicide alert."
-    }
-  },
-  "source": [
-    "FBI",
-    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/linda-muegge/vicap-linda-muegge-fredericksburg-tx-rev-may-2014.pdf"
-  ]
-},
-{
-  "id": "us-mindy-clevidence-1996",
-  "place": "us-mindy-clevidence-city",
-  "years": [
-    1996
-  ],
-  "category": "homicide",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Mindy Clevidence",
-      "summary": "Ciało Mindy Clevidence odnaleziono w 1996 roku. Jej tożsamość ustalono w 2023 roku dzięki genealogii genetycznej. Policja apelowała o informacje."
-    },
-    "en": {
-      "title": "Homicide case: Mindy Clevidence",
-      "summary": "Mindy Clevidence was found dead in 1996. Forensic genetic genealogy identified her in 2023. Police appealed for information."
-    }
-  },
-  "source": [
-    "FBI",
-    "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
-  ]
-}
-,
-{
-  "id": "pl-gorki-leon-2022",
-  "place": "pl-gorki-leon-approx",
-  "years": [
-    2022
-  ],
-  "category": "homicide",
-  "status": "ongoing",
-  "text": {
-    "pl": {
-      "title": "Śmierć czteroletniego Leona",
-      "summary": "W sierpniu 2022 r. zmarł czteroletni Leon. W marcu 2025 r. sąd skazał jego matkę i jej partnera na 10 lat więzienia za zabójstwo przez zaniechanie wezwania pomocy. Wyrok był nieprawomocny."
-    },
-    "en": {
-      "title": "Homicide in Górki, gmina Garwolin",
-      "summary": "Four-year-old Leon died in August 2022. In March 2025 his mother and her partner were sentenced to ten years each for murder by failing to seek help. The judgment was not final."
-    }
-  },
-  "source": [
-    "Prokuratura Okręgowa",
-    "https://www.gov.pl/web/po-siedlce/komunikat-o-wyroku-sadu-okregowego-warszawa--praga-w-warszawie-w-sprawie-zabojstwa-4---letniego-leona"
-  ]
-},
-{
-  "id": "pl-senden-michal-2024",
-  "place": "pl-senden-michal-approx",
-  "years": [
-    2024
-  ],
-  "category": "homicide",
-  "status": "ongoing",
-  "text": {
-    "pl": {
-      "title": "Zabójstwo Michała K. w Sendeniu Dużym",
-      "summary": "W sierpniu 2024 r. zginął Michał K. W kwietniu 2025 r. sąd skazał Amandę K. na 12 lat więzienia. Wyrok był nieprawomocny."
-    },
-    "en": {
-      "title": "Homicide in Sendeń Duży, gmina Łąck",
-      "summary": "Michał K. was killed in August 2024. In April 2025 Amanda K. was sentenced to 12 years in prison. The judgment was not final."
-    }
-  },
-  "source": [
-    "Prokuratura Okręgowa",
-    "https://www.gov.pl/web/po-plock/okolice-gostynina-zabojczyni-skazana"
-  ]
-}
 ];
