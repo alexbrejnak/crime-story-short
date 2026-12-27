@@ -16899,3 +16899,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "nz-richard-hinkley-2015-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Christchurch (orientacyjnie)",
+      "en": "Christchurch (approximate)"
+    },
+    "center": [
+      -43.53,
+      172.64
+    ]
+  },
+  "nz-russell-allison-2013-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Te Karaka (orientacyjnie)",
+      "en": "Te Karaka (approximate)"
+    },
+    "center": [
+      -38.47,
+      177.87
+    ]
+  },
+  "nz-sophie-elliott-2008-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Dunedin (orientacyjnie)",
+      "en": "Dunedin (approximate)"
+    },
+    "center": [
+      -45.87,
+      170.5
+    ]
+  },
+  "nz-nia-glassie-2007-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Rotorua (orientacyjnie)",
+      "en": "Rotorua (approximate)"
+    },
+    "center": [
+      -38.14,
+      176.25
+    ]
+  },
+  "nz-marie-jamieson-2001-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland (orientacyjnie)",
+      "en": "Auckland (approximate)"
+    },
+    "center": [
+      -36.85,
+      174.76
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "nz-richard-hinkley-2015",
+    "place": "nz-richard-hinkley-2015-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Richard Hinkley",
+        "summary": "49-letni mężczyzna z Christchurch zaginął w Boże Narodzenie 2015 r. W 2022 r. policja ogłosiła nagrodę za informacje o jego losie."
+      },
+      "en": {
+        "title": "Disappearance of Richard Hinkley",
+        "summary": "The 49-year-old Christchurch man disappeared on Christmas Day 2015. In 2022 police offered a reward for information about his fate."
+      },
+      "de": {
+        "title": "Vermisstenfall: Richard Hinkley",
+        "summary": "Der 49-jährige Mann aus Christchurch verschwand am ersten Weihnachtstag 2015. 2022 setzte die Polizei eine Belohnung für Hinweise auf sein Schicksal aus."
+      },
+      "es": {
+        "title": "Desaparición de Richard Hinkley",
+        "summary": "El hombre de 49 años de Christchurch desapareció el día de Navidad de 2015. En 2022 la policía ofreció una recompensa por información sobre su paradero."
+      },
+      "it": {
+        "title": "Scomparsa di Richard Hinkley",
+        "summary": "L'uomo di 49 anni di Christchurch scomparve il giorno di Natale del 2015. Nel 2022 la polizia offrì una ricompensa per informazioni sulla sua sorte."
+      },
+      "ja": {
+        "title": "行方不明：Richard Hinkley",
+        "summary": "クライストチャーチの49歳の男性は2015年のクリスマスに失踪した。2022年に警察は行方に関する情報に報奨金を提示した。"
+      },
+      "ru": {
+        "title": "Исчезновение: Richard Hinkley",
+        "summary": "49-летний житель Крайстчерча пропал на Рождество 2015 года. В 2022 году полиция предложила вознаграждение за сведения о его судьбе."
+      },
+      "uk": {
+        "title": "Зникнення: Richard Hinkley",
+        "summary": "49-річний мешканець Крайстчерча зник на Різдво 2015 року. У 2022 році поліція оголосила винагороду за відомості про його долю."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/index.php/missing-persons/listings/richard-hinkley"
+    ],
+    "statusSource": [
+      "1News",
+      "https://www.1news.co.nz/2022/09/23/20k-reward-offered-for-information-about-man-missing-since-2015/"
+    ]
+  },
+  {
+    "id": "nz-russell-allison-2013",
+    "place": "nz-russell-allison-2013-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Ronald Russell Allison",
+        "summary": "88-letni mężczyzna zginął w pożarze domu w pobliżu Te Karaka w 2013 r. W listopadzie 2023 r. ława przysięgłych uznała jego córkę za winną zabójstwa."
+      },
+      "en": {
+        "title": "Murder of Ronald Russell Allison",
+        "summary": "The 88-year-old man died in a house fire near Te Karaka in 2013. In November 2023 a jury found his daughter guilty of murder."
+      },
+      "de": {
+        "title": "Mordfall: Ronald Russell Allison",
+        "summary": "Der 88-jährige Mann starb 2013 bei einem Hausbrand nahe Te Karaka. Im November 2023 befand eine Jury seine Tochter des Mordes für schuldig."
+      },
+      "es": {
+        "title": "Asesinato de Ronald Russell Allison",
+        "summary": "El hombre de 88 años murió en un incendio en una casa cerca de Te Karaka en 2013. En noviembre de 2023 un jurado declaró culpable de asesinato a su hija."
+      },
+      "it": {
+        "title": "Omicidio di Ronald Russell Allison",
+        "summary": "L'uomo di 88 anni morì in un incendio domestico vicino a Te Karaka nel 2013. Nel novembre 2023 una giuria riconobbe sua figlia colpevole di omicidio."
+      },
+      "ja": {
+        "title": "殺人事件：Ronald Russell Allison",
+        "summary": "88歳の男性は2013年にテ・カラカ付近の住宅火災で死亡した。2023年11月、陪審は娘に殺人の有罪評決を下した。"
+      },
+      "ru": {
+        "title": "Убийство: Ronald Russell Allison",
+        "summary": "88-летний мужчина погиб при пожаре дома близ Те-Карака в 2013 году. В ноябре 2023 года присяжные признали его дочь виновной в убийстве."
+      },
+      "uk": {
+        "title": "Вбивство: Ronald Russell Allison",
+        "summary": "88-річний чоловік загинув під час пожежі будинку неподалік Те-Карака у 2013 році. У листопаді 2023 року присяжні визнали його доньку винною у вбивстві."
+      }
+    },
+    "source": [
+      "Independent Police Conduct Authority",
+      "https://www.ipca.govt.nz/download/168342/25%20March%202025%20-%20IPCA%20Public%20Report%20-%20Woman%20dies%20in%20Police%20custody%20at%20Gisborne.pdf#page=1"
+    ],
+    "statusSource": [
+      "SunLive",
+      "https://www.sunlive.co.nz/news/331660-guilty-verdict-in-arson-murder-case.html"
+    ]
+  },
+  {
+    "id": "nz-sophie-elliott-2008",
+    "place": "nz-sophie-elliott-2008-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Sophie Elliott",
+        "summary": "22-letnia Sophie Elliott została zamordowana w Dunedin w styczniu 2008 r. Jej były partner Clayton Weatherston został w 2009 r. skazany na dożywocie."
+      },
+      "en": {
+        "title": "Murder of Sophie Elliott",
+        "summary": "Twenty-two-year-old Sophie Elliott was murdered in Dunedin in January 2008. Her former partner Clayton Weatherston was sentenced to life imprisonment in 2009."
+      },
+      "de": {
+        "title": "Mordfall: Sophie Elliott",
+        "summary": "Die 22-jährige Sophie Elliott wurde im Januar 2008 in Dunedin ermordet. Ihr ehemaliger Partner Clayton Weatherston wurde 2009 zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Asesinato de Sophie Elliott",
+        "summary": "Sophie Elliott, de 22 años, fue asesinada en Dunedin en enero de 2008. Su expareja Clayton Weatherston fue condenado a cadena perpetua en 2009."
+      },
+      "it": {
+        "title": "Omicidio di Sophie Elliott",
+        "summary": "Sophie Elliott, di 22 anni, fu assassinata a Dunedin nel gennaio 2008. Il suo ex compagno Clayton Weatherston fu condannato all'ergastolo nel 2009."
+      },
+      "ja": {
+        "title": "殺人事件：Sophie Elliott",
+        "summary": "22歳のソフィー・エリオットは2008年1月にダニーデンで殺害された。元交際相手のクレイトン・ウェザーストンは2009年に終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Убийство: Sophie Elliott",
+        "summary": "22-летняя Софи Эллиотт была убита в Данидине в январе 2008 года. Её бывший партнёр Клейтон Уэзерстон в 2009 году получил пожизненное заключение."
+      },
+      "uk": {
+        "title": "Вбивство: Sophie Elliott",
+        "summary": "22-річну Софі Елліотт вбили в Данідіні в січні 2008 року. Її колишнього партнера Клейтона Везерстона у 2009 році засудили до довічного ув'язнення."
+      }
+    },
+    "source": [
+      "NZ History",
+      "https://nzhistory.govt.nz/page/sophie-elliott-murder"
+    ],
+    "statusSource": [
+      "1News",
+      "https://www.1news.co.nz/2026/01/28/sophie-elliotts-killer-up-for-parole-18-years-after-her-murder/"
+    ]
+  },
+  {
+    "id": "nz-nia-glassie-2007",
+    "place": "nz-nia-glassie-2007-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2007
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Nia Glassie",
+        "summary": "Trzyletnia Nia Glassie z Rotoruy zmarła w 2007 r. w wyniku przemocy. Dwaj bracia, Michael i Wiremu Curtis, zostali skazani na dożywocie za jej zabójstwo."
+      },
+      "en": {
+        "title": "Murder of Nia Glassie",
+        "summary": "Three-year-old Nia Glassie of Rotorua died in 2007 as a result of abuse. Brothers Michael and Wiremu Curtis were sentenced to life imprisonment for her murder."
+      },
+      "de": {
+        "title": "Mordfall: Nia Glassie",
+        "summary": "Die dreijährige Nia Glassie aus Rotorua starb 2007 infolge von Misshandlungen. Michael und Wiremu Curtis wurden wegen ihres Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Asesinato de Nia Glassie",
+        "summary": "Nia Glassie, de tres años, de Rotorua, murió en 2007 a causa de malos tratos. Los hermanos Michael y Wiremu Curtis fueron condenados a cadena perpetua por su asesinato."
+      },
+      "it": {
+        "title": "Omicidio di Nia Glassie",
+        "summary": "Nia Glassie, di tre anni, di Rotorua, morì nel 2007 a seguito di maltrattamenti. I fratelli Michael e Wiremu Curtis furono condannati all'ergastolo per il suo omicidio."
+      },
+      "ja": {
+        "title": "殺人事件：Nia Glassie",
+        "summary": "ロトルアの3歳のニア・グラッシーは2007年に虐待で死亡した。マイケルとウィレム・カーティス兄弟は殺人罪で終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Убийство: Nia Glassie",
+        "summary": "Трёхлетняя Ниа Гласси из Роторуа умерла в 2007 году в результате жестокого обращения. Братья Майкл и Уирему Кёртис были приговорены к пожизненному заключению за её убийство."
+      },
+      "uk": {
+        "title": "Вбивство: Nia Glassie",
+        "summary": "Трирічна Ніа Глассі з Роторуа померла у 2007 році внаслідок жорстокого поводження. Братів Майкла та Вірему Кертісів засудили до довічного ув'язнення за її вбивство."
+      }
+    },
+    "source": [
+      "New Zealand Parole Board",
+      "https://www.paroleboard.govt.nz/decisions/decisions_2025/michael_william_curtis_13012025"
+    ],
+    "statusSource": [
+      "ABC News",
+      "https://www.abc.net.au/news/2009-02-04/life-sentences-for-brothers-over-3yo-girls-murder/283540"
+    ]
+  },
+  {
+    "id": "nz-marie-jamieson-2001",
+    "place": "nz-marie-jamieson-2001-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2001
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Marie Jamieson",
+        "summary": "Ciało 23-letniej Marie Jamieson znaleziono w Auckland w lutym 2001 r. Joseph Martin Reekers przyznał się do zabójstwa i w 2010 r. został skazany na dożywocie."
+      },
+      "en": {
+        "title": "Murder of Marie Jamieson",
+        "summary": "The body of 23-year-old Marie Jamieson was found in Auckland in February 2001. Joseph Martin Reekers pleaded guilty to murder and was sentenced to life imprisonment in 2010."
+      },
+      "de": {
+        "title": "Mordfall: Marie Jamieson",
+        "summary": "Die Leiche der 23-jährigen Marie Jamieson wurde im Februar 2001 in Auckland gefunden. Joseph Martin Reekers bekannte sich des Mordes schuldig und erhielt 2010 lebenslange Haft."
+      },
+      "es": {
+        "title": "Asesinato de Marie Jamieson",
+        "summary": "El cuerpo de Marie Jamieson, de 23 años, fue hallado en Auckland en febrero de 2001. Joseph Martin Reekers se declaró culpable de asesinato y fue condenado a cadena perpetua en 2010."
+      },
+      "it": {
+        "title": "Omicidio di Marie Jamieson",
+        "summary": "Il corpo di Marie Jamieson, di 23 anni, fu trovato ad Auckland nel febbraio 2001. Joseph Martin Reekers si dichiarò colpevole di omicidio e fu condannato all'ergastolo nel 2010."
+      },
+      "ja": {
+        "title": "殺人事件：Marie Jamieson",
+        "summary": "23歳のマリー・ジェイミソンの遺体は2001年2月にオークランドで発見された。ジョセフ・マーティン・リーカーズは殺人を認め、2010年に終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Убийство: Marie Jamieson",
+        "summary": "Тело 23-летней Мари Джеймисон нашли в Окленде в феврале 2001 года. Джозеф Мартин Рикерс признал вину в убийстве и в 2010 году получил пожизненный срок."
+      },
+      "uk": {
+        "title": "Вбивство: Marie Jamieson",
+        "summary": "Тіло 23-річної Марі Джеймісон знайшли в Окленді в лютому 2001 року. Джозеф Мартін Рікерс визнав провину у вбивстві й у 2010 році був засуджений до довічного ув'язнення."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/3658"
+    ],
+    "statusSource": [
+      "Court of Appeal – Reekers v R (CaseChat)",
+      "https://casechat.au/cases/nz/reekers-v-r"
+    ]
+  }
+]);

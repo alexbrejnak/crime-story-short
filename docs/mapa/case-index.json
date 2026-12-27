@@ -1,5 +1,5 @@
 {
-  "count": 2038,
+  "count": 2043,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15096,6 +15096,19 @@
       ]
     },
     {
+      "id": "nz-marie-jamieson-2001",
+      "place": "nz-marie-jamieson-2001-city",
+      "country": "NZ",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo: Marie Jamieson",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/3658"
+      ]
+    },
+    {
       "id": "nz-mission-bay-gel-2026",
       "place": "nz-mission-bay-gel-2026-city",
       "country": "NZ",
@@ -15136,6 +15149,19 @@
       ]
     },
     {
+      "id": "nz-nia-glassie-2007",
+      "place": "nz-nia-glassie-2007-city",
+      "country": "NZ",
+      "years": [
+        2007
+      ],
+      "title": "Zabójstwo: Nia Glassie",
+      "source": [
+        "New Zealand Parole Board",
+        "https://www.paroleboard.govt.nz/decisions/decisions_2025/michael_william_curtis_13012025"
+      ]
+    },
+    {
       "id": "nz-richard-brosnan-2022",
       "place": "nz-richard-brosnan-2022-city",
       "country": "NZ",
@@ -15150,6 +15176,19 @@
       ]
     },
     {
+      "id": "nz-richard-hinkley-2015",
+      "place": "nz-richard-hinkley-2015-city",
+      "country": "NZ",
+      "years": [
+        2015
+      ],
+      "title": "Zaginięcie: Richard Hinkley",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/index.php/missing-persons/listings/richard-hinkley"
+      ]
+    },
+    {
       "id": "nz-roadblock-auckland-2026",
       "place": "nz-roadblock-auckland-2026-city",
       "country": "NZ",
@@ -15160,6 +15199,32 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/release/police-give-homegrown-phone-scam-wake-call?cmax=&cmin=&search="
+      ]
+    },
+    {
+      "id": "nz-russell-allison-2013",
+      "place": "nz-russell-allison-2013-city",
+      "country": "NZ",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo: Ronald Russell Allison",
+      "source": [
+        "Independent Police Conduct Authority",
+        "https://www.ipca.govt.nz/download/168342/25%20March%202025%20-%20IPCA%20Public%20Report%20-%20Woman%20dies%20in%20Police%20custody%20at%20Gisborne.pdf#page=1"
+      ]
+    },
+    {
+      "id": "nz-sophie-elliott-2008",
+      "place": "nz-sophie-elliott-2008-city",
+      "country": "NZ",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo: Sophie Elliott",
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/sophie-elliott-murder"
       ]
     },
     {
