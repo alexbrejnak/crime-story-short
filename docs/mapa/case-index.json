@@ -1,5 +1,5 @@
 {
-  "count": 2098,
+  "count": 2103,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23412,6 +23412,19 @@
       ]
     },
     {
+      "id": "us-brooke-wilberger-2004",
+      "place": "us-brooke-wilberger-2004-city",
+      "country": "US",
+      "years": [
+        2004
+      ],
+      "title": "Sprawa: Brooke Wilberger",
+      "source": [
+        "deseret.com",
+        "https://www.deseret.com/2009/9/28/20343129/reports-of-green-van-led-authorities-to-killer/"
+      ]
+    },
+    {
       "id": "us-calvin-bautista-2018",
       "place": "us-calvin-bautista-2018-city",
       "country": "US",
@@ -23508,6 +23521,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edca/pr/dc-solar-owner-sentenced-30-years-prison-billion-dollar-ponzi-scheme"
+      ]
+    },
+    {
+      "id": "us-dru-sjodin-2003",
+      "place": "us-dru-sjodin-2003-city",
+      "country": "US",
+      "years": [
+        2003
+      ],
+      "title": "Sprawa: Dru Sjodin",
+      "source": [
+        "fox9.com",
+        "https://www.fox9.com/news/dru-sjodin-death-sentence-reduced-to-life-in-prison-for-minnesotan-who-killed-north-dakota-student"
       ]
     },
     {
@@ -23838,6 +23864,19 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/wanted/vicap/missing-persons/kesse_orlando_fl.pdf#page=1"
+      ]
+    },
+    {
+      "id": "us-jessica-lunsford-2005",
+      "place": "us-jessica-lunsford-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Sprawa: Jessica Lunsford",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/man-found-guilty-of-murdering-florida-girl/"
       ]
     },
     {
@@ -24293,6 +24332,19 @@
       ]
     },
     {
+      "id": "us-polly-klaas-1993",
+      "place": "us-polly-klaas-1993-city",
+      "country": "US",
+      "years": [
+        1993
+      ],
+      "title": "Sprawa: Polly Klaas",
+      "source": [
+        "apnews.com",
+        "https://apnews.com/article/d51f897379c8b915098560bb1e746e5d"
+      ]
+    },
+    {
       "id": "us-portland-wyeth-estrella-2013",
       "place": "us-portland-wyeth-estrella-2013-city",
       "country": "US",
@@ -24370,6 +24422,19 @@
       "source": [
         "Innocence Project",
         "https://innocenceproject.org/cases/ronald-cotton/"
+      ]
+    },
+    {
+      "id": "us-samantha-runnion-2002",
+      "place": "us-samantha-runnion-2002-city",
+      "country": "US",
+      "years": [
+        2002
+      ],
+      "title": "Sprawa: Samantha Runnion",
+      "source": [
+        "washingtonpost.com",
+        "https://www.washingtonpost.com/archive/national/2005/04/29/man-convicted-for-2002-kidnapmurder-of-girl-5-in-calif/e117049f-358a-4c97-8e19-ebaa39315765/"
       ]
     },
     {
