@@ -1,1 +1,391 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "CA",
+      "name": {
+        "pl": "Saanich (orientacyjnie)",
+        "en": "Saanich (approximate)"
+      },
+      "center": [
+        48.46,
+        -123.38
+      ]
+    },
+    "case": {
+      "id": "ca-lindsay-buziak-2008",
+      "place": "ca-lindsay-buziak-2008-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Lindsay Buziak",
+          "summary": "24-letnia agentka nieruchomości została zamordowana 2 lutego 2008 r. w Saanich podczas prezentacji domu. W 2024 r. policja potwierdziła, że śledztwo wciąż trwało."
+        },
+        "en": {
+          "title": "Murder of Lindsay Buziak",
+          "summary": "The 24-year-old real estate agent was killed on 2 February 2008 while showing a house in Saanich. Police confirmed in 2024 that the investigation remained open."
+        },
+        "de": {
+          "title": "Mordfall: Lindsay Buziak",
+          "summary": "Die 24-jährige Immobilienmaklerin wurde am 2. Februar 2008 bei einer Hausbesichtigung in Saanich getötet. 2024 bestätigte die Polizei, dass weiterhin ermittelt wurde."
+        },
+        "es": {
+          "title": "Asesinato de Lindsay Buziak",
+          "summary": "La agente inmobiliaria de 24 años fue asesinada el 2 de febrero de 2008 mientras mostraba una casa en Saanich. En 2024, la policía confirmó que la investigación seguía abierta."
+        },
+        "it": {
+          "title": "Omicidio di Lindsay Buziak",
+          "summary": "L'agente immobiliare di 24 anni fu uccisa il 2 febbraio 2008 mentre mostrava una casa a Saanich. Nel 2024 la polizia confermò che le indagini erano ancora aperte."
+        },
+        "ja": {
+          "title": "殺人事件：Lindsay Buziak",
+          "summary": "24歳の不動産仲介業者は2008年2月2日、サーニッチで住宅を案内中に殺害された。2024年に警察は捜査が継続中だと確認した。"
+        },
+        "ru": {
+          "title": "Убийство: Lindsay Buziak",
+          "summary": "24-летняя риелтор была убита 2 февраля 2008 года во время показа дома в Сааниче. В 2024 году полиция подтвердила, что расследование продолжается."
+        },
+        "uk": {
+          "title": "Вбивство: Lindsay Buziak",
+          "summary": "24-річну рієлторку вбили 2 лютого 2008 року під час показу будинку в Саанічі. У 2024 році поліція підтвердила, що розслідування тривало."
+        }
+      },
+      "source": [
+        "Saanich Police",
+        "https://saanichpolice.ca/2021/02/01/investigation-into-the-murder-of-lindsay-buziak-08-2682/"
+      ],
+      "statusSource": [
+        "CityNews",
+        "https://vancouver.citynews.ca/2024/02/02/saanich-murder-lindsay-buziak-unsolved/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Saanich Police",
+        "url": "https://saanichpolice.ca/2021/02/01/investigation-into-the-murder-of-lindsay-buziak-08-2682/"
+      },
+      {
+        "label": "CityNews",
+        "url": "https://vancouver.citynews.ca/2024/02/02/saanich-murder-lindsay-buziak-unsolved/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "CA",
+      "name": {
+        "pl": "Orangeville (orientacyjnie)",
+        "en": "Orangeville (approximate)"
+      },
+      "center": [
+        43.92,
+        -80.1
+      ]
+    },
+    "case": {
+      "id": "ca-sonia-varaschin-2010",
+      "place": "ca-sonia-varaschin-2010-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2010
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Sonia Varaschin",
+          "summary": "42-letnia kobieta z Orangeville zaginęła w sierpniu 2010 r. Jej ciało znaleziono we wrześniu w Caledon; w 2026 r. śledztwo w sprawie zabójstwa nadal trwało."
+        },
+        "en": {
+          "title": "Murder of Sonia Varaschin",
+          "summary": "The 42-year-old Orangeville woman went missing in August 2010. Her remains were found in Caledon in September; the homicide investigation remained open in 2026."
+        },
+        "de": {
+          "title": "Mordfall: Sonia Varaschin",
+          "summary": "Die 42-jährige Frau aus Orangeville verschwand im August 2010. Ihre sterblichen Überreste wurden im September in Caledon gefunden; 2026 liefen die Ermittlungen weiter."
+        },
+        "es": {
+          "title": "Asesinato de Sonia Varaschin",
+          "summary": "La mujer de 42 años de Orangeville desapareció en agosto de 2010. Sus restos fueron hallados en septiembre en Caledon; en 2026 el homicidio seguía bajo investigación."
+        },
+        "it": {
+          "title": "Omicidio di Sonia Varaschin",
+          "summary": "La donna di 42 anni di Orangeville scomparve nell'agosto 2010. I suoi resti furono trovati a Caledon in settembre; nel 2026 le indagini erano ancora aperte."
+        },
+        "ja": {
+          "title": "殺人事件：Sonia Varaschin",
+          "summary": "オレンジビルの42歳の女性は2010年8月に行方不明となった。9月にカレドンで遺体が発見され、2026年も殺人事件の捜査が続いていた。"
+        },
+        "ru": {
+          "title": "Убийство: Sonia Varaschin",
+          "summary": "42-летняя жительница Оринджвилла пропала в августе 2010 года. В сентябре её останки нашли в Каледоне; в 2026 году расследование убийства продолжалось."
+        },
+        "uk": {
+          "title": "Вбивство: Sonia Varaschin",
+          "summary": "42-річна мешканка Оранджвілла зникла в серпні 2010 року. У вересні її останки знайшли в Каледоні; у 2026 році розслідування вбивства тривало."
+        }
+      },
+      "source": [
+        "Ontario Provincial Police",
+        "https://www.newswire.ca/news-releases/media-conference---update---human-remains-found-in-caledon-545413702.html"
+      ],
+      "statusSource": [
+        "OrilliaMatters",
+        "https://www.orilliamatters.com/police-beat/someone-knows-the-truth-killer-still-on-the-loose-16-years-later-12744053"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Ontario Provincial Police",
+        "url": "https://www.newswire.ca/news-releases/media-conference---update---human-remains-found-in-caledon-545413702.html"
+      },
+      {
+        "label": "OrilliaMatters",
+        "url": "https://www.orilliamatters.com/police-beat/someone-knows-the-truth-killer-still-on-the-loose-16-years-later-12744053"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "CA",
+      "name": {
+        "pl": "Toronto (Etobicoke) (orientacyjnie)",
+        "en": "Toronto (Etobicoke) (approximate)"
+      },
+      "center": [
+        43.65,
+        -79.52
+      ]
+    },
+    "case": {
+      "id": "ca-nicole-morin-1985",
+      "place": "ca-nicole-morin-1985-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1985
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Nicole Morin",
+          "summary": "Ośmioletnia dziewczynka zaginęła 30 lipca 1985 r. w Toronto. W 2025 r. policja ponowiła apel o informacje; nie ustalono jej losu."
+        },
+        "en": {
+          "title": "Disappearance of Nicole Morin",
+          "summary": "The eight-year-old disappeared in Toronto on 30 July 1985. Police renewed their appeal in 2025; her fate remained unknown."
+        },
+        "de": {
+          "title": "Vermisstenfall: Nicole Morin",
+          "summary": "Das achtjährige Mädchen verschwand am 30. Juli 1985 in Toronto. 2025 erneuerte die Polizei ihren Zeugenaufruf; ihr Schicksal blieb ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición de Nicole Morin",
+          "summary": "La niña de ocho años desapareció en Toronto el 30 de julio de 1985. En 2025 la policía reiteró su llamamiento; su destino seguía sin conocerse."
+        },
+        "it": {
+          "title": "Scomparsa di Nicole Morin",
+          "summary": "La bambina di otto anni scomparve a Toronto il 30 luglio 1985. Nel 2025 la polizia rinnovò l'appello; la sua sorte restava sconosciuta."
+        },
+        "ja": {
+          "title": "行方不明：Nicole Morin",
+          "summary": "8歳の少女は1985年7月30日にトロントで行方不明となった。2025年に警察は情報提供を再び呼びかけたが、その行方は不明だった。"
+        },
+        "ru": {
+          "title": "Исчезновение: Nicole Morin",
+          "summary": "Восьмилетняя девочка пропала в Торонто 30 июля 1985 года. В 2025 году полиция вновь обратилась к общественности; её судьба оставалась неизвестной."
+        },
+        "uk": {
+          "title": "Зникнення: Nicole Morin",
+          "summary": "Восьмирічна дівчинка зникла в Торонто 30 липня 1985 року. У 2025 році поліція повторила заклик надати інформацію; її доля залишалася невідомою."
+        }
+      },
+      "source": [
+        "Toronto Police Service",
+        "https://www.tps.ca/media-centre/stories/search-continues-for-nicole/"
+      ],
+      "statusSource": [
+        "CityNews",
+        "https://toronto.citynews.ca/2025/07/30/toronto-nicole-morin-cold-case-1985-reward/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Toronto Police Service",
+        "url": "https://www.tps.ca/media-centre/stories/search-continues-for-nicole/"
+      },
+      {
+        "label": "CityNews",
+        "url": "https://toronto.citynews.ca/2025/07/30/toronto-nicole-morin-cold-case-1985-reward/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "CA",
+      "name": {
+        "pl": "Regina (orientacyjnie)",
+        "en": "Regina (approximate)"
+      },
+      "center": [
+        50.45,
+        -104.61
+      ]
+    },
+    "case": {
+      "id": "ca-tamra-keepness-2004",
+      "place": "ca-tamra-keepness-2004-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2004
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Tamra Keepness",
+          "summary": "Pięcioletnia dziewczynka zaginęła w Reginie w lipcu 2004 r. Mimo poszukiwań nie odnaleziono jej; w grudniu 2025 r. policja ponowiła apel."
+        },
+        "en": {
+          "title": "Disappearance of Tamra Keepness",
+          "summary": "The five-year-old disappeared in Regina in July 2004. Searches did not locate her; police renewed their appeal in December 2025."
+        },
+        "de": {
+          "title": "Vermisstenfall: Tamra Keepness",
+          "summary": "Das fünfjährige Mädchen verschwand im Juli 2004 in Regina. Die Suche blieb erfolglos; im Dezember 2025 erneuerte die Polizei ihren Aufruf."
+        },
+        "es": {
+          "title": "Desaparición de Tamra Keepness",
+          "summary": "La niña de cinco años desapareció en Regina en julio de 2004. La búsqueda no permitió localizarla; en diciembre de 2025 la policía renovó su llamamiento."
+        },
+        "it": {
+          "title": "Scomparsa di Tamra Keepness",
+          "summary": "La bambina di cinque anni scomparve a Regina nel luglio 2004. Le ricerche non permisero di ritrovarla; nel dicembre 2025 la polizia rinnovò l'appello."
+        },
+        "ja": {
+          "title": "行方不明：Tamra Keepness",
+          "summary": "5歳の少女は2004年7月にレジャイナで行方不明となった。捜索で発見されず、2025年12月に警察は情報提供を再び呼びかけた。"
+        },
+        "ru": {
+          "title": "Исчезновение: Tamra Keepness",
+          "summary": "Пятилетняя девочка пропала в Реджайне в июле 2004 года. Поиски не дали результата; в декабре 2025 года полиция вновь обратилась к общественности."
+        },
+        "uk": {
+          "title": "Зникнення: Tamra Keepness",
+          "summary": "П'ятирічна дівчинка зникла в Реджайні в липні 2004 року. Пошуки не дали результату; у грудні 2025 року поліція знову закликала надати інформацію."
+        }
+      },
+      "source": [
+        "Regina Police Service",
+        "https://www.reginapolice.ca/missing-person/tamra-jewel-keepness/"
+      ],
+      "statusSource": [
+        "Regina Police – update",
+        "https://www.reginapolice.ca/2025/12/30/50000-rewards-renewed-in-tamra-keepness-disappearance-and-htoo-maw-triple-homicide-3/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Regina Police Service",
+        "url": "https://www.reginapolice.ca/missing-person/tamra-jewel-keepness/"
+      },
+      {
+        "label": "MissingKids.ca",
+        "url": "https://www.missingkids.ca/en/missing-children-database/228"
+      },
+      {
+        "label": "Regina Police – update",
+        "url": "https://www.reginapolice.ca/2025/12/30/50000-rewards-renewed-in-tamra-keepness-disappearance-and-htoo-maw-triple-homicide-3/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "CA",
+      "name": {
+        "pl": "Victoria (orientacyjnie)",
+        "en": "Victoria (approximate)"
+      },
+      "center": [
+        48.43,
+        -123.37
+      ]
+    },
+    "case": {
+      "id": "ca-emma-fillipoff-2012",
+      "place": "ca-emma-fillipoff-2012-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Emma Fillipoff",
+          "summary": "26-letnia kobieta była ostatni raz widziana 28 listopada 2012 r. w Victorii. W listopadzie 2026 r. policja potwierdziła, że poszukiwania nadal trwały."
+        },
+        "en": {
+          "title": "Disappearance of Emma Fillipoff",
+          "summary": "The 26-year-old woman was last seen in Victoria on 28 November 2012. Police confirmed in November 2026 that her disappearance was still being investigated."
+        },
+        "de": {
+          "title": "Vermisstenfall: Emma Fillipoff",
+          "summary": "Die 26-jährige Frau wurde zuletzt am 28. November 2012 in Victoria gesehen. Im November 2026 bestätigte die Polizei, dass weiterhin ermittelt wurde."
+        },
+        "es": {
+          "title": "Desaparición de Emma Fillipoff",
+          "summary": "La mujer de 26 años fue vista por última vez en Victoria el 28 de noviembre de 2012. En noviembre de 2026, la policía confirmó que la investigación continuaba."
+        },
+        "it": {
+          "title": "Scomparsa di Emma Fillipoff",
+          "summary": "La donna di 26 anni fu vista l'ultima volta a Victoria il 28 novembre 2012. Nel novembre 2026 la polizia confermò che le indagini continuavano."
+        },
+        "ja": {
+          "title": "行方不明：Emma Fillipoff",
+          "summary": "26歳の女性は2012年11月28日にビクトリアで最後に目撃された。2026年11月、警察は捜査が続いていると確認した。"
+        },
+        "ru": {
+          "title": "Исчезновение: Emma Fillipoff",
+          "summary": "26-летнюю женщину в последний раз видели в Виктории 28 ноября 2012 года. В ноябре 2026 года полиция подтвердила, что расследование продолжается."
+        },
+        "uk": {
+          "title": "Зникнення: Emma Fillipoff",
+          "summary": "26-річну жінку востаннє бачили у Вікторії 28 листопада 2012 року. У листопаді 2026 року поліція підтвердила, що розслідування тривало."
+        }
+      },
+      "source": [
+        "Victoria Police Department",
+        "https://engagement.vicpd.ca/14-years-later-the-search-for-emma-fillipoff-continues/"
+      ],
+      "statusSource": [
+        "Times Colonist / Castanet",
+        "https://www.castanetkamloops.net/news/BC/639418/Mother-holds-out-hope-14-years-after-daughters-disappearance"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Victoria Police Department",
+        "url": "https://engagement.vicpd.ca/14-years-later-the-search-for-emma-fillipoff-continues/"
+      },
+      {
+        "label": "Times Colonist / Castanet",
+        "url": "https://www.castanetkamloops.net/news/BC/639418/Mother-holds-out-hope-14-years-after-daughters-disappearance"
+      }
+    ]
+  }
+]
