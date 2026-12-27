@@ -1,5 +1,5 @@
 {
-  "count": 2093,
+  "count": 2098,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7092,6 +7092,19 @@
       ]
     },
     {
+      "id": "gb-alice-ruggles-2016",
+      "place": "gb-alice-ruggles-2016-city",
+      "country": "GB",
+      "years": [
+        2016
+      ],
+      "title": "Sprawa: Alice Ruggles",
+      "source": [
+        "homicide-review.homeoffice.gov.uk",
+        "https://homicide-review.homeoffice.gov.uk/download/6391efb85721054a8ae26e55#page=9"
+      ]
+    },
+    {
       "id": "gb-ambreen-gul-waqas-malik-2008",
       "place": "gb-ambreen-gul-waqas-malik-2008-city",
       "country": "GB",
@@ -7360,6 +7373,19 @@
       "source": [
         "Police Scotland",
         "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-pleads-guilty-to-the-murder-of-elizabeth-colligan-in-glasgow/"
+      ]
+    },
+    {
+      "id": "gb-emily-jones-2020",
+      "place": "gb-emily-jones-2020-city",
+      "country": "GB",
+      "years": [
+        2020
+      ],
+      "title": "Sprawa: Emily Jones",
+      "source": [
+        "gmp.police.uk",
+        "https://www.gmp.police.uk/news/greater-manchester/news/news/2020/december/a-woman-has-been-sentenced-after-7-year-old-emily-jones-was-killed-in-bolton/"
       ]
     },
     {
@@ -8025,6 +8051,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/oct/19/taxi-driver-admits-sian-ocallaghan-murder"
+      ]
+    },
+    {
+      "id": "gb-sophie-lancaster-2007",
+      "place": "gb-sophie-lancaster-2007-city",
+      "country": "GB",
+      "years": [
+        2007
+      ],
+      "title": "Sprawa: Sophie Lancaster",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/apr/28/ukcrime"
       ]
     },
     {
@@ -23884,6 +23923,19 @@
       ]
     },
     {
+      "id": "us-kristin-smart-1996",
+      "place": "us-kristin-smart-1996-city",
+      "country": "US",
+      "years": [
+        1996
+      ],
+      "title": "Sprawa: Kristin Smart",
+      "source": [
+        "slocounty.ca.gov",
+        "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2022/october/paul-flores-%2844%29-has-been-convicted-by-jury-of-the"
+      ]
+    },
+    {
       "id": "us-kyron-horman-2010",
       "place": "us-kyron-horman-2010-city",
       "country": "US",
@@ -23894,6 +23946,19 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/wanted/kidnap/kyron-richard-horman/"
+      ]
+    },
+    {
+      "id": "us-laci-peterson-2002",
+      "place": "us-laci-peterson-2002-city",
+      "country": "US",
+      "years": [
+        2002
+      ],
+      "title": "Sprawa: Laci Peterson",
+      "source": [
+        "stanislaus-da.org",
+        "https://www.stanislaus-da.org/pdf/news/2021/press-release-Peterson.pdf#page=1"
       ]
     },
     {
