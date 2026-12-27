@@ -1,1 +1,387 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Palmerston North (orientacyjnie)",
+        "en": "Palmerston North (approximate)"
+      },
+      "center": [
+        -40.36,
+        175.61
+      ]
+    },
+    "case": {
+      "id": "nz-lundy-2000",
+      "place": "nz-lundy-2000-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2000
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Christine i Amber Lundy",
+          "summary": "Christine Lundy i jej córka Amber zostały zamordowane w Palmerston North w 2000 r. Po uchyleniu pierwszego wyroku Mark Lundy został ponownie skazany w 2015 r. Utrzymywał, że jest niewinny."
+        },
+        "en": {
+          "title": "Murder: Christine and Amber Lundy",
+          "summary": "Christine Lundy and her daughter Amber were murdered in Palmerston North in 2000. After his initial conviction was overturned, Mark Lundy was convicted again in 2015. He maintained his innocence."
+        },
+        "de": {
+          "title": "Mordfall: Christine und Amber Lundy",
+          "summary": "Christine Lundy und ihre Tochter Amber wurden 2000 in Palmerston North ermordet. Nach Aufhebung des ersten Urteils wurde Mark Lundy 2015 erneut verurteilt. Er beteuerte seine Unschuld."
+        },
+        "es": {
+          "title": "Asesinato: Christine y Amber Lundy",
+          "summary": "Christine Lundy y su hija Amber fueron asesinadas en Palmerston North en 2000. Tras anularse su primera condena, Mark Lundy fue condenado de nuevo en 2015. Mantuvo su inocencia."
+        },
+        "it": {
+          "title": "Omicidio: Christine e Amber Lundy",
+          "summary": "Christine Lundy e sua figlia Amber furono uccise a Palmerston North nel 2000. Dopo l'annullamento della prima condanna, Mark Lundy fu nuovamente condannato nel 2015. Si dichiarò innocente."
+        },
+        "ja": {
+          "title": "殺人事件：Christine・Amber Lundy",
+          "summary": "2000年、パーマストンノースでクリスティーン・ランディと娘のアンバーが殺害された。最初の有罪判決が破棄された後、マーク・ランディは2015年に再び有罪となった。本人は無実を主張した。"
+        },
+        "ru": {
+          "title": "Убийство: Кристин и Эмбер Ланди",
+          "summary": "В 2000 году в Палмерстон-Норте были убиты Кристин Ланди и её дочь Эмбер. После отмены первого приговора Марк Ланди был вновь осуждён в 2015 году. Он настаивал на своей невиновности."
+        },
+        "uk": {
+          "title": "Вбивство: Крістін та Ембер Ланді",
+          "summary": "У 2000 році в Палмерстон-Норті вбили Крістін Ланді та її доньку Ембер. Після скасування першого вироку Марка Ланді знову засудили у 2015 році. Він наполягав на своїй невинуватості."
+        }
+      },
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/police-welcome-verdict-homicide-re-trial"
+      ],
+      "statusSource": [
+        "1News",
+        "https://www.1news.co.nz/2025/04/17/convicted-killer-mark-lundy-to-be-released-next-month/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "New Zealand Police",
+        "url": "https://www.police.govt.nz/news/release/police-welcome-verdict-homicide-re-trial"
+      },
+      {
+        "label": "1News",
+        "url": "https://www.1news.co.nz/2025/04/17/convicted-killer-mark-lundy-to-be-released-next-month/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Dunedin (orientacyjnie)",
+        "en": "Dunedin (approximate)"
+      },
+      "center": [
+        -45.87,
+        170.5
+      ]
+    },
+    "case": {
+      "id": "nz-bain-family-1994",
+      "place": "nz-bain-family-1994-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1994
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: rodzina Bain",
+          "summary": "W 1994 r. w Dunedin zamordowano członków rodziny Bain. Wyrok skazujący Davida Baina uchylono w 2007 r., a w ponownym procesie w 2009 r. został on uniewinniony."
+        },
+        "en": {
+          "title": "Murder: the Bain family",
+          "summary": "Members of the Bain family were murdered in Dunedin in 1994. David Bain's conviction was overturned in 2007, and he was acquitted at a retrial in 2009."
+        },
+        "de": {
+          "title": "Mordfall: Familie Bain",
+          "summary": "1994 wurden Mitglieder der Familie Bain in Dunedin ermordet. David Bains Verurteilung wurde 2007 aufgehoben; 2009 wurde er in einem neuen Prozess freigesprochen."
+        },
+        "es": {
+          "title": "Asesinato: la familia Bain",
+          "summary": "En 1994 fueron asesinados miembros de la familia Bain en Dunedin. La condena de David Bain fue anulada en 2007 y resultó absuelto en un nuevo juicio en 2009."
+        },
+        "it": {
+          "title": "Omicidio: la famiglia Bain",
+          "summary": "Nel 1994 furono uccisi membri della famiglia Bain a Dunedin. La condanna di David Bain fu annullata nel 2007 e nel nuovo processo del 2009 fu assolto."
+        },
+        "ja": {
+          "title": "殺人事件：ベイン一家",
+          "summary": "1994年、ダニーデンでベイン一家の家族が殺害された。デイヴィッド・ベインの有罪判決は2007年に破棄され、2009年の再審で無罪となった。"
+        },
+        "ru": {
+          "title": "Убийство: семья Бейн",
+          "summary": "В 1994 году в Данидине были убиты члены семьи Бейн. Приговор Дэвиду Бейну отменили в 2007 году, а в 2009 году на повторном процессе его оправдали."
+        },
+        "uk": {
+          "title": "Вбивство: родина Бейн",
+          "summary": "У 1994 році в Данідіні вбили членів родини Бейн. Вирок Девіду Бейну скасували у 2007 році, а в 2009 році під час повторного процесу його виправдали."
+        }
+      },
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/bain-family-murders"
+      ],
+      "statusSource": [
+        "New Zealand Government",
+        "https://www.beehive.govt.nz/release/david-bain-lodges-notification-claim-compensation"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NZ History",
+        "url": "https://nzhistory.govt.nz/page/bain-family-murders"
+      },
+      {
+        "label": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/david-bain-lodges-notification-claim-compensation"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Christchurch (orientacyjnie)",
+        "en": "Christchurch (approximate)"
+      },
+      "center": [
+        -43.53,
+        172.64
+      ]
+    },
+    "case": {
+      "id": "nz-mellory-manning-2008",
+      "place": "nz-mellory-manning-2008-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Mellory Manning",
+          "summary": "Mellory Manning została zamordowana w Christchurch w 2008 r. Wyrok skazujący Mauhę Fawcetta uchylono w 2017 r., a zarzut oddalono w 2021 r. W 2023 r. policja ogłosiła próbę zastosowania genealogii genetycznej."
+        },
+        "en": {
+          "title": "Murder: Mellory Manning",
+          "summary": "Mellory Manning was murdered in Christchurch in 2008. Mauha Fawcett's conviction was overturned in 2017 and the charge dismissed in 2021. In 2023 police announced a trial of investigative genetic genealogy."
+        },
+        "de": {
+          "title": "Mordfall: Mellory Manning",
+          "summary": "Mellory Manning wurde 2008 in Christchurch ermordet. Mauha Fawcetts Verurteilung wurde 2017 aufgehoben und die Anklage 2021 fallengelassen. 2023 kündigte die Polizei einen Versuch mit genetischer Genealogie an."
+        },
+        "es": {
+          "title": "Asesinato: Mellory Manning",
+          "summary": "Mellory Manning fue asesinada en Christchurch en 2008. La condena de Mauha Fawcett fue anulada en 2017 y el cargo se desestimó en 2021. En 2023 la policía anunció una prueba de genealogía genética investigativa."
+        },
+        "it": {
+          "title": "Omicidio: Mellory Manning",
+          "summary": "Mellory Manning fu uccisa a Christchurch nel 2008. La condanna di Mauha Fawcett fu annullata nel 2017 e l'accusa archiviata nel 2021. Nel 2023 la polizia annunciò una sperimentazione di genealogia genetica investigativa."
+        },
+        "ja": {
+          "title": "殺人事件：Mellory Manning",
+          "summary": "2008年、クライストチャーチでメロリー・マニングが殺害された。マウハ・フォーセットの有罪判決は2017年に破棄され、2021年に起訴が棄却された。2023年、警察は遺伝系譜学による捜査手法の試行を発表した。"
+        },
+        "ru": {
+          "title": "Убийство: Mellory Manning",
+          "summary": "Меллори Мэннинг была убита в Крайстчерче в 2008 году. Приговор Маухе Фосетту отменили в 2017 году, обвинение отклонили в 2021 году. В 2023 году полиция объявила об испытании метода генетической генеалогии."
+        },
+        "uk": {
+          "title": "Вбивство: Mellory Manning",
+          "summary": "Меллорі Меннінг убили у Крайстчерчі у 2008 році. Вирок Маусі Фосетту скасували у 2017 році, а обвинувачення відхилили у 2021 році. У 2023 році поліція оголосила про випробування методу генетичної генеалогії."
+        }
+      },
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/genetic-testing-could-provide-leads-cold-cases?cmax=&cmin=&search="
+      ],
+      "statusSource": [
+        "1News",
+        "https://www.1news.co.nz/2021/10/25/former-gang-prospect-relieved-mellory-manning-murder-charge-dismissed/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "New Zealand Police",
+        "url": "https://www.police.govt.nz/news/release/genetic-testing-could-provide-leads-cold-cases?cmax=&cmin=&search="
+      },
+      {
+        "label": "1News",
+        "url": "https://www.1news.co.nz/2021/10/25/former-gang-prospect-relieved-mellory-manning-murder-charge-dismissed/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Haast (orientacyjnie)",
+        "en": "Haast (approximate)"
+      },
+      "center": [
+        -43.88,
+        169.04
+      ]
+    },
+    "case": {
+      "id": "nz-jennifer-beard-1969",
+      "place": "nz-jennifer-beard-1969-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1969
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Jennifer Beard",
+          "summary": "Jennifer Beard, 25-letnia nauczycielka, została zamordowana podczas podróży po Wyspie Południowej w 1969 r. Jej ciało odnaleziono w rejonie Haast w styczniu 1970 r. Sprawa pozostaje niewyjaśniona w dostępnych źródłach."
+        },
+        "en": {
+          "title": "Murder: Jennifer Beard",
+          "summary": "Jennifer Beard, a 25-year-old teacher, was murdered while travelling on the South Island in 1969. Her body was found near Haast in January 1970. Available sources describe the case as unsolved."
+        },
+        "de": {
+          "title": "Mordfall: Jennifer Beard",
+          "summary": "Jennifer Beard, eine 25-jährige Lehrerin, wurde 1969 auf einer Reise über die Südinsel ermordet. Ihre Leiche wurde im Januar 1970 bei Haast gefunden. Nach den verfügbaren Quellen ist der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Asesinato: Jennifer Beard",
+          "summary": "Jennifer Beard, profesora de 25 años, fue asesinada durante un viaje por la Isla Sur en 1969. Su cuerpo fue hallado cerca de Haast en enero de 1970. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Omicidio: Jennifer Beard",
+          "summary": "Jennifer Beard, insegnante di 25 anni, fu uccisa durante un viaggio nell'Isola del Sud nel 1969. Il corpo fu trovato nei pressi di Haast nel gennaio 1970. Secondo le fonti disponibili, il caso è irrisolto."
+        },
+        "ja": {
+          "title": "殺人事件：Jennifer Beard",
+          "summary": "25歳の教師ジェニファー・ビアードは1969年、南島を旅行中に殺害された。遺体は1970年1月にハースト付近で発見された。入手できた資料では事件は未解決である。"
+        },
+        "ru": {
+          "title": "Убийство: Jennifer Beard",
+          "summary": "Дженнифер Бирд, 25-летняя учительница, была убита во время путешествия по Южному острову в 1969 году. Её тело нашли в районе Хааста в январе 1970 года. По доступным источникам дело не раскрыто."
+        },
+        "uk": {
+          "title": "Вбивство: Jennifer Beard",
+          "summary": "Дженніфер Бірд, 25-річну вчительку, вбили під час подорожі Південним островом у 1969 році. Її тіло знайшли поблизу Гааста у січні 1970 року. За наявними джерелами справу не розкрито."
+        }
+      },
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/jennifer-beard-murder-1969"
+      ],
+      "statusSource": [
+        "Otago Daily Times / National Library of New Zealand",
+        "https://natlib.govt.nz/records/43066531"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NZ History",
+        "url": "https://nzhistory.govt.nz/page/jennifer-beard-murder-1969"
+      },
+      {
+        "label": "Otago Daily Times / National Library of New Zealand",
+        "url": "https://natlib.govt.nz/records/43066531"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Tokoroa (orientacyjnie)",
+        "en": "Tokoroa (approximate)"
+      },
+      "center": [
+        -38.22,
+        175.87
+      ]
+    },
+    "case": {
+      "id": "nz-lois-dear-2006",
+      "place": "nz-lois-dear-2006-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2006
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Lois Dear",
+          "summary": "W 2006 r. w Tokoroa zamordowano 66-letnią nauczycielkę Lois Dear. Whetu Te Hiko przyznał się do zabójstwa i został skazany w 2007 r."
+        },
+        "en": {
+          "title": "Murder: Lois Dear",
+          "summary": "In 2006, 66-year-old teacher Lois Dear was murdered in Tokoroa. Whetu Te Hiko pleaded guilty to murder and was sentenced in 2007."
+        },
+        "de": {
+          "title": "Mordfall: Lois Dear",
+          "summary": "2006 wurde die 66-jährige Lehrerin Lois Dear in Tokoroa ermordet. Whetu Te Hiko gestand die Tat und wurde 2007 verurteilt."
+        },
+        "es": {
+          "title": "Asesinato: Lois Dear",
+          "summary": "En 2006 fue asesinada en Tokoroa la profesora Lois Dear, de 66 años. Whetu Te Hiko se declaró culpable de asesinato y fue condenado en 2007."
+        },
+        "it": {
+          "title": "Omicidio: Lois Dear",
+          "summary": "Nel 2006 a Tokoroa fu uccisa l'insegnante Lois Dear, di 66 anni. Whetu Te Hiko si dichiarò colpevole di omicidio e fu condannato nel 2007."
+        },
+        "ja": {
+          "title": "殺人事件：Lois Dear",
+          "summary": "2006年、トコロアで66歳の教師ロイス・ディアが殺害された。ウェトゥ・テ・ヒコは殺人罪を認め、2007年に判決を受けた。"
+        },
+        "ru": {
+          "title": "Убийство: Lois Dear",
+          "summary": "В 2006 году в Токороа была убита 66-летняя учительница Лоис Дир. Уэту Те Хико признал вину в убийстве и был осуждён в 2007 году."
+        },
+        "uk": {
+          "title": "Вбивство: Lois Dear",
+          "summary": "У 2006 році в Токороа вбили 66-річну вчительку Лоїс Дір. Вету Те Хіко визнав вину у вбивстві й був засуджений у 2007 році."
+        }
+      },
+      "source": [
+        "SunLive",
+        "https://www.sunlive.co.nz/news/346977-lois-dear--convicted-murderer-denied-parole.html"
+      ],
+      "statusSource": [
+        "TVNZ / Ngā Taonga Sound & Vision",
+        "https://www.ngataonga.org.nz/search-use-collection/search/TZP323164/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "SunLive",
+        "url": "https://www.sunlive.co.nz/news/346977-lois-dear--convicted-murderer-denied-parole.html"
+      },
+      {
+        "label": "TVNZ / Ngā Taonga Sound & Vision",
+        "url": "https://www.ngataonga.org.nz/search-use-collection/search/TZP323164/"
+      }
+    ]
+  }
+]
