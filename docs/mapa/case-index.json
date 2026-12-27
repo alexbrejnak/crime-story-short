@@ -1,5 +1,5 @@
 {
-  "count": 2118,
+  "count": 2123,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23329,6 +23329,19 @@
       ]
     },
     {
+      "id": "us-annie-le-2009",
+      "place": "us-annie-le-2009-city",
+      "country": "US",
+      "years": [
+        2009
+      ],
+      "title": "Sprawa: Annie Le",
+      "source": [
+        "ctpost.com",
+        "https://www.ctpost.com/news/article/tech-pleads-guilty-to-murder-1170996.php?ipid=amp-related-link"
+      ]
+    },
+    {
       "id": "us-anthony-broadwater-alice-sebold-1981",
       "place": "us-anthony-broadwater-alice-sebold-1981-city",
       "country": "US",
@@ -23449,6 +23462,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ndny/pr/queens-man-sentenced-smuggling-snakes"
+      ]
+    },
+    {
+      "id": "us-christy-mirack-1992",
+      "place": "us-christy-mirack-1992-city",
+      "country": "US",
+      "years": [
+        1992
+      ],
+      "title": "Sprawa: Christy Mirack",
+      "source": [
+        "co.lancaster.pa.us",
+        "https://co.lancaster.pa.us/m/newsflash/Archive/Item/1603?arcId=2205"
       ]
     },
     {
@@ -23880,6 +23906,19 @@
       ]
     },
     {
+      "id": "us-james-byrd-jr-1998",
+      "place": "us-james-byrd-jr-1998-city",
+      "country": "US",
+      "years": [
+        1998
+      ],
+      "title": "Sprawa: James Byrd Jr.",
+      "source": [
+        "chron.com",
+        "https://www.chron.com/news/houston-texas/article/conviction-in-jasper-dragging-death-upheld-2088502.php"
+      ]
+    },
+    {
       "id": "us-jason-jolkowski-2001",
       "place": "us-jason-jolkowski-2001-city",
       "country": "US",
@@ -24209,6 +24248,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-cdca/pr/orange-county-businessman-sentenced-over-10-years-federal-prison-defrauding-investors"
+      ]
+    },
+    {
+      "id": "us-michelle-martinko-1979",
+      "place": "us-michelle-martinko-1979-city",
+      "country": "US",
+      "years": [
+        1979
+      ],
+      "title": "Sprawa: Michelle Martinko",
+      "source": [
+        "ksl.com",
+        "https://www.ksl.com/article/46721361"
       ]
     },
     {
@@ -24578,6 +24630,19 @@
       "source": [
         "washingtonpost.com",
         "https://www.washingtonpost.com/archive/national/2005/04/29/man-convicted-for-2002-kidnapmurder-of-girl-5-in-calif/e117049f-358a-4c97-8e19-ebaa39315765/"
+      ]
+    },
+    {
+      "id": "us-sarah-stern-2016",
+      "place": "us-sarah-stern-2016-city",
+      "country": "US",
+      "years": [
+        2016
+      ],
+      "title": "Sprawa: Sarah Stern",
+      "source": [
+        "abcnews.com",
+        "https://abcnews.com/us/jersey-man-liam-mcatasney-found-guilty-murdering-childhood/story?id=61298119"
       ]
     },
     {
