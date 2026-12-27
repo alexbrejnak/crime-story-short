@@ -1,5 +1,5 @@
 {
-  "count": 2123,
+  "count": 2128,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -12883,6 +12883,62 @@
       ]
     },
     {
+      "id": "kr-daegu-metro-fire-2003",
+      "place": "kr-daegu-metro-fire-2003-city",
+      "country": "KR",
+      "years": [
+        2003
+      ],
+      "title": "Pożar metra w Daegu",
+      "keywords": [
+        "Kim Dae-han",
+        "Daegu",
+        "Jungangno",
+        "metro"
+      ],
+      "source": [
+        "Encyclopedia of Korean Culture (AKS)",
+        "https://encykorea.aks.ac.kr/Article/E0078975"
+      ]
+    },
+    {
+      "id": "kr-gapyeong-yoon-sang-yeop-2019",
+      "place": "kr-gapyeong-yoon-sang-yeop-2019-city",
+      "country": "KR",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo Yoona Sang-yeopa w Gapyeong",
+      "keywords": [
+        "Lee Eun-hae",
+        "Cho Hyeon-soo",
+        "Yoon Sang-yeop",
+        "Gapyeong"
+      ],
+      "source": [
+        "Supreme Court of Korea",
+        "https://www.scourt.go.kr/news/NewsViewAction2.work?seqnum=1447&gubun=702&searchOption=&searchWord="
+      ]
+    },
+    {
+      "id": "kr-jeju-go-yu-jeong-2019",
+      "place": "kr-jeju-go-yu-jeong-2019-city",
+      "country": "KR",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo byłego męża na Jeju. Sprawa Go Yu-jeong",
+      "keywords": [
+        "Go Yu-jeong",
+        "Koh Yu-jeong",
+        "Jeju"
+      ],
+      "source": [
+        "Law Times (Korea)",
+        "https://www.lawtimes.co.kr/news/articleView.html?idxno=165466"
+      ]
+    },
+    {
       "id": "kr-samho-jewelry-arai-2011",
       "place": "kr-samho-jewelry-arai-2011-city",
       "country": "KR",
@@ -12893,6 +12949,43 @@
       "source": [
         "The Korea Times",
         "https://www.koreatimes.co.kr/southkorea/20111222/supreme-court-confirms-life-sentence-for-somali-pirate-1"
+      ]
+    },
+    {
+      "id": "kr-seoul-gangnam-2016",
+      "place": "kr-seoul-gangnam-2016-city",
+      "country": "KR",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo przy stacji Gangnam w Seulu",
+      "keywords": [
+        "Kim Seong-min",
+        "Gangnam",
+        "Seoul",
+        "Seul"
+      ],
+      "source": [
+        "Supreme Court of Korea",
+        "https://sc.scourt.go.kr/supreme/news/NewsViewAction2.work?seqnum=482&gubun=702&searchOption&searchWord"
+      ]
+    },
+    {
+      "id": "kr-suwon-oh-won-choon-2012",
+      "place": "kr-suwon-oh-won-choon-2012-city",
+      "country": "KR",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo w Suwon. Sprawa Oh Won-choona",
+      "keywords": [
+        "Oh Won-choon",
+        "Wu Yuanchun",
+        "Suwon"
+      ],
+      "source": [
+        "Korea JoongAng Daily",
+        "https://www.koreajoongangdaily.com/korea/supreme-court-rejects-death-penalty/10401861"
       ]
     },
     {
