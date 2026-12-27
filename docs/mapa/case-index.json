@@ -1,5 +1,5 @@
 {
-  "count": 2058,
+  "count": 2063,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -964,6 +964,19 @@
       ]
     },
     {
+      "id": "au-allison-baden-clay-2012",
+      "place": "au-allison-baden-clay-2012-city",
+      "country": "AU",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo: Allison Baden-Clay",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2014-07-15/gerard-baden-clay-guilty-of-killing-wife-allison/5548628"
+      ]
+    },
+    {
       "id": "au-azaria-lindy-chamberlain-1980",
       "place": "au-azaria-lindy-chamberlain-1980-city",
       "country": "AU",
@@ -988,6 +1001,19 @@
       "source": [
         "Crime Stoppers SA",
         "https://crimestopperssa.com.au/media-releases/case-profile-jane-arnna-grant-beaumont/"
+      ]
+    },
+    {
+      "id": "au-belinda-peisley-1998",
+      "place": "au-belinda-peisley-1998-city",
+      "country": "AU",
+      "years": [
+        1998
+      ],
+      "title": "Zaginięcie: Belinda Peisley",
+      "source": [
+        "NSW Police",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/100000_reward/disappearance_of_belinda_peisley"
       ]
     },
     {
@@ -1088,6 +1114,19 @@
       ]
     },
     {
+      "id": "au-easey-street-1977",
+      "place": "au-easey-street-1977-city",
+      "country": "AU",
+      "years": [
+        1977
+      ],
+      "title": "Zabójstwo: Suzanne Armstrong i Susan Bartlett",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2026-03-24/perry-kouroumblis-accused-easey-street-killer-rape-charge/106493130"
+      ]
+    },
+    {
       "id": "au-eurydice-dixon-2018",
       "place": "au-eurydice-dixon-2018-city",
       "country": "AU",
@@ -1179,6 +1218,19 @@
       "source": [
         "ABC Australia",
         "https://www.abc.net.au/news/2022-06-29/hannah-clarke-brisbane-queensland-coroners-court/101192536"
+      ]
+    },
+    {
+      "id": "au-janine-balding-1988",
+      "place": "au-janine-balding-1988-city",
+      "country": "AU",
+      "years": [
+        1988
+      ],
+      "title": "Zabójstwo: Janine Balding",
+      "source": [
+        "High Court of Australia",
+        "https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/51.pdf#page=7"
       ]
     },
     {
@@ -1420,6 +1472,19 @@
       "source": [
         "ABC News",
         "https://www.abc.net.au/news/2021-06-12/qld-crime-tracking-barrie-watts-valmae-beck-sian-kingi-murder/100199104"
+      ]
+    },
+    {
+      "id": "au-stephanie-scott-2015",
+      "place": "au-stephanie-scott-2015-city",
+      "country": "AU",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo: Stephanie Scott",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2016/oct/13/stephanie-scott-killer-vincent-stanford-sentenced-to-life-for"
       ]
     },
     {

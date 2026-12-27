@@ -18163,3 +18163,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "au-janine-balding-1988-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sydney (orientacyjnie)",
+      "en": "Sydney (approximate)"
+    },
+    "center": [
+      -33.87,
+      151.21
+    ]
+  },
+  "au-easey-street-1977-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Collingwood (orientacyjnie)",
+      "en": "Collingwood (approximate)"
+    },
+    "center": [
+      -37.8,
+      144.99
+    ]
+  },
+  "au-belinda-peisley-1998-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Katoomba (orientacyjnie)",
+      "en": "Katoomba (approximate)"
+    },
+    "center": [
+      -33.71,
+      150.31
+    ]
+  },
+  "au-allison-baden-clay-2012-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Brisbane (orientacyjnie)",
+      "en": "Brisbane (approximate)"
+    },
+    "center": [
+      -27.47,
+      153.03
+    ]
+  },
+  "au-stephanie-scott-2015-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Leeton (orientacyjnie)",
+      "en": "Leeton (approximate)"
+    },
+    "center": [
+      -34.55,
+      146.4
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "au-janine-balding-1988",
+    "place": "au-janine-balding-1988-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1988
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Janine Balding",
+        "summary": "Sprawa zabójstwa: Janine Balding, związana z rejonem Sydney w 1988 r. W 1990 r. zapadł wyrok skazujący za zabójstwo: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Wiek w chwili zdarzenia (lata): 20."
+      },
+      "en": {
+        "title": "Murder: Janine Balding",
+        "summary": "The murder case involving Janine Balding dates to 1988 and is linked to the Sydney area. A murder conviction was recorded in 1990: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Age at the time (years): 20."
+      },
+      "de": {
+        "title": "Mordfall: Janine Balding",
+        "summary": "Der Mordfall Janine Balding aus dem Jahr 1988 steht mit dem Raum Sydney in Verbindung. Im Jahr 1990 erfolgte eine Verurteilung wegen Mordes: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Alter zum Zeitpunkt des Geschehens (Jahre): 20."
+      },
+      "es": {
+        "title": "Asesinato: Janine Balding",
+        "summary": "El caso del asesinato de Janine Balding se remonta a 1988 y está relacionado con la zona de Sydney. En 1990 hubo una condena por asesinato: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Edad en el momento de los hechos (años): 20."
+      },
+      "it": {
+        "title": "Omicidio: Janine Balding",
+        "summary": "Il caso dell'omicidio di Janine Balding risale al 1988 ed è legato alla zona di Sydney. Nel 1990 fu emessa una condanna per omicidio: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Età al momento dei fatti (anni): 20."
+      },
+      "ja": {
+        "title": "殺人事件: Janine Balding",
+        "summary": "Janine Baldingの殺人事件は1988年に発生し、Sydney周辺に関連している。 1990年、殺人罪で有罪判決を受けたのはStephen Jamieson, Matthew Elliott, Bronson Blessington。 事件当時の年齢（歳）：20。"
+      },
+      "ru": {
+        "title": "Убийство: Janine Balding",
+        "summary": "Дело об убийстве (Janine Balding) относится к 1988 году и связано с районом Sydney. В 1990 году был вынесен обвинительный приговор за убийство: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Возраст на момент события (лет): 20."
+      },
+      "uk": {
+        "title": "Вбивство: Janine Balding",
+        "summary": "Справа про вбивство (Janine Balding) датується 1988 роком і пов'язана з районом Sydney. У 1990 році винесено обвинувальний вирок за вбивство: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Вік на момент події (років): 20."
+      }
+    },
+    "source": [
+      "High Court of Australia",
+      "https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/51.pdf#page=7"
+    ],
+    "statusSource": [
+      "ABC News",
+      "https://www.abc.net.au/news/2006-09-22/baldings-teen-murderers-lose-appeal/1269430"
+    ]
+  },
+  {
+    "id": "au-easey-street-1977",
+    "place": "au-easey-street-1977-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      1977
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Suzanne Armstrong i Susan Bartlett",
+        "summary": "Sprawa zabójstwa: Suzanne Armstrong i Susan Bartlett, związana z rejonem Collingwood w 1977 r. W 2026 r. sprawa przeciwko Perry Kouroumblis była na etapie postępowania sądowego; oskarżony zaprzecza zarzutom. Wiek w chwili zdarzenia (lata): 28, 27."
+      },
+      "en": {
+        "title": "Murder: Suzanne Armstrong and Susan Bartlett",
+        "summary": "The murder case involving Suzanne Armstrong and Susan Bartlett dates to 1977 and is linked to the Collingwood area. In 2026, court proceedings against Perry Kouroumblis were ongoing; the accused denies the charges. Age at the time (years): 28, 27."
+      },
+      "de": {
+        "title": "Mordfall: Suzanne Armstrong und Susan Bartlett",
+        "summary": "Der Mordfall Suzanne Armstrong und Susan Bartlett aus dem Jahr 1977 steht mit dem Raum Collingwood in Verbindung. Im Jahr 2026 lief das Gerichtsverfahren gegen Perry Kouroumblis; der Angeklagte bestreitet die Vorwürfe. Alter zum Zeitpunkt des Geschehens (Jahre): 28, 27."
+      },
+      "es": {
+        "title": "Asesinato: Suzanne Armstrong y Susan Bartlett",
+        "summary": "El caso del asesinato de Suzanne Armstrong y Susan Bartlett se remonta a 1977 y está relacionado con la zona de Collingwood. En 2026 seguía el proceso judicial contra Perry Kouroumblis, quien niega los cargos. Edad en el momento de los hechos (años): 28, 27."
+      },
+      "it": {
+        "title": "Omicidio: Suzanne Armstrong e Susan Bartlett",
+        "summary": "Il caso dell'omicidio di Suzanne Armstrong e Susan Bartlett risale al 1977 ed è legato alla zona di Collingwood. Nel 2026 il procedimento contro Perry Kouroumblis era in corso; l'imputato nega le accuse. Età al momento dei fatti (anni): 28, 27."
+      },
+      "ja": {
+        "title": "殺人事件: Suzanne Armstrong、Susan Bartlett",
+        "summary": "Suzanne Armstrong、Susan Bartlettの殺人事件は1977年に発生し、Collingwood周辺に関連している。 2026年、Perry Kouroumblisに対する裁判手続きが進行中であり、被告人は容疑を否認している。 事件当時の年齢（歳）：28, 27。"
+      },
+      "ru": {
+        "title": "Убийство: Suzanne Armstrong и Susan Bartlett",
+        "summary": "Дело об убийстве (Suzanne Armstrong и Susan Bartlett) относится к 1977 году и связано с районом Collingwood. В 2026 году продолжалось судебное разбирательство в отношении Perry Kouroumblis; обвиняемый отрицает обвинения. Возраст на момент события (лет): 28, 27."
+      },
+      "uk": {
+        "title": "Вбивство: Suzanne Armstrong і Susan Bartlett",
+        "summary": "Справа про вбивство (Suzanne Armstrong і Susan Bartlett) датується 1977 роком і пов'язана з районом Collingwood. У 2026 році тривало судове провадження щодо Perry Kouroumblis; обвинувачений заперечує обвинувачення. Вік на момент події (років): 28, 27."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2026-03-24/perry-kouroumblis-accused-easey-street-killer-rape-charge/106493130"
+    ],
+    "statusSource": [
+      "Nine",
+      "https://www.nine.com.au/australia-news/vic/easey-street-murders-accused-double-killer-to-face-rape-charge-20260324-p5vjn3.html"
+    ]
+  },
+  {
+    "id": "au-belinda-peisley-1998",
+    "place": "au-belinda-peisley-1998-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1998
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Belinda Peisley",
+        "summary": "Sprawa zaginięcia: Belinda Peisley. Zgłoszenie dotyczyło rejonu Katoomba w 1998 r. Los zaginionych nie został wyjaśniony. Wiek w chwili zdarzenia (lata): 19."
+      },
+      "en": {
+        "title": "Disappearance: Belinda Peisley",
+        "summary": "The disappearance of Belinda Peisley was reported in the Katoomba area in 1998. The whereabouts of the missing remain unknown. Age at the time (years): 19."
+      },
+      "de": {
+        "title": "Vermisstenfall: Belinda Peisley",
+        "summary": "Im Jahr 1998 wurde im Raum Katoomba das Verschwinden von Belinda Peisley gemeldet. Der Verbleib der Vermissten ist ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 19."
+      },
+      "es": {
+        "title": "Desaparición: Belinda Peisley",
+        "summary": "En 1998 se denunció la desaparición de Belinda Peisley en la zona de Katoomba. Se desconoce el paradero de las personas desaparecidas. Edad en el momento de los hechos (años): 19."
+      },
+      "it": {
+        "title": "Scomparsa: Belinda Peisley",
+        "summary": "Nel 1998 fu segnalata la scomparsa di Belinda Peisley nella zona di Katoomba. La sorte delle persone scomparse resta ignota. Età al momento dei fatti (anni): 19."
+      },
+      "ja": {
+        "title": "失踪事件: Belinda Peisley",
+        "summary": "1998年、Katoomba周辺でBelinda Peisleyの失踪が報告された。 行方は依然として分かっていない。 事件当時の年齢（歳）：19。"
+      },
+      "ru": {
+        "title": "Исчезновение: Belinda Peisley",
+        "summary": "В 1998 году в районе Katoomba сообщили об исчезновении: Belinda Peisley. Судьба пропавших остаётся неизвестной. Возраст на момент события (лет): 19."
+      },
+      "uk": {
+        "title": "Зникнення: Belinda Peisley",
+        "summary": "У 1998 році в районі Katoomba повідомили про зникнення: Belinda Peisley. Доля зниклих досі невідома. Вік на момент події (років): 19."
+      }
+    },
+    "source": [
+      "NSW Police",
+      "https://www.police.nsw.gov.au/can_you_help_us/rewards/100000_reward/disappearance_of_belinda_peisley"
+    ],
+    "statusSource": [
+      "NSW Coroners Court",
+      "https://coroners.nsw.gov.au/documents/findings/2013/peisley%2C_belinda_shirley_-_findings.pdf#page=7"
+    ]
+  },
+  {
+    "id": "au-allison-baden-clay-2012",
+    "place": "au-allison-baden-clay-2012-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Allison Baden-Clay",
+        "summary": "Sprawa zabójstwa: Allison Baden-Clay, związana z rejonem Brisbane w 2012 r. W 2014 r. zapadł wyrok skazujący za zabójstwo: Gerard Baden-Clay. W 2016 r. australijski Sąd Najwyższy przywrócił kwalifikację zabójstwa (murder)."
+      },
+      "en": {
+        "title": "Murder: Allison Baden-Clay",
+        "summary": "The murder case involving Allison Baden-Clay dates to 2012 and is linked to the Brisbane area. A murder conviction was recorded in 2014: Gerard Baden-Clay. In 2016 the High Court of Australia restored the murder conviction."
+      },
+      "de": {
+        "title": "Mordfall: Allison Baden-Clay",
+        "summary": "Der Mordfall Allison Baden-Clay aus dem Jahr 2012 steht mit dem Raum Brisbane in Verbindung. Im Jahr 2014 erfolgte eine Verurteilung wegen Mordes: Gerard Baden-Clay. 2016 stellte der High Court of Australia die Verurteilung wegen Mordes wieder her."
+      },
+      "es": {
+        "title": "Asesinato: Allison Baden-Clay",
+        "summary": "El caso del asesinato de Allison Baden-Clay se remonta a 2012 y está relacionado con la zona de Brisbane. En 2014 hubo una condena por asesinato: Gerard Baden-Clay. En 2016 el Tribunal Superior de Australia restableció la condena por asesinato."
+      },
+      "it": {
+        "title": "Omicidio: Allison Baden-Clay",
+        "summary": "Il caso dell'omicidio di Allison Baden-Clay risale al 2012 ed è legato alla zona di Brisbane. Nel 2014 fu emessa una condanna per omicidio: Gerard Baden-Clay. Nel 2016 l'Alta Corte australiana ripristinò la condanna per murder."
+      },
+      "ja": {
+        "title": "殺人事件: Allison Baden-Clay",
+        "summary": "Allison Baden-Clayの殺人事件は2012年に発生し、Brisbane周辺に関連している。 2014年、殺人罪で有罪判決を受けたのはGerard Baden-Clay。 2016年、オーストラリア高等法院が殺人罪の有罪判決を復活させた。"
+      },
+      "ru": {
+        "title": "Убийство: Allison Baden-Clay",
+        "summary": "Дело об убийстве (Allison Baden-Clay) относится к 2012 году и связано с районом Brisbane. В 2014 году был вынесен обвинительный приговор за убийство: Gerard Baden-Clay. В 2016 году Высокий суд Австралии восстановил обвинительный приговор за убийство."
+      },
+      "uk": {
+        "title": "Вбивство: Allison Baden-Clay",
+        "summary": "Справа про вбивство (Allison Baden-Clay) датується 2012 роком і пов'язана з районом Brisbane. У 2014 році винесено обвинувальний вирок за вбивство: Gerard Baden-Clay. У 2016 році Високий суд Австралії відновив обвинувальний вирок за вбивство."
+      }
+    },
+    "source": [
+      "ABC News",
+      "https://www.abc.net.au/news/2014-07-15/gerard-baden-clay-guilty-of-killing-wife-allison/5548628"
+    ],
+    "statusSource": [
+      "High Court of Australia",
+      "https://www.hcourt.gov.au/sites/default/files/assets/publications/judgment-summaries/2016/hca-35-2016-08-31.pdf#page=1"
+    ]
+  },
+  {
+    "id": "au-stephanie-scott-2015",
+    "place": "au-stephanie-scott-2015-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Stephanie Scott",
+        "summary": "Sprawa zabójstwa: Stephanie Scott, związana z rejonem Leeton w 2015 r. W 2016 r. zapadł wyrok skazujący za zabójstwo: Vincent Stanford. Wiek w chwili zdarzenia (lata): 26."
+      },
+      "en": {
+        "title": "Murder: Stephanie Scott",
+        "summary": "The murder case involving Stephanie Scott dates to 2015 and is linked to the Leeton area. A murder conviction was recorded in 2016: Vincent Stanford. Age at the time (years): 26."
+      },
+      "de": {
+        "title": "Mordfall: Stephanie Scott",
+        "summary": "Der Mordfall Stephanie Scott aus dem Jahr 2015 steht mit dem Raum Leeton in Verbindung. Im Jahr 2016 erfolgte eine Verurteilung wegen Mordes: Vincent Stanford. Alter zum Zeitpunkt des Geschehens (Jahre): 26."
+      },
+      "es": {
+        "title": "Asesinato: Stephanie Scott",
+        "summary": "El caso del asesinato de Stephanie Scott se remonta a 2015 y está relacionado con la zona de Leeton. En 2016 hubo una condena por asesinato: Vincent Stanford. Edad en el momento de los hechos (años): 26."
+      },
+      "it": {
+        "title": "Omicidio: Stephanie Scott",
+        "summary": "Il caso dell'omicidio di Stephanie Scott risale al 2015 ed è legato alla zona di Leeton. Nel 2016 fu emessa una condanna per omicidio: Vincent Stanford. Età al momento dei fatti (anni): 26."
+      },
+      "ja": {
+        "title": "殺人事件: Stephanie Scott",
+        "summary": "Stephanie Scottの殺人事件は2015年に発生し、Leeton周辺に関連している。 2016年、殺人罪で有罪判決を受けたのはVincent Stanford。 事件当時の年齢（歳）：26。"
+      },
+      "ru": {
+        "title": "Убийство: Stephanie Scott",
+        "summary": "Дело об убийстве (Stephanie Scott) относится к 2015 году и связано с районом Leeton. В 2016 году был вынесен обвинительный приговор за убийство: Vincent Stanford. Возраст на момент события (лет): 26."
+      },
+      "uk": {
+        "title": "Вбивство: Stephanie Scott",
+        "summary": "Справа про вбивство (Stephanie Scott) датується 2015 роком і пов'язана з районом Leeton. У 2016 році винесено обвинувальний вирок за вбивство: Vincent Stanford. Вік на момент події (років): 26."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2016/oct/13/stephanie-scott-killer-vincent-stanford-sentenced-to-life-for"
+    ],
+    "statusSource": [
+      "ABC News",
+      "https://www.abc.net.au/news/2016-07-20/stephanie-scott-murder-accused-vincent-stanford-pleads-guilty/7569104"
+    ]
+  }
+]);
