@@ -1,5 +1,5 @@
 {
-  "count": 2108,
+  "count": 2113,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23590,6 +23590,19 @@
       ]
     },
     {
+      "id": "us-elizabeth-olten-2009",
+      "place": "us-elizabeth-olten-2009-city",
+      "country": "US",
+      "years": [
+        2009
+      ],
+      "title": "Sprawa: Elizabeth Olten",
+      "source": [
+        "kbia.org",
+        "https://www.kbia.org/2012-02-08/bustamante-sentenced-to-life-in-prison"
+      ]
+    },
+    {
       "id": "us-enron-jeffrey-skilling-2001",
       "place": "us-enron-jeffrey-skilling-2001-city",
       "country": "US",
@@ -24079,6 +24092,19 @@
       ]
     },
     {
+      "id": "us-marlene-warren-1990",
+      "place": "us-marlene-warren-1990-city",
+      "country": "US",
+      "years": [
+        1990
+      ],
+      "title": "Sprawa: Marlene Warren",
+      "source": [
+        "apnews.com",
+        "https://apnews.com/article/53f78ff2c505a277894a55b4cbd8e564"
+      ]
+    },
+    {
       "id": "us-martin-shkreli-msmb-2017",
       "place": "us-martin-shkreli-msmb-2017-city",
       "country": "US",
@@ -24144,6 +24170,19 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
+      ]
+    },
+    {
+      "id": "us-mollie-tibbetts-2018",
+      "place": "us-mollie-tibbetts-2018-city",
+      "country": "US",
+      "years": [
+        2018
+      ],
+      "title": "Sprawa: Mollie Tibbetts",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/cristhian-bahena-rivera-mollie-tibbetts-murder-life-sentence/"
       ]
     },
     {
@@ -24553,6 +24592,32 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archive/usao/fls/PressReleases/2010/100609-01.html"
+      ]
+    },
+    {
+      "id": "us-shanann-watts-2018",
+      "place": "us-shanann-watts-2018-city",
+      "country": "US",
+      "years": [
+        2018
+      ],
+      "title": "Sprawa: Shanann Watts",
+      "source": [
+        "cpr.org",
+        "https://www.cpr.org/2018/11/19/christopher-watts-receives-3-consecutive-life-sentences-for-killing-wife-2-daughters/"
+      ]
+    },
+    {
+      "id": "us-skylar-neese-2012",
+      "place": "us-skylar-neese-2012-city",
+      "country": "US",
+      "years": [
+        2012
+      ],
+      "title": "Sprawa: Skylar Neese",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/west-virgina-teen-sentenced-to-life-in-skylar-neeses-murder/"
       ]
     },
     {
