@@ -21007,3 +21007,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "us-rachel-cooke-2002-city": {
+    "country": "US",
+    "name": {
+      "pl": "Georgetown, Texas (orientacyjnie)",
+      "en": "Georgetown, Texas (approximate)"
+    },
+    "center": [
+      30.63,
+      -97.68
+    ]
+  },
+  "us-elizabeth-barraza-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "Tomball, Texas (orientacyjnie)",
+      "en": "Tomball, Texas (approximate)"
+    },
+    "center": [
+      30.1,
+      -95.62
+    ]
+  },
+  "us-jennifer-dulos-2019-city": {
+    "country": "US",
+    "name": {
+      "pl": "New Canaan, Connecticut (orientacyjnie)",
+      "en": "New Canaan, Connecticut (approximate)"
+    },
+    "center": [
+      41.15,
+      -73.49
+    ]
+  },
+  "us-susan-powell-2009-city": {
+    "country": "US",
+    "name": {
+      "pl": "West Valley City, Utah (orientacyjnie)",
+      "en": "West Valley City, Utah (approximate)"
+    },
+    "center": [
+      40.69,
+      -112
+    ]
+  },
+  "us-gabby-petito-2021-city": {
+    "country": "US",
+    "name": {
+      "pl": "Grand Teton, Wyoming (orientacyjnie)",
+      "en": "Grand Teton, Wyoming (approximate)"
+    },
+    "center": [
+      43.74,
+      -110.72
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-rachel-cooke-2002",
+    "place": "us-rachel-cooke-2002-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2002
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Rachel Cooke",
+        "summary": "Zaginięcie: Rachel Cooke. Sprawa z 2002 r. jest związana z miejscowością Georgetown, Texas. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Rachel Cooke",
+        "summary": "The disappearance of Rachel Cooke in 2002 is linked to Georgetown, Texas. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Rachel Cooke",
+        "summary": "Das Verschwinden von Rachel Cooke im Jahr 2002 steht mit Georgetown, Texas in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Rachel Cooke",
+        "summary": "La desaparición de Rachel Cooke en 2002 está vinculada a Georgetown, Texas. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Rachel Cooke",
+        "summary": "La scomparsa di Rachel Cooke nel 2002 è legata a Georgetown, Texas. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Rachel Cooke",
+        "summary": "2002年のRachel Cookeの失踪事件はGeorgetown, Texasに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Rachel Cooke",
+        "summary": "Исчезновение Rachel Cooke в 2002 году связано с местностью Georgetown, Texas. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Rachel Cooke",
+        "summary": "Зникнення Rachel Cooke у 2002 році пов'язане з місцевістю Georgetown, Texas. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "fbi.gov",
+      "https://www.fbi.gov/wanted/kidnap/rachel-louise-cooke/view"
+    ],
+    "statusSource": [
+      "411gina.org",
+      "https://www.411gina.org/cases/cookerachellouise.html"
+    ]
+  },
+  {
+    "id": "us-elizabeth-barraza-2019",
+    "place": "us-elizabeth-barraza-2019-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Elizabeth Barraza",
+        "summary": "Sprawa śmierci: Elizabeth Barraza. Zdarzenia z 2019 r. są związane z miejscowością Tomball, Texas. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Case: Elizabeth Barraza",
+        "summary": "The death of Elizabeth Barraza in 2019 is linked to Tomball, Texas. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Fall: Elizabeth Barraza",
+        "summary": "Der Todesfall Elizabeth Barraza aus dem Jahr 2019 steht mit Tomball, Texas in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Caso: Elizabeth Barraza",
+        "summary": "La muerte de Elizabeth Barraza en 2019 está vinculada a Tomball, Texas. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Caso: Elizabeth Barraza",
+        "summary": "La morte di Elizabeth Barraza nel 2019 è legata a Tomball, Texas. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "事件: Elizabeth Barraza",
+        "summary": "2019年のElizabeth Barrazaの死亡事件はTomball, Texasに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Дело: Elizabeth Barraza",
+        "summary": "Гибель Elizabeth Barraza в 2019 году связана с местностью Tomball, Texas. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Справа: Elizabeth Barraza",
+        "summary": "Загибель Elizabeth Barraza у 2019 році пов'язана з місцевістю Tomball, Texas. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "abc13.com",
+      "https://abc13.com/amp/post/elizabeth-barraza-memorial-tomball-woman-shot-death-driveway-2019-honored-6-years-unsolved-murder/15833300/"
+    ],
+    "statusSource": [
+      "fox26houston.com",
+      "https://www.fox26houston.com/news/liz-barraza-murder-7-years-after-tomball-garage-sale-shooting-family-still-waiting-justice"
+    ]
+  },
+  {
+    "id": "us-jennifer-dulos-2019",
+    "place": "us-jennifer-dulos-2019-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Jennifer Dulos",
+        "summary": "Zaginięcie: Jennifer Dulos. Sprawa z 2019 r. jest związana z miejscowością New Canaan, Connecticut. W 2024 r. zapadł wyrok za spisek w celu zabójstwa: Michelle Troconis; nie był to wyrok za samo zabójstwo."
+      },
+      "en": {
+        "title": "Disappearance: Jennifer Dulos",
+        "summary": "The disappearance of Jennifer Dulos in 2019 is linked to New Canaan, Connecticut. Michelle Troconis was convicted of conspiracy to commit murder in 2024, not of murder itself."
+      },
+      "de": {
+        "title": "Vermisstenfall: Jennifer Dulos",
+        "summary": "Das Verschwinden von Jennifer Dulos im Jahr 2019 steht mit New Canaan, Connecticut in Verbindung. Michelle Troconis wurde 2024 wegen einer Verschwörung zum Mord verurteilt, nicht wegen des Mordes selbst."
+      },
+      "es": {
+        "title": "Desaparición: Jennifer Dulos",
+        "summary": "La desaparición de Jennifer Dulos en 2019 está vinculada a New Canaan, Connecticut. Michelle Troconis recibió una condena por conspiración para cometer asesinato en 2024, no por el asesinato en sí."
+      },
+      "it": {
+        "title": "Scomparsa: Jennifer Dulos",
+        "summary": "La scomparsa di Jennifer Dulos nel 2019 è legata a New Canaan, Connecticut. Nel 2024 Michelle Troconis ha ricevuto una condanna per cospirazione finalizzata all'omicidio, non per l'omicidio stesso."
+      },
+      "ja": {
+        "title": "失踪: Jennifer Dulos",
+        "summary": "2019年のJennifer Dulosの失踪事件はNew Canaan, Connecticutに関連している。 2024年、Michelle Troconisは殺人の共謀罪で有罪となったが、殺人罪そのものではない。"
+      },
+      "ru": {
+        "title": "Исчезновение: Jennifer Dulos",
+        "summary": "Исчезновение Jennifer Dulos в 2019 году связано с местностью New Canaan, Connecticut. В 2024 году вынесен обвинительный приговор за сговор с целью убийства, а не за само убийство: Michelle Troconis."
+      },
+      "uk": {
+        "title": "Зникнення: Jennifer Dulos",
+        "summary": "Зникнення Jennifer Dulos у 2019 році пов'язане з місцевістю New Canaan, Connecticut. У 2024 році винесено обвинувальний вирок за змову з метою вбивства, а не за саме вбивство: Michelle Troconis."
+      }
+    },
+    "source": [
+      "portal.ct.gov",
+      "https://portal.ct.gov/dcj/press-room/press-releases/05312024troconis"
+    ],
+    "statusSource": [
+      "apnews.com",
+      "https://apnews.com/article/5d81c9985561723e714ac788dfbaefa2"
+    ]
+  },
+  {
+    "id": "us-susan-powell-2009",
+    "place": "us-susan-powell-2009-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Susan Powell",
+        "summary": "Zaginięcie: Susan Powell. Sprawa z 2009 r. jest związana z miejscowością West Valley City, Utah. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Susan Powell",
+        "summary": "The disappearance of Susan Powell in 2009 is linked to West Valley City, Utah. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Susan Powell",
+        "summary": "Das Verschwinden von Susan Powell im Jahr 2009 steht mit West Valley City, Utah in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Susan Powell",
+        "summary": "La desaparición de Susan Powell en 2009 está vinculada a West Valley City, Utah. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Susan Powell",
+        "summary": "La scomparsa di Susan Powell nel 2009 è legata a West Valley City, Utah. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Susan Powell",
+        "summary": "2009年のSusan Powellの失踪事件はWest Valley City, Utahに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Susan Powell",
+        "summary": "Исчезновение Susan Powell в 2009 году связано с местностью West Valley City, Utah. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Susan Powell",
+        "summary": "Зникнення Susan Powell у 2009 році пов'язане з місцевістю West Valley City, Utah. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "cbsnews.com",
+      "https://www.cbsnews.com/minnesota/news/utah-police-close-missing-mom-case-after-3-years/"
+    ],
+    "statusSource": [
+      "fox13seattle.com",
+      "https://www.fox13seattle.com/news/police-end-active-investigation-of-susan-cox-powell-case-files-released"
+    ]
+  },
+  {
+    "id": "us-gabby-petito-2021",
+    "place": "us-gabby-petito-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Gabby Petito",
+        "summary": "Sprawa śmierci: Gabby Petito. Zdarzenia z 2021 r. są związane z miejscowością Grand Teton, Wyoming. W 2022 r. FBI wskazało osobę odpowiedzialną za śmierć: Brian Laundrie. Nie doszło do procesu."
+      },
+      "en": {
+        "title": "Case: Gabby Petito",
+        "summary": "The death of Gabby Petito in 2021 is linked to Grand Teton, Wyoming. In 2022 the FBI identified Brian Laundrie as responsible for the death; there was no trial."
+      },
+      "de": {
+        "title": "Fall: Gabby Petito",
+        "summary": "Der Todesfall Gabby Petito aus dem Jahr 2021 steht mit Grand Teton, Wyoming in Verbindung. Das FBI nannte Brian Laundrie im Jahr 2022 als verantwortlich für den Tod; es kam zu keinem Prozess."
+      },
+      "es": {
+        "title": "Caso: Gabby Petito",
+        "summary": "La muerte de Gabby Petito en 2021 está vinculada a Grand Teton, Wyoming. En 2022, el FBI identificó a Brian Laundrie como responsable de la muerte; no hubo juicio."
+      },
+      "it": {
+        "title": "Caso: Gabby Petito",
+        "summary": "La morte di Gabby Petito nel 2021 è legata a Grand Teton, Wyoming. Nel 2022 l'FBI ha indicato Brian Laundrie come responsabile della morte; non si è svolto un processo."
+      },
+      "ja": {
+        "title": "事件: Gabby Petito",
+        "summary": "2021年のGabby Petitoの死亡事件はGrand Teton, Wyomingに関連している。 2022年、FBIはBrian Laundrieが死亡事件の責任を負うと発表した。裁判は行われなかった。"
+      },
+      "ru": {
+        "title": "Дело: Gabby Petito",
+        "summary": "Гибель Gabby Petito в 2021 году связана с местностью Grand Teton, Wyoming. В 2022 году ФБР назвало Brian Laundrie ответственным за смерть; судебного разбирательства не было."
+      },
+      "uk": {
+        "title": "Справа: Gabby Petito",
+        "summary": "Загибель Gabby Petito у 2021 році пов'язана з місцевістю Grand Teton, Wyoming. У 2022 році ФБР назвало Brian Laundrie відповідальним за смерть; судового розгляду не було."
+      }
+    },
+    "source": [
+      "fbi.gov",
+      "https://www.fbi.gov/contact-us/field-offices/denver/news/press-releases/fbi-denver-provides-final-investigative-update-on-gabrielle-petito-case"
+    ],
+    "statusSource": [
+      "boston.com",
+      "https://www.boston.com/news/crime/2021/09/21/fbi-coroner-confirms-body-found-in-wyoming-is-gabby-petito/"
+    ]
+  }
+]);

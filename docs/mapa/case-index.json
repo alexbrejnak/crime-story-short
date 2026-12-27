@@ -1,5 +1,5 @@
 {
-  "count": 2103,
+  "count": 2108,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23577,6 +23577,19 @@
       ]
     },
     {
+      "id": "us-elizabeth-barraza-2019",
+      "place": "us-elizabeth-barraza-2019-city",
+      "country": "US",
+      "years": [
+        2019
+      ],
+      "title": "Sprawa: Elizabeth Barraza",
+      "source": [
+        "abc13.com",
+        "https://abc13.com/amp/post/elizabeth-barraza-memorial-tomball-woman-shot-death-driveway-2019-honored-6-years-unsolved-murder/15833300/"
+      ]
+    },
+    {
       "id": "us-enron-jeffrey-skilling-2001",
       "place": "us-enron-jeffrey-skilling-2001-city",
       "country": "US",
@@ -23627,6 +23640,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/man-who-attempted-stab-flight-attendant-and-open-airplane-door-mid-flight-sentenced"
+      ]
+    },
+    {
+      "id": "us-gabby-petito-2021",
+      "place": "us-gabby-petito-2021-city",
+      "country": "US",
+      "years": [
+        2021
+      ],
+      "title": "Sprawa: Gabby Petito",
+      "source": [
+        "fbi.gov",
+        "https://www.fbi.gov/contact-us/field-offices/denver/news/press-releases/fbi-denver-provides-final-investigative-update-on-gabrielle-petito-case"
       ]
     },
     {
@@ -23851,6 +23877,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/jeff-german/"
+      ]
+    },
+    {
+      "id": "us-jennifer-dulos-2019",
+      "place": "us-jennifer-dulos-2019-city",
+      "country": "US",
+      "years": [
+        2019
+      ],
+      "title": "Zaginięcie: Jennifer Dulos",
+      "source": [
+        "portal.ct.gov",
+        "https://portal.ct.gov/dcj/press-room/press-releases/05312024troconis"
       ]
     },
     {
@@ -24358,6 +24397,19 @@
       ]
     },
     {
+      "id": "us-rachel-cooke-2002",
+      "place": "us-rachel-cooke-2002-city",
+      "country": "US",
+      "years": [
+        2002
+      ],
+      "title": "Zaginięcie: Rachel Cooke",
+      "source": [
+        "fbi.gov",
+        "https://www.fbi.gov/wanted/kidnap/rachel-louise-cooke/view"
+      ]
+    },
+    {
       "id": "us-raj-rajaratnam-galleon-2011",
       "place": "us-raj-rajaratnam-galleon-2011-city",
       "country": "US",
@@ -24515,6 +24567,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-sdca/pr/fishy-business-smuggler-swim-bladders-sentenced-federal-court"
+      ]
+    },
+    {
+      "id": "us-susan-powell-2009",
+      "place": "us-susan-powell-2009-city",
+      "country": "US",
+      "years": [
+        2009
+      ],
+      "title": "Zaginięcie: Susan Powell",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/minnesota/news/utah-police-close-missing-mom-case-after-3-years/"
       ]
     },
     {
