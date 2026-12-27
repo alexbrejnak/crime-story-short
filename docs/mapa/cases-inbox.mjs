@@ -22595,3 +22595,334 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "sg-geylang-kho-jabing-2008-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Geylang, Singapur (orientacyjnie)",
+      "en": "Geylang, Singapore (approximate)"
+    },
+    "center": [
+      1.32,
+      103.89
+    ]
+  },
+  "sg-kallang-leong-siew-chor-2005-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Geylang, Singapur (orientacyjnie)",
+      "en": "Geylang, Singapore (approximate)"
+    },
+    "center": [
+      1.315,
+      103.885
+    ]
+  },
+  "sg-serangoon-tan-chor-jin-2006-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Serangoon, Singapur (orientacyjnie)",
+      "en": "Serangoon, Singapore (approximate)"
+    },
+    "center": [
+      1.36,
+      103.87
+    ]
+  },
+  "sg-yishun-wang-zhijian-2008-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Yishun, Singapur (orientacyjnie)",
+      "en": "Yishun, Singapore (approximate)"
+    },
+    "center": [
+      1.43,
+      103.84
+    ]
+  },
+  "sg-orchard-michael-mccrea-2002-city": {
+    "country": "SG",
+    "name": {
+      "pl": "Orchard, Singapur (orientacyjnie)",
+      "en": "Orchard, Singapore (approximate)"
+    },
+    "center": [
+      1.305,
+      103.83
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "sg-geylang-kho-jabing-2008",
+    "place": "sg-geylang-kho-jabing-2008-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2008,
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Cao Ruyina w Geylang",
+        "summary": "17 lutego 2008 r. w dzielnicy Geylang Kho Jabing i Galing Anak Kujat napadli na dwóch chińskich robotników budowlanych. Cao Ruyin zmarł po sześciu dniach w szpitalu. Kho skazano za zabójstwo; po reformie kary śmierci wyrok zamieniono na dożywocie, lecz w 2015 r. sąd apelacyjny przywrócił karę śmierci. Wykonano ją 20 maja 2016 r."
+      },
+      "en": {
+        "title": "Murder of Cao Ruyin in Geylang",
+        "summary": "On 17 February 2008, in the Geylang district, Kho Jabing and Galing Anak Kujat attacked two Chinese construction workers. Cao Ruyin died in hospital six days later. Kho was convicted of murder; after death-penalty reform his sentence was changed to life imprisonment, but in 2015 the Court of Appeal restored the death sentence. It was carried out on 20 May 2016."
+      },
+      "de": {
+        "title": "Mord an Cao Ruyin in Geylang",
+        "summary": "Am 17. Februar 2008 überfielen Kho Jabing und Galing Anak Kujat im Stadtteil Geylang zwei chinesische Bauarbeiter. Cao Ruyin starb sechs Tage später im Krankenhaus. Kho wurde wegen Mordes verurteilt; nach der Reform der Todesstrafe wurde seine Strafe in lebenslange Haft umgewandelt, doch 2015 stellte das Berufungsgericht die Todesstrafe wieder her. Sie wurde am 20. Mai 2016 vollstreckt."
+      },
+      "es": {
+        "title": "Asesinato de Cao Ruyin en Geylang",
+        "summary": "El 17 de febrero de 2008, en el distrito de Geylang, Kho Jabing y Galing Anak Kujat atacaron a dos obreros de la construcción chinos. Cao Ruyin murió en el hospital seis días después. Kho fue condenado por asesinato; tras la reforma de la pena de muerte su condena se cambió por cadena perpetua, pero en 2015 el tribunal de apelación restableció la pena capital. Fue ejecutado el 20 de mayo de 2016."
+      },
+      "it": {
+        "title": "Omicidio di Cao Ruyin a Geylang",
+        "summary": "Il 17 febbraio 2008, nel quartiere di Geylang, Kho Jabing e Galing Anak Kujat aggredirono due operai edili cinesi. Cao Ruyin morì in ospedale sei giorni dopo. Kho fu condannato per omicidio; dopo la riforma della pena di morte la condanna fu commutata in ergastolo, ma nel 2015 la corte d'appello ripristinò la pena capitale. Fu eseguita il 20 maggio 2016."
+      },
+      "ja": {
+        "title": "ゲイランでの曹如銀殺害事件",
+        "summary": "2008年2月17日、ゲイラン地区でコー・ジャビンとガリング・アナク・クジャトが中国人建設労働者2人を襲った。曹如銀は6日後に病院で死亡した。コーは殺人罪で有罪となり、死刑制度改革後に無期懲役へ減刑されたが、2015年に控訴裁判所が死刑を復活させた。刑は2016年5月20日に執行された。"
+      },
+      "ru": {
+        "title": "Убийство Цао Жуйина в Гейланге",
+        "summary": "17 февраля 2008 года в районе Гейланг Кхо Джабинг и Галинг Анак Куджат напали на двух китайских строительных рабочих. Цао Жуйин умер в больнице через шесть дней. Кхо был осуждён за убийство; после реформы смертной казни приговор заменили пожизненным заключением, но в 2015 году апелляционный суд восстановил смертный приговор. Он был приведён в исполнение 20 мая 2016 года."
+      },
+      "uk": {
+        "title": "Вбивство Цао Жуїна в Гейлангу",
+        "summary": "17 лютого 2008 року в районі Гейланг Кхо Джабінг і Галінг Анак Куджат напали на двох китайських будівельних робітників. Цао Жуїн помер у лікарні через шість днів. Кхо засудили за вбивство; після реформи смертної кари вирок замінили довічним ув'язненням, але 2015 року апеляційний суд відновив смертний вирок. Його виконали 20 травня 2016 року."
+      }
+    },
+    "source": [
+      "Singapore Courts (eLitigation)",
+      "https://www.elitigation.sg/gd/s/2015_SGCA_1"
+    ],
+    "keywords": [
+      "Kho Jabing",
+      "Cao Ruyin",
+      "Geylang",
+      "Singapur"
+    ]
+  },
+  {
+    "id": "sg-kallang-leong-siew-chor-2005",
+    "place": "sg-kallang-leong-siew-chor-2005-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2005,
+      2007
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Liu Hong Mei",
+        "summary": "W czerwcu 2005 r. Liu Hong Mei, 22-letnia pracownica z Chin, została zabita przez swojego przełożonego Leong Siew Chora. Fragmenty jej ciała znaleziono między innymi w rzece Kallang, co nadało sprawie duży rozgłos w Singapurze. Leonga aresztowano 17 czerwca 2005 r., skazano za zabójstwo na karę śmierci, a wyrok wykonano 30 listopada 2007 r."
+      },
+      "en": {
+        "title": "Murder of Liu Hong Mei",
+        "summary": "In June 2005, Liu Hong Mei, a 22-year-old worker from China, was killed by her supervisor Leong Siew Chor. Parts of her body were found in the Kallang River and elsewhere, making the case widely known in Singapore. Leong was arrested on 17 June 2005, convicted of murder and sentenced to death; the sentence was carried out on 30 November 2007."
+      },
+      "de": {
+        "title": "Mord an Liu Hong Mei",
+        "summary": "Im Juni 2005 wurde Liu Hong Mei, eine 22-jährige Arbeiterin aus China, von ihrem Vorgesetzten Leong Siew Chor getötet. Teile ihrer Leiche wurden unter anderem im Kallang-Fluss gefunden, was den Fall in Singapur weithin bekannt machte. Leong wurde am 17. Juni 2005 festgenommen, wegen Mordes zum Tode verurteilt; das Urteil wurde am 30. November 2007 vollstreckt."
+      },
+      "es": {
+        "title": "Asesinato de Liu Hong Mei",
+        "summary": "En junio de 2005, Liu Hong Mei, una trabajadora china de 22 años, fue asesinada por su supervisor Leong Siew Chor. Partes de su cuerpo aparecieron en el río Kallang y en otros lugares, lo que dio gran notoriedad al caso en Singapur. Leong fue detenido el 17 de junio de 2005, condenado a muerte por asesinato, y la sentencia se ejecutó el 30 de noviembre de 2007."
+      },
+      "it": {
+        "title": "Omicidio di Liu Hong Mei",
+        "summary": "Nel giugno 2005 Liu Hong Mei, operaia cinese di 22 anni, fu uccisa dal suo superiore Leong Siew Chor. Parti del suo corpo furono ritrovate nel fiume Kallang e altrove, rendendo il caso molto noto a Singapore. Leong fu arrestato il 17 giugno 2005, condannato a morte per omicidio; la sentenza fu eseguita il 30 novembre 2007."
+      },
+      "ja": {
+        "title": "劉紅梅殺害事件",
+        "summary": "2005年6月、中国出身の22歳の労働者・劉紅梅が上司のレオン・シューチョーに殺害された。遺体の一部がカラン川などで発見され、事件はシンガポールで広く知られるようになった。レオンは2005年6月17日に逮捕され、殺人罪で死刑判決を受け、2007年11月30日に刑が執行された。"
+      },
+      "ru": {
+        "title": "Убийство Лю Хунмэй",
+        "summary": "В июне 2005 года Лю Хунмэй, 22-летняя работница из Китая, была убита своим начальником Леонг Сью Чором. Части её тела нашли в реке Калланг и в других местах, что сделало дело широко известным в Сингапуре. Леонга арестовали 17 июня 2005 года, приговорили к смерти за убийство, а приговор привели в исполнение 30 ноября 2007 года."
+      },
+      "uk": {
+        "title": "Вбивство Лю Хунмей",
+        "summary": "У червні 2005 року Лю Хунмей, 22-річну робітницю з Китаю, вбив її керівник Леонг Сью Чор. Частини її тіла знайшли в річці Калланг та в інших місцях, що зробило справу широко відомою в Сінгапурі. Леонга заарештували 17 червня 2005 року, засудили до смерті за вбивство, а вирок виконали 30 листопада 2007 року."
+      }
+    },
+    "source": [
+      "Singapore Courts (eLitigation)",
+      "https://www.elitigation.sg/gd/s/2006_SGHC_81"
+    ],
+    "keywords": [
+      "Leong Siew Chor",
+      "Liu Hong Mei",
+      "Kallang",
+      "Singapur"
+    ]
+  },
+  {
+    "id": "sg-serangoon-tan-chor-jin-2006",
+    "place": "sg-serangoon-tan-chor-jin-2006-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2006,
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lima Hock Soona w Serangoon",
+        "summary": "15 lutego 2006 r. Tan Chor Jin, znany jako „Jednooki Smok”, wtargnął do mieszkania właściciela klubu nocnego Lima Hock Soona w Serangoon, obrabował rodzinę i zastrzelił Lima. Uciekł do Malezji, lecz po dziesięciu dniach zatrzymano go w Kuala Lumpur. Skazano go na karę śmierci za bezprawne użycie broni palnej; wyrok wykonano 9 stycznia 2009 r."
+      },
+      "en": {
+        "title": "Murder of Lim Hock Soon in Serangoon",
+        "summary": "On 15 February 2006, Tan Chor Jin, known as the “One-eyed Dragon”, forced his way into nightclub owner Lim Hock Soon's flat in Serangoon, robbed the family and shot Lim dead. He fled to Malaysia but was arrested in Kuala Lumpur ten days later. He was sentenced to death for unlawfully discharging a firearm; the sentence was carried out on 9 January 2009."
+      },
+      "de": {
+        "title": "Mord an Lim Hock Soon in Serangoon",
+        "summary": "Am 15. Februar 2006 drang Tan Chor Jin, bekannt als „Einäugiger Drache“, in die Wohnung des Nachtclubbesitzers Lim Hock Soon in Serangoon ein, raubte die Familie aus und erschoss Lim. Er floh nach Malaysia, wurde aber zehn Tage später in Kuala Lumpur festgenommen. Wegen rechtswidrigen Gebrauchs einer Schusswaffe wurde er zum Tode verurteilt; das Urteil wurde am 9. Januar 2009 vollstreckt."
+      },
+      "es": {
+        "title": "Asesinato de Lim Hock Soon en Serangoon",
+        "summary": "El 15 de febrero de 2006, Tan Chor Jin, conocido como el «Dragón Tuerto», entró por la fuerza en el piso del dueño de un club nocturno, Lim Hock Soon, en Serangoon, robó a la familia y mató a tiros a Lim. Huyó a Malasia, pero fue detenido en Kuala Lumpur diez días después. Fue condenado a muerte por disparar ilegalmente un arma de fuego; la sentencia se ejecutó el 9 de enero de 2009."
+      },
+      "it": {
+        "title": "Omicidio di Lim Hock Soon a Serangoon",
+        "summary": "Il 15 febbraio 2006 Tan Chor Jin, noto come il «Drago con un occhio solo», irruppe nell'appartamento del proprietario di un locale notturno, Lim Hock Soon, a Serangoon, rapinò la famiglia e uccise Lim a colpi di pistola. Fuggì in Malesia, ma fu arrestato a Kuala Lumpur dieci giorni dopo. Fu condannato a morte per uso illegale di arma da fuoco; la sentenza fu eseguita il 9 gennaio 2009."
+      },
+      "ja": {
+        "title": "セラングーンでの林福順殺害事件",
+        "summary": "2006年2月15日、「隻眼の龍」と呼ばれたタン・チョージンが、セラングーンにあるナイトクラブ経営者・林福順の自宅に押し入り、家族から金品を奪って林を射殺した。マレーシアへ逃亡したが、10日後にクアラルンプールで逮捕された。不法な銃器使用で死刑判決を受け、2009年1月9日に刑が執行された。"
+      },
+      "ru": {
+        "title": "Убийство Лим Хок Суна в Серангуне",
+        "summary": "15 февраля 2006 года Тан Чор Джин, известный как «Одноглазый дракон», ворвался в квартиру владельца ночного клуба Лим Хок Суна в Серангуне, ограбил семью и застрелил Лима. Он бежал в Малайзию, но через десять дней был арестован в Куала-Лумпуре. Его приговорили к смерти за незаконное применение огнестрельного оружия; приговор привели в исполнение 9 января 2009 года."
+      },
+      "uk": {
+        "title": "Вбивство Лім Хок Суна в Серангуні",
+        "summary": "15 лютого 2006 року Тан Чор Джин, відомий як «Одноокий дракон», увірвався до квартири власника нічного клубу Лім Хок Суна в Серангуні, пограбував родину і застрелив Ліма. Він утік до Малайзії, але за десять днів його затримали в Куала-Лумпурі. Його засудили до смерті за незаконне застосування вогнепальної зброї; вирок виконали 9 січня 2009 року."
+      }
+    },
+    "source": [
+      "Singapore Courts (eLitigation)",
+      "https://www.elitigation.sg/gd/s/2008_SGCA_32"
+    ],
+    "keywords": [
+      "Tan Chor Jin",
+      "Lim Hock Soon",
+      "Serangoon",
+      "Jednooki Smok"
+    ]
+  },
+  {
+    "id": "sg-yishun-wang-zhijian-2008",
+    "place": "sg-yishun-wang-zhijian-2008-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2008,
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Potrójne zabójstwo w Yishun",
+        "summary": "W nocy z 18 na 19 września 2008 r. Wang Zhijian zabił w wynajętym mieszkaniu w Yishun partnerkę Zhang Meng, jej nastoletnią córkę oraz współlokatorkę Yang Jie. Czwarta osoba przeżyła ciężkie obrażenia. W 2012 r. skazano go za jedno zabójstwo, a w 2014 r. sąd apelacyjny uznał go winnym wszystkich trzech i utrzymał karę śmierci."
+      },
+      "en": {
+        "title": "Yishun triple murder",
+        "summary": "On the night of 18–19 September 2008, in a rented flat in Yishun, Wang Zhijian killed his partner Zhang Meng, her teenage daughter and their flatmate Yang Jie. A fourth person survived serious injuries. In 2012 he was convicted of one murder; in 2014 the Court of Appeal found him guilty of all three and upheld the death sentence."
+      },
+      "de": {
+        "title": "Dreifachmord in Yishun",
+        "summary": "In der Nacht vom 18. auf den 19. September 2008 tötete Wang Zhijian in einer Mietwohnung in Yishun seine Partnerin Zhang Meng, deren jugendliche Tochter und die Mitbewohnerin Yang Jie. Eine vierte Person überlebte schwere Verletzungen. 2012 wurde er wegen eines Mordes verurteilt; 2014 sprach ihn das Berufungsgericht aller drei Morde schuldig und bestätigte die Todesstrafe."
+      },
+      "es": {
+        "title": "Triple asesinato en Yishun",
+        "summary": "En la noche del 18 al 19 de septiembre de 2008, en un piso de alquiler de Yishun, Wang Zhijian mató a su pareja Zhang Meng, a la hija adolescente de esta y a su compañera de piso Yang Jie. Una cuarta persona sobrevivió con heridas graves. En 2012 fue condenado por un asesinato; en 2014 el tribunal de apelación lo declaró culpable de los tres y confirmó la pena de muerte."
+      },
+      "it": {
+        "title": "Triplice omicidio a Yishun",
+        "summary": "Nella notte tra il 18 e il 19 settembre 2008, in un appartamento in affitto a Yishun, Wang Zhijian uccise la compagna Zhang Meng, la figlia adolescente di lei e la coinquilina Yang Jie. Una quarta persona sopravvisse a gravi ferite. Nel 2012 fu condannato per un omicidio; nel 2014 la corte d'appello lo riconobbe colpevole di tutti e tre e confermò la pena di morte."
+      },
+      "ja": {
+        "title": "イーシュン三重殺人事件",
+        "summary": "2008年9月18日から19日にかけての夜、イーシュンの賃貸住宅でワン・チージェンが交際相手の張萌、その十代の娘、同居人の楊潔を殺害した。4人目は重傷を負いながら生き延びた。2012年に殺人1件で有罪となり、2014年に控訴裁判所が3件すべての有罪を認め、死刑判決を維持した。"
+      },
+      "ru": {
+        "title": "Тройное убийство в Ишуне",
+        "summary": "В ночь с 18 на 19 сентября 2008 года в съёмной квартире в Ишуне Ван Чжицзянь убил партнёршу Чжан Мэн, её дочь-подростка и соседку по квартире Ян Цзе. Четвёртый человек выжил после тяжёлых ранений. В 2012 году его осудили за одно убийство, а в 2014 году апелляционный суд признал его виновным во всех трёх и оставил смертный приговор в силе."
+      },
+      "uk": {
+        "title": "Потрійне вбивство в Їшуні",
+        "summary": "У ніч з 18 на 19 вересня 2008 року в орендованій квартирі в Їшуні Ван Чжицзянь убив партнерку Чжан Мен, її доньку-підлітка та сусідку по квартирі Ян Цзе. Четверта людина вижила після тяжких поранень. 2012 року його засудили за одне вбивство, а 2014 року апеляційний суд визнав його винним у всіх трьох і залишив смертний вирок чинним."
+      }
+    },
+    "source": [
+      "Singapore Courts (eLitigation)",
+      "https://www.elitigation.sg/gd/s/2014_SGCA_58"
+    ],
+    "keywords": [
+      "Wang Zhijian",
+      "Zhang Meng",
+      "Yang Jie",
+      "Yishun"
+    ]
+  },
+  {
+    "id": "sg-orchard-michael-mccrea-2002",
+    "place": "sg-orchard-michael-mccrea-2002-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2002,
+      2006
+    ],
+    "text": {
+      "pl": {
+        "title": "Podwójne zabójstwo Kho Nai Guana i Lan Ya Ming",
+        "summary": "Na początku stycznia 2002 r. brytyjski doradca finansowy Michael McCrea zabił w Singapurze swojego kierowcę Kho Nai Guana oraz jego partnerkę Lan Ya Ming. Ciała znaleziono w samochodzie porzuconym przy Orchard Towers. McCrea uciekł do Australii, skąd wydano go w 2005 r. Przyznał się do dwóch czynów zakwalifikowanych jako culpable homicide not amounting to murder i w 2006 r. otrzymał łącznie 24 lata więzienia."
+      },
+      "en": {
+        "title": "Double killing of Kho Nai Guan and Lan Ya Ming",
+        "summary": "In early January 2002, British financial adviser Michael McCrea killed his driver Kho Nai Guan and Kho's partner Lan Ya Ming in Singapore. The bodies were found in a car abandoned at Orchard Towers. McCrea fled to Australia and was extradited in 2005. He pleaded guilty to two counts of culpable homicide not amounting to murder and in 2006 received a total of 24 years in prison."
+      },
+      "de": {
+        "title": "Doppeltötung von Kho Nai Guan und Lan Ya Ming",
+        "summary": "Anfang Januar 2002 tötete der britische Finanzberater Michael McCrea in Singapur seinen Fahrer Kho Nai Guan und dessen Partnerin Lan Ya Ming. Die Leichen wurden in einem bei den Orchard Towers abgestellten Auto gefunden. McCrea floh nach Australien und wurde 2005 ausgeliefert. Er bekannte sich zu zwei Taten der Kategorie culpable homicide not amounting to murder und erhielt 2006 insgesamt 24 Jahre Haft."
+      },
+      "es": {
+        "title": "Doble homicidio de Kho Nai Guan y Lan Ya Ming",
+        "summary": "A principios de enero de 2002, el asesor financiero británico Michael McCrea mató en Singapur a su chófer Kho Nai Guan y a la pareja de este, Lan Ya Ming. Los cuerpos aparecieron en un coche abandonado junto a Orchard Towers. McCrea huyó a Australia y fue extraditado en 2005. Se declaró culpable de dos delitos calificados como culpable homicide not amounting to murder y en 2006 recibió en total 24 años de prisión."
+      },
+      "it": {
+        "title": "Doppio omicidio di Kho Nai Guan e Lan Ya Ming",
+        "summary": "All'inizio di gennaio 2002 il consulente finanziario britannico Michael McCrea uccise a Singapore il suo autista Kho Nai Guan e la compagna di lui, Lan Ya Ming. I corpi furono trovati in un'auto abbandonata presso le Orchard Towers. McCrea fuggì in Australia e fu estradato nel 2005. Si dichiarò colpevole di due reati qualificati come culpable homicide not amounting to murder e nel 2006 ricevette in totale 24 anni di carcere."
+      },
+      "ja": {
+        "title": "許乃元と蘭雅明の二重殺害事件",
+        "summary": "2002年1月初め、英国人金融アドバイザーのマイケル・マクリーがシンガポールで運転手の許乃元とその交際相手・蘭雅明を殺害した。遺体はオーチャード・タワーズに放置された車の中で発見された。マクリーはオーストラリアへ逃亡し、2005年に引き渡された。culpable homicide not amounting to murder に当たる2件の罪を認め、2006年に合計24年の懲役刑を受けた。"
+      },
+      "ru": {
+        "title": "Двойное убийство Кхо Най Гуана и Лань Ямин",
+        "summary": "В начале января 2002 года британский финансовый консультант Майкл Маккри убил в Сингапуре своего водителя Кхо Най Гуана и его партнёршу Лань Ямин. Тела нашли в автомобиле, брошенном у Orchard Towers. Маккри бежал в Австралию, откуда его выдали в 2005 году. Он признал вину по двум деяниям, квалифицированным как culpable homicide not amounting to murder, и в 2006 году получил в общей сложности 24 года тюрьмы."
+      },
+      "uk": {
+        "title": "Подвійне вбивство Кхо Най Гуана і Лань Ямін",
+        "summary": "На початку січня 2002 року британський фінансовий консультант Майкл Маккрі вбив у Сінгапурі свого водія Кхо Най Гуана та його партнерку Лань Ямін. Тіла знайшли в автомобілі, покинутому біля Orchard Towers. Маккрі втік до Австралії, звідки його видали 2005 року. Він визнав провину за двома діяннями, кваліфікованими як culpable homicide not amounting to murder, і 2006 року отримав загалом 24 роки в'язниці."
+      }
+    },
+    "source": [
+      "Singapore Courts (eLitigation)",
+      "https://www.elitigation.sg/gd/s/2006_SGHC_119"
+    ],
+    "keywords": [
+      "Michael McCrea",
+      "Kho Nai Guan",
+      "Lan Ya Ming",
+      "Orchard Towers"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 2128,
+  "count": 2133,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -20333,6 +20333,26 @@
       ]
     },
     {
+      "id": "sg-geylang-kho-jabing-2008",
+      "place": "sg-geylang-kho-jabing-2008-city",
+      "country": "SG",
+      "years": [
+        2008,
+        2016
+      ],
+      "title": "Zabójstwo Cao Ruyina w Geylang",
+      "keywords": [
+        "Kho Jabing",
+        "Cao Ruyin",
+        "Geylang",
+        "Singapur"
+      ],
+      "source": [
+        "Singapore Courts (eLitigation)",
+        "https://www.elitigation.sg/gd/s/2015_SGCA_1"
+      ]
+    },
+    {
       "id": "sg-gumede-sthembiso-joel-2022",
       "place": "sg-gumede-sthembiso-joel-2022-city",
       "country": "SG",
@@ -20344,6 +20364,26 @@
       "source": [
         "National Parks Board",
         "https://www.nparks.gov.sg/news/news-detail/man-sentenced-to-24-months'-imprisonment-for-smuggling-34.7-kg-of-rhinoceros-horns"
+      ]
+    },
+    {
+      "id": "sg-kallang-leong-siew-chor-2005",
+      "place": "sg-kallang-leong-siew-chor-2005-city",
+      "country": "SG",
+      "years": [
+        2005,
+        2007
+      ],
+      "title": "Zabójstwo Liu Hong Mei",
+      "keywords": [
+        "Leong Siew Chor",
+        "Liu Hong Mei",
+        "Kallang",
+        "Singapur"
+      ],
+      "source": [
+        "Singapore Courts (eLitigation)",
+        "https://www.elitigation.sg/gd/s/2006_SGHC_81"
       ]
     },
     {
@@ -20360,6 +20400,26 @@
       ]
     },
     {
+      "id": "sg-orchard-michael-mccrea-2002",
+      "place": "sg-orchard-michael-mccrea-2002-city",
+      "country": "SG",
+      "years": [
+        2002,
+        2006
+      ],
+      "title": "Podwójne zabójstwo Kho Nai Guana i Lan Ya Ming",
+      "keywords": [
+        "Michael McCrea",
+        "Kho Nai Guan",
+        "Lan Ya Ming",
+        "Orchard Towers"
+      ],
+      "source": [
+        "Singapore Courts (eLitigation)",
+        "https://www.elitigation.sg/gd/s/2006_SGHC_119"
+      ]
+    },
+    {
       "id": "sg-orchard-towers-gobidass-2019",
       "place": "sg-orchard-towers-gobidass-2019-city",
       "country": "SG",
@@ -20370,6 +20430,26 @@
       "source": [
         "CNA",
         "https://www.channelnewsasia.com/singapore/orchard-towers-fight-murderer-appeal-dismissed-court-5131496"
+      ]
+    },
+    {
+      "id": "sg-serangoon-tan-chor-jin-2006",
+      "place": "sg-serangoon-tan-chor-jin-2006-city",
+      "country": "SG",
+      "years": [
+        2006,
+        2009
+      ],
+      "title": "Zabójstwo Lima Hock Soona w Serangoon",
+      "keywords": [
+        "Tan Chor Jin",
+        "Lim Hock Soon",
+        "Serangoon",
+        "Jednooki Smok"
+      ],
+      "source": [
+        "Singapore Courts (eLitigation)",
+        "https://www.elitigation.sg/gd/s/2008_SGCA_32"
       ]
     },
     {
@@ -20410,6 +20490,26 @@
       "source": [
         "Sąd Apelacyjny Singapuru",
         "https://www.elitigation.sg/gd/gd/2022_SGCA_10/pdf#page=2"
+      ]
+    },
+    {
+      "id": "sg-yishun-wang-zhijian-2008",
+      "place": "sg-yishun-wang-zhijian-2008-city",
+      "country": "SG",
+      "years": [
+        2008,
+        2014
+      ],
+      "title": "Potrójne zabójstwo w Yishun",
+      "keywords": [
+        "Wang Zhijian",
+        "Zhang Meng",
+        "Yang Jie",
+        "Yishun"
+      ],
+      "source": [
+        "Singapore Courts (eLitigation)",
+        "https://www.elitigation.sg/gd/s/2014_SGCA_58"
       ]
     },
     {
