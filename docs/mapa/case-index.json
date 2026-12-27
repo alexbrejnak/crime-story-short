@@ -1,5 +1,5 @@
 {
-  "count": 2068,
+  "count": 2073,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15131,6 +15131,19 @@
       ]
     },
     {
+      "id": "nz-bain-family-1994",
+      "place": "nz-bain-family-1994-city",
+      "country": "NZ",
+      "years": [
+        1994
+      ],
+      "title": "Zabójstwo: rodzina Bain",
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/bain-family-murders"
+      ]
+    },
+    {
       "id": "nz-bryan-martin-joshua-grant-2023",
       "place": "nz-bryan-martin-joshua-grant-2023-city",
       "country": "NZ",
@@ -15265,6 +15278,19 @@
       ]
     },
     {
+      "id": "nz-jennifer-beard-1969",
+      "place": "nz-jennifer-beard-1969-city",
+      "country": "NZ",
+      "years": [
+        1969
+      ],
+      "title": "Zabójstwo: Jennifer Beard",
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/jennifer-beard-murder-1969"
+      ]
+    },
+    {
       "id": "nz-joanne-chatfield-1988",
       "place": "nz-joanne-chatfield-1988-city",
       "country": "NZ",
@@ -15356,6 +15382,32 @@
       ]
     },
     {
+      "id": "nz-lois-dear-2006",
+      "place": "nz-lois-dear-2006-city",
+      "country": "NZ",
+      "years": [
+        2006
+      ],
+      "title": "Zabójstwo: Lois Dear",
+      "source": [
+        "SunLive",
+        "https://www.sunlive.co.nz/news/346977-lois-dear--convicted-murderer-denied-parole.html"
+      ]
+    },
+    {
+      "id": "nz-lundy-2000",
+      "place": "nz-lundy-2000-city",
+      "country": "NZ",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo: Christine i Amber Lundy",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/police-welcome-verdict-homicide-re-trial"
+      ]
+    },
+    {
       "id": "nz-mangere-dolbel-2026",
       "place": "nz-mangere-dolbel-2026-city",
       "country": "NZ",
@@ -15379,6 +15431,19 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/release/3658"
+      ]
+    },
+    {
+      "id": "nz-mellory-manning-2008",
+      "place": "nz-mellory-manning-2008-city",
+      "country": "NZ",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo: Mellory Manning",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/genetic-testing-could-provide-leads-cold-cases?cmax=&cmin=&search="
       ]
     },
     {
