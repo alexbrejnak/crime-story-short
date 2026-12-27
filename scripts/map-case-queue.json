@@ -1,1 +1,387 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Napier (orientacyjnie)",
+        "en": "Napier (approximate)"
+      },
+      "center": [
+        -39.49,
+        176.91
+      ]
+    },
+    "case": {
+      "id": "nz-teresa-cormack-1987",
+      "place": "nz-teresa-cormack-1987-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1987
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Teresa Cormack",
+          "summary": "Sześcioletnia Teresa Cormack z Napier padła ofiarą zabójstwa w 1987 r. Dzięki badaniom DNA Jules Mikus został skazany w 2002 r."
+        },
+        "en": {
+          "title": "Murder of Teresa Cormack",
+          "summary": "Six-year-old Teresa Cormack of Napier was murdered in 1987. DNA analysis led to the conviction of Jules Mikus in 2002."
+        },
+        "de": {
+          "title": "Mordfall: Teresa Cormack",
+          "summary": "Die sechsjährige Teresa Cormack aus Napier wurde 1987 ermordet. DNA-Analysen führten 2002 zur Verurteilung von Jules Mikus."
+        },
+        "es": {
+          "title": "Asesinato de Teresa Cormack",
+          "summary": "Teresa Cormack, de seis años, de Napier, fue asesinada en 1987. Los análisis de ADN permitieron condenar a Jules Mikus en 2002."
+        },
+        "it": {
+          "title": "Omicidio di Teresa Cormack",
+          "summary": "Teresa Cormack, di sei anni, di Napier, fu assassinata nel 1987. Le analisi del DNA portarono alla condanna di Jules Mikus nel 2002."
+        },
+        "ja": {
+          "title": "殺人事件：Teresa Cormack",
+          "summary": "ネーピアの6歳のテレサ・コーマックは1987年に殺害された。DNA鑑定により2002年にジュールズ・ミカスが有罪となった。"
+        },
+        "ru": {
+          "title": "Убийство: Teresa Cormack",
+          "summary": "Шестилетняя Тереза Кормак из Нейпира была убита в 1987 году. Анализ ДНК привёл к осуждению Жюля Микуса в 2002 году."
+        },
+        "uk": {
+          "title": "Вбивство: Teresa Cormack",
+          "summary": "Шестирічну Терезу Кормак із Нейпіра вбили у 1987 році. Аналіз ДНК допоміг засудити Жуля Мікуса у 2002 році."
+        }
+      },
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/teresa-cormack-murder"
+      ],
+      "statusSource": [
+        "1News",
+        "https://www.1news.co.nz/2019/12/09/teresa-cormacks-killer-jules-mikus-dies-in-prison-aged-62/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NZ History",
+        "url": "https://nzhistory.govt.nz/page/teresa-cormack-murder"
+      },
+      {
+        "label": "1News",
+        "url": "https://www.1news.co.nz/2019/12/09/teresa-cormacks-killer-jules-mikus-dies-in-prison-aged-62/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Mount Maunganui (orientacyjnie)",
+        "en": "Mount Maunganui (approximate)"
+      },
+      "center": [
+        -37.64,
+        176.18
+      ]
+    },
+    "case": {
+      "id": "nz-monica-cantwell-1989",
+      "place": "nz-monica-cantwell-1989-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1989
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Monica Cantwell",
+          "summary": "Brytyjska turystka Monica Cantwell została zamordowana w Mount Maunganui w listopadzie 1989 r. Charles Coulam został skazany na dożywocie."
+        },
+        "en": {
+          "title": "Murder of Monica Cantwell",
+          "summary": "British tourist Monica Cantwell was murdered in Mount Maunganui in November 1989. Charles Coulam was sentenced to life imprisonment."
+        },
+        "de": {
+          "title": "Mordfall: Monica Cantwell",
+          "summary": "Die britische Touristin Monica Cantwell wurde im November 1989 in Mount Maunganui ermordet. Charles Coulam wurde zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Asesinato de Monica Cantwell",
+          "summary": "La turista británica Monica Cantwell fue asesinada en Mount Maunganui en noviembre de 1989. Charles Coulam fue condenado a cadena perpetua."
+        },
+        "it": {
+          "title": "Omicidio di Monica Cantwell",
+          "summary": "La turista britannica Monica Cantwell fu assassinata a Mount Maunganui nel novembre 1989. Charles Coulam fu condannato all'ergastolo."
+        },
+        "ja": {
+          "title": "殺人事件：Monica Cantwell",
+          "summary": "英国人旅行者モニカ・キャントウェルは1989年11月、マウント・マウンガヌイで殺害された。チャールズ・クーラムは終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Убийство: Monica Cantwell",
+          "summary": "Британская туристка Моника Кантвелл была убита в Маунт-Маунгануи в ноябре 1989 года. Чарльз Кулам получил пожизненное заключение."
+        },
+        "uk": {
+          "title": "Вбивство: Monica Cantwell",
+          "summary": "Британську туристку Моніку Кантвелл вбили в Маунт-Маунгануї у листопаді 1989 року. Чарльза Кулама засудили до довічного ув'язнення."
+        }
+      },
+      "source": [
+        "SunLive",
+        "https://www.sunlive.co.nz/news/269566-release-plan-sought-convicted-mauao-killer.html"
+      ],
+      "statusSource": [
+        "New Zealand Parole Board",
+        "https://www.paroleboard.govt.nz/decisions/decisions_2022/charles_coulam_772022"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "SunLive",
+        "url": "https://www.sunlive.co.nz/news/269566-release-plan-sought-convicted-mauao-killer.html"
+      },
+      {
+        "label": "New Zealand Parole Board",
+        "url": "https://www.paroleboard.govt.nz/decisions/decisions_2022/charles_coulam_772022"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Lower Hutt (orientacyjnie)",
+        "en": "Lower Hutt (approximate)"
+      },
+      "center": [
+        -41.21,
+        174.91
+      ]
+    },
+    "case": {
+      "id": "nz-karla-cardno-1989",
+      "place": "nz-karla-cardno-1989-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1989
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Karla Cardno",
+          "summary": "Trzynastoletnia Karla Cardno została uprowadzona i zamordowana w 1989 r. w Lower Hutt. Paul Joseph Dally został skazany na dożywocie w marcu 1990 r."
+        },
+        "en": {
+          "title": "Murder of Karla Cardno",
+          "summary": "Thirteen-year-old Karla Cardno was abducted and murdered in Lower Hutt in 1989. Paul Joseph Dally was sentenced to life imprisonment in March 1990."
+        },
+        "de": {
+          "title": "Mordfall: Karla Cardno",
+          "summary": "Die 13-jährige Karla Cardno wurde 1989 in Lower Hutt entführt und ermordet. Paul Joseph Dally wurde im März 1990 zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Asesinato de Karla Cardno",
+          "summary": "Karla Cardno, de 13 años, fue secuestrada y asesinada en Lower Hutt en 1989. Paul Joseph Dally fue condenado a cadena perpetua en marzo de 1990."
+        },
+        "it": {
+          "title": "Omicidio di Karla Cardno",
+          "summary": "Karla Cardno, di 13 anni, fu rapita e assassinata a Lower Hutt nel 1989. Paul Joseph Dally fu condannato all'ergastolo nel marzo 1990."
+        },
+        "ja": {
+          "title": "殺人事件：Karla Cardno",
+          "summary": "13歳のカーラ・カードノは1989年、ローワーハットで誘拐され殺害された。ポール・ジョセフ・ダリーは1990年3月に終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Убийство: Karla Cardno",
+          "summary": "13-летняя Карла Кардно была похищена и убита в Лоуэр-Хатте в 1989 году. Пол Джозеф Далли был приговорён к пожизненному заключению в марте 1990 года."
+        },
+        "uk": {
+          "title": "Вбивство: Karla Cardno",
+          "summary": "13-річну Карлу Кардно викрали та вбили у Ловер-Гатті в 1989 році. Пола Джозефа Даллі засудили до довічного ув'язнення в березні 1990 року."
+        }
+      },
+      "source": [
+        "1News",
+        "https://www.1news.co.nz/2017/11/21/parole-denied-again-for-karla-cardnos-killer/"
+      ],
+      "statusSource": [
+        "New Zealand Parole Board",
+        "https://www.paroleboard.govt.nz/decisions/decisions_2025/paul_joseph_dally_10042025"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "1News",
+        "url": "https://www.1news.co.nz/2017/11/21/parole-denied-again-for-karla-cardnos-killer/"
+      },
+      {
+        "label": "New Zealand Parole Board",
+        "url": "https://www.paroleboard.govt.nz/decisions/decisions_2025/paul_joseph_dally_10042025"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Papakura (orientacyjnie)",
+        "en": "Papakura (approximate)"
+      },
+      "center": [
+        -37.07,
+        174.94
+      ]
+    },
+    "case": {
+      "id": "nz-michael-choy-2001",
+      "place": "nz-michael-choy-2001-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2001
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Michael Choy",
+          "summary": "Dostawca pizzy Michael Choy zginął podczas napadu w Papakurze we wrześniu 2001 r. Dwóch sprawców skazano na dożywocie za zabójstwo."
+        },
+        "en": {
+          "title": "Murder of Michael Choy",
+          "summary": "Pizza delivery driver Michael Choy died in a robbery in Papakura in September 2001. Two offenders were sentenced to life imprisonment for murder."
+        },
+        "de": {
+          "title": "Mordfall: Michael Choy",
+          "summary": "Der Pizzabote Michael Choy kam im September 2001 bei einem Raubüberfall in Papakura ums Leben. Zwei Täter wurden wegen Mordes zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Asesinato de Michael Choy",
+          "summary": "El repartidor de pizzas Michael Choy murió en un robo en Papakura en septiembre de 2001. Dos responsables fueron condenados a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Omicidio di Michael Choy",
+          "summary": "Il fattorino Michael Choy morì durante una rapina a Papakura nel settembre 2001. Due responsabili furono condannati all'ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "殺人事件：Michael Choy",
+          "summary": "ピザ配達員マイケル・チョイは2001年9月、パパクラで強盗事件により死亡した。2人が殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Убийство: Michael Choy",
+          "summary": "Доставщик пиццы Майкл Чой погиб при ограблении в Папакуре в сентябре 2001 года. Двое виновных получили пожизненные сроки за убийство."
+        },
+        "uk": {
+          "title": "Вбивство: Michael Choy",
+          "summary": "Кур'єр Майкл Чой загинув під час пограбування в Папакурі у вересні 2001 року. Двох винних засудили до довічного ув'язнення за вбивство."
+        }
+      },
+      "source": [
+        "New Zealand Government",
+        "https://www.beehive.govt.nz/release/case-review-young-offenders-convicted-over-killing-michael-choy"
+      ],
+      "statusSource": [
+        "National Library of New Zealand",
+        "https://natlib.govt.nz/records/30720297"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "New Zealand Government",
+        "url": "https://www.beehive.govt.nz/release/case-review-young-offenders-convicted-over-killing-michael-choy"
+      },
+      {
+        "label": "National Library of New Zealand",
+        "url": "https://natlib.govt.nz/records/30720297"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "NZ",
+      "name": {
+        "pl": "Marlborough Sounds (Endeavour Inlet) (orientacyjnie)",
+        "en": "Marlborough Sounds (Endeavour Inlet) (approximate)"
+      },
+      "center": [
+        -41.1,
+        174.16
+      ]
+    },
+    "case": {
+      "id": "nz-smart-hope-1998",
+      "place": "nz-smart-hope-1998-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Ben Smart / Olivia Hope",
+          "summary": "Ben Smart i Olivia Hope zaginęli w Marlborough Sounds w styczniu 1998 r. Scott Watson został skazany w 1999 r. za ich zabójstwa. W 2026 r. Sąd Najwyższy dopuścił częściową apelację."
+        },
+        "en": {
+          "title": "Murder of Ben Smart / Olivia Hope",
+          "summary": "Ben Smart and Olivia Hope disappeared in the Marlborough Sounds in January 1998. Scott Watson was convicted of their murders in 1999. In 2026 the Supreme Court granted leave to appeal in part."
+        },
+        "de": {
+          "title": "Mordfall: Ben Smart / Olivia Hope",
+          "summary": "Ben Smart und Olivia Hope verschwanden im Januar 1998 in den Marlborough Sounds. Scott Watson wurde 1999 wegen ihrer Ermordung verurteilt. 2026 ließ das Oberste Gericht ein Rechtsmittel teilweise zu."
+        },
+        "es": {
+          "title": "Asesinato de Ben Smart / Olivia Hope",
+          "summary": "Ben Smart y Olivia Hope desaparecieron en Marlborough Sounds en enero de 1998. Scott Watson fue condenado por sus asesinatos en 1999. En 2026 el Tribunal Supremo autorizó parcialmente una apelación."
+        },
+        "it": {
+          "title": "Omicidio di Ben Smart / Olivia Hope",
+          "summary": "Ben Smart e Olivia Hope scomparvero nei Marlborough Sounds nel gennaio 1998. Scott Watson fu condannato nel 1999 per i loro omicidi. Nel 2026 la Corte Suprema autorizzò parzialmente un ricorso."
+        },
+        "ja": {
+          "title": "殺人事件：Ben Smart / Olivia Hope",
+          "summary": "ベン・スマートとオリビア・ホープは1998年1月、マールボロ・サウンズで失踪した。スコット・ワトソンは1999年に両名の殺人で有罪となった。2026年に最高裁は上訴を一部許可した。"
+        },
+        "ru": {
+          "title": "Убийство: Ben Smart / Olivia Hope",
+          "summary": "Бен Смарт и Оливия Хоуп пропали в Мальборо-Саундс в январе 1998 года. Скотт Уотсон был осуждён за их убийства в 1999 году. В 2026 году Верховный суд частично разрешил обжалование."
+        },
+        "uk": {
+          "title": "Вбивство: Ben Smart / Olivia Hope",
+          "summary": "Бен Смарт та Олівія Гоуп зникли в Мальборо-Саундс у січні 1998 року. Скотта Вотсона засудили за їхні вбивства у 1999 році. У 2026 році Верховний суд частково дозволив апеляцію."
+        }
+      },
+      "source": [
+        "1News",
+        "https://www.1news.co.nz/2024/06/10/scott-watson-appeals-murder-convictions-a-timeline-of-his-case/"
+      ],
+      "statusSource": [
+        "Supreme Court of New Zealand",
+        "https://www.courtsofnz.govt.nz/assets/cases/2026/2026-NZSC-15.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "1News",
+        "url": "https://www.1news.co.nz/2024/06/10/scott-watson-appeals-murder-convictions-a-timeline-of-his-case/"
+      },
+      {
+        "label": "Supreme Court of New Zealand",
+        "url": "https://www.courtsofnz.govt.nz/assets/cases/2026/2026-NZSC-15.pdf#page=1"
+      }
+    ]
+  }
+]
