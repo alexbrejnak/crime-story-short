@@ -1,5 +1,5 @@
 {
-  "count": 2028,
+  "count": 2033,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2787,6 +2787,19 @@
       ]
     },
     {
+      "id": "ca-emma-fillipoff-2012",
+      "place": "ca-emma-fillipoff-2012-city",
+      "country": "CA",
+      "years": [
+        2012
+      ],
+      "title": "Zaginięcie: Emma Fillipoff",
+      "source": [
+        "Victoria Police Department",
+        "https://engagement.vicpd.ca/14-years-later-the-search-for-emma-fillipoff-continues/"
+      ]
+    },
+    {
       "id": "ca-florence-parkkari-1997",
       "place": "ca-calgary-historic-approx",
       "country": "CA",
@@ -2880,6 +2893,19 @@
       ]
     },
     {
+      "id": "ca-lindsay-buziak-2008",
+      "place": "ca-lindsay-buziak-2008-city",
+      "country": "CA",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo: Lindsay Buziak",
+      "source": [
+        "Saanich Police",
+        "https://saanichpolice.ca/2021/02/01/investigation-into-the-murder-of-lindsay-buziak-08-2682/"
+      ]
+    },
+    {
       "id": "ca-london-dunleavy-1968",
       "place": "ca-london-on",
       "country": "CA",
@@ -2931,6 +2957,19 @@
       "source": [
         "Global News",
         "https://globalnews.ca/news/1735929/jury-reaches-verdict-in-luka-magnotta-trial/"
+      ]
+    },
+    {
+      "id": "ca-nicole-morin-1985",
+      "place": "ca-nicole-morin-1985-city",
+      "country": "CA",
+      "years": [
+        1985
+      ],
+      "title": "Zaginięcie: Nicole Morin",
+      "source": [
+        "Toronto Police Service",
+        "https://www.tps.ca/media-centre/stories/search-continues-for-nicole/"
       ]
     },
     {
@@ -3027,6 +3066,19 @@
       ]
     },
     {
+      "id": "ca-sonia-varaschin-2010",
+      "place": "ca-sonia-varaschin-2010-city",
+      "country": "CA",
+      "years": [
+        2010
+      ],
+      "title": "Zabójstwo: Sonia Varaschin",
+      "source": [
+        "Ontario Provincial Police",
+        "https://www.newswire.ca/news-releases/media-conference---update---human-remains-found-in-caledon-545413702.html"
+      ]
+    },
+    {
       "id": "ca-steve-gionet-2017",
       "place": "ca-steve-gionet-2017-city",
       "country": "CA",
@@ -3052,6 +3104,19 @@
       "source": [
         "Death Penalty Information Center",
         "https://deathpenaltyinfo.org/canadian-man-who-once-faced-death-penalty-acquitted-after-48-years"
+      ]
+    },
+    {
+      "id": "ca-tamra-keepness-2004",
+      "place": "ca-tamra-keepness-2004-city",
+      "country": "CA",
+      "years": [
+        2004
+      ],
+      "title": "Zaginięcie: Tamra Keepness",
+      "source": [
+        "Regina Police Service",
+        "https://www.reginapolice.ca/missing-person/tamra-jewel-keepness/"
       ]
     },
     {
