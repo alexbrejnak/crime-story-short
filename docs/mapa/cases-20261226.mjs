@@ -917,5 +917,93 @@ export const dailyCases = [
       "Calgary Police Service",
       "https://newsroom.calgary.ca/charges-laid-in-calgary-remand-centre-death/"
     ]
+  },
+  {
+    "id": "ca-calgary-daniel-boysis-1996",
+    "place": "ca-calgary-approx",
+    "years": [
+      1996
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Daniel Boysis",
+        "summary": "22-letni Daniel Boysis zaginął w Calgary w grudniu 1996 r. W marcu 2018 r. policja poinformowała o zatrzymaniu podejrzanego i postawieniu zarzutu zabójstwa drugiego stopnia."
+      },
+      "en": {
+        "title": "Case: Daniel Boysis",
+        "summary": "Daniel Boysis, 22, disappeared in Calgary in December 1996. In March 2018 police announced an arrest and a second-degree murder charge."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/charges-laid-in-1996-homicide/"
+    ]
+  },
+  {
+    "id": "ca-calgary-norma-jean-muirhead-2021",
+    "place": "ca-calgary-approx",
+    "years": [
+      2021
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Norma-Jean Muirhead",
+        "summary": "W grudniu 2021 r. w Calgary znaleziono martwą Normę-Jean Muirhead. W grudniu 2024 r. policja ponowiła apel o informacje w sprawie jej śmierci."
+      },
+      "en": {
+        "title": "Case: Norma-Jean Muirhead",
+        "summary": "Norma-Jean Muirhead was found dead in Calgary in December 2021. Police renewed their appeal for information in December 2024."
+      }
+    },
+    "source": [
+      "CityNews",
+      "https://calgary.citynews.ca/2024/12/14/calgary-2021-cold-case-victim-searching-answers/"
+    ]
+  },
+  {
+    "id": "ca-calgary-nader-nilianbousheri-2007",
+    "place": "ca-calgary-approx",
+    "years": [
+      2007
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Sprawa: Nader Nilianbousheri",
+        "summary": "32-letni Nader Nilianbousheri zginął w Calgary w listopadzie 2007 r. W październiku 2019 r. policja poinformowała o postawieniu dwóm mężczyznom zarzutów zabójstwa drugiego stopnia."
+      },
+      "en": {
+        "title": "Case: Nader Nilianbousheri",
+        "summary": "Nader Nilianbousheri, 32, was killed in Calgary in November 2007. In October 2019 police announced second-degree murder charges against two men."
+      }
+    },
+    "source": [
+      "Calgary Police Service",
+      "https://newsroom.calgary.ca/police-make-arrests-in-cold-case-homicide/"
+    ]
+  },
+  {
+    "id": "ca-calgary-james-schleppe-1991",
+    "place": "ca-calgary-approx",
+    "years": [
+      1991
+    ],
+    "category": "homicide",
+    "text": {
+      "pl": {
+        "title": "Sprawa: James Schleppe",
+        "summary": "46-letni nauczyciel James Schleppe zginął w Calgary we wrześniu 1991 r. Początkowo podejrzewano wypadek drogowy, lecz w październiku 1991 r. sprawę przekwalifikowano na zabójstwo. W publikacji Crime Stoppers z 2017 r. sprawa pozostawała nierozwiązana."
+      },
+      "en": {
+        "title": "Case: James Schleppe",
+        "summary": "James Schleppe, a 46-year-old teacher, died in Calgary in September 1991. Initially treated as a traffic incident, the case was reclassified as homicide in October 1991. It remained unsolved in a 2017 Crime Stoppers publication."
+      }
+    },
+    "source": [
+      "Calgary Crime Stoppers",
+      "https://calgarycrimestoppers.org/wp-content/uploads/2017/01/css-35-anniversary-magazine-2017.pdf#page=49"
+    ]
   }
 ];
