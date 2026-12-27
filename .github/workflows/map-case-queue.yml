@@ -1,5 +1,7 @@
 name: Map approved case queue
 on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
   workflow_dispatch:
     inputs:
       publish:
@@ -32,12 +34,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check for approved entries
+        id: ready
+        run: node -e 'const q = require("./scripts/map-case-queue.json"); if (!Array.isArray(q)) throw Error("Invalid queue"); console.log("ready=" + q.some(x => x?.approved === true));' >> "$GITHUB_OUTPUT"
       - name: Validate queue
+        if: github.event_name != 'schedule' || steps.ready.outputs.ready == 'true'
         env:
           BATCH: ${{ inputs.batch || 5 }}
         run: node scripts/map-case-queue.mjs "$BATCH"
       - name: Publish batch and rebuild index
-        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        if: steps.ready.outputs.ready == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
         env:
           BATCH: ${{ inputs.batch || 5 }}
         run: |
