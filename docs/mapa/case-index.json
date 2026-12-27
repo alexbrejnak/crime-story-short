@@ -1,5 +1,5 @@
 {
-  "count": 2113,
+  "count": 2118,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23235,6 +23235,19 @@
       ]
     },
     {
+      "id": "us-ahmaud-arbery-2020",
+      "place": "us-ahmaud-arbery-2020-city",
+      "country": "US",
+      "years": [
+        2020
+      ],
+      "title": "Sprawa: Ahmaud Arbery",
+      "source": [
+        "gpb.org",
+        "https://www.gpb.org/news/2022/01/07/arbery-killers-get-life-in-prison-no-parole-for-father-son"
+      ]
+    },
+    {
       "id": "us-aldrich-ames-1994",
       "place": "us-aldrich-ames-1994-city",
       "country": "US",
@@ -23893,6 +23906,19 @@
       ]
     },
     {
+      "id": "us-jennifer-daugherty-2010",
+      "place": "us-jennifer-daugherty-2010-city",
+      "country": "US",
+      "years": [
+        2010
+      ],
+      "title": "Sprawa: Jennifer Daugherty",
+      "source": [
+        "pacourts.us",
+        "https://www.pacourts.us/assets/opinions/Superior/out/J-A09010-13m%20-%201015308811704328.pdf#page=1"
+      ]
+    },
+    {
       "id": "us-jennifer-dulos-2019",
       "place": "us-jennifer-dulos-2019-city",
       "country": "US",
@@ -24092,6 +24118,19 @@
       ]
     },
     {
+      "id": "us-lisa-steinberg-1987",
+      "place": "us-lisa-steinberg-1987-city",
+      "country": "US",
+      "years": [
+        1987
+      ],
+      "title": "Sprawa: Lisa Steinberg",
+      "source": [
+        "latimes.com",
+        "https://www.latimes.com/archives/la-xpm-1989-01-31-mn-1236-story.html"
+      ]
+    },
+    {
       "id": "us-marlene-warren-1990",
       "place": "us-marlene-warren-1990-city",
       "country": "US",
@@ -24116,6 +24155,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edny/pr/martin-shkreli-sentenced-seven-years-imprisonment-multi-million-dollar-fraud-scheme"
+      ]
+    },
+    {
+      "id": "us-matthew-shepard-1998",
+      "place": "us-matthew-shepard-1998-city",
+      "country": "US",
+      "years": [
+        1998
+      ],
+      "title": "Sprawa: Matthew Shepard",
+      "source": [
+        "deseret.com",
+        "https://www.deseret.com/1999/11/3/19473753/roofer-is-found-guilty-of-slaying-gay-student/"
       ]
     },
     {
@@ -24686,6 +24738,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-ma/pr/former-president-telexfree-sentenced-billion-dollar-pyramid-scheme"
+      ]
+    },
+    {
+      "id": "us-teresa-halbach-2005",
+      "place": "us-teresa-halbach-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Sprawa: Teresa Halbach",
+      "source": [
+        "wicourts.gov",
+        "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=399779#page=2"
       ]
     },
     {
