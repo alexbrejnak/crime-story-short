@@ -1,5 +1,5 @@
 {
-  "count": 2048,
+  "count": 2053,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -978,6 +978,32 @@
       ]
     },
     {
+      "id": "au-beaumont-1966",
+      "place": "au-beaumont-1966-city",
+      "country": "AU",
+      "years": [
+        1966
+      ],
+      "title": "Zaginięcie: Jane, Arnna i Grant Beaumont",
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-jane-arnna-grant-beaumont/"
+      ]
+    },
+    {
+      "id": "au-betty-shanks-1952",
+      "place": "au-betty-shanks-1952-city",
+      "country": "AU",
+      "years": [
+        1952
+      ],
+      "title": "Zabójstwo: Betty Shanks",
+      "source": [
+        "Queensland Police Museum",
+        "https://mypolice.qld.gov.au/museum/2025/09/23/from-the-vault-unsolved-the-murder-of-betty-shanks-september-19-1952/"
+      ]
+    },
+    {
       "id": "au-claremont-bradley-edwards-rimmer-glennon-1996",
       "place": "au-claremont-bradley-edwards-rimmer-glennon-1996-city",
       "country": "AU",
@@ -1169,6 +1195,19 @@
       ]
     },
     {
+      "id": "au-juanita-nielsen-1975",
+      "place": "au-juanita-nielsen-1975-city",
+      "country": "AU",
+      "years": [
+        1975
+      ],
+      "title": "Zaginięcie: Juanita Nielsen",
+      "source": [
+        "NSW Police",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/disappearance_of_juanita_nielsen"
+      ]
+    },
+    {
       "id": "au-kathleen-folbigg-1989",
       "place": "au-kathleen-folbigg-1989-city",
       "country": "AU",
@@ -1265,6 +1304,19 @@
       ]
     },
     {
+      "id": "au-ratcliffe-gordon-1973",
+      "place": "au-ratcliffe-gordon-1973-city",
+      "country": "AU",
+      "years": [
+        1973
+      ],
+      "title": "Zaginięcie: Joanne Ratcliffe i Kirste Gordon",
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-joanne-ratcliffe-and-kirste-gordon/"
+      ]
+    },
+    {
       "id": "au-revelle-balmain-1994",
       "place": "au-revelle-balmain-1994-city",
       "country": "AU",
@@ -1303,6 +1355,19 @@
       "source": [
         "NSW Police Force",
         "https://www.police.nsw.gov.au/can_you_help_us/rewards/750000_reward/murder_of_roslyn_reay"
+      ]
+    },
+    {
+      "id": "au-shirley-finn-1975",
+      "place": "au-shirley-finn-1975-city",
+      "country": "AU",
+      "years": [
+        1975
+      ],
+      "title": "Zabójstwo: Shirley Finn",
+      "source": [
+        "Crime Stoppers WA",
+        "https://www.crimestopperswa.com.au/open-cases/shirley-finn/"
       ]
     },
     {
