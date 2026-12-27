@@ -15578,3 +15578,692 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+Object.assign(inboxPlaces, {
+  "pl-radkowice-rzepinek-2026-city": {
+    "country": "PL",
+    "region": "PL-26",
+    "name": {
+      "pl": "Radkowice-Kolonia (orientacyjnie)",
+      "en": "Radkowice-Kolonia (approx.)"
+    },
+    "center": [
+      50.98027,
+      21.02639
+    ]
+  },
+  "pl-zyrardow-ranny-2026-city": {
+    "country": "PL",
+    "region": "PL-14",
+    "name": {
+      "pl": "Żyrardów (orientacyjnie)",
+      "en": "Żyrardów (approx.)"
+    },
+    "center": [
+      52.05,
+      20.445
+    ]
+  },
+  "nz-auckland-airport-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland Airport (orientacyjnie)",
+      "en": "Auckland Airport (approx.)"
+    },
+    "center": [
+      -37.006,
+      174.792
+    ]
+  },
+  "nz-mission-bay-gel-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland, Mission Bay (orientacyjnie)",
+      "en": "Auckland, Mission Bay (approx.)"
+    },
+    "center": [
+      -36.848,
+      174.832
+    ]
+  },
+  "nz-fairfield-burglary-2026-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Hamilton, Fairfield (orientacyjnie)",
+      "en": "Hamilton, Fairfield (approx.)"
+    },
+    "center": [
+      -37.766,
+      175.28
+    ]
+  },
+  "gb-mason-young-2026-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Coatbridge (orientacyjnie)",
+      "en": "Coatbridge (approx.)"
+    },
+    "center": [
+      55.86,
+      -4.025
+    ]
+  },
+  "gb-darren-birt-2002-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Glasgow, Barlanark (orientacyjnie)",
+      "en": "Glasgow, Barlanark (approx.)"
+    },
+    "center": [
+      55.856,
+      -4.13
+    ]
+  },
+  "pk-benazir-bhutto-2007-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Rawalpindi, Liaquat Bagh (orientacyjnie)",
+      "en": "Rawalpindi, Liaquat Bagh (approx.)"
+    },
+    "center": [
+      33.606,
+      73.065
+    ]
+  },
+  "ht-amady-louis-saint-2022-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Pétion-Ville, Laboule 12 (orientacyjnie)",
+      "en": "Pétion-Ville, Laboule 12 (approx.)"
+    },
+    "center": [
+      18.49,
+      -72.31
+    ]
+  },
+  "ht-nehemie-joseph-2019-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Mirebalais (orientacyjnie)",
+      "en": "Mirebalais (approx.)"
+    },
+    "center": [
+      18.836,
+      -72.104
+    ]
+  },
+  "ht-jacques-roche-2005-city": {
+    "country": "HT",
+    "name": {
+      "pl": "Port-au-Prince, Nazon (orientacyjnie)",
+      "en": "Port-au-Prince, Nazon (approx.)"
+    },
+    "center": [
+      18.55,
+      -72.32
+    ]
+  },
+  "gt-jorge-merida-perez-2008-city": {
+    "country": "GT",
+    "name": {
+      "pl": "Coatepeque (orientacyjnie)",
+      "en": "Coatepeque (approx.)"
+    },
+    "center": [
+      14.704,
+      -91.864
+    ]
+  },
+  "py-alexander-alvarez-2023-city": {
+    "country": "PY",
+    "name": {
+      "pl": "Pedro Juan Caballero (orientacyjnie)",
+      "en": "Pedro Juan Caballero (approx.)"
+    },
+    "center": [
+      -22.547,
+      -55.735
+    ]
+  },
+  "py-lourenco-veras-2020-city": {
+    "country": "PY",
+    "name": {
+      "pl": "Pedro Juan Caballero (orientacyjnie)",
+      "en": "Pedro Juan Caballero (approx.)"
+    },
+    "center": [
+      -22.547,
+      -55.735
+    ]
+  },
+  "br-servian-coronel-2015-city": {
+    "country": "BR",
+    "name": {
+      "pl": "Ponta Porã (orientacyjnie)",
+      "en": "Ponta Porã (approx.)"
+    },
+    "center": [
+      -22.536,
+      -55.726
+    ]
+  },
+  "hn-edwin-andino-2022-city": {
+    "country": "HN",
+    "name": {
+      "pl": "Comayagüela (orientacyjnie)",
+      "en": "Comayagüela (approx.)"
+    },
+    "center": [
+      14.09,
+      -87.218
+    ]
+  },
+  "sl-ibrahim-foday-2011-city": {
+    "country": "SL",
+    "name": {
+      "pl": "Grafton, okolice Kossoh (orientacyjnie)",
+      "en": "Grafton, okolice Kossoh (approx.)"
+    },
+    "center": [
+      8.39,
+      -13.13
+    ]
+  },
+  "sl-ibrahim-samura-2018-city": {
+    "country": "SL",
+    "name": {
+      "pl": "Freetown, Lumley (orientacyjnie)",
+      "en": "Freetown, Lumley (approx.)"
+    },
+    "center": [
+      8.466,
+      -13.284
+    ]
+  },
+  "tj-viktor-nikulin-1996-city": {
+    "country": "TJ",
+    "name": {
+      "pl": "Duszanbe (orientacyjnie)",
+      "en": "Duszanbe (approx.)"
+    },
+    "center": [
+      38.57,
+      68.78
+    ]
+  },
+  "ls-ralikonelo-joki-2023-city": {
+    "country": "LS",
+    "name": {
+      "pl": "Maseru (orientacyjnie)",
+      "en": "Maseru (approx.)"
+    },
+    "center": [
+      -29.315,
+      27.486
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pl-radkowice-rzepinek-2026",
+    "place": "pl-radkowice-rzepinek-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "justice",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Pościg za motocyklistą w gminie Pawłów",
+        "summary": "25 grudnia 2026 r. w Radkowicach-Kolonii policjanci próbowali zatrzymać motocykl do kontroli. Według policji podczas ucieczki dwukrotnie doszło do kolizji z radiowozem. 21-latka zatrzymano w Rzepinku."
+      },
+      "en": {
+        "title": "Motorcycle pursuit in Pawłów",
+        "summary": "On 25 December 2026 police tried to stop a motorcyclist in Radkowice-Kolonia. Officers reported two collisions with a police car before detaining a 21-year-old in Rzepinek."
+      }
+    },
+    "source": [
+      "Policja Świętokrzyska",
+      "https://swietokrzyska.policja.gov.pl/kie/dzialania-policji/aktualnosci/87814%2CNie-zatrzymal-sie-do-kontroli-21-latek-drogo-zaplacil-za-ucieczke-przed-policjan.html"
+    ]
+  },
+  {
+    "id": "pl-zyrardow-ranny-2026",
+    "place": "pl-zyrardow-ranny-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Ranny 40-latek w Żyrardowie",
+        "summary": "W nocy z 18 na 19 grudnia 2026 r. do szpitala trafił mężczyzna z raną kłutą brzucha. Sąd tymczasowo aresztował na trzy miesiące 35-latka podejrzanego o usiłowanie zabójstwa."
+      },
+      "en": {
+        "title": "Stabbing in Żyrardów",
+        "summary": "A man was hospitalised with an abdominal stab wound overnight on 18–19 December 2026. A court remanded a 35-year-old attempted murder suspect for three months."
+      }
+    },
+    "source": [
+      "Policja Mazowiecka",
+      "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/142811%2CZatrzymany-za-usilowanie-zabojstwa-Najblizsze-trzy-miesiace-spedzi-w-areszcie.html"
+    ]
+  },
+  {
+    "id": "nz-auckland-airport-2026",
+    "place": "nz-auckland-airport-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "justice",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Interwencja w samolocie w Auckland",
+        "summary": "27 grudnia 2026 r. po zgłoszeniu linii lotniczej policja zatrzymała jedną osobę na pokładzie samolotu krajowego. Ponowna kontrola nie ujawniła niebezpiecznych przedmiotów. Policja zapowiedziała zarzuty dotyczące przepisów lotniczych."
+      },
+      "en": {
+        "title": "Police board a plane in Auckland",
+        "summary": "Police detained one person on a domestic aircraft after an airline alert on 27 December 2026. No items of concern were found. Police said civil aviation charges would follow."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/arrest-made-airport-safety-threat"
+    ]
+  },
+  {
+    "id": "nz-mission-bay-gel-2026",
+    "place": "nz-mission-bay-gel-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Zgłoszenia o ostrzelaniu przechodniów w Auckland",
+        "summary": "27 grudnia 2026 r. policja odebrała zgłoszenia z St Johns Road i okolic Mission Bay. W samochodzie znaleziono wyrzutnię żelowych kulek. Zatrzymano dwóch mężczyzn w wieku 26 i 30 lat."
+      },
+      "en": {
+        "title": "Gel projectile reports in Auckland",
+        "summary": "On 27 December 2026 police received reports from St Johns Road and Mission Bay, recovered a gel blaster from a car and arrested two men aged 26 and 30."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/two-arrested-after-gel-blaster-incidents?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "nz-fairfield-burglary-2026",
+    "place": "nz-fairfield-burglary-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "77-latka ranna podczas włamania w Fairfield",
+        "summary": "22 grudnia 2026 r. w dzielnicy Fairfield w Hamilton podczas włamania ucierpiała 77-letnia kobieta. Pięć dni później policja poinformowała o zatrzymaniu 22-latka."
+      },
+      "en": {
+        "title": "Woman injured during Fairfield burglary",
+        "summary": "A 77-year-old woman was injured in a burglary in Fairfield, Hamilton, on 22 December 2026. Five days later police announced the arrest of a 22-year-old man."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/man-arrested-following-aggravated-burglary-fairfield?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "gb-mason-young-2026",
+    "place": "gb-mason-young-2026-city",
+    "years": [
+      2026
+    ],
+    "category": "violence",
+    "status": "ongoing",
+    "text": {
+      "pl": {
+        "title": "Śmierć Masona Younga",
+        "summary": "17 grudnia 2026 r. w domu przy Broughton Place znaleziono ciężko rannego 26-latka. Zmarł w szpitalu. Szkocka policja poinformowała o postawieniu zarzutów dwóm mężczyznom w związku z jego śmiercią."
+      },
+      "en": {
+        "title": "Death of Mason Young",
+        "summary": "On 17 December 2026 a seriously injured 26-year-old was found at a Broughton Place property. He died in hospital. Police reported charges against two men in connection with his death."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2026/december/men-charged-in-connection-with-the-death-of-a-man-in-coatbridge/"
+    ]
+  },
+  {
+    "id": "gb-darren-birt-2002",
+    "place": "gb-darren-birt-2002-city",
+    "years": [
+      2002,
+      2026
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Darrena Birta w Glasgow",
+        "summary": "W sierpniu 2002 r. po bójce w Barlanark znaleziono ciężko rannego Darrena Birta. W grudniu 2026 r. sąd w Glasgow skazał Alana Colvana za zabójstwo na dożywocie z minimum 18 lat więzienia."
+      },
+      "en": {
+        "title": "Murder of Darren Birt",
+        "summary": "Darren Birt was found badly injured after an altercation in Barlanark in August 2002. In December 2026 Alan Colvan was sentenced to life with a minimum term of 18 years for murder."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-sentenced-to-life-imprisonment-for-the-murder-of-darren-birt-in-barlanark-in-2002/"
+    ]
+  },
+  {
+    "id": "pk-benazir-bhutto-2007",
+    "place": "pk-benazir-bhutto-2007-city",
+    "years": [
+      2007
+    ],
+    "category": "terrorism",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zamach na Benazir Bhutto",
+        "summary": "27 grudnia 2007 r. Benazir Bhutto opuszczała wiec wyborczy w Rawalpindi, gdy obok jej samochodu eksplodował ładunek. Zginęły była premier Pakistanu i 24 inne osoby. Komisja ONZ ustaliła, że policja zmyła wodą miejsce zamachu i nie zabezpieczyła dowodów, co nieodwracalnie zaszkodziło śledztwu."
+      },
+      "en": {
+        "title": "Assassination of Benazir Bhutto",
+        "summary": "On 27 December 2007 a bomb exploded beside Benazir Bhutto’s car as she left a rally in Rawalpindi. The former Pakistani prime minister and 24 others died. A UN inquiry found that police irreparably harmed the investigation by washing down the scene and failing to preserve evidence."
+      }
+    },
+    "source": [
+      "ONZ",
+      "https://digitallibrary.un.org/record/681517/files/S_2010_191-EN.pdf"
+    ]
+  },
+  {
+    "id": "ht-amady-louis-saint-2022",
+    "place": "ht-amady-louis-saint-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć dwóch reporterów w Laboule 12",
+        "summary": "6 stycznia 2022 r. John Wesley Amady i Wilguens Louis-Saint zbierali materiał o bezpieczeństwie w rejonie spornym między gangami. Obaj zostali zastrzeleni. Trzeci dziennikarz ocalał."
+      },
+      "en": {
+        "title": "Two reporters killed in Laboule 12",
+        "summary": "On 6 January 2022 John Wesley Amady and Wilguens Louis-Saint were shot dead while covering insecurity in an area contested by gangs. A third journalist escaped."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/john-wesley-amady/?noamp=mobile"
+    ]
+  },
+  {
+    "id": "ht-nehemie-joseph-2019",
+    "place": "ht-nehemie-joseph-2019-city",
+    "years": [
+      2019
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo reportera Néhémie Josepha",
+        "summary": "10 października 2019 r. w dzielnicy Bayas znaleziono ciało reportera Radio Panic FM i Radio Méga w bagażniku jego samochodu. Dziennikarz miał rany postrzałowe."
+      },
+      "en": {
+        "title": "Killing of Néhémie Joseph",
+        "summary": "On 10 October 2019 the radio reporter was found shot dead in the boot of his car in the Bayas area of Mirebalais."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/nehemie-joseph/"
+    ]
+  },
+  {
+    "id": "ht-jacques-roche-2005",
+    "place": "ht-jacques-roche-2005-city",
+    "years": [
+      2005
+    ],
+    "category": "kidnapping",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Porwanie Jacques’a Roche’a",
+        "summary": "W lipcu 2005 r. porywacze wyciągnęli redaktora dziennika „Le Matin” z samochodu w Nazon i zażądali okupu. 14 lipca w stolicy Haiti znaleziono jego ciało."
+      },
+      "en": {
+        "title": "Kidnapping of Jacques Roche",
+        "summary": "In July 2005 kidnappers took the Le Matin editor from his car in Nazon and demanded a ransom. His body was found on 14 July in Port-au-Prince."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2005/07/cpj-mourns-the-death-of-jacques-roche/?noamp=mobile"
+    ]
+  },
+  {
+    "id": "gt-jorge-merida-perez-2008",
+    "place": "gt-jorge-merida-perez-2008-city",
+    "years": [
+      2008
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo korespondenta „Prensa Libre”",
+        "summary": "W maju 2008 r. Jorge Mérida Pérez pracował przy komputerze w swoim domu w Coatepeque. Napastnik wtargnął do środka i zastrzelił dziennikarza."
+      },
+      "en": {
+        "title": "Prensa Libre correspondent killed",
+        "summary": "In May 2008 Jorge Mérida Pérez was working at his computer when an attacker entered his home in Coatepeque and shot him dead."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2008/05/cpj-condemns-murder-of-guatemalan-journalist/?noamp=mobile"
+    ]
+  },
+  {
+    "id": "py-alexander-alvarez-2023",
+    "place": "py-alexander-alvarez-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć Alexandra Álvareza na skrzyżowaniu",
+        "summary": "14 lutego 2023 r. dziennikarz Alexander Álvarez czekał w samochodzie na zmianę świateł w Pedro Juan Caballero. Został śmiertelnie postrzelony przez osobę na motocyklu."
+      },
+      "en": {
+        "title": "Alexander Álvarez shot at traffic lights",
+        "summary": "On 14 February 2023 a motorcycle gunman fatally shot journalist Alexander Álvarez as he waited in his car at a red light in Pedro Juan Caballero."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2023/02/journalist-alexander-alvarez-shot-and-killed-in-paraguay/"
+    ]
+  },
+  {
+    "id": "py-lourenco-veras-2020",
+    "place": "py-lourenco-veras-2020-city",
+    "years": [
+      2020
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Lourenço „Léo” Verasa",
+        "summary": "12 lutego 2020 r. dwaj zamaskowani napastnicy zastrzelili w domu brazylijskiego dziennikarza Lourenço Verasa. Prowadził portal Porã News opisujący przestępczość na pograniczu."
+      },
+      "en": {
+        "title": "Killing of Lourenço “Léo” Veras",
+        "summary": "On 12 February 2020 two masked attackers shot Brazilian journalist Lourenço Veras dead at home. He ran Porã News, a website covering crime along the border."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/lourenco-veras/"
+    ]
+  },
+  {
+    "id": "br-servian-coronel-2015",
+    "place": "br-servian-coronel-2015-city",
+    "years": [
+      2015
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Paragwajski radiowiec zastrzelony w Brazylii",
+        "summary": "W marcu 2015 r. w Ponta Porã po brazylijskiej stronie granicy z Paragwajem zastrzelono dziennikarza radiowego Gerarda Ceferina Serviana Coronela."
+      },
+      "en": {
+        "title": "Paraguayan radio journalist killed in Brazil",
+        "summary": "In March 2015 Gerardo Ceferino Servian Coronel was shot dead in Ponta Porã on the Brazilian side of the border with Paraguay."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/pt/2015/03/jornalista-paraguaio-morto-a-tiros-no-brasil/"
+    ]
+  },
+  {
+    "id": "hn-edwin-andino-2022",
+    "place": "hn-edwin-andino-2022-city",
+    "years": [
+      2022
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Uprowadzenie i śmierć Edwina Andino",
+        "summary": "10 października 2022 r. osoby w policyjnych mundurach uprowadziły z domu dziennikarza Edwina Josué Andino. Niedaleko domu znaleziono jego ciało z ranami postrzałowymi."
+      },
+      "en": {
+        "title": "Abduction and killing of Edwin Andino",
+        "summary": "On 10 October 2022 people wearing police uniforms abducted journalist Edwin Josué Andino. He was found shot dead near his home."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2022/10/honduran-journalist-edwin-josue-andino-shot-killed-in-comayaguela/amp/"
+    ]
+  },
+  {
+    "id": "sl-ibrahim-foday-2011",
+    "place": "sl-ibrahim-foday-2011-city",
+    "years": [
+      2011
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Śmierć Ibrahima Fodaya podczas sporu o ziemię",
+        "summary": "W czerwcu 2011 r. w czasie starć mieszkańców Grafton i Kossoh napastnicy pobili i ugodzili nożem reportera „The Exclusive”. Ibrahim Foday zginął, gdy dokumentował zajścia."
+      },
+      "en": {
+        "title": "Ibrahim Foday killed during a land dispute",
+        "summary": "In June 2011 attackers beat and stabbed The Exclusive reporter Ibrahim Foday as he photographed clashes between residents of Grafton and Kossoh."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2011/06/sierra-leone-journalist-murdered-suspects-in-custo/"
+    ]
+  },
+  {
+    "id": "sl-ibrahim-samura-2018",
+    "place": "sl-ibrahim-samura-2018-city",
+    "years": [
+      2018
+    ],
+    "category": "violence",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Pobicie Ibrahima Samury we Freetown",
+        "summary": "31 marca 2018 r. podczas relacjonowania wyborów w Lumley pobito redaktora Ibrahima Samurę. Zmarł 6 czerwca. CPJ opisał możliwy związek między pobiciem a śmiercią dziennikarza."
+      },
+      "en": {
+        "title": "Attack on Ibrahim Samura",
+        "summary": "Ibrahim Samura was beaten while covering elections in Lumley on 31 March 2018. He died on 6 June. CPJ reported a possible link between the assault and his death."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/ibrahim-samura/"
+    ]
+  },
+  {
+    "id": "tj-viktor-nikulin-1996",
+    "place": "tj-viktor-nikulin-1996-city",
+    "years": [
+      1996,
+      2003
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Wiktora Nikulina w Duszanbe",
+        "summary": "W marcu 1996 r. przed biurem telewizji ORT zastrzelono korespondenta Wiktora Nikulina. W 2003 r. Sąd Najwyższy Tadżykistanu wydał wyroki skazujące w sprawie śmierci Nikulina i Muhiddina Olimpura."
+      },
+      "en": {
+        "title": "Murder of Viktor Nikulin",
+        "summary": "ORT correspondent Viktor Nikulin was shot dead outside the broadcaster’s office in March 1996. In 2003 Tajikistan’s Supreme Court handed down convictions in the killings of Nikulin and Muhiddin Olimpur."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2003/07/suspects-convicted-of-murdering-two-journalists-du/"
+    ]
+  },
+  {
+    "id": "ls-ralikonelo-joki-2023",
+    "place": "ls-ralikonelo-joki-2023-city",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "unconfirmed",
+    "text": {
+      "pl": {
+        "title": "Zabójstwo radiowca po audycji w Maseru",
+        "summary": "14 maja 2023 r. Ralikonelo Joki, znany słuchaczom jako Leqhashasha, został zastrzelony po wyjściu z rozgłośni radiowej w stolicy Lesotho."
+      },
+      "en": {
+        "title": "Radio presenter killed after his show",
+        "summary": "On 14 May 2023 Ralikonelo Joki, known to listeners as Leqhashasha, was shot dead as he left a radio station in Maseru."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/2023/05/lesotho-journalist-ralikonelo-joki-killed-after-radio-show/"
+    ]
+  }
+]);
