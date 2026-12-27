@@ -1,5 +1,5 @@
 {
-  "count": 2083,
+  "count": 2088,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7228,6 +7228,19 @@
       ]
     },
     {
+      "id": "gb-charlene-downes-2003",
+      "place": "gb-charlene-downes-2003-city",
+      "country": "GB",
+      "years": [
+        2003
+      ],
+      "title": "Zaginięcie: Charlene Downes",
+      "source": [
+        "lep.co.uk",
+        "https://www.lep.co.uk/news/crime/police-offer-ps100k-reward-23-years-after-blackpool-teen-charlene-downes-disappearance-9323405"
+      ]
+    },
+    {
       "id": "gb-claudia-lawrence-york-2009",
       "place": "gb-claudia-lawrence-york-2009-city",
       "country": "GB",
@@ -7378,6 +7391,19 @@
       ]
     },
     {
+      "id": "gb-genette-tate-1978",
+      "place": "gb-genette-tate-1978-city",
+      "country": "GB",
+      "years": [
+        1978
+      ],
+      "title": "Zaginięcie: Genette Tate",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/theguardian/1978/aug/22/fromthearchive"
+      ]
+    },
+    {
       "id": "gb-goya-bunton-1961",
       "place": "gb-goya-bunton-1961-city",
       "country": "GB",
@@ -7442,6 +7468,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2005/sep/17/ukcrime.audreygillan"
+      ]
+    },
+    {
+      "id": "gb-helen-mccourt-1988",
+      "place": "gb-helen-mccourt-1988-city",
+      "country": "GB",
+      "years": [
+        1988
+      ],
+      "title": "Sprawa: Helen McCourt",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2019/mar/09/ian-simms-temporary-release-helen-mccourt"
       ]
     },
     {
@@ -7522,6 +7561,19 @@
       "source": [
         "GOV.UK",
         "https://www.gov.uk/government/news/wildlife-criminal-jailed-for-rare-bird-eggs-importation-attempt"
+      ]
+    },
+    {
+      "id": "gb-jill-dando-1999",
+      "place": "gb-jill-dando-1999-city",
+      "country": "GB",
+      "years": [
+        1999
+      ],
+      "title": "Sprawa: Jill Dando",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/aug/01/jilldando.ukcrime1"
       ]
     },
     {
@@ -7948,6 +8000,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+      ]
+    },
+    {
+      "id": "gb-suzy-lamplugh-1986",
+      "place": "gb-suzy-lamplugh-1986-city",
+      "country": "GB",
+      "years": [
+        1986
+      ],
+      "title": "Zaginięcie: Suzy Lamplugh",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2010/aug/10/timeline-suzy-lamplugh"
       ]
     },
     {

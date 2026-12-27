@@ -19743,3 +19743,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-helen-mccourt-1988-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Billinge (orientacyjnie)",
+      "en": "Billinge (approximate)"
+    },
+    "center": [
+      53.5,
+      -2.71
+    ]
+  },
+  "gb-jill-dando-1999-city": {
+    "country": "GB",
+    "name": {
+      "pl": "London (orientacyjnie)",
+      "en": "London (approximate)"
+    },
+    "center": [
+      51.51,
+      -0.13
+    ]
+  },
+  "gb-suzy-lamplugh-1986-city": {
+    "country": "GB",
+    "name": {
+      "pl": "London (orientacyjnie)",
+      "en": "London (approximate)"
+    },
+    "center": [
+      51.51,
+      -0.13
+    ]
+  },
+  "gb-genette-tate-1978-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Aylesbeare (orientacyjnie)",
+      "en": "Aylesbeare (approximate)"
+    },
+    "center": [
+      50.71,
+      -3.36
+    ]
+  },
+  "gb-charlene-downes-2003-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Blackpool (orientacyjnie)",
+      "en": "Blackpool (approximate)"
+    },
+    "center": [
+      53.82,
+      -3.05
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-helen-mccourt-1988",
+    "place": "gb-helen-mccourt-1988-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1988
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Helen McCourt",
+        "summary": "Sprawa śmierci: Helen McCourt. Zdarzenia z 1988 r. są związane z miejscowością Billinge. W 1989 r. zapadł wyrok skazujący za zabójstwo: Ian Simms."
+      },
+      "en": {
+        "title": "Case: Helen McCourt",
+        "summary": "The death of Helen McCourt in 1988 is linked to Billinge. A murder conviction followed in 1989: Ian Simms."
+      },
+      "de": {
+        "title": "Fall: Helen McCourt",
+        "summary": "Der Todesfall Helen McCourt aus dem Jahr 1988 steht mit Billinge in Verbindung. Im Jahr 1989 folgte eine Verurteilung wegen Mordes: Ian Simms."
+      },
+      "es": {
+        "title": "Caso: Helen McCourt",
+        "summary": "La muerte de Helen McCourt en 1988 está vinculada a Billinge. En 1989 se dictó una condena por asesinato: Ian Simms."
+      },
+      "it": {
+        "title": "Caso: Helen McCourt",
+        "summary": "La morte di Helen McCourt nel 1988 è legata a Billinge. Nel 1989 è stata pronunciata una condanna per omicidio: Ian Simms."
+      },
+      "ja": {
+        "title": "事件: Helen McCourt",
+        "summary": "1988年のHelen McCourtの死亡事件はBillingeに関連している。 1989年、Ian Simmsに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Helen McCourt",
+        "summary": "Гибель Helen McCourt в 1988 году связана с местностью Billinge. В 1989 году был вынесен обвинительный приговор за убийство: Ian Simms."
+      },
+      "uk": {
+        "title": "Справа: Helen McCourt",
+        "summary": "Загибель Helen McCourt у 1988 році пов'язана з місцевістю Billinge. У 1989 році винесено обвинувальний вирок за вбивство: Ian Simms."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2019/mar/09/ian-simms-temporary-release-helen-mccourt"
+    ],
+    "statusSource": [
+      "tgchambers.com",
+      "https://tgchambers.com/wp-content/uploads/2020/09/Mary-McCourt-judgment-1.9.20.pdf#page=2"
+    ]
+  },
+  {
+    "id": "gb-jill-dando-1999",
+    "place": "gb-jill-dando-1999-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1999
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Jill Dando",
+        "summary": "Sprawa śmierci: Jill Dando. Zdarzenia z 1999 r. są związane z miejscowością London. W 2008 r. Barry George został uniewinniony; sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Case: Jill Dando",
+        "summary": "The death of Jill Dando in 1999 is linked to London. Barry George was acquitted in 2008; the case remains unsolved."
+      },
+      "de": {
+        "title": "Fall: Jill Dando",
+        "summary": "Der Todesfall Jill Dando aus dem Jahr 1999 steht mit London in Verbindung. Barry George wurde 2008 freigesprochen; der Fall bleibt ungeklärt."
+      },
+      "es": {
+        "title": "Caso: Jill Dando",
+        "summary": "La muerte de Jill Dando en 1999 está vinculada a London. Barry George fue absuelto en 2008; el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Caso: Jill Dando",
+        "summary": "La morte di Jill Dando nel 1999 è legata a London. Barry George è stato assolto nel 2008; il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "事件: Jill Dando",
+        "summary": "1999年のJill Dandoの死亡事件はLondonに関連している。 Barry Georgeは2008年に無罪となった。事件は未解決である。"
+      },
+      "ru": {
+        "title": "Дело: Jill Dando",
+        "summary": "Гибель Jill Dando в 1999 году связана с местностью London. Barry George был оправдан в 2008 году; дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Справа: Jill Dando",
+        "summary": "Загибель Jill Dando у 1999 році пов'язана з місцевістю London. Barry George виправдано у 2008 році; справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk/2008/aug/01/jilldando.ukcrime1"
+    ],
+    "statusSource": [
+      "itv.com",
+      "https://www.itv.com/news/westcountry/2024-04-26/jill-dando-tv-presenters-murder-remains-unsolved-25-years-after-killing"
+    ]
+  },
+  {
+    "id": "gb-suzy-lamplugh-1986",
+    "place": "gb-suzy-lamplugh-1986-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1986
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Suzy Lamplugh",
+        "summary": "Zaginięcie: Suzy Lamplugh. Sprawa z 1986 r. jest związana z miejscowością London. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Suzy Lamplugh",
+        "summary": "The disappearance of Suzy Lamplugh in 1986 is linked to London. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Suzy Lamplugh",
+        "summary": "Das Verschwinden von Suzy Lamplugh im Jahr 1986 steht mit London in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Suzy Lamplugh",
+        "summary": "La desaparición de Suzy Lamplugh en 1986 está vinculada a London. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Suzy Lamplugh",
+        "summary": "La scomparsa di Suzy Lamplugh nel 1986 è legata a London. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Suzy Lamplugh",
+        "summary": "1986年のSuzy Lamplughの失踪事件はLondonに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Suzy Lamplugh",
+        "summary": "Исчезновение Suzy Lamplugh в 1986 году связано с местностью London. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Suzy Lamplugh",
+        "summary": "Зникнення Suzy Lamplugh у 1986 році пов'язане з місцевістю London. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk/2010/aug/10/timeline-suzy-lamplugh"
+    ],
+    "statusSource": [
+      "news.sky.com",
+      "https://news.sky.com/story/suzy-lamplugh-who-is-she-and-what-happened-to-her-11539790"
+    ]
+  },
+  {
+    "id": "gb-genette-tate-1978",
+    "place": "gb-genette-tate-1978-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1978
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Genette Tate",
+        "summary": "Zaginięcie: Genette Tate. Sprawa z 1978 r. jest związana z miejscowością Aylesbeare. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Genette Tate",
+        "summary": "The disappearance of Genette Tate in 1978 is linked to Aylesbeare. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Genette Tate",
+        "summary": "Das Verschwinden von Genette Tate im Jahr 1978 steht mit Aylesbeare in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Genette Tate",
+        "summary": "La desaparición de Genette Tate en 1978 está vinculada a Aylesbeare. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Genette Tate",
+        "summary": "La scomparsa di Genette Tate nel 1978 è legata a Aylesbeare. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Genette Tate",
+        "summary": "1978年のGenette Tateの失踪事件はAylesbeareに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Genette Tate",
+        "summary": "Исчезновение Genette Tate в 1978 году связано с местностью Aylesbeare. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Genette Tate",
+        "summary": "Зникнення Genette Tate у 1978 році пов'язане з місцевістю Aylesbeare. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/theguardian/1978/aug/22/fromthearchive"
+    ],
+    "statusSource": [
+      "itv.com",
+      "https://www.itv.com/news/westcountry/update/2013-08-19/35-years-since-devon-schoolgirls-disappearance"
+    ]
+  },
+  {
+    "id": "gb-charlene-downes-2003",
+    "place": "gb-charlene-downes-2003-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2003
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Charlene Downes",
+        "summary": "Zaginięcie: Charlene Downes. Sprawa z 2003 r. jest związana z miejscowością Blackpool. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Charlene Downes",
+        "summary": "The disappearance of Charlene Downes in 2003 is linked to Blackpool. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Charlene Downes",
+        "summary": "Das Verschwinden von Charlene Downes im Jahr 2003 steht mit Blackpool in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Charlene Downes",
+        "summary": "La desaparición de Charlene Downes en 2003 está vinculada a Blackpool. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Charlene Downes",
+        "summary": "La scomparsa di Charlene Downes nel 2003 è legata a Blackpool. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Charlene Downes",
+        "summary": "2003年のCharlene Downesの失踪事件はBlackpoolに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Charlene Downes",
+        "summary": "Исчезновение Charlene Downes в 2003 году связано с местностью Blackpool. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Charlene Downes",
+        "summary": "Зникнення Charlene Downes у 2003 році пов'язане з місцевістю Blackpool. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "lep.co.uk",
+      "https://www.lep.co.uk/news/crime/police-offer-ps100k-reward-23-years-after-blackpool-teen-charlene-downes-disappearance-9323405"
+    ],
+    "statusSource": [
+      "itv.com",
+      "https://www.itv.com/news/granada/2023-10-31/what-do-we-know-about-the-unsolved-disappearance-of-charlene-downes"
+    ]
+  }
+]);
