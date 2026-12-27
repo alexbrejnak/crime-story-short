@@ -25,6 +25,7 @@ jobs:
   queue:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,17 +40,39 @@ jobs:
         env:
           BATCH: ${{ inputs.batch || 5 }}
         run: node scripts/map-case-queue.mjs "$BATCH"
-      - name: Publish batch and rebuild index
+      - name: Publish approved batches and rebuild index
         if: steps.ready.outputs.ready == 'true' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish))
         env:
           BATCH: ${{ inputs.batch || 5 }}
+          TRIGGER: ${{ github.event_name }}
         run: |
-          node scripts/map-case-queue.mjs "$BATCH" --apply
-          node scripts/map-case-index.mjs
-          node scripts/map-case-lookup.mjs
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add scripts/map-case-queue.json docs/mapa/cases-inbox.mjs docs/mapa/data.mjs docs/mapa/case-index.json docs/mapa/case-lookup
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'chore(map): publish editorially approved cases'
-          git push origin HEAD:main
+          for cycle in $(seq 1 30); do
+            git pull --ff-only origin main
+            if ! node -e 'const q = require("./scripts/map-case-queue.json"); if (!Array.isArray(q)) throw Error("Invalid queue"); process.exit(q.some(x => x?.approved === true) ? 0 : 1);'; then
+              echo "No approved cases remain."
+              break
+            fi
+            echo "Publishing cycle $cycle"
+            node scripts/map-case-queue.mjs "$BATCH"
+            node scripts/map-case-queue.mjs "$BATCH" --apply
+            node scripts/map-case-index.mjs
+            node scripts/map-case-lookup.mjs
+            git add scripts/map-case-queue.json docs/mapa/cases-inbox.mjs docs/mapa/data.mjs docs/mapa/case-index.json docs/mapa/case-lookup
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'chore(map): publish editorially approved cases'
+            git push origin HEAD:main
+            if [ "$TRIGGER" != "push" ]; then break; fi
+            if ! node -e 'const q = require("./scripts/map-case-queue.json"); process.exit(q.some(x => x?.approved === true) ? 0 : 1);'; then
+              echo "All approved cases published."
+              break
+            fi
+            if [ "$cycle" -eq 30 ]; then
+              echo "Batch limit reached; remaining entries stay in the queue."
+              break
+            fi
+            echo "Waiting 10 minutes before the next cycle."
+            sleep 600
+          done
