@@ -1,5 +1,5 @@
 {
-  "count": 2004,
+  "count": 2008,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2574,6 +2574,19 @@
       ]
     },
     {
+      "id": "ca-calgary-daniel-boysis-1996",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        1996
+      ],
+      "title": "Sprawa: Daniel Boysis",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/charges-laid-in-1996-homicide/"
+      ]
+    },
+    {
       "id": "ca-calgary-essembieng-2026",
       "place": "ca-calgary-approx",
       "country": "CA",
@@ -2587,6 +2600,19 @@
       ]
     },
     {
+      "id": "ca-calgary-james-schleppe-1991",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        1991
+      ],
+      "title": "Sprawa: James Schleppe",
+      "source": [
+        "Calgary Crime Stoppers",
+        "https://calgarycrimestoppers.org/wp-content/uploads/2017/01/css-35-anniversary-magazine-2017.pdf#page=49"
+      ]
+    },
+    {
       "id": "ca-calgary-mainland-2023",
       "place": "ca-calgary-approx",
       "country": "CA",
@@ -2597,6 +2623,32 @@
       "source": [
         "Calgary Police Service",
         "https://newsroom.calgary.ca/disappearance-of-man-in-2023-believed-to-be-a-homicide/"
+      ]
+    },
+    {
+      "id": "ca-calgary-nader-nilianbousheri-2007",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        2007
+      ],
+      "title": "Sprawa: Nader Nilianbousheri",
+      "source": [
+        "Calgary Police Service",
+        "https://newsroom.calgary.ca/police-make-arrests-in-cold-case-homicide/"
+      ]
+    },
+    {
+      "id": "ca-calgary-norma-jean-muirhead-2021",
+      "place": "ca-calgary-approx",
+      "country": "CA",
+      "years": [
+        2021
+      ],
+      "title": "Sprawa: Norma-Jean Muirhead",
+      "source": [
+        "CityNews",
+        "https://calgary.citynews.ca/2024/12/14/calgary-2021-cold-case-victim-searching-answers/"
       ]
     },
     {
