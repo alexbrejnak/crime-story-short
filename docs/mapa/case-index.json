@@ -1,5 +1,5 @@
 {
-  "count": 2008,
+  "count": 2028,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -2374,6 +2374,19 @@
       "source": [
         "Memória Globo – przebieg kradzieży i wyroki",
         "https://memoriaglobo.globo.com/jornalismo/jornalismo-e-telejornais/linha-direta-justica/noticia/o-roubo-da-taca-jules-rimet.ghtml"
+      ]
+    },
+    {
+      "id": "br-servian-coronel-2015",
+      "place": "br-servian-coronel-2015-city",
+      "country": "BR",
+      "years": [
+        2015
+      ],
+      "title": "Paragwajski radiowiec zastrzelony w Brazylii",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/pt/2015/03/jornalista-paraguaio-morto-a-tiros-no-brasil/"
       ]
     },
     {
@@ -6931,6 +6944,20 @@
       ]
     },
     {
+      "id": "gb-darren-birt-2002",
+      "place": "gb-darren-birt-2002-city",
+      "country": "GB",
+      "years": [
+        2002,
+        2026
+      ],
+      "title": "Zabójstwo Darrena Birta w Glasgow",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-sentenced-to-life-imprisonment-for-the-murder-of-darren-birt-in-barlanark-in-2002/"
+      ]
+    },
+    {
       "id": "gb-elaine-doyle-john-docherty-1986",
       "place": "gb-elaine-doyle-john-docherty-1986-city",
       "country": "GB",
@@ -7263,6 +7290,19 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/martin-ohagan/"
+      ]
+    },
+    {
+      "id": "gb-mason-young-2026",
+      "place": "gb-mason-young-2026-city",
+      "country": "GB",
+      "years": [
+        2026
+      ],
+      "title": "Śmierć Masona Younga",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2026/december/men-charged-in-connection-with-the-death-of-a-man-in-coatbridge/"
       ]
     },
     {
@@ -8137,6 +8177,19 @@
       ]
     },
     {
+      "id": "gt-jorge-merida-perez-2008",
+      "place": "gt-jorge-merida-perez-2008-city",
+      "country": "GT",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwo korespondenta „Prensa Libre”",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2008/05/cpj-condemns-murder-of-guatemalan-journalist/?noamp=mobile"
+      ]
+    },
+    {
       "id": "gt-romeo-ramos-cruz-2022",
       "place": "gt-romeo-ramos-cruz-2022-city",
       "country": "GT",
@@ -8330,6 +8383,19 @@
       ]
     },
     {
+      "id": "hn-edwin-andino-2022",
+      "place": "hn-edwin-andino-2022-city",
+      "country": "HN",
+      "years": [
+        2022
+      ],
+      "title": "Uprowadzenie i śmierć Edwina Andino",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2022/10/honduran-journalist-edwin-josue-andino-shot-killed-in-comayaguela/amp/"
+      ]
+    },
+    {
       "id": "hn-la-esperanza-caceres-2016",
       "place": "hn-la-esperanza",
       "country": "HN",
@@ -8395,6 +8461,19 @@
       ]
     },
     {
+      "id": "ht-amady-louis-saint-2022",
+      "place": "ht-amady-louis-saint-2022-city",
+      "country": "HT",
+      "years": [
+        2022
+      ],
+      "title": "Śmierć dwóch reporterów w Laboule 12",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/john-wesley-amady/?noamp=mobile"
+      ]
+    },
+    {
       "id": "ht-arcahaie-2025",
       "place": "ht-arcahaie",
       "country": "HT",
@@ -8457,6 +8536,19 @@
       "source": [
         "Rada Bezpieczeństwa ONZ – Viv Ansanm",
         "https://main.un.org/securitycouncil/fr/content/viv-ansanm"
+      ]
+    },
+    {
+      "id": "ht-jacques-roche-2005",
+      "place": "ht-jacques-roche-2005-city",
+      "country": "HT",
+      "years": [
+        2005
+      ],
+      "title": "Porwanie Jacques’a Roche’a",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2005/07/cpj-mourns-the-death-of-jacques-roche/?noamp=mobile"
       ]
     },
     {
@@ -8564,6 +8656,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-sdfl/pr/four-defendants-convicted-plot-kill-haitian-president-jovenel-moise"
+      ]
+    },
+    {
+      "id": "ht-nehemie-joseph-2019",
+      "place": "ht-nehemie-joseph-2019-city",
+      "country": "HT",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo reportera Néhémie Josepha",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/nehemie-joseph/"
       ]
     },
     {
@@ -12714,6 +12819,19 @@
       ]
     },
     {
+      "id": "ls-ralikonelo-joki-2023",
+      "place": "ls-ralikonelo-joki-2023-city",
+      "country": "LS",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo radiowca po audycji w Maseru",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2023/05/lesotho-journalist-ralikonelo-joki-killed-after-radio-show/"
+      ]
+    },
+    {
       "id": "lt-kaunas-furmanavicius-2009",
       "place": "lt-kaunas",
       "country": "LT",
@@ -14610,6 +14728,19 @@
       ]
     },
     {
+      "id": "nz-auckland-airport-2026",
+      "place": "nz-auckland-airport-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Interwencja w samolocie w Auckland",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/arrest-made-airport-safety-threat"
+      ]
+    },
+    {
       "id": "nz-auckland-andrew-maaka-1991",
       "place": "nz-auckland",
       "country": "NZ",
@@ -14742,6 +14873,19 @@
       ]
     },
     {
+      "id": "nz-fairfield-burglary-2026",
+      "place": "nz-fairfield-burglary-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "77-latka ranna podczas włamania w Fairfield",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/man-arrested-following-aggravated-burglary-fairfield?cmax=&cmin=&search="
+      ]
+    },
+    {
       "id": "nz-grace-millane-2018",
       "place": "nz-grace-millane-2018-city",
       "country": "NZ",
@@ -14832,6 +14976,19 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/release/tis-season-trouble?cmax=&cmin=&search="
+      ]
+    },
+    {
+      "id": "nz-mission-bay-gel-2026",
+      "place": "nz-mission-bay-gel-2026-city",
+      "country": "NZ",
+      "years": [
+        2026
+      ],
+      "title": "Zgłoszenia o ostrzelaniu przechodniów w Auckland",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/two-arrested-after-gel-blaster-incidents?cmax=&cmin=&search="
       ]
     },
     {
@@ -15925,6 +16082,19 @@
       ]
     },
     {
+      "id": "pk-benazir-bhutto-2007",
+      "place": "pk-benazir-bhutto-2007-city",
+      "country": "PK",
+      "years": [
+        2007
+      ],
+      "title": "Zamach na Benazir Bhutto",
+      "source": [
+        "ONZ",
+        "https://digitallibrary.un.org/record/681517/files/S_2010_191-EN.pdf"
+      ]
+    },
+    {
       "id": "pk-daniel-pearl-2002",
       "place": "pk-daniel-pearl-2002-city",
       "country": "PK",
@@ -16123,6 +16293,19 @@
       ]
     },
     {
+      "id": "pl-radkowice-rzepinek-2026",
+      "place": "pl-radkowice-rzepinek-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Pościg za motocyklistą w gminie Pawłów",
+      "source": [
+        "Policja Świętokrzyska",
+        "https://swietokrzyska.policja.gov.pl/kie/dzialania-policji/aktualnosci/87814%2CNie-zatrzymal-sie-do-kontroli-21-latek-drogo-zaplacil-za-ucieczke-przed-policjan.html"
+      ]
+    },
+    {
       "id": "pl-senden-michal-2024",
       "place": "pl-senden-michal-approx",
       "country": "PL",
@@ -16199,6 +16382,19 @@
       "source": [
         "Polskie Radio 24",
         "https://polskieradio24.pl/polska/przyznal-sie-do-zabojstwa-zony-jest-decyzja-sadu-ws-meza-nauczycielki-z-powidzka"
+      ]
+    },
+    {
+      "id": "pl-zyrardow-ranny-2026",
+      "place": "pl-zyrardow-ranny-2026-city",
+      "country": "PL",
+      "years": [
+        2026
+      ],
+      "title": "Ranny 40-latek w Żyrardowie",
+      "source": [
+        "Policja Mazowiecka",
+        "https://mazowiecka.policja.gov.pl/ra/aktualnosci/aktualnosci/142811%2CZatrzymany-za-usilowanie-zabojstwa-Najblizsze-trzy-miesiace-spedzi-w-areszcie.html"
       ]
     },
     {
@@ -16737,6 +16933,19 @@
       ]
     },
     {
+      "id": "py-alexander-alvarez-2023",
+      "place": "py-alexander-alvarez-2023-city",
+      "country": "PY",
+      "years": [
+        2023
+      ],
+      "title": "Śmierć Alexandra Álvareza na skrzyżowaniu",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2023/02/journalist-alexander-alvarez-shot-and-killed-in-paraguay/"
+      ]
+    },
+    {
       "id": "py-arlan-fick-2014",
       "place": "py-place-arlan-fick-2014",
       "country": "PY",
@@ -16812,6 +17021,19 @@
       "source": [
         "Prokuratura Paragwaju / Ministerio Público",
         "https://www.ministeriopublico.gov.py/archivos/Archivos_pdf/Publicaciones/Informes_de_Gesti%C3%B3n/2014.pdf?time=1562089092227#page=121"
+      ]
+    },
+    {
+      "id": "py-lourenco-veras-2020",
+      "place": "py-lourenco-veras-2020-city",
+      "country": "PY",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo Lourenço „Léo” Verasa",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/lourenco-veras/"
       ]
     },
     {
@@ -19306,6 +19528,32 @@
       ]
     },
     {
+      "id": "sl-ibrahim-foday-2011",
+      "place": "sl-ibrahim-foday-2011-city",
+      "country": "SL",
+      "years": [
+        2011
+      ],
+      "title": "Śmierć Ibrahima Fodaya podczas sporu o ziemię",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2011/06/sierra-leone-journalist-murdered-suspects-in-custo/"
+      ]
+    },
+    {
+      "id": "sl-ibrahim-samura-2018",
+      "place": "sl-ibrahim-samura-2018-city",
+      "country": "SL",
+      "years": [
+        2018
+      ],
+      "title": "Pobicie Ibrahima Samury we Freetown",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/ibrahim-samura/"
+      ]
+    },
+    {
       "id": "sledztwo-w-sprawie-ustawiania-meczow",
       "place": "pl-wroclaw",
       "country": "PL",
@@ -21297,6 +21545,20 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2003/08/cpj-requests-information-on-29-murdered-journalist/amp/"
+      ]
+    },
+    {
+      "id": "tj-viktor-nikulin-1996",
+      "place": "tj-viktor-nikulin-1996-city",
+      "country": "TJ",
+      "years": [
+        1996,
+        2003
+      ],
+      "title": "Zabójstwo Wiktora Nikulina w Duszanbe",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/2003/07/suspects-convicted-of-murdering-two-journalists-du/"
       ]
     },
     {
