@@ -1,0 +1,52 @@
+name: Map approved case queue
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish approved cases (false = dry run)'
+        type: boolean
+        default: false
+      batch:
+        description: 'Maximum cases (1–10)'
+        type: number
+        default: 5
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/map-case-queue.mjs'
+      - 'scripts/map-case-queue.json'
+      - '.github/workflows/map-case-queue.yml'
+permissions:
+  contents: write
+concurrency:
+  group: map-case-index
+  cancel-in-progress: false
+jobs:
+  queue:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate queue
+        env:
+          BATCH: ${{ inputs.batch || 5 }}
+        run: node scripts/map-case-queue.mjs "$BATCH"
+      - name: Publish batch and rebuild index
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env:
+          BATCH: ${{ inputs.batch || 5 }}
+        run: |
+          node scripts/map-case-queue.mjs "$BATCH" --apply
+          node scripts/map-case-index.mjs
+          node scripts/map-case-lookup.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add scripts/map-case-queue.json docs/mapa/cases-inbox.mjs docs/mapa/data.mjs docs/mapa/case-index.json docs/mapa/case-lookup
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore(map): publish editorially approved cases'
+          git push origin HEAD:main
