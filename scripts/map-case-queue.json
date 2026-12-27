@@ -1,1 +1,1542 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Glenelg (orientacyjnie)",
+        "en": "Glenelg (approximate)"
+      },
+      "center": [
+        -34.98,
+        138.51
+      ]
+    },
+    "case": {
+      "id": "au-beaumont-1966",
+      "place": "au-beaumont-1966-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1966
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Jane, Arnna i Grant Beaumont",
+          "summary": "Sprawa zaginięcia: Jane, Arnna i Grant Beaumont. Zgłoszenie dotyczyło rejonu Glenelg w 1966 r. Los zaginionych nie został wyjaśniony. Wiek w chwili zdarzenia (lata): 9, 7, 4."
+        },
+        "en": {
+          "title": "Disappearance: Jane, Arnna and Grant Beaumont",
+          "summary": "The disappearance of Jane, Arnna and Grant Beaumont was reported in the Glenelg area in 1966. The whereabouts of the missing remain unknown. Age at the time (years): 9, 7, 4."
+        },
+        "de": {
+          "title": "Vermisstenfall: Jane, Arnna und Grant Beaumont",
+          "summary": "Im Jahr 1966 wurde im Raum Glenelg das Verschwinden von Jane, Arnna und Grant Beaumont gemeldet. Der Verbleib der Vermissten ist ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 9, 7, 4."
+        },
+        "es": {
+          "title": "Desaparición: Jane, Arnna y Grant Beaumont",
+          "summary": "En 1966 se denunció la desaparición de Jane, Arnna y Grant Beaumont en la zona de Glenelg. Se desconoce el paradero de las personas desaparecidas. Edad en el momento de los hechos (años): 9, 7, 4."
+        },
+        "it": {
+          "title": "Scomparsa: Jane, Arnna e Grant Beaumont",
+          "summary": "Nel 1966 fu segnalata la scomparsa di Jane, Arnna e Grant Beaumont nella zona di Glenelg. La sorte delle persone scomparse resta ignota. Età al momento dei fatti (anni): 9, 7, 4."
+        },
+        "ja": {
+          "title": "失踪事件: Jane, Arnna、Grant Beaumont",
+          "summary": "1966年、Glenelg周辺でJane, Arnna、Grant Beaumontの失踪が報告された。 行方は依然として分かっていない。 事件当時の年齢（歳）：9, 7, 4。"
+        },
+        "ru": {
+          "title": "Исчезновение: Jane, Arnna и Grant Beaumont",
+          "summary": "В 1966 году в районе Glenelg сообщили об исчезновении: Jane, Arnna и Grant Beaumont. Судьба пропавших остаётся неизвестной. Возраст на момент события (лет): 9, 7, 4."
+        },
+        "uk": {
+          "title": "Зникнення: Jane, Arnna і Grant Beaumont",
+          "summary": "У 1966 році в районі Glenelg повідомили про зникнення: Jane, Arnna і Grant Beaumont. Доля зниклих досі невідома. Вік на момент події (років): 9, 7, 4."
+        }
+      },
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-jane-arnna-grant-beaumont/"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2025-03-01/dig-for-beaumont-childrens-remains-concludes/104997388"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crime Stoppers SA",
+        "url": "https://crimestopperssa.com.au/media-releases/case-profile-jane-arnna-grant-beaumont/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2025-03-01/dig-for-beaumont-childrens-remains-concludes/104997388"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Adelaide (orientacyjnie)",
+        "en": "Adelaide (approximate)"
+      },
+      "center": [
+        -34.93,
+        138.6
+      ]
+    },
+    "case": {
+      "id": "au-ratcliffe-gordon-1973",
+      "place": "au-ratcliffe-gordon-1973-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1973
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Joanne Ratcliffe i Kirste Gordon",
+          "summary": "Sprawa zaginięcia: Joanne Ratcliffe i Kirste Gordon. Zgłoszenie dotyczyło rejonu Adelaide w 1973 r. Los zaginionych nie został wyjaśniony. Wiek w chwili zdarzenia (lata): 11, 4."
+        },
+        "en": {
+          "title": "Disappearance: Joanne Ratcliffe and Kirste Gordon",
+          "summary": "The disappearance of Joanne Ratcliffe and Kirste Gordon was reported in the Adelaide area in 1973. The whereabouts of the missing remain unknown. Age at the time (years): 11, 4."
+        },
+        "de": {
+          "title": "Vermisstenfall: Joanne Ratcliffe und Kirste Gordon",
+          "summary": "Im Jahr 1973 wurde im Raum Adelaide das Verschwinden von Joanne Ratcliffe und Kirste Gordon gemeldet. Der Verbleib der Vermissten ist ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 11, 4."
+        },
+        "es": {
+          "title": "Desaparición: Joanne Ratcliffe y Kirste Gordon",
+          "summary": "En 1973 se denunció la desaparición de Joanne Ratcliffe y Kirste Gordon en la zona de Adelaide. Se desconoce el paradero de las personas desaparecidas. Edad en el momento de los hechos (años): 11, 4."
+        },
+        "it": {
+          "title": "Scomparsa: Joanne Ratcliffe e Kirste Gordon",
+          "summary": "Nel 1973 fu segnalata la scomparsa di Joanne Ratcliffe e Kirste Gordon nella zona di Adelaide. La sorte delle persone scomparse resta ignota. Età al momento dei fatti (anni): 11, 4."
+        },
+        "ja": {
+          "title": "失踪事件: Joanne Ratcliffe、Kirste Gordon",
+          "summary": "1973年、Adelaide周辺でJoanne Ratcliffe、Kirste Gordonの失踪が報告された。 行方は依然として分かっていない。 事件当時の年齢（歳）：11, 4。"
+        },
+        "ru": {
+          "title": "Исчезновение: Joanne Ratcliffe и Kirste Gordon",
+          "summary": "В 1973 году в районе Adelaide сообщили об исчезновении: Joanne Ratcliffe и Kirste Gordon. Судьба пропавших остаётся неизвестной. Возраст на момент события (лет): 11, 4."
+        },
+        "uk": {
+          "title": "Зникнення: Joanne Ratcliffe і Kirste Gordon",
+          "summary": "У 1973 році в районі Adelaide повідомили про зникнення: Joanne Ratcliffe і Kirste Gordon. Доля зниклих досі невідома. Вік на момент події (років): 11, 4."
+        }
+      },
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-joanne-ratcliffe-and-kirste-gordon/"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2023-08-25/joanne-ratcliffe-and-kirste-gordon-disappeared-50-years-ago/102770974"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crime Stoppers SA",
+        "url": "https://crimestopperssa.com.au/media-releases/case-profile-joanne-ratcliffe-and-kirste-gordon/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2023-08-25/joanne-ratcliffe-and-kirste-gordon-disappeared-50-years-ago/102770974"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Brisbane (orientacyjnie)",
+        "en": "Brisbane (approximate)"
+      },
+      "center": [
+        -27.47,
+        153.03
+      ]
+    },
+    "case": {
+      "id": "au-betty-shanks-1952",
+      "place": "au-betty-shanks-1952-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1952
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Betty Shanks",
+          "summary": "Sprawa zabójstwa: Betty Shanks, związana z rejonem Brisbane w 1952 r. Sprawa pozostaje nierozwiązana w świetle dostępnych źródeł. Wiek w chwili zdarzenia (lata): 22."
+        },
+        "en": {
+          "title": "Murder: Betty Shanks",
+          "summary": "The murder case involving Betty Shanks dates to 1952 and is linked to the Brisbane area. The available sources describe the case as unsolved. Age at the time (years): 22."
+        },
+        "de": {
+          "title": "Mordfall: Betty Shanks",
+          "summary": "Der Mordfall Betty Shanks aus dem Jahr 1952 steht mit dem Raum Brisbane in Verbindung. Nach den verfügbaren Quellen ist der Fall ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 22."
+        },
+        "es": {
+          "title": "Asesinato: Betty Shanks",
+          "summary": "El caso del asesinato de Betty Shanks se remonta a 1952 y está relacionado con la zona de Brisbane. Según las fuentes disponibles, el caso sigue sin resolverse. Edad en el momento de los hechos (años): 22."
+        },
+        "it": {
+          "title": "Omicidio: Betty Shanks",
+          "summary": "Il caso dell'omicidio di Betty Shanks risale al 1952 ed è legato alla zona di Brisbane. Secondo le fonti disponibili, il caso rimane irrisolto. Età al momento dei fatti (anni): 22."
+        },
+        "ja": {
+          "title": "殺人事件: Betty Shanks",
+          "summary": "Betty Shanksの殺人事件は1952年に発生し、Brisbane周辺に関連している。 入手できた資料によると、事件は未解決である。 事件当時の年齢（歳）：22。"
+        },
+        "ru": {
+          "title": "Убийство: Betty Shanks",
+          "summary": "Дело об убийстве (Betty Shanks) относится к 1952 году и связано с районом Brisbane. По имеющимся источникам, дело не раскрыто. Возраст на момент события (лет): 22."
+        },
+        "uk": {
+          "title": "Вбивство: Betty Shanks",
+          "summary": "Справа про вбивство (Betty Shanks) датується 1952 роком і пов'язана з районом Brisbane. За наявними джерелами, справа залишається нерозкритою. Вік на момент події (років): 22."
+        }
+      },
+      "source": [
+        "Queensland Police Museum",
+        "https://mypolice.qld.gov.au/museum/2025/09/23/from-the-vault-unsolved-the-murder-of-betty-shanks-september-19-1952/"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2024-09-19/betty-shank-unsolved-murder-cold-case-brisbane/104319906"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Queensland Police Museum",
+        "url": "https://mypolice.qld.gov.au/museum/2025/09/23/from-the-vault-unsolved-the-murder-of-betty-shanks-september-19-1952/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2024-09-19/betty-shank-unsolved-murder-cold-case-brisbane/104319906"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "South Perth (orientacyjnie)",
+        "en": "South Perth (approximate)"
+      },
+      "center": [
+        -31.98,
+        115.86
+      ]
+    },
+    "case": {
+      "id": "au-shirley-finn-1975",
+      "place": "au-shirley-finn-1975-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1975
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Shirley Finn",
+          "summary": "Sprawa zabójstwa: Shirley Finn, związana z rejonem South Perth w 1975 r. Sprawa pozostaje nierozwiązana w świetle dostępnych źródeł. Wiek w chwili zdarzenia (lata): 33."
+        },
+        "en": {
+          "title": "Murder: Shirley Finn",
+          "summary": "The murder case involving Shirley Finn dates to 1975 and is linked to the South Perth area. The available sources describe the case as unsolved. Age at the time (years): 33."
+        },
+        "de": {
+          "title": "Mordfall: Shirley Finn",
+          "summary": "Der Mordfall Shirley Finn aus dem Jahr 1975 steht mit dem Raum South Perth in Verbindung. Nach den verfügbaren Quellen ist der Fall ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 33."
+        },
+        "es": {
+          "title": "Asesinato: Shirley Finn",
+          "summary": "El caso del asesinato de Shirley Finn se remonta a 1975 y está relacionado con la zona de South Perth. Según las fuentes disponibles, el caso sigue sin resolverse. Edad en el momento de los hechos (años): 33."
+        },
+        "it": {
+          "title": "Omicidio: Shirley Finn",
+          "summary": "Il caso dell'omicidio di Shirley Finn risale al 1975 ed è legato alla zona di South Perth. Secondo le fonti disponibili, il caso rimane irrisolto. Età al momento dei fatti (anni): 33."
+        },
+        "ja": {
+          "title": "殺人事件: Shirley Finn",
+          "summary": "Shirley Finnの殺人事件は1975年に発生し、South Perth周辺に関連している。 入手できた資料によると、事件は未解決である。 事件当時の年齢（歳）：33。"
+        },
+        "ru": {
+          "title": "Убийство: Shirley Finn",
+          "summary": "Дело об убийстве (Shirley Finn) относится к 1975 году и связано с районом South Perth. По имеющимся источникам, дело не раскрыто. Возраст на момент события (лет): 33."
+        },
+        "uk": {
+          "title": "Вбивство: Shirley Finn",
+          "summary": "Справа про вбивство (Shirley Finn) датується 1975 роком і пов'язана з районом South Perth. За наявними джерелами, справа залишається нерозкритою. Вік на момент події (років): 33."
+        }
+      },
+      "source": [
+        "Crime Stoppers WA",
+        "https://www.crimestopperswa.com.au/open-cases/shirley-finn/"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2018-07-27/shirley-finn-murder-inquest-told-of-police-corruption/10034804"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crime Stoppers WA",
+        "url": "https://www.crimestopperswa.com.au/open-cases/shirley-finn/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2018-07-27/shirley-finn-murder-inquest-told-of-police-corruption/10034804"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Sydney (orientacyjnie)",
+        "en": "Sydney (approximate)"
+      },
+      "center": [
+        -33.87,
+        151.21
+      ]
+    },
+    "case": {
+      "id": "au-juanita-nielsen-1975",
+      "place": "au-juanita-nielsen-1975-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1975
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Juanita Nielsen",
+          "summary": "Sprawa zaginięcia: Juanita Nielsen. Zgłoszenie dotyczyło rejonu Sydney w 1975 r. Policja badała podejrzenie zabójstwa; nie odnaleziono szczątków. Wiek w chwili zdarzenia (lata): 38."
+        },
+        "en": {
+          "title": "Disappearance: Juanita Nielsen",
+          "summary": "The disappearance of Juanita Nielsen was reported in the Sydney area in 1975. Police suspected murder; no remains have been recovered. Age at the time (years): 38."
+        },
+        "de": {
+          "title": "Vermisstenfall: Juanita Nielsen",
+          "summary": "Im Jahr 1975 wurde im Raum Sydney das Verschwinden von Juanita Nielsen gemeldet. Die Polizei vermutete ein Tötungsdelikt; sterbliche Überreste wurden nicht gefunden. Alter zum Zeitpunkt des Geschehens (Jahre): 38."
+        },
+        "es": {
+          "title": "Desaparición: Juanita Nielsen",
+          "summary": "En 1975 se denunció la desaparición de Juanita Nielsen en la zona de Sydney. La policía investigó un posible asesinato; no se han recuperado los restos. Edad en el momento de los hechos (años): 38."
+        },
+        "it": {
+          "title": "Scomparsa: Juanita Nielsen",
+          "summary": "Nel 1975 fu segnalata la scomparsa di Juanita Nielsen nella zona di Sydney. La polizia sospettò un omicidio; non sono stati ritrovati resti. Età al momento dei fatti (anni): 38."
+        },
+        "ja": {
+          "title": "失踪事件: Juanita Nielsen",
+          "summary": "1975年、Sydney周辺でJuanita Nielsenの失踪が報告された。 警察は殺人の可能性を捜査したが、遺体は見つかっていない。 事件当時の年齢（歳）：38。"
+        },
+        "ru": {
+          "title": "Исчезновение: Juanita Nielsen",
+          "summary": "В 1975 году в районе Sydney сообщили об исчезновении: Juanita Nielsen. Полиция подозревала убийство; останки не найдены. Возраст на момент события (лет): 38."
+        },
+        "uk": {
+          "title": "Зникнення: Juanita Nielsen",
+          "summary": "У 1975 році в районі Sydney повідомили про зникнення: Juanita Nielsen. Поліція підозрювала вбивство; останки не знайдено. Вік на момент події (років): 38."
+        }
+      },
+      "source": [
+        "NSW Police",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/disappearance_of_juanita_nielsen"
+      ],
+      "statusSource": [
+        "Dictionary of Sydney",
+        "https://www.dictionaryofsydney.org/node/67243"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NSW Police",
+        "url": "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/disappearance_of_juanita_nielsen"
+      },
+      {
+        "label": "Dictionary of Sydney",
+        "url": "https://www.dictionaryofsydney.org/node/67243"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Cronulla (orientacyjnie)",
+        "en": "Cronulla (approximate)"
+      },
+      "center": [
+        -34.06,
+        151.15
+      ]
+    },
+    "case": {
+      "id": "au-wanda-beach-1965",
+      "place": "au-wanda-beach-1965-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1965
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Marianne Schmidt i Christine Sharrock",
+          "summary": "Sprawa zabójstwa: Marianne Schmidt i Christine Sharrock, związana z rejonem Cronulla w 1965 r. Sprawa pozostaje nierozwiązana w świetle dostępnych źródeł. Wiek w chwili zdarzenia (lata): 15, 15."
+        },
+        "en": {
+          "title": "Murder: Marianne Schmidt and Christine Sharrock",
+          "summary": "The murder case involving Marianne Schmidt and Christine Sharrock dates to 1965 and is linked to the Cronulla area. The available sources describe the case as unsolved. Age at the time (years): 15, 15."
+        },
+        "de": {
+          "title": "Mordfall: Marianne Schmidt und Christine Sharrock",
+          "summary": "Der Mordfall Marianne Schmidt und Christine Sharrock aus dem Jahr 1965 steht mit dem Raum Cronulla in Verbindung. Nach den verfügbaren Quellen ist der Fall ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 15, 15."
+        },
+        "es": {
+          "title": "Asesinato: Marianne Schmidt y Christine Sharrock",
+          "summary": "El caso del asesinato de Marianne Schmidt y Christine Sharrock se remonta a 1965 y está relacionado con la zona de Cronulla. Según las fuentes disponibles, el caso sigue sin resolverse. Edad en el momento de los hechos (años): 15, 15."
+        },
+        "it": {
+          "title": "Omicidio: Marianne Schmidt e Christine Sharrock",
+          "summary": "Il caso dell'omicidio di Marianne Schmidt e Christine Sharrock risale al 1965 ed è legato alla zona di Cronulla. Secondo le fonti disponibili, il caso rimane irrisolto. Età al momento dei fatti (anni): 15, 15."
+        },
+        "ja": {
+          "title": "殺人事件: Marianne Schmidt、Christine Sharrock",
+          "summary": "Marianne Schmidt、Christine Sharrockの殺人事件は1965年に発生し、Cronulla周辺に関連している。 入手できた資料によると、事件は未解決である。 事件当時の年齢（歳）：15, 15。"
+        },
+        "ru": {
+          "title": "Убийство: Marianne Schmidt и Christine Sharrock",
+          "summary": "Дело об убийстве (Marianne Schmidt и Christine Sharrock) относится к 1965 году и связано с районом Cronulla. По имеющимся источникам, дело не раскрыто. Возраст на момент события (лет): 15, 15."
+        },
+        "uk": {
+          "title": "Вбивство: Marianne Schmidt і Christine Sharrock",
+          "summary": "Справа про вбивство (Marianne Schmidt і Christine Sharrock) датується 1965 роком і пов'язана з районом Cronulla. За наявними джерелами, справа залишається нерозкритою. Вік на момент події (років): 15, 15."
+        }
+      },
+      "source": [
+        "National Film and Sound Archive",
+        "https://www.nfsa.gov.au/collection/item/nine-news-wanda-beach-murders"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2012-02-27/fresh-dna-clue-in-wanda-beach-cold-case/3855202"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "National Film and Sound Archive",
+        "url": "https://www.nfsa.gov.au/collection/item/nine-news-wanda-beach-murders"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2012-02-27/fresh-dna-clue-in-wanda-beach-cold-case/3855202"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Griffith (orientacyjnie)",
+        "en": "Griffith (approximate)"
+      },
+      "center": [
+        -34.29,
+        146.04
+      ]
+    },
+    "case": {
+      "id": "au-donald-mackay-1977",
+      "place": "au-donald-mackay-1977-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1977
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Donald Mackay",
+          "summary": "Sprawa zaginięcia: Donald Mackay. Zgłoszenie dotyczyło rejonu Griffith w 1977 r. Policja badała podejrzenie zabójstwa; nie odnaleziono szczątków."
+        },
+        "en": {
+          "title": "Disappearance: Donald Mackay",
+          "summary": "The disappearance of Donald Mackay was reported in the Griffith area in 1977. Police suspected murder; no remains have been recovered."
+        },
+        "de": {
+          "title": "Vermisstenfall: Donald Mackay",
+          "summary": "Im Jahr 1977 wurde im Raum Griffith das Verschwinden von Donald Mackay gemeldet. Die Polizei vermutete ein Tötungsdelikt; sterbliche Überreste wurden nicht gefunden."
+        },
+        "es": {
+          "title": "Desaparición: Donald Mackay",
+          "summary": "En 1977 se denunció la desaparición de Donald Mackay en la zona de Griffith. La policía investigó un posible asesinato; no se han recuperado los restos."
+        },
+        "it": {
+          "title": "Scomparsa: Donald Mackay",
+          "summary": "Nel 1977 fu segnalata la scomparsa di Donald Mackay nella zona di Griffith. La polizia sospettò un omicidio; non sono stati ritrovati resti."
+        },
+        "ja": {
+          "title": "失踪事件: Donald Mackay",
+          "summary": "1977年、Griffith周辺でDonald Mackayの失踪が報告された。 警察は殺人の可能性を捜査したが、遺体は見つかっていない。"
+        },
+        "ru": {
+          "title": "Исчезновение: Donald Mackay",
+          "summary": "В 1977 году в районе Griffith сообщили об исчезновении: Donald Mackay. Полиция подозревала убийство; останки не найдены."
+        },
+        "uk": {
+          "title": "Зникнення: Donald Mackay",
+          "summary": "У 1977 році в районі Griffith повідомили про зникнення: Donald Mackay. Поліція підозрювала вбивство; останки не знайдено."
+        }
+      },
+      "source": [
+        "NSW Police",
+        "https://apps.police.nsw.gov.au/missingpersonsenquiry/displayIndividualDetails.do?photoRefNum=19148"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2013-06-13/donald-mackays-death-one-of-australias-great-murder-mysteries/4750730"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NSW Police",
+        "url": "https://apps.police.nsw.gov.au/missingpersonsenquiry/displayIndividualDetails.do?photoRefNum=19148"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2013-06-13/donald-mackays-death-one-of-australias-great-murder-mysteries/4750730"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Morphett Vale (orientacyjnie)",
+        "en": "Morphett Vale (approximate)"
+      },
+      "center": [
+        -35.12,
+        138.52
+      ]
+    },
+    "case": {
+      "id": "au-rhianna-barreau-1992",
+      "place": "au-rhianna-barreau-1992-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1992
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Rhianna Barreau",
+          "summary": "Sprawa zaginięcia: Rhianna Barreau. Zgłoszenie dotyczyło rejonu Morphett Vale w 1992 r. Policja badała podejrzenie zabójstwa; nie odnaleziono szczątków. Wiek w chwili zdarzenia (lata): 12."
+        },
+        "en": {
+          "title": "Disappearance: Rhianna Barreau",
+          "summary": "The disappearance of Rhianna Barreau was reported in the Morphett Vale area in 1992. Police suspected murder; no remains have been recovered. Age at the time (years): 12."
+        },
+        "de": {
+          "title": "Vermisstenfall: Rhianna Barreau",
+          "summary": "Im Jahr 1992 wurde im Raum Morphett Vale das Verschwinden von Rhianna Barreau gemeldet. Die Polizei vermutete ein Tötungsdelikt; sterbliche Überreste wurden nicht gefunden. Alter zum Zeitpunkt des Geschehens (Jahre): 12."
+        },
+        "es": {
+          "title": "Desaparición: Rhianna Barreau",
+          "summary": "En 1992 se denunció la desaparición de Rhianna Barreau en la zona de Morphett Vale. La policía investigó un posible asesinato; no se han recuperado los restos. Edad en el momento de los hechos (años): 12."
+        },
+        "it": {
+          "title": "Scomparsa: Rhianna Barreau",
+          "summary": "Nel 1992 fu segnalata la scomparsa di Rhianna Barreau nella zona di Morphett Vale. La polizia sospettò un omicidio; non sono stati ritrovati resti. Età al momento dei fatti (anni): 12."
+        },
+        "ja": {
+          "title": "失踪事件: Rhianna Barreau",
+          "summary": "1992年、Morphett Vale周辺でRhianna Barreauの失踪が報告された。 警察は殺人の可能性を捜査したが、遺体は見つかっていない。 事件当時の年齢（歳）：12。"
+        },
+        "ru": {
+          "title": "Исчезновение: Rhianna Barreau",
+          "summary": "В 1992 году в районе Morphett Vale сообщили об исчезновении: Rhianna Barreau. Полиция подозревала убийство; останки не найдены. Возраст на момент события (лет): 12."
+        },
+        "uk": {
+          "title": "Зникнення: Rhianna Barreau",
+          "summary": "У 1992 році в районі Morphett Vale повідомили про зникнення: Rhianna Barreau. Поліція підозрювала вбивство; останки не знайдено. Вік на момент події (років): 12."
+        }
+      },
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-rhianna-barreau/"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2020-03-22/rhianna-barreau-disappearance-a-mystery-that-may-never-be-solved/11905170?nw=0&r=HtmlFragment"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crime Stoppers SA",
+        "url": "https://crimestopperssa.com.au/media-releases/case-profile-rhianna-barreau/"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2020-03-22/rhianna-barreau-disappearance-a-mystery-that-may-never-be-solved/11905170?nw=0&r=HtmlFragment"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Hackham West (orientacyjnie)",
+        "en": "Hackham West (approximate)"
+      },
+      "center": [
+        -35.14,
+        138.51
+      ]
+    },
+    "case": {
+      "id": "au-louise-bell-1983",
+      "place": "au-louise-bell-1983-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1983
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Louise Bell",
+          "summary": "Sprawa zabójstwa: Louise Bell, związana z rejonem Hackham West w 1983 r. W 2016 r. zapadł wyrok skazujący za zabójstwo: Dieter Pfennig. Wiek w chwili zdarzenia (lata): 10."
+        },
+        "en": {
+          "title": "Murder: Louise Bell",
+          "summary": "The murder case involving Louise Bell dates to 1983 and is linked to the Hackham West area. A murder conviction was recorded in 2016: Dieter Pfennig. Age at the time (years): 10."
+        },
+        "de": {
+          "title": "Mordfall: Louise Bell",
+          "summary": "Der Mordfall Louise Bell aus dem Jahr 1983 steht mit dem Raum Hackham West in Verbindung. Im Jahr 2016 erfolgte eine Verurteilung wegen Mordes: Dieter Pfennig. Alter zum Zeitpunkt des Geschehens (Jahre): 10."
+        },
+        "es": {
+          "title": "Asesinato: Louise Bell",
+          "summary": "El caso del asesinato de Louise Bell se remonta a 1983 y está relacionado con la zona de Hackham West. En 2016 hubo una condena por asesinato: Dieter Pfennig. Edad en el momento de los hechos (años): 10."
+        },
+        "it": {
+          "title": "Omicidio: Louise Bell",
+          "summary": "Il caso dell'omicidio di Louise Bell risale al 1983 ed è legato alla zona di Hackham West. Nel 2016 fu emessa una condanna per omicidio: Dieter Pfennig. Età al momento dei fatti (anni): 10."
+        },
+        "ja": {
+          "title": "殺人事件: Louise Bell",
+          "summary": "Louise Bellの殺人事件は1983年に発生し、Hackham West周辺に関連している。 2016年、殺人罪で有罪判決を受けたのはDieter Pfennig。 事件当時の年齢（歳）：10。"
+        },
+        "ru": {
+          "title": "Убийство: Louise Bell",
+          "summary": "Дело об убийстве (Louise Bell) относится к 1983 году и связано с районом Hackham West. В 2016 году был вынесен обвинительный приговор за убийство: Dieter Pfennig. Возраст на момент события (лет): 10."
+        },
+        "uk": {
+          "title": "Вбивство: Louise Bell",
+          "summary": "Справа про вбивство (Louise Bell) датується 1983 роком і пов'язана з районом Hackham West. У 2016 році винесено обвинувальний вирок за вбивство: Dieter Pfennig. Вік на момент події (років): 10."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2016-11-11/pfennig-found-guilty-of-murdering-10yo-louise-bell/8016286"
+      ],
+      "statusSource": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2016/nov/11/louise-bell-case-dieter-pfennig-convicted-of-killing-schoolgirl"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2016-11-11/pfennig-found-guilty-of-murdering-10yo-louise-bell/8016286"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2016/nov/11/louise-bell-case-dieter-pfennig-convicted-of-killing-schoolgirl"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Noosa (orientacyjnie)",
+        "en": "Noosa (approximate)"
+      },
+      "center": [
+        -26.4,
+        153.09
+      ]
+    },
+    "case": {
+      "id": "au-sian-kingi-1987",
+      "place": "au-sian-kingi-1987-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1987
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Sian Kingi",
+          "summary": "Sprawa zabójstwa: Sian Kingi, związana z rejonem Noosa w 1987 r. W 1990 r. zapadł wyrok skazujący za zabójstwo: Barrie Watts. Wiek w chwili zdarzenia (lata): 12."
+        },
+        "en": {
+          "title": "Murder: Sian Kingi",
+          "summary": "The murder case involving Sian Kingi dates to 1987 and is linked to the Noosa area. A murder conviction was recorded in 1990: Barrie Watts. Age at the time (years): 12."
+        },
+        "de": {
+          "title": "Mordfall: Sian Kingi",
+          "summary": "Der Mordfall Sian Kingi aus dem Jahr 1987 steht mit dem Raum Noosa in Verbindung. Im Jahr 1990 erfolgte eine Verurteilung wegen Mordes: Barrie Watts. Alter zum Zeitpunkt des Geschehens (Jahre): 12."
+        },
+        "es": {
+          "title": "Asesinato: Sian Kingi",
+          "summary": "El caso del asesinato de Sian Kingi se remonta a 1987 y está relacionado con la zona de Noosa. En 1990 hubo una condena por asesinato: Barrie Watts. Edad en el momento de los hechos (años): 12."
+        },
+        "it": {
+          "title": "Omicidio: Sian Kingi",
+          "summary": "Il caso dell'omicidio di Sian Kingi risale al 1987 ed è legato alla zona di Noosa. Nel 1990 fu emessa una condanna per omicidio: Barrie Watts. Età al momento dei fatti (anni): 12."
+        },
+        "ja": {
+          "title": "殺人事件: Sian Kingi",
+          "summary": "Sian Kingiの殺人事件は1987年に発生し、Noosa周辺に関連している。 1990年、殺人罪で有罪判決を受けたのはBarrie Watts。 事件当時の年齢（歳）：12。"
+        },
+        "ru": {
+          "title": "Убийство: Sian Kingi",
+          "summary": "Дело об убийстве (Sian Kingi) относится к 1987 году и связано с районом Noosa. В 1990 году был вынесен обвинительный приговор за убийство: Barrie Watts. Возраст на момент события (лет): 12."
+        },
+        "uk": {
+          "title": "Вбивство: Sian Kingi",
+          "summary": "Справа про вбивство (Sian Kingi) датується 1987 роком і пов'язана з районом Noosa. У 1990 році винесено обвинувальний вирок за вбивство: Barrie Watts. Вік на момент події (років): 12."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2021-06-12/qld-crime-tracking-barrie-watts-valmae-beck-sian-kingi-murder/100199104"
+      ],
+      "statusSource": [
+        "AAP",
+        "https://aapnews.aap.com.au/news/evil-child-killer-barred-again-from-seeking-parole"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2021-06-12/qld-crime-tracking-barrie-watts-valmae-beck-sian-kingi-murder/100199104"
+      },
+      {
+        "label": "AAP",
+        "url": "https://aapnews.aap.com.au/news/evil-child-killer-barred-again-from-seeking-parole"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Sydney (orientacyjnie)",
+        "en": "Sydney (approximate)"
+      },
+      "center": [
+        -33.87,
+        151.21
+      ]
+    },
+    "case": {
+      "id": "au-janine-balding-1988",
+      "place": "au-janine-balding-1988-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1988
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Janine Balding",
+          "summary": "Sprawa zabójstwa: Janine Balding, związana z rejonem Sydney w 1988 r. W 1990 r. zapadł wyrok skazujący za zabójstwo: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Wiek w chwili zdarzenia (lata): 20."
+        },
+        "en": {
+          "title": "Murder: Janine Balding",
+          "summary": "The murder case involving Janine Balding dates to 1988 and is linked to the Sydney area. A murder conviction was recorded in 1990: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Age at the time (years): 20."
+        },
+        "de": {
+          "title": "Mordfall: Janine Balding",
+          "summary": "Der Mordfall Janine Balding aus dem Jahr 1988 steht mit dem Raum Sydney in Verbindung. Im Jahr 1990 erfolgte eine Verurteilung wegen Mordes: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Alter zum Zeitpunkt des Geschehens (Jahre): 20."
+        },
+        "es": {
+          "title": "Asesinato: Janine Balding",
+          "summary": "El caso del asesinato de Janine Balding se remonta a 1988 y está relacionado con la zona de Sydney. En 1990 hubo una condena por asesinato: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Edad en el momento de los hechos (años): 20."
+        },
+        "it": {
+          "title": "Omicidio: Janine Balding",
+          "summary": "Il caso dell'omicidio di Janine Balding risale al 1988 ed è legato alla zona di Sydney. Nel 1990 fu emessa una condanna per omicidio: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Età al momento dei fatti (anni): 20."
+        },
+        "ja": {
+          "title": "殺人事件: Janine Balding",
+          "summary": "Janine Baldingの殺人事件は1988年に発生し、Sydney周辺に関連している。 1990年、殺人罪で有罪判決を受けたのはStephen Jamieson, Matthew Elliott, Bronson Blessington。 事件当時の年齢（歳）：20。"
+        },
+        "ru": {
+          "title": "Убийство: Janine Balding",
+          "summary": "Дело об убийстве (Janine Balding) относится к 1988 году и связано с районом Sydney. В 1990 году был вынесен обвинительный приговор за убийство: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Возраст на момент события (лет): 20."
+        },
+        "uk": {
+          "title": "Вбивство: Janine Balding",
+          "summary": "Справа про вбивство (Janine Balding) датується 1988 роком і пов'язана з районом Sydney. У 1990 році винесено обвинувальний вирок за вбивство: Stephen Jamieson, Matthew Elliott, Bronson Blessington. Вік на момент події (років): 20."
+        }
+      },
+      "source": [
+        "High Court of Australia",
+        "https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/51.pdf#page=7"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2006-09-22/baldings-teen-murderers-lose-appeal/1269430"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "High Court of Australia",
+        "url": "https://www.hcourt.gov.au/sites/default/files/eresources/2007/HCA/51.pdf#page=7"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2006-09-22/baldings-teen-murderers-lose-appeal/1269430"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Collingwood (orientacyjnie)",
+        "en": "Collingwood (approximate)"
+      },
+      "center": [
+        -37.8,
+        144.99
+      ]
+    },
+    "case": {
+      "id": "au-easey-street-1977",
+      "place": "au-easey-street-1977-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        1977
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Suzanne Armstrong i Susan Bartlett",
+          "summary": "Sprawa zabójstwa: Suzanne Armstrong i Susan Bartlett, związana z rejonem Collingwood w 1977 r. W 2026 r. sprawa przeciwko Perry Kouroumblis była na etapie postępowania sądowego; oskarżony zaprzecza zarzutom. Wiek w chwili zdarzenia (lata): 28, 27."
+        },
+        "en": {
+          "title": "Murder: Suzanne Armstrong and Susan Bartlett",
+          "summary": "The murder case involving Suzanne Armstrong and Susan Bartlett dates to 1977 and is linked to the Collingwood area. In 2026, court proceedings against Perry Kouroumblis were ongoing; the accused denies the charges. Age at the time (years): 28, 27."
+        },
+        "de": {
+          "title": "Mordfall: Suzanne Armstrong und Susan Bartlett",
+          "summary": "Der Mordfall Suzanne Armstrong und Susan Bartlett aus dem Jahr 1977 steht mit dem Raum Collingwood in Verbindung. Im Jahr 2026 lief das Gerichtsverfahren gegen Perry Kouroumblis; der Angeklagte bestreitet die Vorwürfe. Alter zum Zeitpunkt des Geschehens (Jahre): 28, 27."
+        },
+        "es": {
+          "title": "Asesinato: Suzanne Armstrong y Susan Bartlett",
+          "summary": "El caso del asesinato de Suzanne Armstrong y Susan Bartlett se remonta a 1977 y está relacionado con la zona de Collingwood. En 2026 seguía el proceso judicial contra Perry Kouroumblis, quien niega los cargos. Edad en el momento de los hechos (años): 28, 27."
+        },
+        "it": {
+          "title": "Omicidio: Suzanne Armstrong e Susan Bartlett",
+          "summary": "Il caso dell'omicidio di Suzanne Armstrong e Susan Bartlett risale al 1977 ed è legato alla zona di Collingwood. Nel 2026 il procedimento contro Perry Kouroumblis era in corso; l'imputato nega le accuse. Età al momento dei fatti (anni): 28, 27."
+        },
+        "ja": {
+          "title": "殺人事件: Suzanne Armstrong、Susan Bartlett",
+          "summary": "Suzanne Armstrong、Susan Bartlettの殺人事件は1977年に発生し、Collingwood周辺に関連している。 2026年、Perry Kouroumblisに対する裁判手続きが進行中であり、被告人は容疑を否認している。 事件当時の年齢（歳）：28, 27。"
+        },
+        "ru": {
+          "title": "Убийство: Suzanne Armstrong и Susan Bartlett",
+          "summary": "Дело об убийстве (Suzanne Armstrong и Susan Bartlett) относится к 1977 году и связано с районом Collingwood. В 2026 году продолжалось судебное разбирательство в отношении Perry Kouroumblis; обвиняемый отрицает обвинения. Возраст на момент события (лет): 28, 27."
+        },
+        "uk": {
+          "title": "Вбивство: Suzanne Armstrong і Susan Bartlett",
+          "summary": "Справа про вбивство (Suzanne Armstrong і Susan Bartlett) датується 1977 роком і пов'язана з районом Collingwood. У 2026 році тривало судове провадження щодо Perry Kouroumblis; обвинувачений заперечує обвинувачення. Вік на момент події (років): 28, 27."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2026-03-24/perry-kouroumblis-accused-easey-street-killer-rape-charge/106493130"
+      ],
+      "statusSource": [
+        "Nine",
+        "https://www.nine.com.au/australia-news/vic/easey-street-murders-accused-double-killer-to-face-rape-charge-20260324-p5vjn3.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-03-24/perry-kouroumblis-accused-easey-street-killer-rape-charge/106493130"
+      },
+      {
+        "label": "Nine",
+        "url": "https://www.nine.com.au/australia-news/vic/easey-street-murders-accused-double-killer-to-face-rape-charge-20260324-p5vjn3.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Katoomba (orientacyjnie)",
+        "en": "Katoomba (approximate)"
+      },
+      "center": [
+        -33.71,
+        150.31
+      ]
+    },
+    "case": {
+      "id": "au-belinda-peisley-1998",
+      "place": "au-belinda-peisley-1998-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Belinda Peisley",
+          "summary": "Sprawa zaginięcia: Belinda Peisley. Zgłoszenie dotyczyło rejonu Katoomba w 1998 r. Los zaginionych nie został wyjaśniony. Wiek w chwili zdarzenia (lata): 19."
+        },
+        "en": {
+          "title": "Disappearance: Belinda Peisley",
+          "summary": "The disappearance of Belinda Peisley was reported in the Katoomba area in 1998. The whereabouts of the missing remain unknown. Age at the time (years): 19."
+        },
+        "de": {
+          "title": "Vermisstenfall: Belinda Peisley",
+          "summary": "Im Jahr 1998 wurde im Raum Katoomba das Verschwinden von Belinda Peisley gemeldet. Der Verbleib der Vermissten ist ungeklärt. Alter zum Zeitpunkt des Geschehens (Jahre): 19."
+        },
+        "es": {
+          "title": "Desaparición: Belinda Peisley",
+          "summary": "En 1998 se denunció la desaparición de Belinda Peisley en la zona de Katoomba. Se desconoce el paradero de las personas desaparecidas. Edad en el momento de los hechos (años): 19."
+        },
+        "it": {
+          "title": "Scomparsa: Belinda Peisley",
+          "summary": "Nel 1998 fu segnalata la scomparsa di Belinda Peisley nella zona di Katoomba. La sorte delle persone scomparse resta ignota. Età al momento dei fatti (anni): 19."
+        },
+        "ja": {
+          "title": "失踪事件: Belinda Peisley",
+          "summary": "1998年、Katoomba周辺でBelinda Peisleyの失踪が報告された。 行方は依然として分かっていない。 事件当時の年齢（歳）：19。"
+        },
+        "ru": {
+          "title": "Исчезновение: Belinda Peisley",
+          "summary": "В 1998 году в районе Katoomba сообщили об исчезновении: Belinda Peisley. Судьба пропавших остаётся неизвестной. Возраст на момент события (лет): 19."
+        },
+        "uk": {
+          "title": "Зникнення: Belinda Peisley",
+          "summary": "У 1998 році в районі Katoomba повідомили про зникнення: Belinda Peisley. Доля зниклих досі невідома. Вік на момент події (років): 19."
+        }
+      },
+      "source": [
+        "NSW Police",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/100000_reward/disappearance_of_belinda_peisley"
+      ],
+      "statusSource": [
+        "NSW Coroners Court",
+        "https://coroners.nsw.gov.au/documents/findings/2013/peisley%2C_belinda_shirley_-_findings.pdf#page=7"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "NSW Police",
+        "url": "https://www.police.nsw.gov.au/can_you_help_us/rewards/100000_reward/disappearance_of_belinda_peisley"
+      },
+      {
+        "label": "NSW Coroners Court",
+        "url": "https://coroners.nsw.gov.au/documents/findings/2013/peisley%2C_belinda_shirley_-_findings.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Brisbane (orientacyjnie)",
+        "en": "Brisbane (approximate)"
+      },
+      "center": [
+        -27.47,
+        153.03
+      ]
+    },
+    "case": {
+      "id": "au-allison-baden-clay-2012",
+      "place": "au-allison-baden-clay-2012-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Allison Baden-Clay",
+          "summary": "Sprawa zabójstwa: Allison Baden-Clay, związana z rejonem Brisbane w 2012 r. W 2014 r. zapadł wyrok skazujący za zabójstwo: Gerard Baden-Clay. W 2016 r. australijski Sąd Najwyższy przywrócił kwalifikację zabójstwa (murder)."
+        },
+        "en": {
+          "title": "Murder: Allison Baden-Clay",
+          "summary": "The murder case involving Allison Baden-Clay dates to 2012 and is linked to the Brisbane area. A murder conviction was recorded in 2014: Gerard Baden-Clay. In 2016 the High Court of Australia restored the murder conviction."
+        },
+        "de": {
+          "title": "Mordfall: Allison Baden-Clay",
+          "summary": "Der Mordfall Allison Baden-Clay aus dem Jahr 2012 steht mit dem Raum Brisbane in Verbindung. Im Jahr 2014 erfolgte eine Verurteilung wegen Mordes: Gerard Baden-Clay. 2016 stellte der High Court of Australia die Verurteilung wegen Mordes wieder her."
+        },
+        "es": {
+          "title": "Asesinato: Allison Baden-Clay",
+          "summary": "El caso del asesinato de Allison Baden-Clay se remonta a 2012 y está relacionado con la zona de Brisbane. En 2014 hubo una condena por asesinato: Gerard Baden-Clay. En 2016 el Tribunal Superior de Australia restableció la condena por asesinato."
+        },
+        "it": {
+          "title": "Omicidio: Allison Baden-Clay",
+          "summary": "Il caso dell'omicidio di Allison Baden-Clay risale al 2012 ed è legato alla zona di Brisbane. Nel 2014 fu emessa una condanna per omicidio: Gerard Baden-Clay. Nel 2016 l'Alta Corte australiana ripristinò la condanna per murder."
+        },
+        "ja": {
+          "title": "殺人事件: Allison Baden-Clay",
+          "summary": "Allison Baden-Clayの殺人事件は2012年に発生し、Brisbane周辺に関連している。 2014年、殺人罪で有罪判決を受けたのはGerard Baden-Clay。 2016年、オーストラリア高等法院が殺人罪の有罪判決を復活させた。"
+        },
+        "ru": {
+          "title": "Убийство: Allison Baden-Clay",
+          "summary": "Дело об убийстве (Allison Baden-Clay) относится к 2012 году и связано с районом Brisbane. В 2014 году был вынесен обвинительный приговор за убийство: Gerard Baden-Clay. В 2016 году Высокий суд Австралии восстановил обвинительный приговор за убийство."
+        },
+        "uk": {
+          "title": "Вбивство: Allison Baden-Clay",
+          "summary": "Справа про вбивство (Allison Baden-Clay) датується 2012 роком і пов'язана з районом Brisbane. У 2014 році винесено обвинувальний вирок за вбивство: Gerard Baden-Clay. У 2016 році Високий суд Австралії відновив обвинувальний вирок за вбивство."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2014-07-15/gerard-baden-clay-guilty-of-killing-wife-allison/5548628"
+      ],
+      "statusSource": [
+        "High Court of Australia",
+        "https://www.hcourt.gov.au/sites/default/files/assets/publications/judgment-summaries/2016/hca-35-2016-08-31.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2014-07-15/gerard-baden-clay-guilty-of-killing-wife-allison/5548628"
+      },
+      {
+        "label": "High Court of Australia",
+        "url": "https://www.hcourt.gov.au/sites/default/files/assets/publications/judgment-summaries/2016/hca-35-2016-08-31.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Leeton (orientacyjnie)",
+        "en": "Leeton (approximate)"
+      },
+      "center": [
+        -34.55,
+        146.4
+      ]
+    },
+    "case": {
+      "id": "au-stephanie-scott-2015",
+      "place": "au-stephanie-scott-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Stephanie Scott",
+          "summary": "Sprawa zabójstwa: Stephanie Scott, związana z rejonem Leeton w 2015 r. W 2016 r. zapadł wyrok skazujący za zabójstwo: Vincent Stanford. Wiek w chwili zdarzenia (lata): 26."
+        },
+        "en": {
+          "title": "Murder: Stephanie Scott",
+          "summary": "The murder case involving Stephanie Scott dates to 2015 and is linked to the Leeton area. A murder conviction was recorded in 2016: Vincent Stanford. Age at the time (years): 26."
+        },
+        "de": {
+          "title": "Mordfall: Stephanie Scott",
+          "summary": "Der Mordfall Stephanie Scott aus dem Jahr 2015 steht mit dem Raum Leeton in Verbindung. Im Jahr 2016 erfolgte eine Verurteilung wegen Mordes: Vincent Stanford. Alter zum Zeitpunkt des Geschehens (Jahre): 26."
+        },
+        "es": {
+          "title": "Asesinato: Stephanie Scott",
+          "summary": "El caso del asesinato de Stephanie Scott se remonta a 2015 y está relacionado con la zona de Leeton. En 2016 hubo una condena por asesinato: Vincent Stanford. Edad en el momento de los hechos (años): 26."
+        },
+        "it": {
+          "title": "Omicidio: Stephanie Scott",
+          "summary": "Il caso dell'omicidio di Stephanie Scott risale al 2015 ed è legato alla zona di Leeton. Nel 2016 fu emessa una condanna per omicidio: Vincent Stanford. Età al momento dei fatti (anni): 26."
+        },
+        "ja": {
+          "title": "殺人事件: Stephanie Scott",
+          "summary": "Stephanie Scottの殺人事件は2015年に発生し、Leeton周辺に関連している。 2016年、殺人罪で有罪判決を受けたのはVincent Stanford。 事件当時の年齢（歳）：26。"
+        },
+        "ru": {
+          "title": "Убийство: Stephanie Scott",
+          "summary": "Дело об убийстве (Stephanie Scott) относится к 2015 году и связано с районом Leeton. В 2016 году был вынесен обвинительный приговор за убийство: Vincent Stanford. Возраст на момент события (лет): 26."
+        },
+        "uk": {
+          "title": "Вбивство: Stephanie Scott",
+          "summary": "Справа про вбивство (Stephanie Scott) датується 2015 роком і пов'язана з районом Leeton. У 2016 році винесено обвинувальний вирок за вбивство: Vincent Stanford. Вік на момент події (років): 26."
+        }
+      },
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2016/oct/13/stephanie-scott-killer-vincent-stanford-sentenced-to-life-for"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2016-07-20/stephanie-scott-murder-accused-vincent-stanford-pleads-guilty/7569104"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2016/oct/13/stephanie-scott-killer-vincent-stanford-sentenced-to-life-for"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2016-07-20/stephanie-scott-murder-accused-vincent-stanford-pleads-guilty/7569104"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Chambers Flat (orientacyjnie)",
+        "en": "Chambers Flat (approximate)"
+      },
+      "center": [
+        -27.75,
+        153.08
+      ]
+    },
+    "case": {
+      "id": "au-tiahleigh-palmer-2015",
+      "place": "au-tiahleigh-palmer-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Tiahleigh Palmer",
+          "summary": "Sprawa zabójstwa: Tiahleigh Palmer, związana z rejonem Chambers Flat w 2015 r. W 2018 r. zapadł wyrok skazujący za zabójstwo: Rick Thorburn. Wiek w chwili zdarzenia (lata): 12."
+        },
+        "en": {
+          "title": "Murder: Tiahleigh Palmer",
+          "summary": "The murder case involving Tiahleigh Palmer dates to 2015 and is linked to the Chambers Flat area. A murder conviction was recorded in 2018: Rick Thorburn. Age at the time (years): 12."
+        },
+        "de": {
+          "title": "Mordfall: Tiahleigh Palmer",
+          "summary": "Der Mordfall Tiahleigh Palmer aus dem Jahr 2015 steht mit dem Raum Chambers Flat in Verbindung. Im Jahr 2018 erfolgte eine Verurteilung wegen Mordes: Rick Thorburn. Alter zum Zeitpunkt des Geschehens (Jahre): 12."
+        },
+        "es": {
+          "title": "Asesinato: Tiahleigh Palmer",
+          "summary": "El caso del asesinato de Tiahleigh Palmer se remonta a 2015 y está relacionado con la zona de Chambers Flat. En 2018 hubo una condena por asesinato: Rick Thorburn. Edad en el momento de los hechos (años): 12."
+        },
+        "it": {
+          "title": "Omicidio: Tiahleigh Palmer",
+          "summary": "Il caso dell'omicidio di Tiahleigh Palmer risale al 2015 ed è legato alla zona di Chambers Flat. Nel 2018 fu emessa una condanna per omicidio: Rick Thorburn. Età al momento dei fatti (anni): 12."
+        },
+        "ja": {
+          "title": "殺人事件: Tiahleigh Palmer",
+          "summary": "Tiahleigh Palmerの殺人事件は2015年に発生し、Chambers Flat周辺に関連している。 2018年、殺人罪で有罪判決を受けたのはRick Thorburn。 事件当時の年齢（歳）：12。"
+        },
+        "ru": {
+          "title": "Убийство: Tiahleigh Palmer",
+          "summary": "Дело об убийстве (Tiahleigh Palmer) относится к 2015 году и связано с районом Chambers Flat. В 2018 году был вынесен обвинительный приговор за убийство: Rick Thorburn. Возраст на момент события (лет): 12."
+        },
+        "uk": {
+          "title": "Вбивство: Tiahleigh Palmer",
+          "summary": "Справа про вбивство (Tiahleigh Palmer) датується 2015 роком і пов'язана з районом Chambers Flat. У 2018 році винесено обвинувальний вирок за вбивство: Rick Thorburn. Вік на момент події (років): 12."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2018-05-25/court-tiahleigh-palmer-murder-rick-thorburn-life-sentence-jail/9791556"
+      ],
+      "statusSource": [
+        "Queensland Coroners Court",
+        "https://www.courts.qld.gov.au/__data/assets/pdf_file/0008/687131/cif-palmer-ta-20210618.pdf#page=15"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2018-05-25/court-tiahleigh-palmer-murder-rick-thorburn-life-sentence-jail/9791556"
+      },
+      {
+        "label": "Queensland Coroners Court",
+        "url": "https://www.courts.qld.gov.au/__data/assets/pdf_file/0008/687131/cif-palmer-ta-20210618.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Sydney (orientacyjnie)",
+        "en": "Sydney (approximate)"
+      },
+      "center": [
+        -33.87,
+        151.21
+      ]
+    },
+    "case": {
+      "id": "au-tegan-lane-1996",
+      "place": "au-tegan-lane-1996-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1996
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Tegan Lane",
+          "summary": "Sprawa zabójstwa: Tegan Lane, związana z rejonem Sydney w 1996 r. W 2010 r. zapadł wyrok skazujący za zabójstwo: Keli Lane."
+        },
+        "en": {
+          "title": "Murder: Tegan Lane",
+          "summary": "The murder case involving Tegan Lane dates to 1996 and is linked to the Sydney area. A murder conviction was recorded in 2010: Keli Lane."
+        },
+        "de": {
+          "title": "Mordfall: Tegan Lane",
+          "summary": "Der Mordfall Tegan Lane aus dem Jahr 1996 steht mit dem Raum Sydney in Verbindung. Im Jahr 2010 erfolgte eine Verurteilung wegen Mordes: Keli Lane."
+        },
+        "es": {
+          "title": "Asesinato: Tegan Lane",
+          "summary": "El caso del asesinato de Tegan Lane se remonta a 1996 y está relacionado con la zona de Sydney. En 2010 hubo una condena por asesinato: Keli Lane."
+        },
+        "it": {
+          "title": "Omicidio: Tegan Lane",
+          "summary": "Il caso dell'omicidio di Tegan Lane risale al 1996 ed è legato alla zona di Sydney. Nel 2010 fu emessa una condanna per omicidio: Keli Lane."
+        },
+        "ja": {
+          "title": "殺人事件: Tegan Lane",
+          "summary": "Tegan Laneの殺人事件は1996年に発生し、Sydney周辺に関連している。 2010年、殺人罪で有罪判決を受けたのはKeli Lane。"
+        },
+        "ru": {
+          "title": "Убийство: Tegan Lane",
+          "summary": "Дело об убийстве (Tegan Lane) относится к 1996 году и связано с районом Sydney. В 2010 году был вынесен обвинительный приговор за убийство: Keli Lane."
+        },
+        "uk": {
+          "title": "Вбивство: Tegan Lane",
+          "summary": "Справа про вбивство (Tegan Lane) датується 1996 роком і пов'язана з районом Sydney. У 2010 році винесено обвинувальний вирок за вбивство: Keli Lane."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2010-12-13/lane-collapses-after-guilty-verdict/2372440"
+      ],
+      "statusSource": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2013/dec/13/keli-lane-appeal-against-conviction-dismissed"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2010-12-13/lane-collapses-after-guilty-verdict/2372440"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/world/2013/dec/13/keli-lane-appeal-against-conviction-dismissed"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Sydney (orientacyjnie)",
+        "en": "Sydney (approximate)"
+      },
+      "center": [
+        -33.87,
+        151.21
+      ]
+    },
+    "case": {
+      "id": "au-thomas-kelly-2012",
+      "place": "au-thomas-kelly-2012-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Śmierć: Thomas Kelly",
+          "summary": "Sprawa śmierci: Thomas Kelly, związana z rejonem Sydney w 2012 r. W 2013 r. Kieran Loveridge przyznał się do przestępstwa manslaughter (spowodowania śmierci w rozumieniu prawa australijskiego). Wiek w chwili zdarzenia (lata): 18."
+        },
+        "en": {
+          "title": "Death: Thomas Kelly",
+          "summary": "The death of Thomas Kelly is linked to the Sydney area in 2012. In 2013, Kieran Loveridge pleaded guilty to manslaughter. Age at the time (years): 18."
+        },
+        "de": {
+          "title": "Todesfall: Thomas Kelly",
+          "summary": "Der Tod von Thomas Kelly im Jahr 2012 steht mit dem Raum Sydney in Verbindung. Kieran Loveridge bekannte sich 2013 der fahrlässigen oder nicht als Mord eingestuften Tötung (manslaughter) schuldig. Alter zum Zeitpunkt des Geschehens (Jahre): 18."
+        },
+        "es": {
+          "title": "Muerte: Thomas Kelly",
+          "summary": "La muerte de Thomas Kelly en 2012 está relacionada con la zona de Sydney. En 2013, Kieran Loveridge se declaró culpable de homicidio no calificado como asesinato (manslaughter). Edad en el momento de los hechos (años): 18."
+        },
+        "it": {
+          "title": "Morte: Thomas Kelly",
+          "summary": "La morte di Thomas Kelly nel 2012 è legata alla zona di Sydney. Nel 2013, Kieran Loveridge si dichiarò colpevole di manslaughter, un reato di omicidio distinto dal murder nel diritto australiano. Età al momento dei fatti (anni): 18."
+        },
+        "ja": {
+          "title": "死亡事件: Thomas Kelly",
+          "summary": "Thomas Kellyの死亡事件は2012年に発生し、Sydney周辺に関連している。 2013年、Kieran Loveridgeは殺人罪とは区別される故殺罪（manslaughter）を認めた。 事件当時の年齢（歳）：18。"
+        },
+        "ru": {
+          "title": "Гибель: Thomas Kelly",
+          "summary": "Дело о гибели (Thomas Kelly) относится к 2012 году и связано с районом Sydney. В 2013 году Kieran Loveridge признал вину в преступлении manslaughter (причинение смерти, не квалифицированное как murder). Возраст на момент события (лет): 18."
+        },
+        "uk": {
+          "title": "Загибель: Thomas Kelly",
+          "summary": "Справа про загибель (Thomas Kelly) датується 2012 роком і пов'язана з районом Sydney. У 2013 році Kieran Loveridge визнав провину у злочині manslaughter (спричинення смерті, не кваліфіковане як murder). Вік на момент події (років): 18."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2013-06-18/thomas-kellys-attacker-pleads-guilty-to-manslaughter/4762208"
+      ],
+      "statusSource": [
+        "The Guardian",
+        "https://www.theguardian.com/world/2014/jul/04/kieran-loveridge-jailed-for-extra-three-years-for-thomas-kelly-manslaughter"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2013-06-18/thomas-kellys-attacker-pleads-guilty-to-manslaughter/4762208"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/world/2014/jul/04/kieran-loveridge-jailed-for-extra-three-years-for-thomas-kelly-manslaughter"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Belanglo (orientacyjnie)",
+        "en": "Belanglo (approximate)"
+      },
+      "center": [
+        -34.52,
+        150.24
+      ]
+    },
+    "case": {
+      "id": "au-pearce-stevenson-2008",
+      "place": "au-pearce-stevenson-2008-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo: Karlie Pearce-Stevenson i Khandalyce Pearce",
+          "summary": "Sprawa zabójstwa: Karlie Pearce-Stevenson i Khandalyce Pearce, związana z rejonem Belanglo w 2008 r. W 2018 r. zapadł wyrok skazujący za zabójstwo: Daniel Holdom. Wiek w chwili zdarzenia (lata): 20, 2."
+        },
+        "en": {
+          "title": "Murder: Karlie Pearce-Stevenson and Khandalyce Pearce",
+          "summary": "The murder case involving Karlie Pearce-Stevenson and Khandalyce Pearce dates to 2008 and is linked to the Belanglo area. A murder conviction was recorded in 2018: Daniel Holdom. Age at the time (years): 20, 2."
+        },
+        "de": {
+          "title": "Mordfall: Karlie Pearce-Stevenson und Khandalyce Pearce",
+          "summary": "Der Mordfall Karlie Pearce-Stevenson und Khandalyce Pearce aus dem Jahr 2008 steht mit dem Raum Belanglo in Verbindung. Im Jahr 2018 erfolgte eine Verurteilung wegen Mordes: Daniel Holdom. Alter zum Zeitpunkt des Geschehens (Jahre): 20, 2."
+        },
+        "es": {
+          "title": "Asesinato: Karlie Pearce-Stevenson y Khandalyce Pearce",
+          "summary": "El caso del asesinato de Karlie Pearce-Stevenson y Khandalyce Pearce se remonta a 2008 y está relacionado con la zona de Belanglo. En 2018 hubo una condena por asesinato: Daniel Holdom. Edad en el momento de los hechos (años): 20, 2."
+        },
+        "it": {
+          "title": "Omicidio: Karlie Pearce-Stevenson e Khandalyce Pearce",
+          "summary": "Il caso dell'omicidio di Karlie Pearce-Stevenson e Khandalyce Pearce risale al 2008 ed è legato alla zona di Belanglo. Nel 2018 fu emessa una condanna per omicidio: Daniel Holdom. Età al momento dei fatti (anni): 20, 2."
+        },
+        "ja": {
+          "title": "殺人事件: Karlie Pearce-Stevenson、Khandalyce Pearce",
+          "summary": "Karlie Pearce-Stevenson、Khandalyce Pearceの殺人事件は2008年に発生し、Belanglo周辺に関連している。 2018年、殺人罪で有罪判決を受けたのはDaniel Holdom。 事件当時の年齢（歳）：20, 2。"
+        },
+        "ru": {
+          "title": "Убийство: Karlie Pearce-Stevenson и Khandalyce Pearce",
+          "summary": "Дело об убийстве (Karlie Pearce-Stevenson и Khandalyce Pearce) относится к 2008 году и связано с районом Belanglo. В 2018 году был вынесен обвинительный приговор за убийство: Daniel Holdom. Возраст на момент события (лет): 20, 2."
+        },
+        "uk": {
+          "title": "Вбивство: Karlie Pearce-Stevenson і Khandalyce Pearce",
+          "summary": "Справа про вбивство (Karlie Pearce-Stevenson і Khandalyce Pearce) датується 2008 роком і пов'язана з районом Belanglo. У 2018 році винесено обвинувальний вирок за вбивство: Daniel Holdom. Вік на момент події (років): 20, 2."
+        }
+      },
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2018-07-31/daniel-james-holdom-pleads-guilty-to-murder/10055906?pfmredir=sm"
+      ],
+      "statusSource": [
+        "NSW ODPP",
+        "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/ODPP%20Annual%20Report.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F76852%2FODPP+Annual+Report.pdf#page=25"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2018-07-31/daniel-james-holdom-pleads-guilty-to-murder/10055906?pfmredir=sm"
+      },
+      {
+        "label": "NSW ODPP",
+        "url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/ODPP%20Annual%20Report.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F76852%2FODPP+Annual+Report.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "AU",
+      "name": {
+        "pl": "Bowen (orientacyjnie)",
+        "en": "Bowen (approximate)"
+      },
+      "center": [
+        -20.01,
+        148.25
+      ]
+    },
+    "case": {
+      "id": "au-rachel-antonio-1998",
+      "place": "au-rachel-antonio-1998-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Rachel Antonio",
+          "summary": "Sprawa zaginięcia: Rachel Antonio. Zgłoszenie dotyczyło rejonu Bowen w 1998 r. Policja badała podejrzenie zabójstwa; nie odnaleziono szczątków. Wiek w chwili zdarzenia (lata): 16."
+        },
+        "en": {
+          "title": "Disappearance: Rachel Antonio",
+          "summary": "The disappearance of Rachel Antonio was reported in the Bowen area in 1998. Police suspected murder; no remains have been recovered. Age at the time (years): 16."
+        },
+        "de": {
+          "title": "Vermisstenfall: Rachel Antonio",
+          "summary": "Im Jahr 1998 wurde im Raum Bowen das Verschwinden von Rachel Antonio gemeldet. Die Polizei vermutete ein Tötungsdelikt; sterbliche Überreste wurden nicht gefunden. Alter zum Zeitpunkt des Geschehens (Jahre): 16."
+        },
+        "es": {
+          "title": "Desaparición: Rachel Antonio",
+          "summary": "En 1998 se denunció la desaparición de Rachel Antonio en la zona de Bowen. La policía investigó un posible asesinato; no se han recuperado los restos. Edad en el momento de los hechos (años): 16."
+        },
+        "it": {
+          "title": "Scomparsa: Rachel Antonio",
+          "summary": "Nel 1998 fu segnalata la scomparsa di Rachel Antonio nella zona di Bowen. La polizia sospettò un omicidio; non sono stati ritrovati resti. Età al momento dei fatti (anni): 16."
+        },
+        "ja": {
+          "title": "失踪事件: Rachel Antonio",
+          "summary": "1998年、Bowen周辺でRachel Antonioの失踪が報告された。 警察は殺人の可能性を捜査したが、遺体は見つかっていない。 事件当時の年齢（歳）：16。"
+        },
+        "ru": {
+          "title": "Исчезновение: Rachel Antonio",
+          "summary": "В 1998 году в районе Bowen сообщили об исчезновении: Rachel Antonio. Полиция подозревала убийство; останки не найдены. Возраст на момент события (лет): 16."
+        },
+        "uk": {
+          "title": "Зникнення: Rachel Antonio",
+          "summary": "У 1998 році в районі Bowen повідомили про зникнення: Rachel Antonio. Поліція підозрювала вбивство; останки не знайдено. Вік на момент події (років): 16."
+        }
+      },
+      "source": [
+        "Queensland Police",
+        "https://www.police.qld.gov.au/sites/default/files/2018-09/antonio.pdf#page=1"
+      ],
+      "statusSource": [
+        "ABC News",
+        "https://www.abc.net.au/news/2016-07-28/rachel-antonio-inquest-findings-handed-down/7668028"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Queensland Police",
+        "url": "https://www.police.qld.gov.au/sites/default/files/2018-09/antonio.pdf#page=1"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2016-07-28/rachel-antonio-inquest-findings-handed-down/7668028"
+      }
+    ]
+  }
+]
