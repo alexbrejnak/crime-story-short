@@ -1,5 +1,5 @@
 {
-  "count": 2073,
+  "count": 2078,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7162,6 +7162,19 @@
       ]
     },
     {
+      "id": "gb-becky-watts-2015",
+      "place": "gb-becky-watts-2015-city",
+      "country": "GB",
+      "years": [
+        2015
+      ],
+      "title": "Sprawa: Becky Watts",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2015/nov/11/becky-watts-stepbrother-nathan-matthews-guilty-murder"
+      ]
+    },
+    {
       "id": "gb-birmingham-six-1974",
       "place": "gb-birmingham-six-1974-city",
       "country": "GB",
@@ -7239,6 +7252,19 @@
       "source": [
         "Hampshire & Isle of Wight Constabulary",
         "https://www.hampshire.police.uk/news/hampshire/news/missing/2026/october/we-have-missed-damien-every-day-for-three-decades--can-you-help-to-unlock-the-mystery-of-damien-nettles-disappearance-in-cowes-in-1996/"
+      ]
+    },
+    {
+      "id": "gb-damilola-taylor-2000",
+      "place": "gb-damilola-taylor-2000-city",
+      "country": "GB",
+      "years": [
+        2000
+      ],
+      "title": "Sprawa: Damilola Taylor",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2006/aug/09/ukcrime.jamessturcke"
       ]
     },
     {
@@ -7403,6 +7429,19 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2005/sep/17/ukcrime.audreygillan"
+      ]
+    },
+    {
+      "id": "gb-holly-wells-jessica-chapman-2002",
+      "place": "gb-holly-wells-jessica-chapman-2002-city",
+      "country": "GB",
+      "years": [
+        2002
+      ],
+      "title": "Sprawa: Holly Wells / Jessica Chapman",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2003/dec/17/soham.ukcrime1"
       ]
     },
     {
@@ -7700,6 +7739,19 @@
       ]
     },
     {
+      "id": "gb-rhys-jones-2007",
+      "place": "gb-rhys-jones-2007-city",
+      "country": "GB",
+      "years": [
+        2007
+      ],
+      "title": "Sprawa: Rhys Jones",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/dec/16/rhys-jones-murder-guilty"
+      ]
+    },
+    {
       "id": "gb-sabina-nessa-2021",
       "place": "gb-sabina-nessa-2021-city",
       "country": "GB",
@@ -7739,6 +7791,19 @@
       "source": [
         "Sąd Koronny w Londynie",
         "https://www.judiciary.uk/wp-content/uploads/2021/09/Wayne-Couzens-Sentencing-Remarks.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-sarah-payne-2000",
+      "place": "gb-sarah-payne-2000-city",
+      "country": "GB",
+      "years": [
+        2000
+      ],
+      "title": "Sprawa: Sarah Payne",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/society/2001/dec/12/childprotection.markoliver"
       ]
     },
     {
