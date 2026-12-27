@@ -16583,3 +16583,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "nz-jordan-voudouris-2012-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Paeroa (orientacyjnie)",
+      "en": "Paeroa (approximate)"
+    },
+    "center": [
+      -37.38,
+      175.67
+    ]
+  },
+  "nz-timothy-pridding-1994-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Dunedin (orientacyjnie)",
+      "en": "Dunedin (approximate)"
+    },
+    "center": [
+      -45.87,
+      170.5
+    ]
+  },
+  "nz-katrina-jefferies-2005-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland (orientacyjnie)",
+      "en": "Auckland (approximate)"
+    },
+    "center": [
+      -36.85,
+      174.76
+    ]
+  },
+  "nz-david-robinson-1998-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Ross (orientacyjnie)",
+      "en": "Ross (approximate)"
+    },
+    "center": [
+      -42.9,
+      170.82
+    ]
+  },
+  "nz-joanne-chatfield-1988-city": {
+    "country": "NZ",
+    "name": {
+      "pl": "Auckland (orientacyjnie)",
+      "en": "Auckland (approximate)"
+    },
+    "center": [
+      -36.85,
+      174.76
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "nz-jordan-voudouris-2012",
+    "place": "nz-jordan-voudouris-2012-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Jordan Voudouris",
+        "summary": "55-letni restaurator z Paeroa został zamordowany w czerwcu 2012 r. W 2020 r. policja ponownie apelowała o informacje."
+      },
+      "en": {
+        "title": "Murder of Jordan Voudouris",
+        "summary": "The 55-year-old Paeroa restaurateur was murdered in June 2012. Police renewed their appeal for information in 2020."
+      },
+      "de": {
+        "title": "Mordfall: Jordan Voudouris",
+        "summary": "Der 55-jährige Gastronom aus Paeroa wurde im Juni 2012 ermordet. 2020 bat die Polizei erneut um Hinweise."
+      },
+      "es": {
+        "title": "Asesinato de Jordan Voudouris",
+        "summary": "El restaurador de 55 años de Paeroa fue asesinado en junio de 2012. En 2020 la policía volvió a pedir información."
+      },
+      "it": {
+        "title": "Omicidio di Jordan Voudouris",
+        "summary": "Il ristoratore di 55 anni di Paeroa fu assassinato nel giugno 2012. Nel 2020 la polizia rinnovò l'appello per informazioni."
+      },
+      "ja": {
+        "title": "殺人事件：Jordan Voudouris",
+        "summary": "パエロアの55歳の飲食店経営者は2012年6月に殺害された。2020年に警察は情報提供を再び呼びかけた。"
+      },
+      "ru": {
+        "title": "Убийство: Jordan Voudouris",
+        "summary": "55-летний ресторатор из Паэроа был убит в июне 2012 года. В 2020 году полиция вновь обратилась за информацией."
+      },
+      "uk": {
+        "title": "Вбивство: Jordan Voudouris",
+        "summary": "55-річного ресторатора з Паероа вбили в червні 2012 року. У 2020 році поліція знову закликала надати інформацію."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2020/jordan-voudouris-2012"
+    ],
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2020/jordan-voudouris-2012"
+    ]
+  },
+  {
+    "id": "nz-timothy-pridding-1994",
+    "place": "nz-timothy-pridding-1994-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1994
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Timothy Pridding",
+        "summary": "34-letni mechanik z Dunedin zaginął w listopadzie 1994 r. W 2003 r. koroner stwierdził jego śmierć, lecz w 2021 r. policja nadal poszukiwała jego szczątków."
+      },
+      "en": {
+        "title": "Disappearance of Timothy Pridding",
+        "summary": "The 34-year-old Dunedin mechanic disappeared in November 1994. A coroner concluded in 2003 that he was dead, but police were still seeking his remains in 2021."
+      },
+      "de": {
+        "title": "Vermisstenfall: Timothy Pridding",
+        "summary": "Der 34-jährige Mechaniker aus Dunedin verschwand im November 1994. 2003 stellte ein Gerichtsmediziner seinen Tod fest; 2021 suchte die Polizei noch nach seinen sterblichen Überresten."
+      },
+      "es": {
+        "title": "Desaparición de Timothy Pridding",
+        "summary": "El mecánico de 34 años de Dunedin desapareció en noviembre de 1994. En 2003 un forense concluyó que había muerto; en 2021 la policía aún buscaba sus restos."
+      },
+      "it": {
+        "title": "Scomparsa di Timothy Pridding",
+        "summary": "Il meccanico di 34 anni di Dunedin scomparve nel novembre 1994. Nel 2003 il coroner ne accertò la morte; nel 2021 la polizia cercava ancora i suoi resti."
+      },
+      "ja": {
+        "title": "行方不明：Timothy Pridding",
+        "summary": "ダニーデンの34歳の整備士は1994年11月に失踪した。2003年に検視官が死亡と判断したが、2021年も警察は遺体を捜索していた。"
+      },
+      "ru": {
+        "title": "Исчезновение: Timothy Pridding",
+        "summary": "34-летний механик из Данидина пропал в ноябре 1994 года. В 2003 году коронер признал его умершим, но в 2021 году полиция всё ещё искала его останки."
+      },
+      "uk": {
+        "title": "Зникнення: Timothy Pridding",
+        "summary": "34-річний механік із Данідіна зник у листопаді 1994 року. У 2003 році коронер встановив його смерть, але у 2021 році поліція ще шукала його останки."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2021/timothy-pridding-1994"
+    ],
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2021/timothy-pridding-1994"
+    ]
+  },
+  {
+    "id": "nz-katrina-jefferies-2005",
+    "place": "nz-katrina-jefferies-2005-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: Katrina Jefferies",
+        "summary": "Ciało 22-letniej kobiety odnaleziono w Auckland w lipcu 2005 r. W 2019 r. policja ponowiła apel o informacje w sprawie jej zabójstwa."
+      },
+      "en": {
+        "title": "Murder of Katrina Jefferies",
+        "summary": "The body of the 22-year-old woman was found in Auckland in July 2005. In 2019 police renewed their appeal for information about her murder."
+      },
+      "de": {
+        "title": "Mordfall: Katrina Jefferies",
+        "summary": "Die Leiche der 22-jährigen Frau wurde im Juli 2005 in Auckland gefunden. 2019 bat die Polizei erneut um Hinweise zu ihrem Mord."
+      },
+      "es": {
+        "title": "Asesinato de Katrina Jefferies",
+        "summary": "El cuerpo de la joven de 22 años fue hallado en Auckland en julio de 2005. En 2019 la policía volvió a pedir información sobre su asesinato."
+      },
+      "it": {
+        "title": "Omicidio di Katrina Jefferies",
+        "summary": "Il corpo della donna di 22 anni fu trovato ad Auckland nel luglio 2005. Nel 2019 la polizia rinnovò l'appello per informazioni sul suo omicidio."
+      },
+      "ja": {
+        "title": "殺人事件：Katrina Jefferies",
+        "summary": "22歳の女性の遺体は2005年7月にオークランドで発見された。2019年に警察は殺人事件に関する情報提供を再び呼びかけた。"
+      },
+      "ru": {
+        "title": "Убийство: Katrina Jefferies",
+        "summary": "Тело 22-летней женщины нашли в Окленде в июле 2005 года. В 2019 году полиция вновь обратилась за информацией о её убийстве."
+      },
+      "uk": {
+        "title": "Вбивство: Katrina Jefferies",
+        "summary": "Тіло 22-річної жінки знайшли в Окленді в липні 2005 року. У 2019 році поліція знову закликала надати інформацію про її вбивство."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2019/katrina-jefferies-2005"
+    ],
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2019/katrina-jefferies-2005"
+    ]
+  },
+  {
+    "id": "nz-david-robinson-1998",
+    "place": "nz-david-robinson-1998-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1998
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo: David John Robinson",
+        "summary": "Ciało 25-letniego mężczyzny znaleziono w grudniu 1998 r. na zachodnim wybrzeżu Wyspy Południowej, niedaleko Ross. W 2025 r. policja wznowiła śledztwo w sprawie zabójstwa."
+      },
+      "en": {
+        "title": "Murder of David John Robinson",
+        "summary": "The body of the 25-year-old man was found near Ross on the South Island's West Coast in December 1998. Police reopened the murder investigation in 2025."
+      },
+      "de": {
+        "title": "Mordfall: David John Robinson",
+        "summary": "Die Leiche des 25-jährigen Mannes wurde im Dezember 1998 nahe Ross an der Westküste der Südinsel gefunden. 2025 nahm die Polizei die Mordermittlungen wieder auf."
+      },
+      "es": {
+        "title": "Asesinato de David John Robinson",
+        "summary": "El cuerpo del hombre de 25 años fue hallado cerca de Ross, en la costa oeste de la Isla Sur, en diciembre de 1998. La policía reabrió la investigación en 2025."
+      },
+      "it": {
+        "title": "Omicidio di David John Robinson",
+        "summary": "Il corpo dell'uomo di 25 anni fu trovato vicino a Ross, sulla costa occidentale dell'Isola del Sud, nel dicembre 1998. La polizia riaprì le indagini nel 2025."
+      },
+      "ja": {
+        "title": "殺人事件：David John Robinson",
+        "summary": "25歳の男性の遺体は1998年12月、南島西海岸のロス付近で発見された。2025年に警察は殺人事件の捜査を再開した。"
+      },
+      "ru": {
+        "title": "Убийство: David John Robinson",
+        "summary": "Тело 25-летнего мужчины нашли в декабре 1998 года близ Росса, на западном побережье Южного острова. В 2025 году полиция возобновила расследование убийства."
+      },
+      "uk": {
+        "title": "Вбивство: David John Robinson",
+        "summary": "Тіло 25-річного чоловіка знайшли в грудні 1998 року неподалік Росса, на західному узбережжі Південного острова. У 2025 році поліція поновила розслідування вбивства."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/26-year-old-cold-case-reopened-west-coast-town?cmax=&cmin=&search="
+    ],
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/news/release/26-year-old-cold-case-reopened-west-coast-town?cmax=&cmin=&search="
+    ]
+  },
+  {
+    "id": "nz-joanne-chatfield-1988",
+    "place": "nz-joanne-chatfield-1988-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1988
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Joanne Chatfield",
+        "summary": "17-letnia dziewczyna zaginęła w Auckland w listopadzie 1988 r. po koncercie. W 2020 r. policja nadal szukała informacji o jej losie."
+      },
+      "en": {
+        "title": "Disappearance of Joanne Chatfield",
+        "summary": "The 17-year-old disappeared in Auckland in November 1988 after a concert. Police were still seeking information about her fate in 2020."
+      },
+      "de": {
+        "title": "Vermisstenfall: Joanne Chatfield",
+        "summary": "Die 17-Jährige verschwand im November 1988 nach einem Konzert in Auckland. 2020 suchte die Polizei weiterhin nach Hinweisen auf ihr Schicksal."
+      },
+      "es": {
+        "title": "Desaparición de Joanne Chatfield",
+        "summary": "La joven de 17 años desapareció en Auckland en noviembre de 1988 después de un concierto. En 2020 la policía aún buscaba información sobre su paradero."
+      },
+      "it": {
+        "title": "Scomparsa di Joanne Chatfield",
+        "summary": "La ragazza di 17 anni scomparve ad Auckland nel novembre 1988 dopo un concerto. Nel 2020 la polizia cercava ancora informazioni sulla sua sorte."
+      },
+      "ja": {
+        "title": "行方不明：Joanne Chatfield",
+        "summary": "17歳の少女は1988年11月、オークランドでのコンサート後に行方不明となった。2020年も警察はその消息に関する情報を求めていた。"
+      },
+      "ru": {
+        "title": "Исчезновение: Joanne Chatfield",
+        "summary": "17-летняя девушка пропала в Окленде в ноябре 1988 года после концерта. В 2020 году полиция всё ещё искала сведения о её судьбе."
+      },
+      "uk": {
+        "title": "Зникнення: Joanne Chatfield",
+        "summary": "17-річна дівчина зникла в Окленді в листопаді 1988 року після концерту. У 2020 році поліція ще шукала відомості про її долю."
+      }
+    },
+    "source": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2020/joanne-joe-chatfield-1988"
+    ],
+    "statusSource": [
+      "New Zealand Police",
+      "https://www.police.govt.nz/stolenwanted/coldcase/2020/joanne-joe-chatfield-1988"
+    ]
+  }
+]);

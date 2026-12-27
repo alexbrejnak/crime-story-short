@@ -1,5 +1,5 @@
 {
-  "count": 2033,
+  "count": 2038,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -14910,6 +14910,19 @@
       ]
     },
     {
+      "id": "nz-david-robinson-1998",
+      "place": "nz-david-robinson-1998-city",
+      "country": "NZ",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo: David John Robinson",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/news/release/26-year-old-cold-case-reopened-west-coast-town?cmax=&cmin=&search="
+      ]
+    },
+    {
       "id": "nz-david-ross-asset-management-2012",
       "place": "nz-david-ross-asset-management-2012-city",
       "country": "NZ",
@@ -14989,6 +15002,45 @@
       "source": [
         "ABC News Australia",
         "https://www.abc.net.au/news/2025-11-26/mother-sentenced-life-in-prison-new-zealand-suitcase-murders/106053690"
+      ]
+    },
+    {
+      "id": "nz-joanne-chatfield-1988",
+      "place": "nz-joanne-chatfield-1988-city",
+      "country": "NZ",
+      "years": [
+        1988
+      ],
+      "title": "Zaginięcie: Joanne Chatfield",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/stolenwanted/coldcase/2020/joanne-joe-chatfield-1988"
+      ]
+    },
+    {
+      "id": "nz-jordan-voudouris-2012",
+      "place": "nz-jordan-voudouris-2012-city",
+      "country": "NZ",
+      "years": [
+        2012
+      ],
+      "title": "Zabójstwo: Jordan Voudouris",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2020/jordan-voudouris-2012"
+      ]
+    },
+    {
+      "id": "nz-katrina-jefferies-2005",
+      "place": "nz-katrina-jefferies-2005-city",
+      "country": "NZ",
+      "years": [
+        2005
+      ],
+      "title": "Zabójstwo: Katrina Jefferies",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/stolenwanted/coldcase/2019/katrina-jefferies-2005"
       ]
     },
     {
@@ -15122,6 +15174,19 @@
       "source": [
         "Policja Nowej Zelandii",
         "https://www.police.govt.nz/news/release/statement-malcolm-rewa-sentencing"
+      ]
+    },
+    {
+      "id": "nz-timothy-pridding-1994",
+      "place": "nz-timothy-pridding-1994-city",
+      "country": "NZ",
+      "years": [
+        1994
+      ],
+      "title": "Zaginięcie: Timothy Pridding",
+      "source": [
+        "New Zealand Police",
+        "https://www.police.govt.nz/index.php/stolenwanted/coldcase/2021/timothy-pridding-1994"
       ]
     },
     {
