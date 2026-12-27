@@ -1,5 +1,5 @@
 {
-  "count": 2043,
+  "count": 2048,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -15031,6 +15031,19 @@
       ]
     },
     {
+      "id": "nz-karla-cardno-1989",
+      "place": "nz-karla-cardno-1989-city",
+      "country": "NZ",
+      "years": [
+        1989
+      ],
+      "title": "Zabójstwo: Karla Cardno",
+      "source": [
+        "1News",
+        "https://www.1news.co.nz/2017/11/21/parole-denied-again-for-karla-cardnos-killer/"
+      ]
+    },
+    {
       "id": "nz-katrina-jefferies-2005",
       "place": "nz-katrina-jefferies-2005-city",
       "country": "NZ",
@@ -15109,6 +15122,19 @@
       ]
     },
     {
+      "id": "nz-michael-choy-2001",
+      "place": "nz-michael-choy-2001-city",
+      "country": "NZ",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo: Michael Choy",
+      "source": [
+        "New Zealand Government",
+        "https://www.beehive.govt.nz/release/case-review-young-offenders-convicted-over-killing-michael-choy"
+      ]
+    },
+    {
       "id": "nz-mission-bay-gel-2026",
       "place": "nz-mission-bay-gel-2026-city",
       "country": "NZ",
@@ -15119,6 +15145,19 @@
       "source": [
         "New Zealand Police",
         "https://www.police.govt.nz/news/release/two-arrested-after-gel-blaster-incidents?cmax=&cmin=&search="
+      ]
+    },
+    {
+      "id": "nz-monica-cantwell-1989",
+      "place": "nz-monica-cantwell-1989-city",
+      "country": "NZ",
+      "years": [
+        1989
+      ],
+      "title": "Zabójstwo: Monica Cantwell",
+      "source": [
+        "SunLive",
+        "https://www.sunlive.co.nz/news/269566-release-plan-sought-convicted-mauao-killer.html"
       ]
     },
     {
@@ -15215,6 +15254,19 @@
       ]
     },
     {
+      "id": "nz-smart-hope-1998",
+      "place": "nz-smart-hope-1998-city",
+      "country": "NZ",
+      "years": [
+        1998
+      ],
+      "title": "Zabójstwo: Ben Smart / Olivia Hope",
+      "source": [
+        "1News",
+        "https://www.1news.co.nz/2024/06/10/scott-watson-appeals-murder-convictions-a-timeline-of-his-case/"
+      ]
+    },
+    {
       "id": "nz-sophie-elliott-2008",
       "place": "nz-sophie-elliott-2008-city",
       "country": "NZ",
@@ -15239,6 +15291,19 @@
       "source": [
         "Policja Nowej Zelandii",
         "https://www.police.govt.nz/news/release/statement-malcolm-rewa-sentencing"
+      ]
+    },
+    {
+      "id": "nz-teresa-cormack-1987",
+      "place": "nz-teresa-cormack-1987-city",
+      "country": "NZ",
+      "years": [
+        1987
+      ],
+      "title": "Zabójstwo: Teresa Cormack",
+      "source": [
+        "NZ History",
+        "https://nzhistory.govt.nz/page/teresa-cormack-murder"
       ]
     },
     {
