@@ -19427,3 +19427,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-tia-sharp-2012-city": {
+    "country": "GB",
+    "name": {
+      "pl": "New Addington (orientacyjnie)",
+      "en": "New Addington (approximate)"
+    },
+    "center": [
+      51.35,
+      -0.03
+    ]
+  },
+  "gb-shafilea-ahmed-2003-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Warrington (orientacyjnie)",
+      "en": "Warrington (approximate)"
+    },
+    "center": [
+      53.39,
+      -2.6
+    ]
+  },
+  "gb-banaz-mahmod-2006-city": {
+    "country": "GB",
+    "name": {
+      "pl": "London (orientacyjnie)",
+      "en": "London (approximate)"
+    },
+    "center": [
+      51.51,
+      -0.13
+    ]
+  },
+  "gb-rania-alayed-2013-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Salford (orientacyjnie)",
+      "en": "Salford (approximate)"
+    },
+    "center": [
+      53.48,
+      -2.29
+    ]
+  },
+  "gb-jane-clough-2010-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Blackpool (orientacyjnie)",
+      "en": "Blackpool (approximate)"
+    },
+    "center": [
+      53.82,
+      -3.05
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-tia-sharp-2012",
+    "place": "gb-tia-sharp-2012-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Tia Sharp",
+        "summary": "Sprawa śmierci: Tia Sharp. Zdarzenia z 2012 r. są związane z miejscowością New Addington. W 2013 r. zapadł wyrok skazujący za zabójstwo: Stuart Hazell."
+      },
+      "en": {
+        "title": "Case: Tia Sharp",
+        "summary": "The death of Tia Sharp in 2012 is linked to New Addington. A murder conviction followed in 2013: Stuart Hazell."
+      },
+      "de": {
+        "title": "Fall: Tia Sharp",
+        "summary": "Der Todesfall Tia Sharp aus dem Jahr 2012 steht mit New Addington in Verbindung. Im Jahr 2013 folgte eine Verurteilung wegen Mordes: Stuart Hazell."
+      },
+      "es": {
+        "title": "Caso: Tia Sharp",
+        "summary": "La muerte de Tia Sharp en 2012 está vinculada a New Addington. En 2013 se dictó una condena por asesinato: Stuart Hazell."
+      },
+      "it": {
+        "title": "Caso: Tia Sharp",
+        "summary": "La morte di Tia Sharp nel 2012 è legata a New Addington. Nel 2013 è stata pronunciata una condanna per omicidio: Stuart Hazell."
+      },
+      "ja": {
+        "title": "事件: Tia Sharp",
+        "summary": "2012年のTia Sharpの死亡事件はNew Addingtonに関連している。 2013年、Stuart Hazellに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Tia Sharp",
+        "summary": "Гибель Tia Sharp в 2012 году связана с местностью New Addington. В 2013 году был вынесен обвинительный приговор за убийство: Stuart Hazell."
+      },
+      "uk": {
+        "title": "Справа: Tia Sharp",
+        "summary": "Загибель Tia Sharp у 2012 році пов'язана з місцевістю New Addington. У 2013 році винесено обвинувальний вирок за вбивство: Stuart Hazell."
+      }
+    },
+    "source": [
+      "judiciary.uk",
+      "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/paul-meehan-05082013.pdf#page=4"
+    ],
+    "statusSource": [
+      "itv.com",
+      "https://www.itv.com/news/london/update/2013-05-14/stuart-hazell-jailed-for-tia-murder/"
+    ]
+  },
+  {
+    "id": "gb-shafilea-ahmed-2003",
+    "place": "gb-shafilea-ahmed-2003-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2003
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Shafilea Ahmed",
+        "summary": "Sprawa śmierci: Shafilea Ahmed. Zdarzenia z 2003 r. są związane z miejscowością Warrington. W 2012 r. zapadł wyrok skazujący za zabójstwo: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "en": {
+        "title": "Case: Shafilea Ahmed",
+        "summary": "The death of Shafilea Ahmed in 2003 is linked to Warrington. A murder conviction followed in 2012: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "de": {
+        "title": "Fall: Shafilea Ahmed",
+        "summary": "Der Todesfall Shafilea Ahmed aus dem Jahr 2003 steht mit Warrington in Verbindung. Im Jahr 2012 folgte eine Verurteilung wegen Mordes: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "es": {
+        "title": "Caso: Shafilea Ahmed",
+        "summary": "La muerte de Shafilea Ahmed en 2003 está vinculada a Warrington. En 2012 se dictó una condena por asesinato: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "it": {
+        "title": "Caso: Shafilea Ahmed",
+        "summary": "La morte di Shafilea Ahmed nel 2003 è legata a Warrington. Nel 2012 è stata pronunciata una condanna per omicidio: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "ja": {
+        "title": "事件: Shafilea Ahmed",
+        "summary": "2003年のShafilea Ahmedの死亡事件はWarringtonに関連している。 2012年、Iftikhar Ahmed / Farzana Ahmedに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Shafilea Ahmed",
+        "summary": "Гибель Shafilea Ahmed в 2003 году связана с местностью Warrington. В 2012 году был вынесен обвинительный приговор за убийство: Iftikhar Ahmed / Farzana Ahmed."
+      },
+      "uk": {
+        "title": "Справа: Shafilea Ahmed",
+        "summary": "Загибель Shafilea Ahmed у 2003 році пов'язана з місцевістю Warrington. У 2012 році винесено обвинувальний вирок за вбивство: Iftikhar Ahmed / Farzana Ahmed."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk/2012/aug/03/shafilea-ahmed-parents-guilty-murder"
+    ],
+    "statusSource": [
+      "judiciary.uk",
+      "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/ahmed-ahmed-sentencing-remarks-03082012.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-banaz-mahmod-2006",
+    "place": "gb-banaz-mahmod-2006-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2006
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Banaz Mahmod",
+        "summary": "Sprawa śmierci: Banaz Mahmod. Zdarzenia z 2006 r. są związane z miejscowością London. W 2007 r. zapadł wyrok skazujący za zabójstwo: Mahmod Babakir Mahmod."
+      },
+      "en": {
+        "title": "Case: Banaz Mahmod",
+        "summary": "The death of Banaz Mahmod in 2006 is linked to London. A murder conviction followed in 2007: Mahmod Babakir Mahmod."
+      },
+      "de": {
+        "title": "Fall: Banaz Mahmod",
+        "summary": "Der Todesfall Banaz Mahmod aus dem Jahr 2006 steht mit London in Verbindung. Im Jahr 2007 folgte eine Verurteilung wegen Mordes: Mahmod Babakir Mahmod."
+      },
+      "es": {
+        "title": "Caso: Banaz Mahmod",
+        "summary": "La muerte de Banaz Mahmod en 2006 está vinculada a London. En 2007 se dictó una condena por asesinato: Mahmod Babakir Mahmod."
+      },
+      "it": {
+        "title": "Caso: Banaz Mahmod",
+        "summary": "La morte di Banaz Mahmod nel 2006 è legata a London. Nel 2007 è stata pronunciata una condanna per omicidio: Mahmod Babakir Mahmod."
+      },
+      "ja": {
+        "title": "事件: Banaz Mahmod",
+        "summary": "2006年のBanaz Mahmodの死亡事件はLondonに関連している。 2007年、Mahmod Babakir Mahmodに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Banaz Mahmod",
+        "summary": "Гибель Banaz Mahmod в 2006 году связана с местностью London. В 2007 году был вынесен обвинительный приговор за убийство: Mahmod Babakir Mahmod."
+      },
+      "uk": {
+        "title": "Справа: Banaz Mahmod",
+        "summary": "Загибель Banaz Mahmod у 2006 році пов'язана з місцевістю London. У 2007 році винесено обвинувальний вирок за вбивство: Mahmod Babakir Mahmod."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk/2007/jun/11/ukcrime.jamessturcke"
+    ],
+    "statusSource": [
+      "thelawpages.com",
+      "https://www.thelawpages.com/court-cases/MBM-1765-1.law"
+    ]
+  },
+  {
+    "id": "gb-rania-alayed-2013",
+    "place": "gb-rania-alayed-2013-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Rania Alayed",
+        "summary": "Sprawa śmierci: Rania Alayed. Zdarzenia z 2013 r. są związane z miejscowością Salford. W 2014 r. zapadł wyrok skazujący za zabójstwo: Ahmed al-Khatib."
+      },
+      "en": {
+        "title": "Case: Rania Alayed",
+        "summary": "The death of Rania Alayed in 2013 is linked to Salford. A murder conviction followed in 2014: Ahmed al-Khatib."
+      },
+      "de": {
+        "title": "Fall: Rania Alayed",
+        "summary": "Der Todesfall Rania Alayed aus dem Jahr 2013 steht mit Salford in Verbindung. Im Jahr 2014 folgte eine Verurteilung wegen Mordes: Ahmed al-Khatib."
+      },
+      "es": {
+        "title": "Caso: Rania Alayed",
+        "summary": "La muerte de Rania Alayed en 2013 está vinculada a Salford. En 2014 se dictó una condena por asesinato: Ahmed al-Khatib."
+      },
+      "it": {
+        "title": "Caso: Rania Alayed",
+        "summary": "La morte di Rania Alayed nel 2013 è legata a Salford. Nel 2014 è stata pronunciata una condanna per omicidio: Ahmed al-Khatib."
+      },
+      "ja": {
+        "title": "事件: Rania Alayed",
+        "summary": "2013年のRania Alayedの死亡事件はSalfordに関連している。 2014年、Ahmed al-Khatibに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Rania Alayed",
+        "summary": "Гибель Rania Alayed в 2013 году связана с местностью Salford. В 2014 году был вынесен обвинительный приговор за убийство: Ahmed al-Khatib."
+      },
+      "uk": {
+        "title": "Справа: Rania Alayed",
+        "summary": "Загибель Rania Alayed у 2013 році пов'язана з місцевістю Salford. У 2014 році винесено обвинувальний вирок за вбивство: Ahmed al-Khatib."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2014/jun/04/husband-jailed-life-rania-alayed-murder"
+    ],
+    "statusSource": [
+      "itv.com",
+      "https://www.itv.com/news/granada/update/2014-06-04/rania-alayeds-husband-sentenced-to-life-with-a-minimum-of-20-years/"
+    ]
+  },
+  {
+    "id": "gb-jane-clough-2010",
+    "place": "gb-jane-clough-2010-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2010
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Jane Clough",
+        "summary": "Sprawa śmierci: Jane Clough. Zdarzenia z 2010 r. są związane z miejscowością Blackpool. W 2010 r. zapadł wyrok skazujący za zabójstwo: Jonathan Vass."
+      },
+      "en": {
+        "title": "Case: Jane Clough",
+        "summary": "The death of Jane Clough in 2010 is linked to Blackpool. A murder conviction followed in 2010: Jonathan Vass."
+      },
+      "de": {
+        "title": "Fall: Jane Clough",
+        "summary": "Der Todesfall Jane Clough aus dem Jahr 2010 steht mit Blackpool in Verbindung. Im Jahr 2010 folgte eine Verurteilung wegen Mordes: Jonathan Vass."
+      },
+      "es": {
+        "title": "Caso: Jane Clough",
+        "summary": "La muerte de Jane Clough en 2010 está vinculada a Blackpool. En 2010 se dictó una condena por asesinato: Jonathan Vass."
+      },
+      "it": {
+        "title": "Caso: Jane Clough",
+        "summary": "La morte di Jane Clough nel 2010 è legata a Blackpool. Nel 2010 è stata pronunciata una condanna per omicidio: Jonathan Vass."
+      },
+      "ja": {
+        "title": "事件: Jane Clough",
+        "summary": "2010年のJane Cloughの死亡事件はBlackpoolに関連している。 2010年、Jonathan Vassに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Jane Clough",
+        "summary": "Гибель Jane Clough в 2010 году связана с местностью Blackpool. В 2010 году был вынесен обвинительный приговор за убийство: Jonathan Vass."
+      },
+      "uk": {
+        "title": "Справа: Jane Clough",
+        "summary": "Загибель Jane Clough у 2010 році пов'язана з місцевістю Blackpool. У 2010 році винесено обвинувальний вирок за вбивство: Jonathan Vass."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk/2010/oct/14/man-murdered-ex-girlfriend-jailed-life"
+    ],
+    "statusSource": [
+      "researchbriefings.files.parliament.uk",
+      "https://researchbriefings.files.parliament.uk/documents/SN06310/SN06310.pdf#page=4"
+    ]
+  }
+]);

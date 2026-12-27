@@ -1,5 +1,5 @@
 {
-  "count": 2078,
+  "count": 2083,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7162,6 +7162,19 @@
       ]
     },
     {
+      "id": "gb-banaz-mahmod-2006",
+      "place": "gb-banaz-mahmod-2006-city",
+      "country": "GB",
+      "years": [
+        2006
+      ],
+      "title": "Sprawa: Banaz Mahmod",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2007/jun/11/ukcrime.jamessturcke"
+      ]
+    },
+    {
       "id": "gb-becky-watts-2015",
       "place": "gb-becky-watts-2015-city",
       "country": "GB",
@@ -7485,6 +7498,19 @@
       ]
     },
     {
+      "id": "gb-jane-clough-2010",
+      "place": "gb-jane-clough-2010-city",
+      "country": "GB",
+      "years": [
+        2010
+      ],
+      "title": "Sprawa: Jane Clough",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2010/oct/14/man-murdered-ex-girlfriend-jailed-life"
+      ]
+    },
+    {
       "id": "gb-jeffrey-lendrum-2018",
       "place": "gb-jeffrey-lendrum-2018-city",
       "country": "GB",
@@ -7726,6 +7752,19 @@
       ]
     },
     {
+      "id": "gb-rania-alayed-2013",
+      "place": "gb-rania-alayed-2013-city",
+      "country": "GB",
+      "years": [
+        2013
+      ],
+      "title": "Sprawa: Rania Alayed",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2014/jun/04/husband-jailed-life-rania-alayed-murder"
+      ]
+    },
+    {
       "id": "gb-reading-forbury-saadallah-2020",
       "place": "gb-reading-forbury-saadallah-2020-city",
       "country": "GB",
@@ -7820,6 +7859,19 @@
       ]
     },
     {
+      "id": "gb-shafilea-ahmed-2003",
+      "place": "gb-shafilea-ahmed-2003-city",
+      "country": "GB",
+      "years": [
+        2003
+      ],
+      "title": "Sprawa: Shafilea Ahmed",
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2012/aug/03/shafilea-ahmed-parents-guilty-murder"
+      ]
+    },
+    {
       "id": "gb-shakilus-townsend-2008",
       "place": "gb-shakilus-townsend-2008-city",
       "country": "GB",
@@ -7909,6 +7961,19 @@
       "source": [
         "Metropolitan Police",
         "https://news.met.police.uk/news/man-due-in-court-charged-with-the-murder-of-thomas-oduro-516308"
+      ]
+    },
+    {
+      "id": "gb-tia-sharp-2012",
+      "place": "gb-tia-sharp-2012-city",
+      "country": "GB",
+      "years": [
+        2012
+      ],
+      "title": "Sprawa: Tia Sharp",
+      "source": [
+        "judiciary.uk",
+        "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/paul-meehan-05082013.pdf#page=4"
       ]
     },
     {
