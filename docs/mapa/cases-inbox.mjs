@@ -20059,3 +20059,319 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-moira-anderson-1957-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Coatbridge (orientacyjnie)",
+      "en": "Coatbridge (approximate)"
+    },
+    "center": [
+      55.86,
+      -4.03
+    ]
+  },
+  "gb-renee-macrae-andrew-macrae-1976-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Inverness (orientacyjnie)",
+      "en": "Inverness (approximate)"
+    },
+    "center": [
+      57.48,
+      -4.23
+    ]
+  },
+  "gb-margaret-fleming-1999-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Inverkip (orientacyjnie)",
+      "en": "Inverkip (approximate)"
+    },
+    "center": [
+      55.91,
+      -4.87
+    ]
+  },
+  "gb-paige-doherty-2016-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Clydebank (orientacyjnie)",
+      "en": "Clydebank (approximate)"
+    },
+    "center": [
+      55.9,
+      -4.4
+    ]
+  },
+  "gb-lindsay-birbeck-2019-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Accrington (orientacyjnie)",
+      "en": "Accrington (approximate)"
+    },
+    "center": [
+      53.75,
+      -2.37
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-moira-anderson-1957",
+    "place": "gb-moira-anderson-1957-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      1957
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie: Moira Anderson",
+        "summary": "Zaginięcie: Moira Anderson. Sprawa z 1957 r. jest związana z miejscowością Coatbridge. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+      },
+      "en": {
+        "title": "Disappearance: Moira Anderson",
+        "summary": "The disappearance of Moira Anderson in 1957 is linked to Coatbridge. According to available sources, the case remains unresolved."
+      },
+      "de": {
+        "title": "Vermisstenfall: Moira Anderson",
+        "summary": "Das Verschwinden von Moira Anderson im Jahr 1957 steht mit Coatbridge in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+      },
+      "es": {
+        "title": "Desaparición: Moira Anderson",
+        "summary": "La desaparición de Moira Anderson en 1957 está vinculada a Coatbridge. Según las fuentes disponibles, el caso sigue sin resolverse."
+      },
+      "it": {
+        "title": "Scomparsa: Moira Anderson",
+        "summary": "La scomparsa di Moira Anderson nel 1957 è legata a Coatbridge. Secondo le fonti disponibili, il caso resta irrisolto."
+      },
+      "ja": {
+        "title": "失踪: Moira Anderson",
+        "summary": "1957年のMoira Andersonの失踪事件はCoatbridgeに関連している。 入手可能な資料によると、事件は未解決である。"
+      },
+      "ru": {
+        "title": "Исчезновение: Moira Anderson",
+        "summary": "Исчезновение Moira Anderson в 1957 году связано с местностью Coatbridge. Согласно доступным источникам, дело остаётся нераскрытым."
+      },
+      "uk": {
+        "title": "Зникнення: Moira Anderson",
+        "summary": "Зникнення Moira Anderson у 1957 році пов'язане з місцевістю Coatbridge. За доступними джерелами, справа залишається нерозкритою."
+      }
+    },
+    "source": [
+      "archive.news.stv.tv",
+      "https://archive.news.stv.tv/west-central/1383585-divers-to-search-canal-in-moira-anderson-investigation.html"
+    ],
+    "statusSource": [
+      "thecourier.co.uk",
+      "https://www.thecourier.co.uk/news/scotland/83759/cemetery-search-fails-to-find-schoolgirls-body/"
+    ]
+  },
+  {
+    "id": "gb-renee-macrae-andrew-macrae-1976",
+    "place": "gb-renee-macrae-andrew-macrae-1976-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1976
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Renee MacRae / Andrew MacRae",
+        "summary": "Sprawa śmierci: Renee MacRae / Andrew MacRae. Zdarzenia z 1976 r. są związane z miejscowością Inverness. W 2022 r. zapadł wyrok skazujący za zabójstwo: William MacDowell."
+      },
+      "en": {
+        "title": "Case: Renee MacRae / Andrew MacRae",
+        "summary": "The death of Renee MacRae / Andrew MacRae in 1976 is linked to Inverness. A murder conviction followed in 2022: William MacDowell."
+      },
+      "de": {
+        "title": "Fall: Renee MacRae / Andrew MacRae",
+        "summary": "Der Todesfall Renee MacRae / Andrew MacRae aus dem Jahr 1976 steht mit Inverness in Verbindung. Im Jahr 2022 folgte eine Verurteilung wegen Mordes: William MacDowell."
+      },
+      "es": {
+        "title": "Caso: Renee MacRae / Andrew MacRae",
+        "summary": "La muerte de Renee MacRae / Andrew MacRae en 1976 está vinculada a Inverness. En 2022 se dictó una condena por asesinato: William MacDowell."
+      },
+      "it": {
+        "title": "Caso: Renee MacRae / Andrew MacRae",
+        "summary": "La morte di Renee MacRae / Andrew MacRae nel 1976 è legata a Inverness. Nel 2022 è stata pronunciata una condanna per omicidio: William MacDowell."
+      },
+      "ja": {
+        "title": "事件: Renee MacRae / Andrew MacRae",
+        "summary": "1976年のRenee MacRae / Andrew MacRaeの死亡事件はInvernessに関連している。 2022年、William MacDowellに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Renee MacRae / Andrew MacRae",
+        "summary": "Гибель Renee MacRae / Andrew MacRae в 1976 году связана с местностью Inverness. В 2022 году был вынесен обвинительный приговор за убийство: William MacDowell."
+      },
+      "uk": {
+        "title": "Справа: Renee MacRae / Andrew MacRae",
+        "summary": "Загибель Renee MacRae / Andrew MacRae у 1976 році пов'язана з місцевістю Inverness. У 2022 році винесено обвинувальний вирок за вбивство: William MacDowell."
+      }
+    },
+    "source": [
+      "scotland.police.uk",
+      "https://www.scotland.police.uk/what-s-happening/news/2022/september/man-80-guilty-of-murdering-renee-and-andrew-macrae-in-1976/"
+    ],
+    "statusSource": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2022/sep/29/renee-andrew-macrae-murder-inverness-1976-william-macdowell-guilty"
+    ]
+  },
+  {
+    "id": "gb-margaret-fleming-1999",
+    "place": "gb-margaret-fleming-1999-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1999
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Margaret Fleming",
+        "summary": "Sprawa śmierci: Margaret Fleming. Zdarzenia z 1999 r. są związane z miejscowością Inverkip. W 2019 r. zapadł wyrok skazujący za zabójstwo: Edward Cairney / Avril Jones."
+      },
+      "en": {
+        "title": "Case: Margaret Fleming",
+        "summary": "The death of Margaret Fleming in 1999 is linked to Inverkip. A murder conviction followed in 2019: Edward Cairney / Avril Jones."
+      },
+      "de": {
+        "title": "Fall: Margaret Fleming",
+        "summary": "Der Todesfall Margaret Fleming aus dem Jahr 1999 steht mit Inverkip in Verbindung. Im Jahr 2019 folgte eine Verurteilung wegen Mordes: Edward Cairney / Avril Jones."
+      },
+      "es": {
+        "title": "Caso: Margaret Fleming",
+        "summary": "La muerte de Margaret Fleming en 1999 está vinculada a Inverkip. En 2019 se dictó una condena por asesinato: Edward Cairney / Avril Jones."
+      },
+      "it": {
+        "title": "Caso: Margaret Fleming",
+        "summary": "La morte di Margaret Fleming nel 1999 è legata a Inverkip. Nel 2019 è stata pronunciata una condanna per omicidio: Edward Cairney / Avril Jones."
+      },
+      "ja": {
+        "title": "事件: Margaret Fleming",
+        "summary": "1999年のMargaret Flemingの死亡事件はInverkipに関連している。 2019年、Edward Cairney / Avril Jonesに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Margaret Fleming",
+        "summary": "Гибель Margaret Fleming в 1999 году связана с местностью Inverkip. В 2019 году был вынесен обвинительный приговор за убийство: Edward Cairney / Avril Jones."
+      },
+      "uk": {
+        "title": "Справа: Margaret Fleming",
+        "summary": "Загибель Margaret Fleming у 1999 році пов'язана з місцевістю Inverkip. У 2019 році винесено обвинувальний вирок за вбивство: Edward Cairney / Avril Jones."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2019/jun/14/margaret-fleming-carers-found-guilty-of-murder"
+    ],
+    "statusSource": [
+      "news.sky.com",
+      "https://news.sky.com/story/carer-couple-get-life-prison-sentence-for-murdering-vulnerable-woman-11764941"
+    ]
+  },
+  {
+    "id": "gb-paige-doherty-2016",
+    "place": "gb-paige-doherty-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Paige Doherty",
+        "summary": "Sprawa śmierci: Paige Doherty. Zdarzenia z 2016 r. są związane z miejscowością Clydebank. W 2016 r. zapadł wyrok skazujący za zabójstwo: John Leathem."
+      },
+      "en": {
+        "title": "Case: Paige Doherty",
+        "summary": "The death of Paige Doherty in 2016 is linked to Clydebank. A murder conviction followed in 2016: John Leathem."
+      },
+      "de": {
+        "title": "Fall: Paige Doherty",
+        "summary": "Der Todesfall Paige Doherty aus dem Jahr 2016 steht mit Clydebank in Verbindung. Im Jahr 2016 folgte eine Verurteilung wegen Mordes: John Leathem."
+      },
+      "es": {
+        "title": "Caso: Paige Doherty",
+        "summary": "La muerte de Paige Doherty en 2016 está vinculada a Clydebank. En 2016 se dictó una condena por asesinato: John Leathem."
+      },
+      "it": {
+        "title": "Caso: Paige Doherty",
+        "summary": "La morte di Paige Doherty nel 2016 è legata a Clydebank. Nel 2016 è stata pronunciata una condanna per omicidio: John Leathem."
+      },
+      "ja": {
+        "title": "事件: Paige Doherty",
+        "summary": "2016年のPaige Dohertyの死亡事件はClydebankに関連している。 2016年、John Leathemに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Paige Doherty",
+        "summary": "Гибель Paige Doherty в 2016 году связана с местностью Clydebank. В 2016 году был вынесен обвинительный приговор за убийство: John Leathem."
+      },
+      "uk": {
+        "title": "Справа: Paige Doherty",
+        "summary": "Загибель Paige Doherty у 2016 році пов'язана з місцевістю Clydebank. У 2016 році винесено обвинувальний вирок за вбивство: John Leathem."
+      }
+    },
+    "source": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2016/oct/12/man-killed-teenager-paige-doherty-jailed--at-least-27-years-john-leathem"
+    ],
+    "statusSource": [
+      "archive.news.stv.tv",
+      "https://archive.news.stv.tv/west-central/1366042-deli-owner-admits-murdering-schoolgirl-paige-doherty.html"
+    ]
+  },
+  {
+    "id": "gb-lindsay-birbeck-2019",
+    "place": "gb-lindsay-birbeck-2019-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa: Lindsay Birbeck",
+        "summary": "Sprawa śmierci: Lindsay Birbeck. Zdarzenia z 2019 r. są związane z miejscowością Accrington. W 2020 r. zapadł wyrok skazujący za zabójstwo: Rocky Marciano Price."
+      },
+      "en": {
+        "title": "Case: Lindsay Birbeck",
+        "summary": "The death of Lindsay Birbeck in 2019 is linked to Accrington. A murder conviction followed in 2020: Rocky Marciano Price."
+      },
+      "de": {
+        "title": "Fall: Lindsay Birbeck",
+        "summary": "Der Todesfall Lindsay Birbeck aus dem Jahr 2019 steht mit Accrington in Verbindung. Im Jahr 2020 folgte eine Verurteilung wegen Mordes: Rocky Marciano Price."
+      },
+      "es": {
+        "title": "Caso: Lindsay Birbeck",
+        "summary": "La muerte de Lindsay Birbeck en 2019 está vinculada a Accrington. En 2020 se dictó una condena por asesinato: Rocky Marciano Price."
+      },
+      "it": {
+        "title": "Caso: Lindsay Birbeck",
+        "summary": "La morte di Lindsay Birbeck nel 2019 è legata a Accrington. Nel 2020 è stata pronunciata una condanna per omicidio: Rocky Marciano Price."
+      },
+      "ja": {
+        "title": "事件: Lindsay Birbeck",
+        "summary": "2019年のLindsay Birbeckの死亡事件はAccringtonに関連している。 2020年、Rocky Marciano Priceに殺人罪の有罪判決が下された。"
+      },
+      "ru": {
+        "title": "Дело: Lindsay Birbeck",
+        "summary": "Гибель Lindsay Birbeck в 2019 году связана с местностью Accrington. В 2020 году был вынесен обвинительный приговор за убийство: Rocky Marciano Price."
+      },
+      "uk": {
+        "title": "Справа: Lindsay Birbeck",
+        "summary": "Загибель Lindsay Birbeck у 2019 році пов'язана з місцевістю Accrington. У 2020 році винесено обвинувальний вирок за вбивство: Rocky Marciano Price."
+      }
+    },
+    "source": [
+      "judiciary.uk",
+      "https://www.judiciary.uk/wp-content/uploads/2020/08/FINAL-SENTENCING-REMARKS-002.pdf#page=1"
+    ],
+    "statusSource": [
+      "theguardian.com",
+      "https://www.theguardian.com/uk-news/2020/aug/12/teenager-guilty-of-murder-of-teaching-assistant-lindsay-birbeck-in-accrington"
+    ]
+  }
+]);
