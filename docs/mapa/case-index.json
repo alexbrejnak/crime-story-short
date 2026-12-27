@@ -1,5 +1,5 @@
 {
-  "count": 2053,
+  "count": 2058,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1075,6 +1075,19 @@
       ]
     },
     {
+      "id": "au-donald-mackay-1977",
+      "place": "au-donald-mackay-1977-city",
+      "country": "AU",
+      "years": [
+        1977
+      ],
+      "title": "Zaginięcie: Donald Mackay",
+      "source": [
+        "NSW Police",
+        "https://apps.police.nsw.gov.au/missingpersonsenquiry/displayIndividualDetails.do?photoRefNum=19148"
+      ]
+    },
+    {
       "id": "au-eurydice-dixon-2018",
       "place": "au-eurydice-dixon-2018-city",
       "country": "AU",
@@ -1223,6 +1236,19 @@
       ]
     },
     {
+      "id": "au-louise-bell-1983",
+      "place": "au-louise-bell-1983-city",
+      "country": "AU",
+      "years": [
+        1983
+      ],
+      "title": "Zabójstwo: Louise Bell",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2016-11-11/pfennig-found-guilty-of-murdering-10yo-louise-bell/8016286"
+      ]
+    },
+    {
       "id": "au-lynette-simms-dawson-chris-1982",
       "place": "au-lynette-simms-dawson-chris-1982-city",
       "country": "AU",
@@ -1331,6 +1357,19 @@
       ]
     },
     {
+      "id": "au-rhianna-barreau-1992",
+      "place": "au-rhianna-barreau-1992-city",
+      "country": "AU",
+      "years": [
+        1992
+      ],
+      "title": "Zaginięcie: Rhianna Barreau",
+      "source": [
+        "Crime Stoppers SA",
+        "https://crimestopperssa.com.au/media-releases/case-profile-rhianna-barreau/"
+      ]
+    },
+    {
       "id": "au-rose-howell-repton-2003",
       "place": "au-rose-howell-repton-2003-city",
       "country": "AU",
@@ -1371,6 +1410,19 @@
       ]
     },
     {
+      "id": "au-sian-kingi-1987",
+      "place": "au-sian-kingi-1987-city",
+      "country": "AU",
+      "years": [
+        1987
+      ],
+      "title": "Zabójstwo: Sian Kingi",
+      "source": [
+        "ABC News",
+        "https://www.abc.net.au/news/2021-06-12/qld-crime-tracking-barrie-watts-valmae-beck-sian-kingi-murder/100199104"
+      ]
+    },
+    {
       "id": "au-sydney-thorne-1960",
       "place": "au-leonard-lawson",
       "country": "AU",
@@ -1407,6 +1459,19 @@
       "source": [
         "NSW Police Force",
         "https://www.police.nsw.gov.au/can_you_help_us?a=138617"
+      ]
+    },
+    {
+      "id": "au-wanda-beach-1965",
+      "place": "au-wanda-beach-1965-city",
+      "country": "AU",
+      "years": [
+        1965
+      ],
+      "title": "Zabójstwo: Marianne Schmidt i Christine Sharrock",
+      "source": [
+        "National Film and Sound Archive",
+        "https://www.nfsa.gov.au/collection/item/nine-news-wanda-beach-murders"
       ]
     },
     {
