@@ -1,1 +1,3852 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Littlehampton / Kingston Gorse (orientacyjnie)",
+        "en": "Littlehampton / Kingston Gorse (approximate)"
+      },
+      "center": [
+        50.81,
+        -0.54
+      ]
+    },
+    "case": {
+      "id": "gb-sarah-payne-2000",
+      "place": "gb-sarah-payne-2000-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2000
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Sarah Payne",
+          "summary": "Sprawa śmierci: Sarah Payne. Zdarzenia z 2000 r. są związane z miejscowością Littlehampton / Kingston Gorse. W 2001 r. zapadł wyrok skazujący za zabójstwo: Roy Whiting."
+        },
+        "en": {
+          "title": "Case: Sarah Payne",
+          "summary": "The death of Sarah Payne in 2000 is linked to Littlehampton / Kingston Gorse. A murder conviction followed in 2001: Roy Whiting."
+        },
+        "de": {
+          "title": "Fall: Sarah Payne",
+          "summary": "Der Todesfall Sarah Payne aus dem Jahr 2000 steht mit Littlehampton / Kingston Gorse in Verbindung. Im Jahr 2001 folgte eine Verurteilung wegen Mordes: Roy Whiting."
+        },
+        "es": {
+          "title": "Caso: Sarah Payne",
+          "summary": "La muerte de Sarah Payne en 2000 está vinculada a Littlehampton / Kingston Gorse. En 2001 se dictó una condena por asesinato: Roy Whiting."
+        },
+        "it": {
+          "title": "Caso: Sarah Payne",
+          "summary": "La morte di Sarah Payne nel 2000 è legata a Littlehampton / Kingston Gorse. Nel 2001 è stata pronunciata una condanna per omicidio: Roy Whiting."
+        },
+        "ja": {
+          "title": "事件: Sarah Payne",
+          "summary": "2000年のSarah Payneの死亡事件はLittlehampton / Kingston Gorseに関連している。 2001年、Roy Whitingに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Sarah Payne",
+          "summary": "Гибель Sarah Payne в 2000 году связана с местностью Littlehampton / Kingston Gorse. В 2001 году был вынесен обвинительный приговор за убийство: Roy Whiting."
+        },
+        "uk": {
+          "title": "Справа: Sarah Payne",
+          "summary": "Загибель Sarah Payne у 2000 році пов'язана з місцевістю Littlehampton / Kingston Gorse. У 2001 році винесено обвинувальний вирок за вбивство: Roy Whiting."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/society/2001/dec/12/childprotection.markoliver"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/meridian/2024-02-13/schoolgirl-sarah-payne-killer-roy-whiting-attacked-in-prison"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/society/2001/dec/12/childprotection.markoliver"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/meridian/2024-02-13/schoolgirl-sarah-payne-killer-roy-whiting-attacked-in-prison"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Soham (orientacyjnie)",
+        "en": "Soham (approximate)"
+      },
+      "center": [
+        52.33,
+        0.34
+      ]
+    },
+    "case": {
+      "id": "gb-holly-wells-jessica-chapman-2002",
+      "place": "gb-holly-wells-jessica-chapman-2002-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Holly Wells / Jessica Chapman",
+          "summary": "Sprawa śmierci: Holly Wells / Jessica Chapman. Zdarzenia z 2002 r. są związane z miejscowością Soham. W 2003 r. zapadł wyrok skazujący za zabójstwo: Ian Huntley."
+        },
+        "en": {
+          "title": "Case: Holly Wells / Jessica Chapman",
+          "summary": "The death of Holly Wells / Jessica Chapman in 2002 is linked to Soham. A murder conviction followed in 2003: Ian Huntley."
+        },
+        "de": {
+          "title": "Fall: Holly Wells / Jessica Chapman",
+          "summary": "Der Todesfall Holly Wells / Jessica Chapman aus dem Jahr 2002 steht mit Soham in Verbindung. Im Jahr 2003 folgte eine Verurteilung wegen Mordes: Ian Huntley."
+        },
+        "es": {
+          "title": "Caso: Holly Wells / Jessica Chapman",
+          "summary": "La muerte de Holly Wells / Jessica Chapman en 2002 está vinculada a Soham. En 2003 se dictó una condena por asesinato: Ian Huntley."
+        },
+        "it": {
+          "title": "Caso: Holly Wells / Jessica Chapman",
+          "summary": "La morte di Holly Wells / Jessica Chapman nel 2002 è legata a Soham. Nel 2003 è stata pronunciata una condanna per omicidio: Ian Huntley."
+        },
+        "ja": {
+          "title": "事件: Holly Wells / Jessica Chapman",
+          "summary": "2002年のHolly Wells / Jessica Chapmanの死亡事件はSohamに関連している。 2003年、Ian Huntleyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Holly Wells / Jessica Chapman",
+          "summary": "Гибель Holly Wells / Jessica Chapman в 2002 году связана с местностью Soham. В 2003 году был вынесен обвинительный приговор за убийство: Ian Huntley."
+        },
+        "uk": {
+          "title": "Справа: Holly Wells / Jessica Chapman",
+          "summary": "Загибель Holly Wells / Jessica Chapman у 2002 році пов'язана з місцевістю Soham. У 2003 році винесено обвинувальний вирок за вбивство: Ian Huntley."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2003/dec/17/soham.ukcrime1"
+      ],
+      "statusSource": [
+        "s3-eu-west-2.amazonaws.com",
+        "https://s3-eu-west-2.amazonaws.com/assets-hmicfrs.justiceinspectorates.gov.uk/uploads/investigation-by-cambridgeshire-constabulary-20040530.pdf#page=5"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2003/dec/17/soham.ukcrime1"
+      },
+      {
+        "label": "s3-eu-west-2.amazonaws.com",
+        "url": "https://s3-eu-west-2.amazonaws.com/assets-hmicfrs.justiceinspectorates.gov.uk/uploads/investigation-by-cambridgeshire-constabulary-20040530.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Liverpool (orientacyjnie)",
+        "en": "Liverpool (approximate)"
+      },
+      "center": [
+        53.41,
+        -2.98
+      ]
+    },
+    "case": {
+      "id": "gb-rhys-jones-2007",
+      "place": "gb-rhys-jones-2007-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2007
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Rhys Jones",
+          "summary": "Sprawa śmierci: Rhys Jones. Zdarzenia z 2007 r. są związane z miejscowością Liverpool. W 2008 r. zapadł wyrok skazujący za zabójstwo: Sean Mercer."
+        },
+        "en": {
+          "title": "Case: Rhys Jones",
+          "summary": "The death of Rhys Jones in 2007 is linked to Liverpool. A murder conviction followed in 2008: Sean Mercer."
+        },
+        "de": {
+          "title": "Fall: Rhys Jones",
+          "summary": "Der Todesfall Rhys Jones aus dem Jahr 2007 steht mit Liverpool in Verbindung. Im Jahr 2008 folgte eine Verurteilung wegen Mordes: Sean Mercer."
+        },
+        "es": {
+          "title": "Caso: Rhys Jones",
+          "summary": "La muerte de Rhys Jones en 2007 está vinculada a Liverpool. En 2008 se dictó una condena por asesinato: Sean Mercer."
+        },
+        "it": {
+          "title": "Caso: Rhys Jones",
+          "summary": "La morte di Rhys Jones nel 2007 è legata a Liverpool. Nel 2008 è stata pronunciata una condanna per omicidio: Sean Mercer."
+        },
+        "ja": {
+          "title": "事件: Rhys Jones",
+          "summary": "2007年のRhys Jonesの死亡事件はLiverpoolに関連している。 2008年、Sean Mercerに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Rhys Jones",
+          "summary": "Гибель Rhys Jones в 2007 году связана с местностью Liverpool. В 2008 году был вынесен обвинительный приговор за убийство: Sean Mercer."
+        },
+        "uk": {
+          "title": "Справа: Rhys Jones",
+          "summary": "Загибель Rhys Jones у 2007 році пов'язана з місцевістю Liverpool. У 2008 році винесено обвинувальний вирок за вбивство: Sean Mercer."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/dec/16/rhys-jones-murder-guilty"
+      ],
+      "statusSource": [
+        "rte.ie",
+        "https://www.rte.ie/news/2008/1216/111734-jonesr/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2008/dec/16/rhys-jones-murder-guilty"
+      },
+      {
+        "label": "rte.ie",
+        "url": "https://www.rte.ie/news/2008/1216/111734-jonesr/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Peckham, London (orientacyjnie)",
+        "en": "Peckham, London (approximate)"
+      },
+      "center": [
+        51.47,
+        -0.07
+      ]
+    },
+    "case": {
+      "id": "gb-damilola-taylor-2000",
+      "place": "gb-damilola-taylor-2000-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2000
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Damilola Taylor",
+          "summary": "Sprawa śmierci: Damilola Taylor. Zdarzenia z 2000 r. są związane z miejscowością Peckham, London. W 2006 r. zapadł wyrok za czyn określany jako manslaughter, a nie murder: Ricky Preddie / Danny Preddie."
+        },
+        "en": {
+          "title": "Case: Damilola Taylor",
+          "summary": "The death of Damilola Taylor in 2000 is linked to Peckham, London. A manslaughter conviction, rather than a murder conviction, followed in 2006: Ricky Preddie / Danny Preddie."
+        },
+        "de": {
+          "title": "Fall: Damilola Taylor",
+          "summary": "Der Todesfall Damilola Taylor aus dem Jahr 2000 steht mit Peckham, London in Verbindung. Im Jahr 2006 folgte eine Verurteilung wegen manslaughter (nicht murder): Ricky Preddie / Danny Preddie."
+        },
+        "es": {
+          "title": "Caso: Damilola Taylor",
+          "summary": "La muerte de Damilola Taylor en 2000 está vinculada a Peckham, London. En 2006 hubo una condena por manslaughter, no por murder: Ricky Preddie / Danny Preddie."
+        },
+        "it": {
+          "title": "Caso: Damilola Taylor",
+          "summary": "La morte di Damilola Taylor nel 2000 è legata a Peckham, London. Nel 2006 è stata pronunciata una condanna per manslaughter, non per murder: Ricky Preddie / Danny Preddie."
+        },
+        "ja": {
+          "title": "事件: Damilola Taylor",
+          "summary": "2000年のDamilola Taylorの死亡事件はPeckham, Londonに関連している。 2006年、Ricky Preddie / Danny Preddieに殺人罪（murder）ではなく故殺罪（manslaughter）の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Damilola Taylor",
+          "summary": "Гибель Damilola Taylor в 2000 году связана с местностью Peckham, London. В 2006 году вынесен обвинительный приговор по статье manslaughter, а не murder: Ricky Preddie / Danny Preddie."
+        },
+        "uk": {
+          "title": "Справа: Damilola Taylor",
+          "summary": "Загибель Damilola Taylor у 2000 році пов'язана з місцевістю Peckham, London. У 2006 році винесено обвинувальний вирок за manslaughter, а не murder: Ricky Preddie / Danny Preddie."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2006/aug/09/ukcrime.jamessturcke"
+      ],
+      "statusSource": [
+        "library.college.police.uk",
+        "https://library.college.police.uk/docs/met-police/Damilola-Taylor-Murder-Investigation-Review-2002.pdf#page=6"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2006/aug/09/ukcrime.jamessturcke"
+      },
+      {
+        "label": "library.college.police.uk",
+        "url": "https://library.college.police.uk/docs/met-police/Damilola-Taylor-Murder-Investigation-Review-2002.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Bristol (orientacyjnie)",
+        "en": "Bristol (approximate)"
+      },
+      "center": [
+        51.45,
+        -2.59
+      ]
+    },
+    "case": {
+      "id": "gb-becky-watts-2015",
+      "place": "gb-becky-watts-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Becky Watts",
+          "summary": "Sprawa śmierci: Becky Watts. Zdarzenia z 2015 r. są związane z miejscowością Bristol. W 2015 r. zapadł wyrok skazujący za zabójstwo: Nathan Matthews."
+        },
+        "en": {
+          "title": "Case: Becky Watts",
+          "summary": "The death of Becky Watts in 2015 is linked to Bristol. A murder conviction followed in 2015: Nathan Matthews."
+        },
+        "de": {
+          "title": "Fall: Becky Watts",
+          "summary": "Der Todesfall Becky Watts aus dem Jahr 2015 steht mit Bristol in Verbindung. Im Jahr 2015 folgte eine Verurteilung wegen Mordes: Nathan Matthews."
+        },
+        "es": {
+          "title": "Caso: Becky Watts",
+          "summary": "La muerte de Becky Watts en 2015 está vinculada a Bristol. En 2015 se dictó una condena por asesinato: Nathan Matthews."
+        },
+        "it": {
+          "title": "Caso: Becky Watts",
+          "summary": "La morte di Becky Watts nel 2015 è legata a Bristol. Nel 2015 è stata pronunciata una condanna per omicidio: Nathan Matthews."
+        },
+        "ja": {
+          "title": "事件: Becky Watts",
+          "summary": "2015年のBecky Wattsの死亡事件はBristolに関連している。 2015年、Nathan Matthewsに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Becky Watts",
+          "summary": "Гибель Becky Watts в 2015 году связана с местностью Bristol. В 2015 году был вынесен обвинительный приговор за убийство: Nathan Matthews."
+        },
+        "uk": {
+          "title": "Справа: Becky Watts",
+          "summary": "Загибель Becky Watts у 2015 році пов'язана з місцевістю Bristol. У 2015 році винесено обвинувальний вирок за вбивство: Nathan Matthews."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2015/nov/11/becky-watts-stepbrother-nathan-matthews-guilty-murder"
+      ],
+      "statusSource": [
+        "bristol.gov.uk",
+        "https://www.bristol.gov.uk/files/documents/11110-dhr-executive-summary-into-the-death-of-becky/file#page=4"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2015/nov/11/becky-watts-stepbrother-nathan-matthews-guilty-murder"
+      },
+      {
+        "label": "bristol.gov.uk",
+        "url": "https://www.bristol.gov.uk/files/documents/11110-dhr-executive-summary-into-the-death-of-becky/file#page=4"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "New Addington (orientacyjnie)",
+        "en": "New Addington (approximate)"
+      },
+      "center": [
+        51.35,
+        -0.03
+      ]
+    },
+    "case": {
+      "id": "gb-tia-sharp-2012",
+      "place": "gb-tia-sharp-2012-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Tia Sharp",
+          "summary": "Sprawa śmierci: Tia Sharp. Zdarzenia z 2012 r. są związane z miejscowością New Addington. W 2013 r. zapadł wyrok skazujący za zabójstwo: Stuart Hazell."
+        },
+        "en": {
+          "title": "Case: Tia Sharp",
+          "summary": "The death of Tia Sharp in 2012 is linked to New Addington. A murder conviction followed in 2013: Stuart Hazell."
+        },
+        "de": {
+          "title": "Fall: Tia Sharp",
+          "summary": "Der Todesfall Tia Sharp aus dem Jahr 2012 steht mit New Addington in Verbindung. Im Jahr 2013 folgte eine Verurteilung wegen Mordes: Stuart Hazell."
+        },
+        "es": {
+          "title": "Caso: Tia Sharp",
+          "summary": "La muerte de Tia Sharp en 2012 está vinculada a New Addington. En 2013 se dictó una condena por asesinato: Stuart Hazell."
+        },
+        "it": {
+          "title": "Caso: Tia Sharp",
+          "summary": "La morte di Tia Sharp nel 2012 è legata a New Addington. Nel 2013 è stata pronunciata una condanna per omicidio: Stuart Hazell."
+        },
+        "ja": {
+          "title": "事件: Tia Sharp",
+          "summary": "2012年のTia Sharpの死亡事件はNew Addingtonに関連している。 2013年、Stuart Hazellに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Tia Sharp",
+          "summary": "Гибель Tia Sharp в 2012 году связана с местностью New Addington. В 2013 году был вынесен обвинительный приговор за убийство: Stuart Hazell."
+        },
+        "uk": {
+          "title": "Справа: Tia Sharp",
+          "summary": "Загибель Tia Sharp у 2012 році пов'язана з місцевістю New Addington. У 2013 році винесено обвинувальний вирок за вбивство: Stuart Hazell."
+        }
+      },
+      "source": [
+        "judiciary.uk",
+        "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/paul-meehan-05082013.pdf#page=4"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/london/update/2013-05-14/stuart-hazell-jailed-for-tia-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "judiciary.uk",
+        "url": "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/paul-meehan-05082013.pdf#page=4"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/london/update/2013-05-14/stuart-hazell-jailed-for-tia-murder/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Warrington (orientacyjnie)",
+        "en": "Warrington (approximate)"
+      },
+      "center": [
+        53.39,
+        -2.6
+      ]
+    },
+    "case": {
+      "id": "gb-shafilea-ahmed-2003",
+      "place": "gb-shafilea-ahmed-2003-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2003
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Shafilea Ahmed",
+          "summary": "Sprawa śmierci: Shafilea Ahmed. Zdarzenia z 2003 r. są związane z miejscowością Warrington. W 2012 r. zapadł wyrok skazujący za zabójstwo: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "en": {
+          "title": "Case: Shafilea Ahmed",
+          "summary": "The death of Shafilea Ahmed in 2003 is linked to Warrington. A murder conviction followed in 2012: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "de": {
+          "title": "Fall: Shafilea Ahmed",
+          "summary": "Der Todesfall Shafilea Ahmed aus dem Jahr 2003 steht mit Warrington in Verbindung. Im Jahr 2012 folgte eine Verurteilung wegen Mordes: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "es": {
+          "title": "Caso: Shafilea Ahmed",
+          "summary": "La muerte de Shafilea Ahmed en 2003 está vinculada a Warrington. En 2012 se dictó una condena por asesinato: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "it": {
+          "title": "Caso: Shafilea Ahmed",
+          "summary": "La morte di Shafilea Ahmed nel 2003 è legata a Warrington. Nel 2012 è stata pronunciata una condanna per omicidio: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "ja": {
+          "title": "事件: Shafilea Ahmed",
+          "summary": "2003年のShafilea Ahmedの死亡事件はWarringtonに関連している。 2012年、Iftikhar Ahmed / Farzana Ahmedに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Shafilea Ahmed",
+          "summary": "Гибель Shafilea Ahmed в 2003 году связана с местностью Warrington. В 2012 году был вынесен обвинительный приговор за убийство: Iftikhar Ahmed / Farzana Ahmed."
+        },
+        "uk": {
+          "title": "Справа: Shafilea Ahmed",
+          "summary": "Загибель Shafilea Ahmed у 2003 році пов'язана з місцевістю Warrington. У 2012 році винесено обвинувальний вирок за вбивство: Iftikhar Ahmed / Farzana Ahmed."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2012/aug/03/shafilea-ahmed-parents-guilty-murder"
+      ],
+      "statusSource": [
+        "judiciary.uk",
+        "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/ahmed-ahmed-sentencing-remarks-03082012.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2012/aug/03/shafilea-ahmed-parents-guilty-murder"
+      },
+      {
+        "label": "judiciary.uk",
+        "url": "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/ahmed-ahmed-sentencing-remarks-03082012.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "London (orientacyjnie)",
+        "en": "London (approximate)"
+      },
+      "center": [
+        51.51,
+        -0.13
+      ]
+    },
+    "case": {
+      "id": "gb-banaz-mahmod-2006",
+      "place": "gb-banaz-mahmod-2006-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2006
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Banaz Mahmod",
+          "summary": "Sprawa śmierci: Banaz Mahmod. Zdarzenia z 2006 r. są związane z miejscowością London. W 2007 r. zapadł wyrok skazujący za zabójstwo: Mahmod Babakir Mahmod."
+        },
+        "en": {
+          "title": "Case: Banaz Mahmod",
+          "summary": "The death of Banaz Mahmod in 2006 is linked to London. A murder conviction followed in 2007: Mahmod Babakir Mahmod."
+        },
+        "de": {
+          "title": "Fall: Banaz Mahmod",
+          "summary": "Der Todesfall Banaz Mahmod aus dem Jahr 2006 steht mit London in Verbindung. Im Jahr 2007 folgte eine Verurteilung wegen Mordes: Mahmod Babakir Mahmod."
+        },
+        "es": {
+          "title": "Caso: Banaz Mahmod",
+          "summary": "La muerte de Banaz Mahmod en 2006 está vinculada a London. En 2007 se dictó una condena por asesinato: Mahmod Babakir Mahmod."
+        },
+        "it": {
+          "title": "Caso: Banaz Mahmod",
+          "summary": "La morte di Banaz Mahmod nel 2006 è legata a London. Nel 2007 è stata pronunciata una condanna per omicidio: Mahmod Babakir Mahmod."
+        },
+        "ja": {
+          "title": "事件: Banaz Mahmod",
+          "summary": "2006年のBanaz Mahmodの死亡事件はLondonに関連している。 2007年、Mahmod Babakir Mahmodに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Banaz Mahmod",
+          "summary": "Гибель Banaz Mahmod в 2006 году связана с местностью London. В 2007 году был вынесен обвинительный приговор за убийство: Mahmod Babakir Mahmod."
+        },
+        "uk": {
+          "title": "Справа: Banaz Mahmod",
+          "summary": "Загибель Banaz Mahmod у 2006 році пов'язана з місцевістю London. У 2007 році винесено обвинувальний вирок за вбивство: Mahmod Babakir Mahmod."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2007/jun/11/ukcrime.jamessturcke"
+      ],
+      "statusSource": [
+        "thelawpages.com",
+        "https://www.thelawpages.com/court-cases/MBM-1765-1.law"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2007/jun/11/ukcrime.jamessturcke"
+      },
+      {
+        "label": "thelawpages.com",
+        "url": "https://www.thelawpages.com/court-cases/MBM-1765-1.law"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Salford (orientacyjnie)",
+        "en": "Salford (approximate)"
+      },
+      "center": [
+        53.48,
+        -2.29
+      ]
+    },
+    "case": {
+      "id": "gb-rania-alayed-2013",
+      "place": "gb-rania-alayed-2013-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2013
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Rania Alayed",
+          "summary": "Sprawa śmierci: Rania Alayed. Zdarzenia z 2013 r. są związane z miejscowością Salford. W 2014 r. zapadł wyrok skazujący za zabójstwo: Ahmed al-Khatib."
+        },
+        "en": {
+          "title": "Case: Rania Alayed",
+          "summary": "The death of Rania Alayed in 2013 is linked to Salford. A murder conviction followed in 2014: Ahmed al-Khatib."
+        },
+        "de": {
+          "title": "Fall: Rania Alayed",
+          "summary": "Der Todesfall Rania Alayed aus dem Jahr 2013 steht mit Salford in Verbindung. Im Jahr 2014 folgte eine Verurteilung wegen Mordes: Ahmed al-Khatib."
+        },
+        "es": {
+          "title": "Caso: Rania Alayed",
+          "summary": "La muerte de Rania Alayed en 2013 está vinculada a Salford. En 2014 se dictó una condena por asesinato: Ahmed al-Khatib."
+        },
+        "it": {
+          "title": "Caso: Rania Alayed",
+          "summary": "La morte di Rania Alayed nel 2013 è legata a Salford. Nel 2014 è stata pronunciata una condanna per omicidio: Ahmed al-Khatib."
+        },
+        "ja": {
+          "title": "事件: Rania Alayed",
+          "summary": "2013年のRania Alayedの死亡事件はSalfordに関連している。 2014年、Ahmed al-Khatibに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Rania Alayed",
+          "summary": "Гибель Rania Alayed в 2013 году связана с местностью Salford. В 2014 году был вынесен обвинительный приговор за убийство: Ahmed al-Khatib."
+        },
+        "uk": {
+          "title": "Справа: Rania Alayed",
+          "summary": "Загибель Rania Alayed у 2013 році пов'язана з місцевістю Salford. У 2014 році винесено обвинувальний вирок за вбивство: Ahmed al-Khatib."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2014/jun/04/husband-jailed-life-rania-alayed-murder"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/granada/update/2014-06-04/rania-alayeds-husband-sentenced-to-life-with-a-minimum-of-20-years/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2014/jun/04/husband-jailed-life-rania-alayed-murder"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/granada/update/2014-06-04/rania-alayeds-husband-sentenced-to-life-with-a-minimum-of-20-years/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Blackpool (orientacyjnie)",
+        "en": "Blackpool (approximate)"
+      },
+      "center": [
+        53.82,
+        -3.05
+      ]
+    },
+    "case": {
+      "id": "gb-jane-clough-2010",
+      "place": "gb-jane-clough-2010-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2010
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Jane Clough",
+          "summary": "Sprawa śmierci: Jane Clough. Zdarzenia z 2010 r. są związane z miejscowością Blackpool. W 2010 r. zapadł wyrok skazujący za zabójstwo: Jonathan Vass."
+        },
+        "en": {
+          "title": "Case: Jane Clough",
+          "summary": "The death of Jane Clough in 2010 is linked to Blackpool. A murder conviction followed in 2010: Jonathan Vass."
+        },
+        "de": {
+          "title": "Fall: Jane Clough",
+          "summary": "Der Todesfall Jane Clough aus dem Jahr 2010 steht mit Blackpool in Verbindung. Im Jahr 2010 folgte eine Verurteilung wegen Mordes: Jonathan Vass."
+        },
+        "es": {
+          "title": "Caso: Jane Clough",
+          "summary": "La muerte de Jane Clough en 2010 está vinculada a Blackpool. En 2010 se dictó una condena por asesinato: Jonathan Vass."
+        },
+        "it": {
+          "title": "Caso: Jane Clough",
+          "summary": "La morte di Jane Clough nel 2010 è legata a Blackpool. Nel 2010 è stata pronunciata una condanna per omicidio: Jonathan Vass."
+        },
+        "ja": {
+          "title": "事件: Jane Clough",
+          "summary": "2010年のJane Cloughの死亡事件はBlackpoolに関連している。 2010年、Jonathan Vassに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Jane Clough",
+          "summary": "Гибель Jane Clough в 2010 году связана с местностью Blackpool. В 2010 году был вынесен обвинительный приговор за убийство: Jonathan Vass."
+        },
+        "uk": {
+          "title": "Справа: Jane Clough",
+          "summary": "Загибель Jane Clough у 2010 році пов'язана з місцевістю Blackpool. У 2010 році винесено обвинувальний вирок за вбивство: Jonathan Vass."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2010/oct/14/man-murdered-ex-girlfriend-jailed-life"
+      ],
+      "statusSource": [
+        "researchbriefings.files.parliament.uk",
+        "https://researchbriefings.files.parliament.uk/documents/SN06310/SN06310.pdf#page=4"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2010/oct/14/man-murdered-ex-girlfriend-jailed-life"
+      },
+      {
+        "label": "researchbriefings.files.parliament.uk",
+        "url": "https://researchbriefings.files.parliament.uk/documents/SN06310/SN06310.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Billinge (orientacyjnie)",
+        "en": "Billinge (approximate)"
+      },
+      "center": [
+        53.5,
+        -2.71
+      ]
+    },
+    "case": {
+      "id": "gb-helen-mccourt-1988",
+      "place": "gb-helen-mccourt-1988-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1988
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Helen McCourt",
+          "summary": "Sprawa śmierci: Helen McCourt. Zdarzenia z 1988 r. są związane z miejscowością Billinge. W 1989 r. zapadł wyrok skazujący za zabójstwo: Ian Simms."
+        },
+        "en": {
+          "title": "Case: Helen McCourt",
+          "summary": "The death of Helen McCourt in 1988 is linked to Billinge. A murder conviction followed in 1989: Ian Simms."
+        },
+        "de": {
+          "title": "Fall: Helen McCourt",
+          "summary": "Der Todesfall Helen McCourt aus dem Jahr 1988 steht mit Billinge in Verbindung. Im Jahr 1989 folgte eine Verurteilung wegen Mordes: Ian Simms."
+        },
+        "es": {
+          "title": "Caso: Helen McCourt",
+          "summary": "La muerte de Helen McCourt en 1988 está vinculada a Billinge. En 1989 se dictó una condena por asesinato: Ian Simms."
+        },
+        "it": {
+          "title": "Caso: Helen McCourt",
+          "summary": "La morte di Helen McCourt nel 1988 è legata a Billinge. Nel 1989 è stata pronunciata una condanna per omicidio: Ian Simms."
+        },
+        "ja": {
+          "title": "事件: Helen McCourt",
+          "summary": "1988年のHelen McCourtの死亡事件はBillingeに関連している。 1989年、Ian Simmsに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Helen McCourt",
+          "summary": "Гибель Helen McCourt в 1988 году связана с местностью Billinge. В 1989 году был вынесен обвинительный приговор за убийство: Ian Simms."
+        },
+        "uk": {
+          "title": "Справа: Helen McCourt",
+          "summary": "Загибель Helen McCourt у 1988 році пов'язана з місцевістю Billinge. У 1989 році винесено обвинувальний вирок за вбивство: Ian Simms."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2019/mar/09/ian-simms-temporary-release-helen-mccourt"
+      ],
+      "statusSource": [
+        "tgchambers.com",
+        "https://tgchambers.com/wp-content/uploads/2020/09/Mary-McCourt-judgment-1.9.20.pdf#page=2"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2019/mar/09/ian-simms-temporary-release-helen-mccourt"
+      },
+      {
+        "label": "tgchambers.com",
+        "url": "https://tgchambers.com/wp-content/uploads/2020/09/Mary-McCourt-judgment-1.9.20.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "London (orientacyjnie)",
+        "en": "London (approximate)"
+      },
+      "center": [
+        51.51,
+        -0.13
+      ]
+    },
+    "case": {
+      "id": "gb-jill-dando-1999",
+      "place": "gb-jill-dando-1999-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1999
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Jill Dando",
+          "summary": "Sprawa śmierci: Jill Dando. Zdarzenia z 1999 r. są związane z miejscowością London. W 2008 r. Barry George został uniewinniony; sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Case: Jill Dando",
+          "summary": "The death of Jill Dando in 1999 is linked to London. Barry George was acquitted in 2008; the case remains unsolved."
+        },
+        "de": {
+          "title": "Fall: Jill Dando",
+          "summary": "Der Todesfall Jill Dando aus dem Jahr 1999 steht mit London in Verbindung. Barry George wurde 2008 freigesprochen; der Fall bleibt ungeklärt."
+        },
+        "es": {
+          "title": "Caso: Jill Dando",
+          "summary": "La muerte de Jill Dando en 1999 está vinculada a London. Barry George fue absuelto en 2008; el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Caso: Jill Dando",
+          "summary": "La morte di Jill Dando nel 1999 è legata a London. Barry George è stato assolto nel 2008; il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "事件: Jill Dando",
+          "summary": "1999年のJill Dandoの死亡事件はLondonに関連している。 Barry Georgeは2008年に無罪となった。事件は未解決である。"
+        },
+        "ru": {
+          "title": "Дело: Jill Dando",
+          "summary": "Гибель Jill Dando в 1999 году связана с местностью London. Barry George был оправдан в 2008 году; дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Справа: Jill Dando",
+          "summary": "Загибель Jill Dando у 1999 році пов'язана з місцевістю London. Barry George виправдано у 2008 році; справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/aug/01/jilldando.ukcrime1"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/westcountry/2024-04-26/jill-dando-tv-presenters-murder-remains-unsolved-25-years-after-killing"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2008/aug/01/jilldando.ukcrime1"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/westcountry/2024-04-26/jill-dando-tv-presenters-murder-remains-unsolved-25-years-after-killing"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "London (orientacyjnie)",
+        "en": "London (approximate)"
+      },
+      "center": [
+        51.51,
+        -0.13
+      ]
+    },
+    "case": {
+      "id": "gb-suzy-lamplugh-1986",
+      "place": "gb-suzy-lamplugh-1986-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1986
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Suzy Lamplugh",
+          "summary": "Zaginięcie: Suzy Lamplugh. Sprawa z 1986 r. jest związana z miejscowością London. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Suzy Lamplugh",
+          "summary": "The disappearance of Suzy Lamplugh in 1986 is linked to London. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Suzy Lamplugh",
+          "summary": "Das Verschwinden von Suzy Lamplugh im Jahr 1986 steht mit London in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Suzy Lamplugh",
+          "summary": "La desaparición de Suzy Lamplugh en 1986 está vinculada a London. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Suzy Lamplugh",
+          "summary": "La scomparsa di Suzy Lamplugh nel 1986 è legata a London. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Suzy Lamplugh",
+          "summary": "1986年のSuzy Lamplughの失踪事件はLondonに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Suzy Lamplugh",
+          "summary": "Исчезновение Suzy Lamplugh в 1986 году связано с местностью London. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Suzy Lamplugh",
+          "summary": "Зникнення Suzy Lamplugh у 1986 році пов'язане з місцевістю London. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2010/aug/10/timeline-suzy-lamplugh"
+      ],
+      "statusSource": [
+        "news.sky.com",
+        "https://news.sky.com/story/suzy-lamplugh-who-is-she-and-what-happened-to-her-11539790"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2010/aug/10/timeline-suzy-lamplugh"
+      },
+      {
+        "label": "news.sky.com",
+        "url": "https://news.sky.com/story/suzy-lamplugh-who-is-she-and-what-happened-to-her-11539790"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Aylesbeare (orientacyjnie)",
+        "en": "Aylesbeare (approximate)"
+      },
+      "center": [
+        50.71,
+        -3.36
+      ]
+    },
+    "case": {
+      "id": "gb-genette-tate-1978",
+      "place": "gb-genette-tate-1978-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1978
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Genette Tate",
+          "summary": "Zaginięcie: Genette Tate. Sprawa z 1978 r. jest związana z miejscowością Aylesbeare. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Genette Tate",
+          "summary": "The disappearance of Genette Tate in 1978 is linked to Aylesbeare. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Genette Tate",
+          "summary": "Das Verschwinden von Genette Tate im Jahr 1978 steht mit Aylesbeare in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Genette Tate",
+          "summary": "La desaparición de Genette Tate en 1978 está vinculada a Aylesbeare. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Genette Tate",
+          "summary": "La scomparsa di Genette Tate nel 1978 è legata a Aylesbeare. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Genette Tate",
+          "summary": "1978年のGenette Tateの失踪事件はAylesbeareに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Genette Tate",
+          "summary": "Исчезновение Genette Tate в 1978 году связано с местностью Aylesbeare. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Genette Tate",
+          "summary": "Зникнення Genette Tate у 1978 році пов'язане з місцевістю Aylesbeare. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/theguardian/1978/aug/22/fromthearchive"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/westcountry/update/2013-08-19/35-years-since-devon-schoolgirls-disappearance"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/theguardian/1978/aug/22/fromthearchive"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/westcountry/update/2013-08-19/35-years-since-devon-schoolgirls-disappearance"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Blackpool (orientacyjnie)",
+        "en": "Blackpool (approximate)"
+      },
+      "center": [
+        53.82,
+        -3.05
+      ]
+    },
+    "case": {
+      "id": "gb-charlene-downes-2003",
+      "place": "gb-charlene-downes-2003-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2003
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Charlene Downes",
+          "summary": "Zaginięcie: Charlene Downes. Sprawa z 2003 r. jest związana z miejscowością Blackpool. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Charlene Downes",
+          "summary": "The disappearance of Charlene Downes in 2003 is linked to Blackpool. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Charlene Downes",
+          "summary": "Das Verschwinden von Charlene Downes im Jahr 2003 steht mit Blackpool in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Charlene Downes",
+          "summary": "La desaparición de Charlene Downes en 2003 está vinculada a Blackpool. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Charlene Downes",
+          "summary": "La scomparsa di Charlene Downes nel 2003 è legata a Blackpool. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Charlene Downes",
+          "summary": "2003年のCharlene Downesの失踪事件はBlackpoolに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Charlene Downes",
+          "summary": "Исчезновение Charlene Downes в 2003 году связано с местностью Blackpool. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Charlene Downes",
+          "summary": "Зникнення Charlene Downes у 2003 році пов'язане з місцевістю Blackpool. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "lep.co.uk",
+        "https://www.lep.co.uk/news/crime/police-offer-ps100k-reward-23-years-after-blackpool-teen-charlene-downes-disappearance-9323405"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/granada/2023-10-31/what-do-we-know-about-the-unsolved-disappearance-of-charlene-downes"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "lep.co.uk",
+        "url": "https://www.lep.co.uk/news/crime/police-offer-ps100k-reward-23-years-after-blackpool-teen-charlene-downes-disappearance-9323405"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/granada/2023-10-31/what-do-we-know-about-the-unsolved-disappearance-of-charlene-downes"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Coatbridge (orientacyjnie)",
+        "en": "Coatbridge (approximate)"
+      },
+      "center": [
+        55.86,
+        -4.03
+      ]
+    },
+    "case": {
+      "id": "gb-moira-anderson-1957",
+      "place": "gb-moira-anderson-1957-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        1957
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Moira Anderson",
+          "summary": "Zaginięcie: Moira Anderson. Sprawa z 1957 r. jest związana z miejscowością Coatbridge. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Moira Anderson",
+          "summary": "The disappearance of Moira Anderson in 1957 is linked to Coatbridge. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Moira Anderson",
+          "summary": "Das Verschwinden von Moira Anderson im Jahr 1957 steht mit Coatbridge in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Moira Anderson",
+          "summary": "La desaparición de Moira Anderson en 1957 está vinculada a Coatbridge. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Moira Anderson",
+          "summary": "La scomparsa di Moira Anderson nel 1957 è legata a Coatbridge. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Moira Anderson",
+          "summary": "1957年のMoira Andersonの失踪事件はCoatbridgeに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Moira Anderson",
+          "summary": "Исчезновение Moira Anderson в 1957 году связано с местностью Coatbridge. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Moira Anderson",
+          "summary": "Зникнення Moira Anderson у 1957 році пов'язане з місцевістю Coatbridge. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "archive.news.stv.tv",
+        "https://archive.news.stv.tv/west-central/1383585-divers-to-search-canal-in-moira-anderson-investigation.html"
+      ],
+      "statusSource": [
+        "thecourier.co.uk",
+        "https://www.thecourier.co.uk/news/scotland/83759/cemetery-search-fails-to-find-schoolgirls-body/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "archive.news.stv.tv",
+        "url": "https://archive.news.stv.tv/west-central/1383585-divers-to-search-canal-in-moira-anderson-investigation.html"
+      },
+      {
+        "label": "thecourier.co.uk",
+        "url": "https://www.thecourier.co.uk/news/scotland/83759/cemetery-search-fails-to-find-schoolgirls-body/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Inverness (orientacyjnie)",
+        "en": "Inverness (approximate)"
+      },
+      "center": [
+        57.48,
+        -4.23
+      ]
+    },
+    "case": {
+      "id": "gb-renee-macrae-andrew-macrae-1976",
+      "place": "gb-renee-macrae-andrew-macrae-1976-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1976
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Renee MacRae / Andrew MacRae",
+          "summary": "Sprawa śmierci: Renee MacRae / Andrew MacRae. Zdarzenia z 1976 r. są związane z miejscowością Inverness. W 2022 r. zapadł wyrok skazujący za zabójstwo: William MacDowell."
+        },
+        "en": {
+          "title": "Case: Renee MacRae / Andrew MacRae",
+          "summary": "The death of Renee MacRae / Andrew MacRae in 1976 is linked to Inverness. A murder conviction followed in 2022: William MacDowell."
+        },
+        "de": {
+          "title": "Fall: Renee MacRae / Andrew MacRae",
+          "summary": "Der Todesfall Renee MacRae / Andrew MacRae aus dem Jahr 1976 steht mit Inverness in Verbindung. Im Jahr 2022 folgte eine Verurteilung wegen Mordes: William MacDowell."
+        },
+        "es": {
+          "title": "Caso: Renee MacRae / Andrew MacRae",
+          "summary": "La muerte de Renee MacRae / Andrew MacRae en 1976 está vinculada a Inverness. En 2022 se dictó una condena por asesinato: William MacDowell."
+        },
+        "it": {
+          "title": "Caso: Renee MacRae / Andrew MacRae",
+          "summary": "La morte di Renee MacRae / Andrew MacRae nel 1976 è legata a Inverness. Nel 2022 è stata pronunciata una condanna per omicidio: William MacDowell."
+        },
+        "ja": {
+          "title": "事件: Renee MacRae / Andrew MacRae",
+          "summary": "1976年のRenee MacRae / Andrew MacRaeの死亡事件はInvernessに関連している。 2022年、William MacDowellに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Renee MacRae / Andrew MacRae",
+          "summary": "Гибель Renee MacRae / Andrew MacRae в 1976 году связана с местностью Inverness. В 2022 году был вынесен обвинительный приговор за убийство: William MacDowell."
+        },
+        "uk": {
+          "title": "Справа: Renee MacRae / Andrew MacRae",
+          "summary": "Загибель Renee MacRae / Andrew MacRae у 1976 році пов'язана з місцевістю Inverness. У 2022 році винесено обвинувальний вирок за вбивство: William MacDowell."
+        }
+      },
+      "source": [
+        "scotland.police.uk",
+        "https://www.scotland.police.uk/what-s-happening/news/2022/september/man-80-guilty-of-murdering-renee-and-andrew-macrae-in-1976/"
+      ],
+      "statusSource": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2022/sep/29/renee-andrew-macrae-murder-inverness-1976-william-macdowell-guilty"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "scotland.police.uk",
+        "url": "https://www.scotland.police.uk/what-s-happening/news/2022/september/man-80-guilty-of-murdering-renee-and-andrew-macrae-in-1976/"
+      },
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2022/sep/29/renee-andrew-macrae-murder-inverness-1976-william-macdowell-guilty"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Inverkip (orientacyjnie)",
+        "en": "Inverkip (approximate)"
+      },
+      "center": [
+        55.91,
+        -4.87
+      ]
+    },
+    "case": {
+      "id": "gb-margaret-fleming-1999",
+      "place": "gb-margaret-fleming-1999-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1999
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Margaret Fleming",
+          "summary": "Sprawa śmierci: Margaret Fleming. Zdarzenia z 1999 r. są związane z miejscowością Inverkip. W 2019 r. zapadł wyrok skazujący za zabójstwo: Edward Cairney / Avril Jones."
+        },
+        "en": {
+          "title": "Case: Margaret Fleming",
+          "summary": "The death of Margaret Fleming in 1999 is linked to Inverkip. A murder conviction followed in 2019: Edward Cairney / Avril Jones."
+        },
+        "de": {
+          "title": "Fall: Margaret Fleming",
+          "summary": "Der Todesfall Margaret Fleming aus dem Jahr 1999 steht mit Inverkip in Verbindung. Im Jahr 2019 folgte eine Verurteilung wegen Mordes: Edward Cairney / Avril Jones."
+        },
+        "es": {
+          "title": "Caso: Margaret Fleming",
+          "summary": "La muerte de Margaret Fleming en 1999 está vinculada a Inverkip. En 2019 se dictó una condena por asesinato: Edward Cairney / Avril Jones."
+        },
+        "it": {
+          "title": "Caso: Margaret Fleming",
+          "summary": "La morte di Margaret Fleming nel 1999 è legata a Inverkip. Nel 2019 è stata pronunciata una condanna per omicidio: Edward Cairney / Avril Jones."
+        },
+        "ja": {
+          "title": "事件: Margaret Fleming",
+          "summary": "1999年のMargaret Flemingの死亡事件はInverkipに関連している。 2019年、Edward Cairney / Avril Jonesに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Margaret Fleming",
+          "summary": "Гибель Margaret Fleming в 1999 году связана с местностью Inverkip. В 2019 году был вынесен обвинительный приговор за убийство: Edward Cairney / Avril Jones."
+        },
+        "uk": {
+          "title": "Справа: Margaret Fleming",
+          "summary": "Загибель Margaret Fleming у 1999 році пов'язана з місцевістю Inverkip. У 2019 році винесено обвинувальний вирок за вбивство: Edward Cairney / Avril Jones."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2019/jun/14/margaret-fleming-carers-found-guilty-of-murder"
+      ],
+      "statusSource": [
+        "news.sky.com",
+        "https://news.sky.com/story/carer-couple-get-life-prison-sentence-for-murdering-vulnerable-woman-11764941"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2019/jun/14/margaret-fleming-carers-found-guilty-of-murder"
+      },
+      {
+        "label": "news.sky.com",
+        "url": "https://news.sky.com/story/carer-couple-get-life-prison-sentence-for-murdering-vulnerable-woman-11764941"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Clydebank (orientacyjnie)",
+        "en": "Clydebank (approximate)"
+      },
+      "center": [
+        55.9,
+        -4.4
+      ]
+    },
+    "case": {
+      "id": "gb-paige-doherty-2016",
+      "place": "gb-paige-doherty-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Paige Doherty",
+          "summary": "Sprawa śmierci: Paige Doherty. Zdarzenia z 2016 r. są związane z miejscowością Clydebank. W 2016 r. zapadł wyrok skazujący za zabójstwo: John Leathem."
+        },
+        "en": {
+          "title": "Case: Paige Doherty",
+          "summary": "The death of Paige Doherty in 2016 is linked to Clydebank. A murder conviction followed in 2016: John Leathem."
+        },
+        "de": {
+          "title": "Fall: Paige Doherty",
+          "summary": "Der Todesfall Paige Doherty aus dem Jahr 2016 steht mit Clydebank in Verbindung. Im Jahr 2016 folgte eine Verurteilung wegen Mordes: John Leathem."
+        },
+        "es": {
+          "title": "Caso: Paige Doherty",
+          "summary": "La muerte de Paige Doherty en 2016 está vinculada a Clydebank. En 2016 se dictó una condena por asesinato: John Leathem."
+        },
+        "it": {
+          "title": "Caso: Paige Doherty",
+          "summary": "La morte di Paige Doherty nel 2016 è legata a Clydebank. Nel 2016 è stata pronunciata una condanna per omicidio: John Leathem."
+        },
+        "ja": {
+          "title": "事件: Paige Doherty",
+          "summary": "2016年のPaige Dohertyの死亡事件はClydebankに関連している。 2016年、John Leathemに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Paige Doherty",
+          "summary": "Гибель Paige Doherty в 2016 году связана с местностью Clydebank. В 2016 году был вынесен обвинительный приговор за убийство: John Leathem."
+        },
+        "uk": {
+          "title": "Справа: Paige Doherty",
+          "summary": "Загибель Paige Doherty у 2016 році пов'язана з місцевістю Clydebank. У 2016 році винесено обвинувальний вирок за вбивство: John Leathem."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2016/oct/12/man-killed-teenager-paige-doherty-jailed--at-least-27-years-john-leathem"
+      ],
+      "statusSource": [
+        "archive.news.stv.tv",
+        "https://archive.news.stv.tv/west-central/1366042-deli-owner-admits-murdering-schoolgirl-paige-doherty.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2016/oct/12/man-killed-teenager-paige-doherty-jailed--at-least-27-years-john-leathem"
+      },
+      {
+        "label": "archive.news.stv.tv",
+        "url": "https://archive.news.stv.tv/west-central/1366042-deli-owner-admits-murdering-schoolgirl-paige-doherty.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Accrington (orientacyjnie)",
+        "en": "Accrington (approximate)"
+      },
+      "center": [
+        53.75,
+        -2.37
+      ]
+    },
+    "case": {
+      "id": "gb-lindsay-birbeck-2019",
+      "place": "gb-lindsay-birbeck-2019-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Lindsay Birbeck",
+          "summary": "Sprawa śmierci: Lindsay Birbeck. Zdarzenia z 2019 r. są związane z miejscowością Accrington. W 2020 r. zapadł wyrok skazujący za zabójstwo: Rocky Marciano Price."
+        },
+        "en": {
+          "title": "Case: Lindsay Birbeck",
+          "summary": "The death of Lindsay Birbeck in 2019 is linked to Accrington. A murder conviction followed in 2020: Rocky Marciano Price."
+        },
+        "de": {
+          "title": "Fall: Lindsay Birbeck",
+          "summary": "Der Todesfall Lindsay Birbeck aus dem Jahr 2019 steht mit Accrington in Verbindung. Im Jahr 2020 folgte eine Verurteilung wegen Mordes: Rocky Marciano Price."
+        },
+        "es": {
+          "title": "Caso: Lindsay Birbeck",
+          "summary": "La muerte de Lindsay Birbeck en 2019 está vinculada a Accrington. En 2020 se dictó una condena por asesinato: Rocky Marciano Price."
+        },
+        "it": {
+          "title": "Caso: Lindsay Birbeck",
+          "summary": "La morte di Lindsay Birbeck nel 2019 è legata a Accrington. Nel 2020 è stata pronunciata una condanna per omicidio: Rocky Marciano Price."
+        },
+        "ja": {
+          "title": "事件: Lindsay Birbeck",
+          "summary": "2019年のLindsay Birbeckの死亡事件はAccringtonに関連している。 2020年、Rocky Marciano Priceに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Lindsay Birbeck",
+          "summary": "Гибель Lindsay Birbeck в 2019 году связана с местностью Accrington. В 2020 году был вынесен обвинительный приговор за убийство: Rocky Marciano Price."
+        },
+        "uk": {
+          "title": "Справа: Lindsay Birbeck",
+          "summary": "Загибель Lindsay Birbeck у 2019 році пов'язана з місцевістю Accrington. У 2020 році винесено обвинувальний вирок за вбивство: Rocky Marciano Price."
+        }
+      },
+      "source": [
+        "judiciary.uk",
+        "https://www.judiciary.uk/wp-content/uploads/2020/08/FINAL-SENTENCING-REMARKS-002.pdf#page=1"
+      ],
+      "statusSource": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2020/aug/12/teenager-guilty-of-murder-of-teaching-assistant-lindsay-birbeck-in-accrington"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "judiciary.uk",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2020/08/FINAL-SENTENCING-REMARKS-002.pdf#page=1"
+      },
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2020/aug/12/teenager-guilty-of-murder-of-teaching-assistant-lindsay-birbeck-in-accrington"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Bacup (orientacyjnie)",
+        "en": "Bacup (approximate)"
+      },
+      "center": [
+        53.7,
+        -2.2
+      ]
+    },
+    "case": {
+      "id": "gb-sophie-lancaster-2007",
+      "place": "gb-sophie-lancaster-2007-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2007
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Sophie Lancaster",
+          "summary": "Sprawa śmierci: Sophie Lancaster. Zdarzenia z 2007 r. są związane z miejscowością Bacup. W 2008 r. zapadł wyrok skazujący za zabójstwo: Brendan Harris / Ryan Herbert."
+        },
+        "en": {
+          "title": "Case: Sophie Lancaster",
+          "summary": "The death of Sophie Lancaster in 2007 is linked to Bacup. A murder conviction followed in 2008: Brendan Harris / Ryan Herbert."
+        },
+        "de": {
+          "title": "Fall: Sophie Lancaster",
+          "summary": "Der Todesfall Sophie Lancaster aus dem Jahr 2007 steht mit Bacup in Verbindung. Im Jahr 2008 folgte eine Verurteilung wegen Mordes: Brendan Harris / Ryan Herbert."
+        },
+        "es": {
+          "title": "Caso: Sophie Lancaster",
+          "summary": "La muerte de Sophie Lancaster en 2007 está vinculada a Bacup. En 2008 se dictó una condena por asesinato: Brendan Harris / Ryan Herbert."
+        },
+        "it": {
+          "title": "Caso: Sophie Lancaster",
+          "summary": "La morte di Sophie Lancaster nel 2007 è legata a Bacup. Nel 2008 è stata pronunciata una condanna per omicidio: Brendan Harris / Ryan Herbert."
+        },
+        "ja": {
+          "title": "事件: Sophie Lancaster",
+          "summary": "2007年のSophie Lancasterの死亡事件はBacupに関連している。 2008年、Brendan Harris / Ryan Herbertに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Sophie Lancaster",
+          "summary": "Гибель Sophie Lancaster в 2007 году связана с местностью Bacup. В 2008 году был вынесен обвинительный приговор за убийство: Brendan Harris / Ryan Herbert."
+        },
+        "uk": {
+          "title": "Справа: Sophie Lancaster",
+          "summary": "Загибель Sophie Lancaster у 2007 році пов'язана з місцевістю Bacup. У 2008 році винесено обвинувальний вирок за вбивство: Brendan Harris / Ryan Herbert."
+        }
+      },
+      "source": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk/2008/apr/28/ukcrime"
+      ],
+      "statusSource": [
+        "itv.com",
+        "https://www.itv.com/news/granada/2022-03-16/one-of-sophie-lancasters-killers-ryan-herbert-to-be-freed-from-prison"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk/2008/apr/28/ukcrime"
+      },
+      {
+        "label": "itv.com",
+        "url": "https://www.itv.com/news/granada/2022-03-16/one-of-sophie-lancasters-killers-ryan-herbert-to-be-freed-from-prison"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Gateshead (orientacyjnie)",
+        "en": "Gateshead (approximate)"
+      },
+      "center": [
+        54.96,
+        -1.6
+      ]
+    },
+    "case": {
+      "id": "gb-alice-ruggles-2016",
+      "place": "gb-alice-ruggles-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Alice Ruggles",
+          "summary": "Sprawa śmierci: Alice Ruggles. Zdarzenia z 2016 r. są związane z miejscowością Gateshead. W 2017 r. zapadł wyrok skazujący za zabójstwo: Trimaan Dhillon."
+        },
+        "en": {
+          "title": "Case: Alice Ruggles",
+          "summary": "The death of Alice Ruggles in 2016 is linked to Gateshead. A murder conviction followed in 2017: Trimaan Dhillon."
+        },
+        "de": {
+          "title": "Fall: Alice Ruggles",
+          "summary": "Der Todesfall Alice Ruggles aus dem Jahr 2016 steht mit Gateshead in Verbindung. Im Jahr 2017 folgte eine Verurteilung wegen Mordes: Trimaan Dhillon."
+        },
+        "es": {
+          "title": "Caso: Alice Ruggles",
+          "summary": "La muerte de Alice Ruggles en 2016 está vinculada a Gateshead. En 2017 se dictó una condena por asesinato: Trimaan Dhillon."
+        },
+        "it": {
+          "title": "Caso: Alice Ruggles",
+          "summary": "La morte di Alice Ruggles nel 2016 è legata a Gateshead. Nel 2017 è stata pronunciata una condanna per omicidio: Trimaan Dhillon."
+        },
+        "ja": {
+          "title": "事件: Alice Ruggles",
+          "summary": "2016年のAlice Rugglesの死亡事件はGatesheadに関連している。 2017年、Trimaan Dhillonに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Alice Ruggles",
+          "summary": "Гибель Alice Ruggles в 2016 году связана с местностью Gateshead. В 2017 году был вынесен обвинительный приговор за убийство: Trimaan Dhillon."
+        },
+        "uk": {
+          "title": "Справа: Alice Ruggles",
+          "summary": "Загибель Alice Ruggles у 2016 році пов'язана з місцевістю Gateshead. У 2017 році винесено обвинувальний вирок за вбивство: Trimaan Dhillon."
+        }
+      },
+      "source": [
+        "homicide-review.homeoffice.gov.uk",
+        "https://homicide-review.homeoffice.gov.uk/download/6391efb85721054a8ae26e55#page=9"
+      ],
+      "statusSource": [
+        "alicerugglestrust.org",
+        "https://alicerugglestrust.org/about-alice/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "homicide-review.homeoffice.gov.uk",
+        "url": "https://homicide-review.homeoffice.gov.uk/download/6391efb85721054a8ae26e55#page=9"
+      },
+      {
+        "label": "alicerugglestrust.org",
+        "url": "https://alicerugglestrust.org/about-alice/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Bolton (orientacyjnie)",
+        "en": "Bolton (approximate)"
+      },
+      "center": [
+        53.58,
+        -2.43
+      ]
+    },
+    "case": {
+      "id": "gb-emily-jones-2020",
+      "place": "gb-emily-jones-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Emily Jones",
+          "summary": "Sprawa śmierci: Emily Jones. Zdarzenia z 2020 r. są związane z miejscowością Bolton. W 2020 r. zapadł wyrok za czyn określany jako manslaughter, a nie murder: Eltiona Skana."
+        },
+        "en": {
+          "title": "Case: Emily Jones",
+          "summary": "The death of Emily Jones in 2020 is linked to Bolton. A manslaughter conviction, rather than a murder conviction, followed in 2020: Eltiona Skana."
+        },
+        "de": {
+          "title": "Fall: Emily Jones",
+          "summary": "Der Todesfall Emily Jones aus dem Jahr 2020 steht mit Bolton in Verbindung. Im Jahr 2020 folgte eine Verurteilung wegen manslaughter (nicht murder): Eltiona Skana."
+        },
+        "es": {
+          "title": "Caso: Emily Jones",
+          "summary": "La muerte de Emily Jones en 2020 está vinculada a Bolton. En 2020 hubo una condena por manslaughter, no por murder: Eltiona Skana."
+        },
+        "it": {
+          "title": "Caso: Emily Jones",
+          "summary": "La morte di Emily Jones nel 2020 è legata a Bolton. Nel 2020 è stata pronunciata una condanna per manslaughter, non per murder: Eltiona Skana."
+        },
+        "ja": {
+          "title": "事件: Emily Jones",
+          "summary": "2020年のEmily Jonesの死亡事件はBoltonに関連している。 2020年、Eltiona Skanaに殺人罪（murder）ではなく故殺罪（manslaughter）の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Emily Jones",
+          "summary": "Гибель Emily Jones в 2020 году связана с местностью Bolton. В 2020 году вынесен обвинительный приговор по статье manslaughter, а не murder: Eltiona Skana."
+        },
+        "uk": {
+          "title": "Справа: Emily Jones",
+          "summary": "Загибель Emily Jones у 2020 році пов'язана з місцевістю Bolton. У 2020 році винесено обвинувальний вирок за manslaughter, а не murder: Eltiona Skana."
+        }
+      },
+      "source": [
+        "gmp.police.uk",
+        "https://www.gmp.police.uk/news/greater-manchester/news/news/2020/december/a-woman-has-been-sentenced-after-7-year-old-emily-jones-was-killed-in-bolton/"
+      ],
+      "statusSource": [
+        "theguardian.com",
+        "https://www.theguardian.com/uk-news/2020/dec/08/emily-jones-woman-jailed-for-life-for-killing-seven-year-old-in-bolton"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "gmp.police.uk",
+        "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2020/december/a-woman-has-been-sentenced-after-7-year-old-emily-jones-was-killed-in-bolton/"
+      },
+      {
+        "label": "theguardian.com",
+        "url": "https://www.theguardian.com/uk-news/2020/dec/08/emily-jones-woman-jailed-for-life-for-killing-seven-year-old-in-bolton"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Modesto, California (orientacyjnie)",
+        "en": "Modesto, California (approximate)"
+      },
+      "center": [
+        37.64,
+        -121
+      ]
+    },
+    "case": {
+      "id": "us-laci-peterson-2002",
+      "place": "us-laci-peterson-2002-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Laci Peterson",
+          "summary": "Sprawa śmierci: Laci Peterson. Zdarzenia z 2002 r. są związane z miejscowością Modesto, California. W 2004 r. zapadł wyrok skazujący za zabójstwo: Scott Peterson."
+        },
+        "en": {
+          "title": "Case: Laci Peterson",
+          "summary": "The death of Laci Peterson in 2002 is linked to Modesto, California. A murder conviction followed in 2004: Scott Peterson."
+        },
+        "de": {
+          "title": "Fall: Laci Peterson",
+          "summary": "Der Todesfall Laci Peterson aus dem Jahr 2002 steht mit Modesto, California in Verbindung. Im Jahr 2004 folgte eine Verurteilung wegen Mordes: Scott Peterson."
+        },
+        "es": {
+          "title": "Caso: Laci Peterson",
+          "summary": "La muerte de Laci Peterson en 2002 está vinculada a Modesto, California. En 2004 se dictó una condena por asesinato: Scott Peterson."
+        },
+        "it": {
+          "title": "Caso: Laci Peterson",
+          "summary": "La morte di Laci Peterson nel 2002 è legata a Modesto, California. Nel 2004 è stata pronunciata una condanna per omicidio: Scott Peterson."
+        },
+        "ja": {
+          "title": "事件: Laci Peterson",
+          "summary": "2002年のLaci Petersonの死亡事件はModesto, Californiaに関連している。 2004年、Scott Petersonに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Laci Peterson",
+          "summary": "Гибель Laci Peterson в 2002 году связана с местностью Modesto, California. В 2004 году был вынесен обвинительный приговор за убийство: Scott Peterson."
+        },
+        "uk": {
+          "title": "Справа: Laci Peterson",
+          "summary": "Загибель Laci Peterson у 2002 році пов'язана з місцевістю Modesto, California. У 2004 році винесено обвинувальний вирок за вбивство: Scott Peterson."
+        }
+      },
+      "source": [
+        "stanislaus-da.org",
+        "https://www.stanislaus-da.org/pdf/news/2021/press-release-Peterson.pdf#page=1"
+      ],
+      "statusSource": [
+        "apnews.com",
+        "https://apnews.com/article/0b75645cdfd31f79cb3366f4758636c1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "stanislaus-da.org",
+        "url": "https://www.stanislaus-da.org/pdf/news/2021/press-release-Peterson.pdf#page=1"
+      },
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/0b75645cdfd31f79cb3366f4758636c1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "San Luis Obispo, California (orientacyjnie)",
+        "en": "San Luis Obispo, California (approximate)"
+      },
+      "center": [
+        35.28,
+        -120.66
+      ]
+    },
+    "case": {
+      "id": "us-kristin-smart-1996",
+      "place": "us-kristin-smart-1996-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1996
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Kristin Smart",
+          "summary": "Sprawa śmierci: Kristin Smart. Zdarzenia z 1996 r. są związane z miejscowością San Luis Obispo, California. W 2022 r. zapadł wyrok skazujący za zabójstwo: Paul Flores."
+        },
+        "en": {
+          "title": "Case: Kristin Smart",
+          "summary": "The death of Kristin Smart in 1996 is linked to San Luis Obispo, California. A murder conviction followed in 2022: Paul Flores."
+        },
+        "de": {
+          "title": "Fall: Kristin Smart",
+          "summary": "Der Todesfall Kristin Smart aus dem Jahr 1996 steht mit San Luis Obispo, California in Verbindung. Im Jahr 2022 folgte eine Verurteilung wegen Mordes: Paul Flores."
+        },
+        "es": {
+          "title": "Caso: Kristin Smart",
+          "summary": "La muerte de Kristin Smart en 1996 está vinculada a San Luis Obispo, California. En 2022 se dictó una condena por asesinato: Paul Flores."
+        },
+        "it": {
+          "title": "Caso: Kristin Smart",
+          "summary": "La morte di Kristin Smart nel 1996 è legata a San Luis Obispo, California. Nel 2022 è stata pronunciata una condanna per omicidio: Paul Flores."
+        },
+        "ja": {
+          "title": "事件: Kristin Smart",
+          "summary": "1996年のKristin Smartの死亡事件はSan Luis Obispo, Californiaに関連している。 2022年、Paul Floresに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Kristin Smart",
+          "summary": "Гибель Kristin Smart в 1996 году связана с местностью San Luis Obispo, California. В 2022 году был вынесен обвинительный приговор за убийство: Paul Flores."
+        },
+        "uk": {
+          "title": "Справа: Kristin Smart",
+          "summary": "Загибель Kristin Smart у 1996 році пов'язана з місцевістю San Luis Obispo, California. У 2022 році винесено обвинувальний вирок за вбивство: Paul Flores."
+        }
+      },
+      "source": [
+        "slocounty.ca.gov",
+        "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2022/october/paul-flores-%2844%29-has-been-convicted-by-jury-of-the"
+      ],
+      "statusSource": [
+        "apnews.com",
+        "https://apnews.com/article/39e42becd974cd4cc77bcb1a120e72ba"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "slocounty.ca.gov",
+        "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2022/october/paul-flores-%2844%29-has-been-convicted-by-jury-of-the"
+      },
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/39e42becd974cd4cc77bcb1a120e72ba"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Corvallis, Oregon (orientacyjnie)",
+        "en": "Corvallis, Oregon (approximate)"
+      },
+      "center": [
+        44.56,
+        -123.26
+      ]
+    },
+    "case": {
+      "id": "us-brooke-wilberger-2004",
+      "place": "us-brooke-wilberger-2004-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2004
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Brooke Wilberger",
+          "summary": "Sprawa śmierci: Brooke Wilberger. Zdarzenia z 2004 r. są związane z miejscowością Corvallis, Oregon. W 2009 r. zapadł wyrok skazujący za zabójstwo: Joel Courtney."
+        },
+        "en": {
+          "title": "Case: Brooke Wilberger",
+          "summary": "The death of Brooke Wilberger in 2004 is linked to Corvallis, Oregon. A murder conviction followed in 2009: Joel Courtney."
+        },
+        "de": {
+          "title": "Fall: Brooke Wilberger",
+          "summary": "Der Todesfall Brooke Wilberger aus dem Jahr 2004 steht mit Corvallis, Oregon in Verbindung. Im Jahr 2009 folgte eine Verurteilung wegen Mordes: Joel Courtney."
+        },
+        "es": {
+          "title": "Caso: Brooke Wilberger",
+          "summary": "La muerte de Brooke Wilberger en 2004 está vinculada a Corvallis, Oregon. En 2009 se dictó una condena por asesinato: Joel Courtney."
+        },
+        "it": {
+          "title": "Caso: Brooke Wilberger",
+          "summary": "La morte di Brooke Wilberger nel 2004 è legata a Corvallis, Oregon. Nel 2009 è stata pronunciata una condanna per omicidio: Joel Courtney."
+        },
+        "ja": {
+          "title": "事件: Brooke Wilberger",
+          "summary": "2004年のBrooke Wilbergerの死亡事件はCorvallis, Oregonに関連している。 2009年、Joel Courtneyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Brooke Wilberger",
+          "summary": "Гибель Brooke Wilberger в 2004 году связана с местностью Corvallis, Oregon. В 2009 году был вынесен обвинительный приговор за убийство: Joel Courtney."
+        },
+        "uk": {
+          "title": "Справа: Brooke Wilberger",
+          "summary": "Загибель Brooke Wilberger у 2004 році пов'язана з місцевістю Corvallis, Oregon. У 2009 році винесено обвинувальний вирок за вбивство: Joel Courtney."
+        }
+      },
+      "source": [
+        "deseret.com",
+        "https://www.deseret.com/2009/9/28/20343129/reports-of-green-van-led-authorities-to-killer/"
+      ],
+      "statusSource": [
+        "archives.nd.edu",
+        "https://archives.nd.edu/observer/2009-09-22_v44_021.pdf#page=9"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "deseret.com",
+        "url": "https://www.deseret.com/2009/9/28/20343129/reports-of-green-van-led-authorities-to-killer/"
+      },
+      {
+        "label": "archives.nd.edu",
+        "url": "https://archives.nd.edu/observer/2009-09-22_v44_021.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Grand Forks, North Dakota (orientacyjnie)",
+        "en": "Grand Forks, North Dakota (approximate)"
+      },
+      "center": [
+        47.92,
+        -97.03
+      ]
+    },
+    "case": {
+      "id": "us-dru-sjodin-2003",
+      "place": "us-dru-sjodin-2003-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2003
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Dru Sjodin",
+          "summary": "Sprawa śmierci: Dru Sjodin. Zdarzenia z 2003 r. są związane z miejscowością Grand Forks, North Dakota. W 2006 r. zapadł wyrok skazujący w związku ze sprawą: Alfonso Rodriguez Jr.."
+        },
+        "en": {
+          "title": "Case: Dru Sjodin",
+          "summary": "The death of Dru Sjodin in 2003 is linked to Grand Forks, North Dakota. A conviction in connection with the case followed in 2006: Alfonso Rodriguez Jr.."
+        },
+        "de": {
+          "title": "Fall: Dru Sjodin",
+          "summary": "Der Todesfall Dru Sjodin aus dem Jahr 2003 steht mit Grand Forks, North Dakota in Verbindung. Im Jahr 2006 folgte eine Verurteilung im Zusammenhang mit dem Fall: Alfonso Rodriguez Jr.."
+        },
+        "es": {
+          "title": "Caso: Dru Sjodin",
+          "summary": "La muerte de Dru Sjodin en 2003 está vinculada a Grand Forks, North Dakota. En 2006 se dictó una condena relacionada con el caso: Alfonso Rodriguez Jr.."
+        },
+        "it": {
+          "title": "Caso: Dru Sjodin",
+          "summary": "La morte di Dru Sjodin nel 2003 è legata a Grand Forks, North Dakota. Nel 2006 è stata pronunciata una condanna relativa al caso: Alfonso Rodriguez Jr.."
+        },
+        "ja": {
+          "title": "事件: Dru Sjodin",
+          "summary": "2003年のDru Sjodinの死亡事件はGrand Forks, North Dakotaに関連している。 2006年、Alfonso Rodriguez Jr.は事件に関連して有罪判決を受けた。"
+        },
+        "ru": {
+          "title": "Дело: Dru Sjodin",
+          "summary": "Гибель Dru Sjodin в 2003 году связана с местностью Grand Forks, North Dakota. В 2006 году вынесен обвинительный приговор в связи с делом: Alfonso Rodriguez Jr.."
+        },
+        "uk": {
+          "title": "Справа: Dru Sjodin",
+          "summary": "Загибель Dru Sjodin у 2003 році пов'язана з місцевістю Grand Forks, North Dakota. У 2006 році винесено обвинувальний вирок у зв'язку зі справою: Alfonso Rodriguez Jr.."
+        }
+      },
+      "source": [
+        "fox9.com",
+        "https://www.fox9.com/news/dru-sjodin-death-sentence-reduced-to-life-in-prison-for-minnesotan-who-killed-north-dakota-student"
+      ],
+      "statusSource": [
+        "govinfo.gov",
+        "https://www.govinfo.gov/content/pkg/USCOURTS-ca8-07-01316/pdf/USCOURTS-ca8-07-01316-0.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "fox9.com",
+        "url": "https://www.fox9.com/news/dru-sjodin-death-sentence-reduced-to-life-in-prison-for-minnesotan-who-killed-north-dakota-student"
+      },
+      {
+        "label": "govinfo.gov",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca8-07-01316/pdf/USCOURTS-ca8-07-01316-0.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Homosassa, Florida (orientacyjnie)",
+        "en": "Homosassa, Florida (approximate)"
+      },
+      "center": [
+        28.78,
+        -82.6
+      ]
+    },
+    "case": {
+      "id": "us-jessica-lunsford-2005",
+      "place": "us-jessica-lunsford-2005-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2005
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Jessica Lunsford",
+          "summary": "Sprawa śmierci: Jessica Lunsford. Zdarzenia z 2005 r. są związane z miejscowością Homosassa, Florida. W 2007 r. zapadł wyrok skazujący za zabójstwo: John Couey."
+        },
+        "en": {
+          "title": "Case: Jessica Lunsford",
+          "summary": "The death of Jessica Lunsford in 2005 is linked to Homosassa, Florida. A murder conviction followed in 2007: John Couey."
+        },
+        "de": {
+          "title": "Fall: Jessica Lunsford",
+          "summary": "Der Todesfall Jessica Lunsford aus dem Jahr 2005 steht mit Homosassa, Florida in Verbindung. Im Jahr 2007 folgte eine Verurteilung wegen Mordes: John Couey."
+        },
+        "es": {
+          "title": "Caso: Jessica Lunsford",
+          "summary": "La muerte de Jessica Lunsford en 2005 está vinculada a Homosassa, Florida. En 2007 se dictó una condena por asesinato: John Couey."
+        },
+        "it": {
+          "title": "Caso: Jessica Lunsford",
+          "summary": "La morte di Jessica Lunsford nel 2005 è legata a Homosassa, Florida. Nel 2007 è stata pronunciata una condanna per omicidio: John Couey."
+        },
+        "ja": {
+          "title": "事件: Jessica Lunsford",
+          "summary": "2005年のJessica Lunsfordの死亡事件はHomosassa, Floridaに関連している。 2007年、John Coueyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Jessica Lunsford",
+          "summary": "Гибель Jessica Lunsford в 2005 году связана с местностью Homosassa, Florida. В 2007 году был вынесен обвинительный приговор за убийство: John Couey."
+        },
+        "uk": {
+          "title": "Справа: Jessica Lunsford",
+          "summary": "Загибель Jessica Lunsford у 2005 році пов'язана з місцевістю Homosassa, Florida. У 2007 році винесено обвинувальний вирок за вбивство: John Couey."
+        }
+      },
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/man-found-guilty-of-murdering-florida-girl/"
+      ],
+      "statusSource": [
+        "deseret.com",
+        "https://www.deseret.com/2005/3/21/19883058/florida-girl-was-sexually-assaulted/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/man-found-guilty-of-murdering-florida-girl/"
+      },
+      {
+        "label": "deseret.com",
+        "url": "https://www.deseret.com/2005/3/21/19883058/florida-girl-was-sexually-assaulted/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Stanton, California (orientacyjnie)",
+        "en": "Stanton, California (approximate)"
+      },
+      "center": [
+        33.8,
+        -117.99
+      ]
+    },
+    "case": {
+      "id": "us-samantha-runnion-2002",
+      "place": "us-samantha-runnion-2002-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Samantha Runnion",
+          "summary": "Sprawa śmierci: Samantha Runnion. Zdarzenia z 2002 r. są związane z miejscowością Stanton, California. W 2005 r. zapadł wyrok skazujący za zabójstwo: Alejandro Avila."
+        },
+        "en": {
+          "title": "Case: Samantha Runnion",
+          "summary": "The death of Samantha Runnion in 2002 is linked to Stanton, California. A murder conviction followed in 2005: Alejandro Avila."
+        },
+        "de": {
+          "title": "Fall: Samantha Runnion",
+          "summary": "Der Todesfall Samantha Runnion aus dem Jahr 2002 steht mit Stanton, California in Verbindung. Im Jahr 2005 folgte eine Verurteilung wegen Mordes: Alejandro Avila."
+        },
+        "es": {
+          "title": "Caso: Samantha Runnion",
+          "summary": "La muerte de Samantha Runnion en 2002 está vinculada a Stanton, California. En 2005 se dictó una condena por asesinato: Alejandro Avila."
+        },
+        "it": {
+          "title": "Caso: Samantha Runnion",
+          "summary": "La morte di Samantha Runnion nel 2002 è legata a Stanton, California. Nel 2005 è stata pronunciata una condanna per omicidio: Alejandro Avila."
+        },
+        "ja": {
+          "title": "事件: Samantha Runnion",
+          "summary": "2002年のSamantha Runnionの死亡事件はStanton, Californiaに関連している。 2005年、Alejandro Avilaに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Samantha Runnion",
+          "summary": "Гибель Samantha Runnion в 2002 году связана с местностью Stanton, California. В 2005 году был вынесен обвинительный приговор за убийство: Alejandro Avila."
+        },
+        "uk": {
+          "title": "Справа: Samantha Runnion",
+          "summary": "Загибель Samantha Runnion у 2002 році пов'язана з місцевістю Stanton, California. У 2005 році винесено обвинувальний вирок за вбивство: Alejandro Avila."
+        }
+      },
+      "source": [
+        "washingtonpost.com",
+        "https://www.washingtonpost.com/archive/national/2005/04/29/man-convicted-for-2002-kidnapmurder-of-girl-5-in-calif/e117049f-358a-4c97-8e19-ebaa39315765/"
+      ],
+      "statusSource": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/man-guilty-in-oc-girl-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "washingtonpost.com",
+        "url": "https://www.washingtonpost.com/archive/national/2005/04/29/man-convicted-for-2002-kidnapmurder-of-girl-5-in-calif/e117049f-358a-4c97-8e19-ebaa39315765/"
+      },
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/man-guilty-in-oc-girl-murder/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Petaluma, California (orientacyjnie)",
+        "en": "Petaluma, California (approximate)"
+      },
+      "center": [
+        38.23,
+        -122.64
+      ]
+    },
+    "case": {
+      "id": "us-polly-klaas-1993",
+      "place": "us-polly-klaas-1993-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1993
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Polly Klaas",
+          "summary": "Sprawa śmierci: Polly Klaas. Zdarzenia z 1993 r. są związane z miejscowością Petaluma, California. W 1996 r. zapadł wyrok skazujący za zabójstwo: Richard Allen Davis."
+        },
+        "en": {
+          "title": "Case: Polly Klaas",
+          "summary": "The death of Polly Klaas in 1993 is linked to Petaluma, California. A murder conviction followed in 1996: Richard Allen Davis."
+        },
+        "de": {
+          "title": "Fall: Polly Klaas",
+          "summary": "Der Todesfall Polly Klaas aus dem Jahr 1993 steht mit Petaluma, California in Verbindung. Im Jahr 1996 folgte eine Verurteilung wegen Mordes: Richard Allen Davis."
+        },
+        "es": {
+          "title": "Caso: Polly Klaas",
+          "summary": "La muerte de Polly Klaas en 1993 está vinculada a Petaluma, California. En 1996 se dictó una condena por asesinato: Richard Allen Davis."
+        },
+        "it": {
+          "title": "Caso: Polly Klaas",
+          "summary": "La morte di Polly Klaas nel 1993 è legata a Petaluma, California. Nel 1996 è stata pronunciata una condanna per omicidio: Richard Allen Davis."
+        },
+        "ja": {
+          "title": "事件: Polly Klaas",
+          "summary": "1993年のPolly Klaasの死亡事件はPetaluma, Californiaに関連している。 1996年、Richard Allen Davisに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Polly Klaas",
+          "summary": "Гибель Polly Klaas в 1993 году связана с местностью Petaluma, California. В 1996 году был вынесен обвинительный приговор за убийство: Richard Allen Davis."
+        },
+        "uk": {
+          "title": "Справа: Polly Klaas",
+          "summary": "Загибель Polly Klaas у 1993 році пов'язана з місцевістю Petaluma, California. У 1996 році винесено обвинувальний вирок за вбивство: Richard Allen Davis."
+        }
+      },
+      "source": [
+        "apnews.com",
+        "https://apnews.com/article/d51f897379c8b915098560bb1e746e5d"
+      ],
+      "statusSource": [
+        "scholar.lib.vt.edu",
+        "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9606/960619/06190069.htm"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/d51f897379c8b915098560bb1e746e5d"
+      },
+      {
+        "label": "scholar.lib.vt.edu",
+        "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9606/960619/06190069.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Georgetown, Texas (orientacyjnie)",
+        "en": "Georgetown, Texas (approximate)"
+      },
+      "center": [
+        30.63,
+        -97.68
+      ]
+    },
+    "case": {
+      "id": "us-rachel-cooke-2002",
+      "place": "us-rachel-cooke-2002-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Rachel Cooke",
+          "summary": "Zaginięcie: Rachel Cooke. Sprawa z 2002 r. jest związana z miejscowością Georgetown, Texas. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Rachel Cooke",
+          "summary": "The disappearance of Rachel Cooke in 2002 is linked to Georgetown, Texas. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Rachel Cooke",
+          "summary": "Das Verschwinden von Rachel Cooke im Jahr 2002 steht mit Georgetown, Texas in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Rachel Cooke",
+          "summary": "La desaparición de Rachel Cooke en 2002 está vinculada a Georgetown, Texas. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Rachel Cooke",
+          "summary": "La scomparsa di Rachel Cooke nel 2002 è legata a Georgetown, Texas. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Rachel Cooke",
+          "summary": "2002年のRachel Cookeの失踪事件はGeorgetown, Texasに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Rachel Cooke",
+          "summary": "Исчезновение Rachel Cooke в 2002 году связано с местностью Georgetown, Texas. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Rachel Cooke",
+          "summary": "Зникнення Rachel Cooke у 2002 році пов'язане з місцевістю Georgetown, Texas. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "fbi.gov",
+        "https://www.fbi.gov/wanted/kidnap/rachel-louise-cooke/view"
+      ],
+      "statusSource": [
+        "411gina.org",
+        "https://www.411gina.org/cases/cookerachellouise.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "fbi.gov",
+        "url": "https://www.fbi.gov/wanted/kidnap/rachel-louise-cooke/view"
+      },
+      {
+        "label": "411gina.org",
+        "url": "https://www.411gina.org/cases/cookerachellouise.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Tomball, Texas (orientacyjnie)",
+        "en": "Tomball, Texas (approximate)"
+      },
+      "center": [
+        30.1,
+        -95.62
+      ]
+    },
+    "case": {
+      "id": "us-elizabeth-barraza-2019",
+      "place": "us-elizabeth-barraza-2019-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Elizabeth Barraza",
+          "summary": "Sprawa śmierci: Elizabeth Barraza. Zdarzenia z 2019 r. są związane z miejscowością Tomball, Texas. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Case: Elizabeth Barraza",
+          "summary": "The death of Elizabeth Barraza in 2019 is linked to Tomball, Texas. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Fall: Elizabeth Barraza",
+          "summary": "Der Todesfall Elizabeth Barraza aus dem Jahr 2019 steht mit Tomball, Texas in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Caso: Elizabeth Barraza",
+          "summary": "La muerte de Elizabeth Barraza en 2019 está vinculada a Tomball, Texas. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Caso: Elizabeth Barraza",
+          "summary": "La morte di Elizabeth Barraza nel 2019 è legata a Tomball, Texas. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "事件: Elizabeth Barraza",
+          "summary": "2019年のElizabeth Barrazaの死亡事件はTomball, Texasに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Дело: Elizabeth Barraza",
+          "summary": "Гибель Elizabeth Barraza в 2019 году связана с местностью Tomball, Texas. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Справа: Elizabeth Barraza",
+          "summary": "Загибель Elizabeth Barraza у 2019 році пов'язана з місцевістю Tomball, Texas. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "abc13.com",
+        "https://abc13.com/amp/post/elizabeth-barraza-memorial-tomball-woman-shot-death-driveway-2019-honored-6-years-unsolved-murder/15833300/"
+      ],
+      "statusSource": [
+        "fox26houston.com",
+        "https://www.fox26houston.com/news/liz-barraza-murder-7-years-after-tomball-garage-sale-shooting-family-still-waiting-justice"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "abc13.com",
+        "url": "https://abc13.com/amp/post/elizabeth-barraza-memorial-tomball-woman-shot-death-driveway-2019-honored-6-years-unsolved-murder/15833300/"
+      },
+      {
+        "label": "fox26houston.com",
+        "url": "https://www.fox26houston.com/news/liz-barraza-murder-7-years-after-tomball-garage-sale-shooting-family-still-waiting-justice"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "New Canaan, Connecticut (orientacyjnie)",
+        "en": "New Canaan, Connecticut (approximate)"
+      },
+      "center": [
+        41.15,
+        -73.49
+      ]
+    },
+    "case": {
+      "id": "us-jennifer-dulos-2019",
+      "place": "us-jennifer-dulos-2019-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Jennifer Dulos",
+          "summary": "Zaginięcie: Jennifer Dulos. Sprawa z 2019 r. jest związana z miejscowością New Canaan, Connecticut. W 2024 r. zapadł wyrok za spisek w celu zabójstwa: Michelle Troconis; nie był to wyrok za samo zabójstwo."
+        },
+        "en": {
+          "title": "Disappearance: Jennifer Dulos",
+          "summary": "The disappearance of Jennifer Dulos in 2019 is linked to New Canaan, Connecticut. Michelle Troconis was convicted of conspiracy to commit murder in 2024, not of murder itself."
+        },
+        "de": {
+          "title": "Vermisstenfall: Jennifer Dulos",
+          "summary": "Das Verschwinden von Jennifer Dulos im Jahr 2019 steht mit New Canaan, Connecticut in Verbindung. Michelle Troconis wurde 2024 wegen einer Verschwörung zum Mord verurteilt, nicht wegen des Mordes selbst."
+        },
+        "es": {
+          "title": "Desaparición: Jennifer Dulos",
+          "summary": "La desaparición de Jennifer Dulos en 2019 está vinculada a New Canaan, Connecticut. Michelle Troconis recibió una condena por conspiración para cometer asesinato en 2024, no por el asesinato en sí."
+        },
+        "it": {
+          "title": "Scomparsa: Jennifer Dulos",
+          "summary": "La scomparsa di Jennifer Dulos nel 2019 è legata a New Canaan, Connecticut. Nel 2024 Michelle Troconis ha ricevuto una condanna per cospirazione finalizzata all'omicidio, non per l'omicidio stesso."
+        },
+        "ja": {
+          "title": "失踪: Jennifer Dulos",
+          "summary": "2019年のJennifer Dulosの失踪事件はNew Canaan, Connecticutに関連している。 2024年、Michelle Troconisは殺人の共謀罪で有罪となったが、殺人罪そのものではない。"
+        },
+        "ru": {
+          "title": "Исчезновение: Jennifer Dulos",
+          "summary": "Исчезновение Jennifer Dulos в 2019 году связано с местностью New Canaan, Connecticut. В 2024 году вынесен обвинительный приговор за сговор с целью убийства, а не за само убийство: Michelle Troconis."
+        },
+        "uk": {
+          "title": "Зникнення: Jennifer Dulos",
+          "summary": "Зникнення Jennifer Dulos у 2019 році пов'язане з місцевістю New Canaan, Connecticut. У 2024 році винесено обвинувальний вирок за змову з метою вбивства, а не за саме вбивство: Michelle Troconis."
+        }
+      },
+      "source": [
+        "portal.ct.gov",
+        "https://portal.ct.gov/dcj/press-room/press-releases/05312024troconis"
+      ],
+      "statusSource": [
+        "apnews.com",
+        "https://apnews.com/article/5d81c9985561723e714ac788dfbaefa2"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "portal.ct.gov",
+        "url": "https://portal.ct.gov/dcj/press-room/press-releases/05312024troconis"
+      },
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/5d81c9985561723e714ac788dfbaefa2"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "West Valley City, Utah (orientacyjnie)",
+        "en": "West Valley City, Utah (approximate)"
+      },
+      "center": [
+        40.69,
+        -112
+      ]
+    },
+    "case": {
+      "id": "us-susan-powell-2009",
+      "place": "us-susan-powell-2009-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie: Susan Powell",
+          "summary": "Zaginięcie: Susan Powell. Sprawa z 2009 r. jest związana z miejscowością West Valley City, Utah. Według dostępnych źródeł sprawa pozostaje niewyjaśniona."
+        },
+        "en": {
+          "title": "Disappearance: Susan Powell",
+          "summary": "The disappearance of Susan Powell in 2009 is linked to West Valley City, Utah. According to available sources, the case remains unresolved."
+        },
+        "de": {
+          "title": "Vermisstenfall: Susan Powell",
+          "summary": "Das Verschwinden von Susan Powell im Jahr 2009 steht mit West Valley City, Utah in Verbindung. Nach den verfügbaren Quellen bleibt der Fall ungeklärt."
+        },
+        "es": {
+          "title": "Desaparición: Susan Powell",
+          "summary": "La desaparición de Susan Powell en 2009 está vinculada a West Valley City, Utah. Según las fuentes disponibles, el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Scomparsa: Susan Powell",
+          "summary": "La scomparsa di Susan Powell nel 2009 è legata a West Valley City, Utah. Secondo le fonti disponibili, il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "失踪: Susan Powell",
+          "summary": "2009年のSusan Powellの失踪事件はWest Valley City, Utahに関連している。 入手可能な資料によると、事件は未解決である。"
+        },
+        "ru": {
+          "title": "Исчезновение: Susan Powell",
+          "summary": "Исчезновение Susan Powell в 2009 году связано с местностью West Valley City, Utah. Согласно доступным источникам, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Зникнення: Susan Powell",
+          "summary": "Зникнення Susan Powell у 2009 році пов'язане з місцевістю West Valley City, Utah. За доступними джерелами, справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/minnesota/news/utah-police-close-missing-mom-case-after-3-years/"
+      ],
+      "statusSource": [
+        "fox13seattle.com",
+        "https://www.fox13seattle.com/news/police-end-active-investigation-of-susan-cox-powell-case-files-released"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/minnesota/news/utah-police-close-missing-mom-case-after-3-years/"
+      },
+      {
+        "label": "fox13seattle.com",
+        "url": "https://www.fox13seattle.com/news/police-end-active-investigation-of-susan-cox-powell-case-files-released"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Grand Teton, Wyoming (orientacyjnie)",
+        "en": "Grand Teton, Wyoming (approximate)"
+      },
+      "center": [
+        43.74,
+        -110.72
+      ]
+    },
+    "case": {
+      "id": "us-gabby-petito-2021",
+      "place": "us-gabby-petito-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Gabby Petito",
+          "summary": "Sprawa śmierci: Gabby Petito. Zdarzenia z 2021 r. są związane z miejscowością Grand Teton, Wyoming. W 2022 r. FBI wskazało osobę odpowiedzialną za śmierć: Brian Laundrie. Nie doszło do procesu."
+        },
+        "en": {
+          "title": "Case: Gabby Petito",
+          "summary": "The death of Gabby Petito in 2021 is linked to Grand Teton, Wyoming. In 2022 the FBI identified Brian Laundrie as responsible for the death; there was no trial."
+        },
+        "de": {
+          "title": "Fall: Gabby Petito",
+          "summary": "Der Todesfall Gabby Petito aus dem Jahr 2021 steht mit Grand Teton, Wyoming in Verbindung. Das FBI nannte Brian Laundrie im Jahr 2022 als verantwortlich für den Tod; es kam zu keinem Prozess."
+        },
+        "es": {
+          "title": "Caso: Gabby Petito",
+          "summary": "La muerte de Gabby Petito en 2021 está vinculada a Grand Teton, Wyoming. En 2022, el FBI identificó a Brian Laundrie como responsable de la muerte; no hubo juicio."
+        },
+        "it": {
+          "title": "Caso: Gabby Petito",
+          "summary": "La morte di Gabby Petito nel 2021 è legata a Grand Teton, Wyoming. Nel 2022 l'FBI ha indicato Brian Laundrie come responsabile della morte; non si è svolto un processo."
+        },
+        "ja": {
+          "title": "事件: Gabby Petito",
+          "summary": "2021年のGabby Petitoの死亡事件はGrand Teton, Wyomingに関連している。 2022年、FBIはBrian Laundrieが死亡事件の責任を負うと発表した。裁判は行われなかった。"
+        },
+        "ru": {
+          "title": "Дело: Gabby Petito",
+          "summary": "Гибель Gabby Petito в 2021 году связана с местностью Grand Teton, Wyoming. В 2022 году ФБР назвало Brian Laundrie ответственным за смерть; судебного разбирательства не было."
+        },
+        "uk": {
+          "title": "Справа: Gabby Petito",
+          "summary": "Загибель Gabby Petito у 2021 році пов'язана з місцевістю Grand Teton, Wyoming. У 2022 році ФБР назвало Brian Laundrie відповідальним за смерть; судового розгляду не було."
+        }
+      },
+      "source": [
+        "fbi.gov",
+        "https://www.fbi.gov/contact-us/field-offices/denver/news/press-releases/fbi-denver-provides-final-investigative-update-on-gabrielle-petito-case"
+      ],
+      "statusSource": [
+        "boston.com",
+        "https://www.boston.com/news/crime/2021/09/21/fbi-coroner-confirms-body-found-in-wyoming-is-gabby-petito/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "fbi.gov",
+        "url": "https://www.fbi.gov/contact-us/field-offices/denver/news/press-releases/fbi-denver-provides-final-investigative-update-on-gabrielle-petito-case"
+      },
+      {
+        "label": "boston.com",
+        "url": "https://www.boston.com/news/crime/2021/09/21/fbi-coroner-confirms-body-found-in-wyoming-is-gabby-petito/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Frederick, Colorado (orientacyjnie)",
+        "en": "Frederick, Colorado (approximate)"
+      },
+      "center": [
+        40.1,
+        -104.94
+      ]
+    },
+    "case": {
+      "id": "us-shanann-watts-2018",
+      "place": "us-shanann-watts-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Shanann Watts",
+          "summary": "Sprawa śmierci: Shanann Watts. Zdarzenia z 2018 r. są związane z miejscowością Frederick, Colorado. W 2018 r. zapadł wyrok skazujący za zabójstwo: Christopher Watts."
+        },
+        "en": {
+          "title": "Case: Shanann Watts",
+          "summary": "The death of Shanann Watts in 2018 is linked to Frederick, Colorado. A murder conviction followed in 2018: Christopher Watts."
+        },
+        "de": {
+          "title": "Fall: Shanann Watts",
+          "summary": "Der Todesfall Shanann Watts aus dem Jahr 2018 steht mit Frederick, Colorado in Verbindung. Im Jahr 2018 folgte eine Verurteilung wegen Mordes: Christopher Watts."
+        },
+        "es": {
+          "title": "Caso: Shanann Watts",
+          "summary": "La muerte de Shanann Watts en 2018 está vinculada a Frederick, Colorado. En 2018 se dictó una condena por asesinato: Christopher Watts."
+        },
+        "it": {
+          "title": "Caso: Shanann Watts",
+          "summary": "La morte di Shanann Watts nel 2018 è legata a Frederick, Colorado. Nel 2018 è stata pronunciata una condanna per omicidio: Christopher Watts."
+        },
+        "ja": {
+          "title": "事件: Shanann Watts",
+          "summary": "2018年のShanann Wattsの死亡事件はFrederick, Coloradoに関連している。 2018年、Christopher Wattsに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Shanann Watts",
+          "summary": "Гибель Shanann Watts в 2018 году связана с местностью Frederick, Colorado. В 2018 году был вынесен обвинительный приговор за убийство: Christopher Watts."
+        },
+        "uk": {
+          "title": "Справа: Shanann Watts",
+          "summary": "Загибель Shanann Watts у 2018 році пов'язана з місцевістю Frederick, Colorado. У 2018 році винесено обвинувальний вирок за вбивство: Christopher Watts."
+        }
+      },
+      "source": [
+        "cpr.org",
+        "https://www.cpr.org/2018/11/19/christopher-watts-receives-3-consecutive-life-sentences-for-killing-wife-2-daughters/"
+      ],
+      "statusSource": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/chris-watts-sentencing-hearing-in-killings-of-young-daughters-pregnant-wife-shanann-watts-live-updates-today-2018-11-19/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cpr.org",
+        "url": "https://www.cpr.org/2018/11/19/christopher-watts-receives-3-consecutive-life-sentences-for-killing-wife-2-daughters/"
+      },
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/chris-watts-sentencing-hearing-in-killings-of-young-daughters-pregnant-wife-shanann-watts-live-updates-today-2018-11-19/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Brooklyn, Iowa (orientacyjnie)",
+        "en": "Brooklyn, Iowa (approximate)"
+      },
+      "center": [
+        41.73,
+        -92.45
+      ]
+    },
+    "case": {
+      "id": "us-mollie-tibbetts-2018",
+      "place": "us-mollie-tibbetts-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Mollie Tibbetts",
+          "summary": "Sprawa śmierci: Mollie Tibbetts. Zdarzenia z 2018 r. są związane z miejscowością Brooklyn, Iowa. W 2021 r. zapadł wyrok skazujący za zabójstwo: Cristhian Bahena Rivera."
+        },
+        "en": {
+          "title": "Case: Mollie Tibbetts",
+          "summary": "The death of Mollie Tibbetts in 2018 is linked to Brooklyn, Iowa. A murder conviction followed in 2021: Cristhian Bahena Rivera."
+        },
+        "de": {
+          "title": "Fall: Mollie Tibbetts",
+          "summary": "Der Todesfall Mollie Tibbetts aus dem Jahr 2018 steht mit Brooklyn, Iowa in Verbindung. Im Jahr 2021 folgte eine Verurteilung wegen Mordes: Cristhian Bahena Rivera."
+        },
+        "es": {
+          "title": "Caso: Mollie Tibbetts",
+          "summary": "La muerte de Mollie Tibbetts en 2018 está vinculada a Brooklyn, Iowa. En 2021 se dictó una condena por asesinato: Cristhian Bahena Rivera."
+        },
+        "it": {
+          "title": "Caso: Mollie Tibbetts",
+          "summary": "La morte di Mollie Tibbetts nel 2018 è legata a Brooklyn, Iowa. Nel 2021 è stata pronunciata una condanna per omicidio: Cristhian Bahena Rivera."
+        },
+        "ja": {
+          "title": "事件: Mollie Tibbetts",
+          "summary": "2018年のMollie Tibbettsの死亡事件はBrooklyn, Iowaに関連している。 2021年、Cristhian Bahena Riveraに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Mollie Tibbetts",
+          "summary": "Гибель Mollie Tibbetts в 2018 году связана с местностью Brooklyn, Iowa. В 2021 году был вынесен обвинительный приговор за убийство: Cristhian Bahena Rivera."
+        },
+        "uk": {
+          "title": "Справа: Mollie Tibbetts",
+          "summary": "Загибель Mollie Tibbetts у 2018 році пов'язана з місцевістю Brooklyn, Iowa. У 2021 році винесено обвинувальний вирок за вбивство: Cristhian Bahena Rivera."
+        }
+      },
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/cristhian-bahena-rivera-mollie-tibbetts-murder-life-sentence/"
+      ],
+      "statusSource": [
+        "courttv.com",
+        "https://www.courttv.com/news/man-gets-life-sentence-in-2018-killing-of-mollie-tibbetts/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/cristhian-bahena-rivera-mollie-tibbetts-murder-life-sentence/"
+      },
+      {
+        "label": "courttv.com",
+        "url": "https://www.courttv.com/news/man-gets-life-sentence-in-2018-killing-of-mollie-tibbetts/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "St Martins, Missouri (orientacyjnie)",
+        "en": "St Martins, Missouri (approximate)"
+      },
+      "center": [
+        38.59,
+        -92.34
+      ]
+    },
+    "case": {
+      "id": "us-elizabeth-olten-2009",
+      "place": "us-elizabeth-olten-2009-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Elizabeth Olten",
+          "summary": "Sprawa śmierci: Elizabeth Olten. Zdarzenia z 2009 r. są związane z miejscowością St Martins, Missouri. W 2012 r. zapadł wyrok skazujący za zabójstwo: Alyssa Bustamante."
+        },
+        "en": {
+          "title": "Case: Elizabeth Olten",
+          "summary": "The death of Elizabeth Olten in 2009 is linked to St Martins, Missouri. A murder conviction followed in 2012: Alyssa Bustamante."
+        },
+        "de": {
+          "title": "Fall: Elizabeth Olten",
+          "summary": "Der Todesfall Elizabeth Olten aus dem Jahr 2009 steht mit St Martins, Missouri in Verbindung. Im Jahr 2012 folgte eine Verurteilung wegen Mordes: Alyssa Bustamante."
+        },
+        "es": {
+          "title": "Caso: Elizabeth Olten",
+          "summary": "La muerte de Elizabeth Olten en 2009 está vinculada a St Martins, Missouri. En 2012 se dictó una condena por asesinato: Alyssa Bustamante."
+        },
+        "it": {
+          "title": "Caso: Elizabeth Olten",
+          "summary": "La morte di Elizabeth Olten nel 2009 è legata a St Martins, Missouri. Nel 2012 è stata pronunciata una condanna per omicidio: Alyssa Bustamante."
+        },
+        "ja": {
+          "title": "事件: Elizabeth Olten",
+          "summary": "2009年のElizabeth Oltenの死亡事件はSt Martins, Missouriに関連している。 2012年、Alyssa Bustamanteに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Elizabeth Olten",
+          "summary": "Гибель Elizabeth Olten в 2009 году связана с местностью St Martins, Missouri. В 2012 году был вынесен обвинительный приговор за убийство: Alyssa Bustamante."
+        },
+        "uk": {
+          "title": "Справа: Elizabeth Olten",
+          "summary": "Загибель Elizabeth Olten у 2009 році пов'язана з місцевістю St Martins, Missouri. У 2012 році винесено обвинувальний вирок за вбивство: Alyssa Bustamante."
+        }
+      },
+      "source": [
+        "kbia.org",
+        "https://www.kbia.org/2012-02-08/bustamante-sentenced-to-life-in-prison"
+      ],
+      "statusSource": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/mo-teen-alyssa-bustamante-pleads-guilty-to-killing-9-year-old-girl/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "kbia.org",
+        "url": "https://www.kbia.org/2012-02-08/bustamante-sentenced-to-life-in-prison"
+      },
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/mo-teen-alyssa-bustamante-pleads-guilty-to-killing-9-year-old-girl/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Star City, West Virginia (orientacyjnie)",
+        "en": "Star City, West Virginia (approximate)"
+      },
+      "center": [
+        39.65,
+        -79.99
+      ]
+    },
+    "case": {
+      "id": "us-skylar-neese-2012",
+      "place": "us-skylar-neese-2012-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Skylar Neese",
+          "summary": "Sprawa śmierci: Skylar Neese. Zdarzenia z 2012 r. są związane z miejscowością Star City, West Virginia. W 2014 r. zapadł wyrok skazujący za zabójstwo: Shelia Eddy."
+        },
+        "en": {
+          "title": "Case: Skylar Neese",
+          "summary": "The death of Skylar Neese in 2012 is linked to Star City, West Virginia. A murder conviction followed in 2014: Shelia Eddy."
+        },
+        "de": {
+          "title": "Fall: Skylar Neese",
+          "summary": "Der Todesfall Skylar Neese aus dem Jahr 2012 steht mit Star City, West Virginia in Verbindung. Im Jahr 2014 folgte eine Verurteilung wegen Mordes: Shelia Eddy."
+        },
+        "es": {
+          "title": "Caso: Skylar Neese",
+          "summary": "La muerte de Skylar Neese en 2012 está vinculada a Star City, West Virginia. En 2014 se dictó una condena por asesinato: Shelia Eddy."
+        },
+        "it": {
+          "title": "Caso: Skylar Neese",
+          "summary": "La morte di Skylar Neese nel 2012 è legata a Star City, West Virginia. Nel 2014 è stata pronunciata una condanna per omicidio: Shelia Eddy."
+        },
+        "ja": {
+          "title": "事件: Skylar Neese",
+          "summary": "2012年のSkylar Neeseの死亡事件はStar City, West Virginiaに関連している。 2014年、Shelia Eddyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Skylar Neese",
+          "summary": "Гибель Skylar Neese в 2012 году связана с местностью Star City, West Virginia. В 2014 году был вынесен обвинительный приговор за убийство: Shelia Eddy."
+        },
+        "uk": {
+          "title": "Справа: Skylar Neese",
+          "summary": "Загибель Skylar Neese у 2012 році пов'язана з місцевістю Star City, West Virginia. У 2014 році винесено обвинувальний вирок за вбивство: Shelia Eddy."
+        }
+      },
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/west-virgina-teen-sentenced-to-life-in-skylar-neeses-murder/"
+      ],
+      "statusSource": [
+        "justice.gov",
+        "https://www.justice.gov/usao-ndwv/pr/teens-charged-murder-skylar-neese"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/west-virgina-teen-sentenced-to-life-in-skylar-neeses-murder/"
+      },
+      {
+        "label": "justice.gov",
+        "url": "https://www.justice.gov/usao-ndwv/pr/teens-charged-murder-skylar-neese"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Wellington, Florida (orientacyjnie)",
+        "en": "Wellington, Florida (approximate)"
+      },
+      "center": [
+        26.66,
+        -80.27
+      ]
+    },
+    "case": {
+      "id": "us-marlene-warren-1990",
+      "place": "us-marlene-warren-1990-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1990
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Marlene Warren",
+          "summary": "Sprawa śmierci: Marlene Warren. Zdarzenia z 1990 r. są związane z miejscowością Wellington, Florida. W 2023 r. zapadł wyrok skazujący za zabójstwo: Sheila Keen-Warren."
+        },
+        "en": {
+          "title": "Case: Marlene Warren",
+          "summary": "The death of Marlene Warren in 1990 is linked to Wellington, Florida. A murder conviction followed in 2023: Sheila Keen-Warren."
+        },
+        "de": {
+          "title": "Fall: Marlene Warren",
+          "summary": "Der Todesfall Marlene Warren aus dem Jahr 1990 steht mit Wellington, Florida in Verbindung. Im Jahr 2023 folgte eine Verurteilung wegen Mordes: Sheila Keen-Warren."
+        },
+        "es": {
+          "title": "Caso: Marlene Warren",
+          "summary": "La muerte de Marlene Warren en 1990 está vinculada a Wellington, Florida. En 2023 se dictó una condena por asesinato: Sheila Keen-Warren."
+        },
+        "it": {
+          "title": "Caso: Marlene Warren",
+          "summary": "La morte di Marlene Warren nel 1990 è legata a Wellington, Florida. Nel 2023 è stata pronunciata una condanna per omicidio: Sheila Keen-Warren."
+        },
+        "ja": {
+          "title": "事件: Marlene Warren",
+          "summary": "1990年のMarlene Warrenの死亡事件はWellington, Floridaに関連している。 2023年、Sheila Keen-Warrenに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Marlene Warren",
+          "summary": "Гибель Marlene Warren в 1990 году связана с местностью Wellington, Florida. В 2023 году был вынесен обвинительный приговор за убийство: Sheila Keen-Warren."
+        },
+        "uk": {
+          "title": "Справа: Marlene Warren",
+          "summary": "Загибель Marlene Warren у 1990 році пов'язана з місцевістю Wellington, Florida. У 2023 році винесено обвинувальний вирок за вбивство: Sheila Keen-Warren."
+        }
+      },
+      "source": [
+        "apnews.com",
+        "https://apnews.com/article/53f78ff2c505a277894a55b4cbd8e564"
+      ],
+      "statusSource": [
+        "wptv.com",
+        "https://www.wptv.com/news/region-c-palm-beach-county/wellington/sheila-keen-warren-plea-deal"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/53f78ff2c505a277894a55b4cbd8e564"
+      },
+      {
+        "label": "wptv.com",
+        "url": "https://www.wptv.com/news/region-c-palm-beach-county/wellington/sheila-keen-warren-plea-deal"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Manitowoc County, Wisconsin (orientacyjnie)",
+        "en": "Manitowoc County, Wisconsin (approximate)"
+      },
+      "center": [
+        44.09,
+        -87.66
+      ]
+    },
+    "case": {
+      "id": "us-teresa-halbach-2005",
+      "place": "us-teresa-halbach-2005-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2005
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Teresa Halbach",
+          "summary": "Sprawa śmierci: Teresa Halbach. Zdarzenia z 2005 r. są związane z miejscowością Manitowoc County, Wisconsin. W 2007 r. zapadł wyrok skazujący za zabójstwo: Steven Avery."
+        },
+        "en": {
+          "title": "Case: Teresa Halbach",
+          "summary": "The death of Teresa Halbach in 2005 is linked to Manitowoc County, Wisconsin. A murder conviction followed in 2007: Steven Avery."
+        },
+        "de": {
+          "title": "Fall: Teresa Halbach",
+          "summary": "Der Todesfall Teresa Halbach aus dem Jahr 2005 steht mit Manitowoc County, Wisconsin in Verbindung. Im Jahr 2007 folgte eine Verurteilung wegen Mordes: Steven Avery."
+        },
+        "es": {
+          "title": "Caso: Teresa Halbach",
+          "summary": "La muerte de Teresa Halbach en 2005 está vinculada a Manitowoc County, Wisconsin. En 2007 se dictó una condena por asesinato: Steven Avery."
+        },
+        "it": {
+          "title": "Caso: Teresa Halbach",
+          "summary": "La morte di Teresa Halbach nel 2005 è legata a Manitowoc County, Wisconsin. Nel 2007 è stata pronunciata una condanna per omicidio: Steven Avery."
+        },
+        "ja": {
+          "title": "事件: Teresa Halbach",
+          "summary": "2005年のTeresa Halbachの死亡事件はManitowoc County, Wisconsinに関連している。 2007年、Steven Averyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Teresa Halbach",
+          "summary": "Гибель Teresa Halbach в 2005 году связана с местностью Manitowoc County, Wisconsin. В 2007 году был вынесен обвинительный приговор за убийство: Steven Avery."
+        },
+        "uk": {
+          "title": "Справа: Teresa Halbach",
+          "summary": "Загибель Teresa Halbach у 2005 році пов'язана з місцевістю Manitowoc County, Wisconsin. У 2007 році винесено обвинувальний вирок за вбивство: Steven Avery."
+        }
+      },
+      "source": [
+        "wicourts.gov",
+        "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=399779#page=2"
+      ],
+      "statusSource": [
+        "apnews.com",
+        "https://apnews.com/article/6b4b66ac0744e0a3aefa39f512035b6f"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "wicourts.gov",
+        "url": "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=399779#page=2"
+      },
+      {
+        "label": "apnews.com",
+        "url": "https://apnews.com/article/6b4b66ac0744e0a3aefa39f512035b6f"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "New York (orientacyjnie)",
+        "en": "New York (approximate)"
+      },
+      "center": [
+        40.71,
+        -74
+      ]
+    },
+    "case": {
+      "id": "us-lisa-steinberg-1987",
+      "place": "us-lisa-steinberg-1987-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1987
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Lisa Steinberg",
+          "summary": "Sprawa śmierci: Lisa Steinberg. Zdarzenia z 1987 r. są związane z miejscowością New York. W 1989 r. zapadł wyrok za czyn określany jako manslaughter, a nie murder: Joel Steinberg."
+        },
+        "en": {
+          "title": "Case: Lisa Steinberg",
+          "summary": "The death of Lisa Steinberg in 1987 is linked to New York. A manslaughter conviction, rather than a murder conviction, followed in 1989: Joel Steinberg."
+        },
+        "de": {
+          "title": "Fall: Lisa Steinberg",
+          "summary": "Der Todesfall Lisa Steinberg aus dem Jahr 1987 steht mit New York in Verbindung. Im Jahr 1989 folgte eine Verurteilung wegen manslaughter (nicht murder): Joel Steinberg."
+        },
+        "es": {
+          "title": "Caso: Lisa Steinberg",
+          "summary": "La muerte de Lisa Steinberg en 1987 está vinculada a New York. En 1989 hubo una condena por manslaughter, no por murder: Joel Steinberg."
+        },
+        "it": {
+          "title": "Caso: Lisa Steinberg",
+          "summary": "La morte di Lisa Steinberg nel 1987 è legata a New York. Nel 1989 è stata pronunciata una condanna per manslaughter, non per murder: Joel Steinberg."
+        },
+        "ja": {
+          "title": "事件: Lisa Steinberg",
+          "summary": "1987年のLisa Steinbergの死亡事件はNew Yorkに関連している。 1989年、Joel Steinbergに殺人罪（murder）ではなく故殺罪（manslaughter）の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Lisa Steinberg",
+          "summary": "Гибель Lisa Steinberg в 1987 году связана с местностью New York. В 1989 году вынесен обвинительный приговор по статье manslaughter, а не murder: Joel Steinberg."
+        },
+        "uk": {
+          "title": "Справа: Lisa Steinberg",
+          "summary": "Загибель Lisa Steinberg у 1987 році пов'язана з місцевістю New York. У 1989 році винесено обвинувальний вирок за manslaughter, а не murder: Joel Steinberg."
+        }
+      },
+      "source": [
+        "latimes.com",
+        "https://www.latimes.com/archives/la-xpm-1989-01-31-mn-1236-story.html"
+      ],
+      "statusSource": [
+        "upi.com",
+        "https://www.upi.com/amp/Archives/1989/01/30/A-jury-Monday-acquitted-disbarred-lawyer-Joel-Steinberg-of/4842602139600/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "latimes.com",
+        "url": "https://www.latimes.com/archives/la-xpm-1989-01-31-mn-1236-story.html"
+      },
+      {
+        "label": "upi.com",
+        "url": "https://www.upi.com/amp/Archives/1989/01/30/A-jury-Monday-acquitted-disbarred-lawyer-Joel-Steinberg-of/4842602139600/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Greensburg, Pennsylvania (orientacyjnie)",
+        "en": "Greensburg, Pennsylvania (approximate)"
+      },
+      "center": [
+        40.3,
+        -79.54
+      ]
+    },
+    "case": {
+      "id": "us-jennifer-daugherty-2010",
+      "place": "us-jennifer-daugherty-2010-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2010
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Jennifer Daugherty",
+          "summary": "Sprawa śmierci: Jennifer Daugherty. Zdarzenia z 2010 r. są związane z miejscowością Greensburg, Pennsylvania. W 2011 r. zapadł wyrok skazujący za zabójstwo: Angela Marinucci."
+        },
+        "en": {
+          "title": "Case: Jennifer Daugherty",
+          "summary": "The death of Jennifer Daugherty in 2010 is linked to Greensburg, Pennsylvania. A murder conviction followed in 2011: Angela Marinucci."
+        },
+        "de": {
+          "title": "Fall: Jennifer Daugherty",
+          "summary": "Der Todesfall Jennifer Daugherty aus dem Jahr 2010 steht mit Greensburg, Pennsylvania in Verbindung. Im Jahr 2011 folgte eine Verurteilung wegen Mordes: Angela Marinucci."
+        },
+        "es": {
+          "title": "Caso: Jennifer Daugherty",
+          "summary": "La muerte de Jennifer Daugherty en 2010 está vinculada a Greensburg, Pennsylvania. En 2011 se dictó una condena por asesinato: Angela Marinucci."
+        },
+        "it": {
+          "title": "Caso: Jennifer Daugherty",
+          "summary": "La morte di Jennifer Daugherty nel 2010 è legata a Greensburg, Pennsylvania. Nel 2011 è stata pronunciata una condanna per omicidio: Angela Marinucci."
+        },
+        "ja": {
+          "title": "事件: Jennifer Daugherty",
+          "summary": "2010年のJennifer Daughertyの死亡事件はGreensburg, Pennsylvaniaに関連している。 2011年、Angela Marinucciに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Jennifer Daugherty",
+          "summary": "Гибель Jennifer Daugherty в 2010 году связана с местностью Greensburg, Pennsylvania. В 2011 году был вынесен обвинительный приговор за убийство: Angela Marinucci."
+        },
+        "uk": {
+          "title": "Справа: Jennifer Daugherty",
+          "summary": "Загибель Jennifer Daugherty у 2010 році пов'язана з місцевістю Greensburg, Pennsylvania. У 2011 році винесено обвинувальний вирок за вбивство: Angela Marinucci."
+        }
+      },
+      "source": [
+        "pacourts.us",
+        "https://www.pacourts.us/assets/opinions/Superior/out/J-A09010-13m%20-%201015308811704328.pdf#page=1"
+      ],
+      "statusSource": [
+        "post-gazette.com",
+        "https://www.post-gazette.com/local/westmoreland/2011/08/04/Teen-sentenced-to-life-for-torture-killing-of-Greensburg-disabled-woman/stories/201108040271/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "pacourts.us",
+        "url": "https://www.pacourts.us/assets/opinions/Superior/out/J-A09010-13m%20-%201015308811704328.pdf#page=1"
+      },
+      {
+        "label": "post-gazette.com",
+        "url": "https://www.post-gazette.com/local/westmoreland/2011/08/04/Teen-sentenced-to-life-for-torture-killing-of-Greensburg-disabled-woman/stories/201108040271/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Brunswick, Georgia (orientacyjnie)",
+        "en": "Brunswick, Georgia (approximate)"
+      },
+      "center": [
+        31.15,
+        -81.49
+      ]
+    },
+    "case": {
+      "id": "us-ahmaud-arbery-2020",
+      "place": "us-ahmaud-arbery-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Ahmaud Arbery",
+          "summary": "Sprawa śmierci: Ahmaud Arbery. Zdarzenia z 2020 r. są związane z miejscowością Brunswick, Georgia. W 2021 r. zapadł wyrok skazujący za zabójstwo: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "en": {
+          "title": "Case: Ahmaud Arbery",
+          "summary": "The death of Ahmaud Arbery in 2020 is linked to Brunswick, Georgia. A murder conviction followed in 2021: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "de": {
+          "title": "Fall: Ahmaud Arbery",
+          "summary": "Der Todesfall Ahmaud Arbery aus dem Jahr 2020 steht mit Brunswick, Georgia in Verbindung. Im Jahr 2021 folgte eine Verurteilung wegen Mordes: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "es": {
+          "title": "Caso: Ahmaud Arbery",
+          "summary": "La muerte de Ahmaud Arbery en 2020 está vinculada a Brunswick, Georgia. En 2021 se dictó una condena por asesinato: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "it": {
+          "title": "Caso: Ahmaud Arbery",
+          "summary": "La morte di Ahmaud Arbery nel 2020 è legata a Brunswick, Georgia. Nel 2021 è stata pronunciata una condanna per omicidio: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "ja": {
+          "title": "事件: Ahmaud Arbery",
+          "summary": "2020年のAhmaud Arberyの死亡事件はBrunswick, Georgiaに関連している。 2021年、Travis McMichael / Gregory McMichael / William Bryanに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Ahmaud Arbery",
+          "summary": "Гибель Ahmaud Arbery в 2020 году связана с местностью Brunswick, Georgia. В 2021 году был вынесен обвинительный приговор за убийство: Travis McMichael / Gregory McMichael / William Bryan."
+        },
+        "uk": {
+          "title": "Справа: Ahmaud Arbery",
+          "summary": "Загибель Ahmaud Arbery у 2020 році пов'язана з місцевістю Brunswick, Georgia. У 2021 році винесено обвинувальний вирок за вбивство: Travis McMichael / Gregory McMichael / William Bryan."
+        }
+      },
+      "source": [
+        "gpb.org",
+        "https://www.gpb.org/news/2022/01/07/arbery-killers-get-life-in-prison-no-parole-for-father-son"
+      ],
+      "statusSource": [
+        "opb.org",
+        "https://www.opb.org/article/2021/11/24/all-3-defendants-found-guilty-of-murdering-ahmaud-arbery/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "gpb.org",
+        "url": "https://www.gpb.org/news/2022/01/07/arbery-killers-get-life-in-prison-no-parole-for-father-son"
+      },
+      {
+        "label": "opb.org",
+        "url": "https://www.opb.org/article/2021/11/24/all-3-defendants-found-guilty-of-murdering-ahmaud-arbery/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Laramie, Wyoming (orientacyjnie)",
+        "en": "Laramie, Wyoming (approximate)"
+      },
+      "center": [
+        41.31,
+        -105.59
+      ]
+    },
+    "case": {
+      "id": "us-matthew-shepard-1998",
+      "place": "us-matthew-shepard-1998-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Matthew Shepard",
+          "summary": "Sprawa śmierci: Matthew Shepard. Zdarzenia z 1998 r. są związane z miejscowością Laramie, Wyoming. W 1999 r. zapadł wyrok skazujący za zabójstwo: Aaron McKinney."
+        },
+        "en": {
+          "title": "Case: Matthew Shepard",
+          "summary": "The death of Matthew Shepard in 1998 is linked to Laramie, Wyoming. A murder conviction followed in 1999: Aaron McKinney."
+        },
+        "de": {
+          "title": "Fall: Matthew Shepard",
+          "summary": "Der Todesfall Matthew Shepard aus dem Jahr 1998 steht mit Laramie, Wyoming in Verbindung. Im Jahr 1999 folgte eine Verurteilung wegen Mordes: Aaron McKinney."
+        },
+        "es": {
+          "title": "Caso: Matthew Shepard",
+          "summary": "La muerte de Matthew Shepard en 1998 está vinculada a Laramie, Wyoming. En 1999 se dictó una condena por asesinato: Aaron McKinney."
+        },
+        "it": {
+          "title": "Caso: Matthew Shepard",
+          "summary": "La morte di Matthew Shepard nel 1998 è legata a Laramie, Wyoming. Nel 1999 è stata pronunciata una condanna per omicidio: Aaron McKinney."
+        },
+        "ja": {
+          "title": "事件: Matthew Shepard",
+          "summary": "1998年のMatthew Shepardの死亡事件はLaramie, Wyomingに関連している。 1999年、Aaron McKinneyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Matthew Shepard",
+          "summary": "Гибель Matthew Shepard в 1998 году связана с местностью Laramie, Wyoming. В 1999 году был вынесен обвинительный приговор за убийство: Aaron McKinney."
+        },
+        "uk": {
+          "title": "Справа: Matthew Shepard",
+          "summary": "Загибель Matthew Shepard у 1998 році пов'язана з місцевістю Laramie, Wyoming. У 1999 році винесено обвинувальний вирок за вбивство: Aaron McKinney."
+        }
+      },
+      "source": [
+        "deseret.com",
+        "https://www.deseret.com/1999/11/3/19473753/roofer-is-found-guilty-of-slaying-gay-student/"
+      ],
+      "statusSource": [
+        "justice.gov",
+        "https://www.justice.gov/archives/opa/blog/commemorating-fourth-anniversary-shepard-byrd-hate-crime-prevention-act"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "deseret.com",
+        "url": "https://www.deseret.com/1999/11/3/19473753/roofer-is-found-guilty-of-slaying-gay-student/"
+      },
+      {
+        "label": "justice.gov",
+        "url": "https://www.justice.gov/archives/opa/blog/commemorating-fourth-anniversary-shepard-byrd-hate-crime-prevention-act"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Jasper, Texas (orientacyjnie)",
+        "en": "Jasper, Texas (approximate)"
+      },
+      "center": [
+        30.92,
+        -94
+      ]
+    },
+    "case": {
+      "id": "us-james-byrd-jr-1998",
+      "place": "us-james-byrd-jr-1998-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: James Byrd Jr.",
+          "summary": "Sprawa śmierci: James Byrd Jr.. Zdarzenia z 1998 r. są związane z miejscowością Jasper, Texas. W 1999 r. zapadł wyrok skazujący za zabójstwo: John William King."
+        },
+        "en": {
+          "title": "Case: James Byrd Jr.",
+          "summary": "The death of James Byrd Jr. in 1998 is linked to Jasper, Texas. A murder conviction followed in 1999: John William King."
+        },
+        "de": {
+          "title": "Fall: James Byrd Jr.",
+          "summary": "Der Todesfall James Byrd Jr. aus dem Jahr 1998 steht mit Jasper, Texas in Verbindung. Im Jahr 1999 folgte eine Verurteilung wegen Mordes: John William King."
+        },
+        "es": {
+          "title": "Caso: James Byrd Jr.",
+          "summary": "La muerte de James Byrd Jr. en 1998 está vinculada a Jasper, Texas. En 1999 se dictó una condena por asesinato: John William King."
+        },
+        "it": {
+          "title": "Caso: James Byrd Jr.",
+          "summary": "La morte di James Byrd Jr. nel 1998 è legata a Jasper, Texas. Nel 1999 è stata pronunciata una condanna per omicidio: John William King."
+        },
+        "ja": {
+          "title": "事件: James Byrd Jr.",
+          "summary": "1998年のJames Byrd Jr.の死亡事件はJasper, Texasに関連している。 1999年、John William Kingに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: James Byrd Jr.",
+          "summary": "Гибель James Byrd Jr. в 1998 году связана с местностью Jasper, Texas. В 1999 году был вынесен обвинительный приговор за убийство: John William King."
+        },
+        "uk": {
+          "title": "Справа: James Byrd Jr.",
+          "summary": "Загибель James Byrd Jr. у 1998 році пов'язана з місцевістю Jasper, Texas. У 1999 році винесено обвинувальний вирок за вбивство: John William King."
+        }
+      },
+      "source": [
+        "chron.com",
+        "https://www.chron.com/news/houston-texas/article/conviction-in-jasper-dragging-death-upheld-2088502.php"
+      ],
+      "statusSource": [
+        "justice.gov",
+        "https://www.justice.gov/archive/opa/pr/2000/July/434ag.htm"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "chron.com",
+        "url": "https://www.chron.com/news/houston-texas/article/conviction-in-jasper-dragging-death-upheld-2088502.php"
+      },
+      {
+        "label": "justice.gov",
+        "url": "https://www.justice.gov/archive/opa/pr/2000/July/434ag.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Cedar Rapids, Iowa (orientacyjnie)",
+        "en": "Cedar Rapids, Iowa (approximate)"
+      },
+      "center": [
+        41.98,
+        -91.67
+      ]
+    },
+    "case": {
+      "id": "us-michelle-martinko-1979",
+      "place": "us-michelle-martinko-1979-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1979
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Michelle Martinko",
+          "summary": "Sprawa śmierci: Michelle Martinko. Zdarzenia z 1979 r. są związane z miejscowością Cedar Rapids, Iowa. W 2020 r. zapadł wyrok skazujący za zabójstwo: Jerry Burns."
+        },
+        "en": {
+          "title": "Case: Michelle Martinko",
+          "summary": "The death of Michelle Martinko in 1979 is linked to Cedar Rapids, Iowa. A murder conviction followed in 2020: Jerry Burns."
+        },
+        "de": {
+          "title": "Fall: Michelle Martinko",
+          "summary": "Der Todesfall Michelle Martinko aus dem Jahr 1979 steht mit Cedar Rapids, Iowa in Verbindung. Im Jahr 2020 folgte eine Verurteilung wegen Mordes: Jerry Burns."
+        },
+        "es": {
+          "title": "Caso: Michelle Martinko",
+          "summary": "La muerte de Michelle Martinko en 1979 está vinculada a Cedar Rapids, Iowa. En 2020 se dictó una condena por asesinato: Jerry Burns."
+        },
+        "it": {
+          "title": "Caso: Michelle Martinko",
+          "summary": "La morte di Michelle Martinko nel 1979 è legata a Cedar Rapids, Iowa. Nel 2020 è stata pronunciata una condanna per omicidio: Jerry Burns."
+        },
+        "ja": {
+          "title": "事件: Michelle Martinko",
+          "summary": "1979年のMichelle Martinkoの死亡事件はCedar Rapids, Iowaに関連している。 2020年、Jerry Burnsに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Michelle Martinko",
+          "summary": "Гибель Michelle Martinko в 1979 году связана с местностью Cedar Rapids, Iowa. В 2020 году был вынесен обвинительный приговор за убийство: Jerry Burns."
+        },
+        "uk": {
+          "title": "Справа: Michelle Martinko",
+          "summary": "Загибель Michelle Martinko у 1979 році пов'язана з місцевістю Cedar Rapids, Iowa. У 2020 році винесено обвинувальний вирок за вбивство: Jerry Burns."
+        }
+      },
+      "source": [
+        "ksl.com",
+        "https://www.ksl.com/article/46721361"
+      ],
+      "statusSource": [
+        "kcci.com",
+        "https://www.kcci.com/article/iowa-supreme-court-upholds-conviction-of-jerry-burns-in-1979-murder/43496966"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ksl.com",
+        "url": "https://www.ksl.com/article/46721361"
+      },
+      {
+        "label": "kcci.com",
+        "url": "https://www.kcci.com/article/iowa-supreme-court-upholds-conviction-of-jerry-burns-in-1979-murder/43496966"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Lancaster, Pennsylvania (orientacyjnie)",
+        "en": "Lancaster, Pennsylvania (approximate)"
+      },
+      "center": [
+        40.04,
+        -76.31
+      ]
+    },
+    "case": {
+      "id": "us-christy-mirack-1992",
+      "place": "us-christy-mirack-1992-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1992
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Christy Mirack",
+          "summary": "Sprawa śmierci: Christy Mirack. Zdarzenia z 1992 r. są związane z miejscowością Lancaster, Pennsylvania. W 2019 r. zapadł wyrok skazujący za zabójstwo: Raymond Rowe."
+        },
+        "en": {
+          "title": "Case: Christy Mirack",
+          "summary": "The death of Christy Mirack in 1992 is linked to Lancaster, Pennsylvania. A murder conviction followed in 2019: Raymond Rowe."
+        },
+        "de": {
+          "title": "Fall: Christy Mirack",
+          "summary": "Der Todesfall Christy Mirack aus dem Jahr 1992 steht mit Lancaster, Pennsylvania in Verbindung. Im Jahr 2019 folgte eine Verurteilung wegen Mordes: Raymond Rowe."
+        },
+        "es": {
+          "title": "Caso: Christy Mirack",
+          "summary": "La muerte de Christy Mirack en 1992 está vinculada a Lancaster, Pennsylvania. En 2019 se dictó una condena por asesinato: Raymond Rowe."
+        },
+        "it": {
+          "title": "Caso: Christy Mirack",
+          "summary": "La morte di Christy Mirack nel 1992 è legata a Lancaster, Pennsylvania. Nel 2019 è stata pronunciata una condanna per omicidio: Raymond Rowe."
+        },
+        "ja": {
+          "title": "事件: Christy Mirack",
+          "summary": "1992年のChristy Mirackの死亡事件はLancaster, Pennsylvaniaに関連している。 2019年、Raymond Roweに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Christy Mirack",
+          "summary": "Гибель Christy Mirack в 1992 году связана с местностью Lancaster, Pennsylvania. В 2019 году был вынесен обвинительный приговор за убийство: Raymond Rowe."
+        },
+        "uk": {
+          "title": "Справа: Christy Mirack",
+          "summary": "Загибель Christy Mirack у 1992 році пов'язана з місцевістю Lancaster, Pennsylvania. У 2019 році винесено обвинувальний вирок за вбивство: Raymond Rowe."
+        }
+      },
+      "source": [
+        "co.lancaster.pa.us",
+        "https://co.lancaster.pa.us/m/newsflash/Archive/Item/1603?arcId=2205"
+      ],
+      "statusSource": [
+        "abc13.com",
+        "https://abc13.com/amp/post/genealogy-database-and-gum-help-convict-dj-in-1992-killing/5041334/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "co.lancaster.pa.us",
+        "url": "https://co.lancaster.pa.us/m/newsflash/Archive/Item/1603?arcId=2205"
+      },
+      {
+        "label": "abc13.com",
+        "url": "https://abc13.com/amp/post/genealogy-database-and-gum-help-convict-dj-in-1992-killing/5041334/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Neptune City, New Jersey (orientacyjnie)",
+        "en": "Neptune City, New Jersey (approximate)"
+      },
+      "center": [
+        40.2,
+        -74.03
+      ]
+    },
+    "case": {
+      "id": "us-sarah-stern-2016",
+      "place": "us-sarah-stern-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Sarah Stern",
+          "summary": "Sprawa śmierci: Sarah Stern. Zdarzenia z 2016 r. są związane z miejscowością Neptune City, New Jersey. W 2019 r. zapadł wyrok skazujący za zabójstwo: Liam McAtasney."
+        },
+        "en": {
+          "title": "Case: Sarah Stern",
+          "summary": "The death of Sarah Stern in 2016 is linked to Neptune City, New Jersey. A murder conviction followed in 2019: Liam McAtasney."
+        },
+        "de": {
+          "title": "Fall: Sarah Stern",
+          "summary": "Der Todesfall Sarah Stern aus dem Jahr 2016 steht mit Neptune City, New Jersey in Verbindung. Im Jahr 2019 folgte eine Verurteilung wegen Mordes: Liam McAtasney."
+        },
+        "es": {
+          "title": "Caso: Sarah Stern",
+          "summary": "La muerte de Sarah Stern en 2016 está vinculada a Neptune City, New Jersey. En 2019 se dictó una condena por asesinato: Liam McAtasney."
+        },
+        "it": {
+          "title": "Caso: Sarah Stern",
+          "summary": "La morte di Sarah Stern nel 2016 è legata a Neptune City, New Jersey. Nel 2019 è stata pronunciata una condanna per omicidio: Liam McAtasney."
+        },
+        "ja": {
+          "title": "事件: Sarah Stern",
+          "summary": "2016年のSarah Sternの死亡事件はNeptune City, New Jerseyに関連している。 2019年、Liam McAtasneyに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Sarah Stern",
+          "summary": "Гибель Sarah Stern в 2016 году связана с местностью Neptune City, New Jersey. В 2019 году был вынесен обвинительный приговор за убийство: Liam McAtasney."
+        },
+        "uk": {
+          "title": "Справа: Sarah Stern",
+          "summary": "Загибель Sarah Stern у 2016 році пов'язана з місцевістю Neptune City, New Jersey. У 2019 році винесено обвинувальний вирок за вбивство: Liam McAtasney."
+        }
+      },
+      "source": [
+        "abcnews.com",
+        "https://abcnews.com/us/jersey-man-liam-mcatasney-found-guilty-murdering-childhood/story?id=61298119"
+      ],
+      "statusSource": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/newyork/news/sarah-stern-jury-deliberations/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "abcnews.com",
+        "url": "https://abcnews.com/us/jersey-man-liam-mcatasney-found-guilty-murdering-childhood/story?id=61298119"
+      },
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/newyork/news/sarah-stern-jury-deliberations/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "ChatGPT — przegląd podanych źródeł",
+    "verifiedOn": "2026-12-27",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "New Haven, Connecticut (orientacyjnie)",
+        "en": "New Haven, Connecticut (approximate)"
+      },
+      "center": [
+        41.31,
+        -72.92
+      ]
+    },
+    "case": {
+      "id": "us-annie-le-2009",
+      "place": "us-annie-le-2009-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa: Annie Le",
+          "summary": "Sprawa śmierci: Annie Le. Zdarzenia z 2009 r. są związane z miejscowością New Haven, Connecticut. W 2011 r. zapadł wyrok skazujący za zabójstwo: Raymond Clark III."
+        },
+        "en": {
+          "title": "Case: Annie Le",
+          "summary": "The death of Annie Le in 2009 is linked to New Haven, Connecticut. A murder conviction followed in 2011: Raymond Clark III."
+        },
+        "de": {
+          "title": "Fall: Annie Le",
+          "summary": "Der Todesfall Annie Le aus dem Jahr 2009 steht mit New Haven, Connecticut in Verbindung. Im Jahr 2011 folgte eine Verurteilung wegen Mordes: Raymond Clark III."
+        },
+        "es": {
+          "title": "Caso: Annie Le",
+          "summary": "La muerte de Annie Le en 2009 está vinculada a New Haven, Connecticut. En 2011 se dictó una condena por asesinato: Raymond Clark III."
+        },
+        "it": {
+          "title": "Caso: Annie Le",
+          "summary": "La morte di Annie Le nel 2009 è legata a New Haven, Connecticut. Nel 2011 è stata pronunciata una condanna per omicidio: Raymond Clark III."
+        },
+        "ja": {
+          "title": "事件: Annie Le",
+          "summary": "2009年のAnnie Leの死亡事件はNew Haven, Connecticutに関連している。 2011年、Raymond Clark IIIに殺人罪の有罪判決が下された。"
+        },
+        "ru": {
+          "title": "Дело: Annie Le",
+          "summary": "Гибель Annie Le в 2009 году связана с местностью New Haven, Connecticut. В 2011 году был вынесен обвинительный приговор за убийство: Raymond Clark III."
+        },
+        "uk": {
+          "title": "Справа: Annie Le",
+          "summary": "Загибель Annie Le у 2009 році пов'язана з місцевістю New Haven, Connecticut. У 2011 році винесено обвинувальний вирок за вбивство: Raymond Clark III."
+        }
+      },
+      "source": [
+        "ctpost.com",
+        "https://www.ctpost.com/news/article/tech-pleads-guilty-to-murder-1170996.php?ipid=amp-related-link"
+      ],
+      "statusSource": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/yale-lab-tech-raymond-clark-sentenced-to-44-years-for-annie-le-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ctpost.com",
+        "url": "https://www.ctpost.com/news/article/tech-pleads-guilty-to-murder-1170996.php?ipid=amp-related-link"
+      },
+      {
+        "label": "cbsnews.com",
+        "url": "https://www.cbsnews.com/news/yale-lab-tech-raymond-clark-sentenced-to-44-years-for-annie-le-murder/"
+      }
+    ]
+  }
+]
