@@ -1,4 +1,4 @@
-import {catalog} from './data.mjs?v=20261227-canada';
+import {catalog} from './data.mjs?v=20261227-daily';
 const root=document.getElementById('crime-discovery');
 if(root){
 const pl=o=>o?.pl||Object.values(o||{})[0]||{};
@@ -30,6 +30,9 @@ function expand(on) {
   more.textContent=on?'Zwiń ↑':'Czytaj więcej ↓';
 }
 more.addEventListener('click',()=>expand(extra.hidden));
+const anniversary={"pl":["Zamach na Benazir Bhutto","27 grudnia 2007 r. Benazir Bhutto opuszczała wiec wyborczy w Rawalpindi, gdy obok jej samochodu eksplodował ładunek.","Zginęły była premier Pakistanu i 24 inne osoby. Komisja ONZ ustaliła, że policja zmyła wodą miejsce zamachu i nie zabezpieczyła dowodów, co nieodwracalnie zaszkodziło śledztwu."],"en":["Assassination of Benazir Bhutto","On 27 December 2007 a bomb exploded beside Benazir Bhutto’s car as she left a rally in Rawalpindi.","The former Pakistani prime minister and 24 others died. A UN inquiry found that police irreparably harmed the investigation by washing down the scene and failing to preserve evidence."],"fr":["L’assassinat de Benazir Bhutto","Le 27 décembre 2007, une bombe a explosé près de la voiture de Benazir Bhutto à la sortie d’un meeting à Rawalpindi.","L’ancienne Première ministre pakistanaise et 24 autres personnes ont péri. Selon une commission de l’ONU, en lavant les lieux à grande eau et en négligeant de préserver les preuves, la police a irrémédiablement compromis l’enquête."],"de":["Das Attentat auf Benazir Bhutto","Am 27. Dezember 2007 explodierte neben Benazir Bhuttos Wagen eine Bombe, als sie eine Wahlkundgebung in Rawalpindi verließ.","Die frühere pakistanische Premierministerin und 24 weitere Menschen starben. Laut UN-Kommission schadete die Polizei den Ermittlungen unwiederbringlich, weil sie den Tatort abspritzte und Beweise nicht sicherte."],"es":["El asesinato de Benazir Bhutto","El 27 de diciembre de 2007 estalló una bomba junto al coche de Benazir Bhutto cuando salía de un mitin en Rawalpindi.","Murieron la ex primera ministra pakistaní y otras 24 personas. Una comisión de la ONU concluyó que la policía perjudicó irreparablemente la investigación al lavar la escena y no preservar las pruebas."],"ru":["Убийство Беназир Бхутто","27 декабря 2007 года рядом с автомобилем Беназир Бхутто прогремел взрыв, когда она покидала митинг в Равалпинди.","Погибли бывшая глава правительства Пакистана и ещё 24 человека. По заключению комиссии ООН, полиция нанесла непоправимый ущерб расследованию, смыв следы водой и не сохранив улики."],"zh":["贝娜齐尔·布托遇刺","2007年12月27日，贝娜齐尔·布托离开拉瓦尔品第的一场竞选集会时，一枚炸弹在她的汽车旁爆炸。","这位巴基斯坦前总理和另外24人遇难。联合国调查委员会认定，警方用水冲洗现场，未能保存证据，给调查造成了无法挽回的损害。"],"ja":["ベナジル・ブット元首相暗殺","2007年12月27日、ベナジル・ブット氏がラワルピンディの選挙集会を離れる際、車のそばで爆弾が爆発した。","パキスタンの元首相とほか24人が死亡した。国連調査委員会は、警察が現場を水で洗い流し証拠を保全しなかったため、捜査に取り返しのつかない損害が生じたと結論づけた。"]};
+let localizeAnniversary;
+new MutationObserver(()=>localizeAnniversary?.()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 function renderToday(now) {
   const parts=Object.fromEntries(warsawDate.formatToParts(now).map(p=>[p.type,p.value]));
   const today=[parts.year,parts.month,parts.day].join('-');
@@ -37,7 +40,9 @@ function renderToday(now) {
   const year=Number(parts.year),m=Number(parts.month)-1,d=Number(parts.day);
   dayLabel.textContent=d+' '+months[m];
   dayLabel.dateTime=today;
-  const found=[...editorialEvents,...events].filter(e=>e.day===d&&e.month===m).sort((a,b)=>Number(!!b.podcastSearch)-Number(!!a.podcastSearch)||a.eventYear-b.eventYear);
+  localizeAnniversary=null;
+  extra.querySelector('[data-bhutto]')?.remove();
+  const found=[...editorialEvents,...events].filter(e=>e.day===d&&e.month===m).sort((a,b)=>Number(b.id==='pk-benazir-bhutto-2007')-Number(a.id==='pk-benazir-bhutto-2007')||Number(!!b.podcastSearch)-Number(!!a.podcastSearch)||a.eventYear-b.eventYear);
   const [c,...others]=found.filter((e,i)=>found.findIndex(x=>x.id===e.id)===i);
   dayCard.querySelector('.day-loading').hidden=true;
   dayCard.querySelector('.story').hidden=false;
@@ -97,6 +102,32 @@ function renderToday(now) {
     a.textContent=name+' ↗';
     source.append(a);
   } else source.append(name||'materiały ze sprawy');
+  if(c.id==='pk-benazir-bhutto-2007'){
+    const figure=document.createElement('div'),image=document.createElement('img'),credit=document.createElement('a');
+    figure.dataset.bhutto='';
+    image.src='https://upload.wikimedia.org/wikipedia/commons/9/9b/Benazir_bhutto_1989.jpg';
+    image.alt='Benazir Bhutto, 1989';
+    image.width=260;
+    image.style.maxWidth='100%';
+    image.style.display='block';
+    image.loading='lazy';
+    credit.href='https://commons.wikimedia.org/wiki/File%3ABenazir_bhutto_1989.jpg';
+    credit.textContent='Gerald B. Johnson / US DoD · Wikimedia Commons · Public domain';
+    credit.target='_blank';credit.rel='noopener noreferrer';
+    figure.append(image,credit);mapLink.before(figure);
+    localizeAnniversary=()=>{
+      const lang=document.documentElement.lang.split('-')[0];
+      const code=Object.hasOwn(anniversary,lang)?lang:'pl';
+      const [headline,intro,detail]=anniversary[code];
+      story.querySelector('h3').textContent=headline;
+      story.querySelector('.day-intro').textContent=intro;
+      extra.querySelector('p').textContent=detail;
+      story.querySelector('.day-meta').textContent='Rawalpindi · '+new Intl.DisplayNames([code],{type:'region'}).of('PK')+' · '+new Intl.RelativeTimeFormat(code).format(-years,'year');
+      source.firstChild.nodeValue=({pl:'Źródło',en:'Source',de:'Quelle',fr:'Source',es:'Fuente',ru:'Источник',ja:'出典',zh:'来源'})[code]+': ';
+      source.querySelector('a').textContent=({pl:'ONZ',fr:'ONU',es:'ONU',ru:'ООН',ja:'国連',zh:'联合国'})[code]||'UN';
+    };
+    localizeAnniversary();
+  }
 }
 // W Warszawie północ wypada o pełnej godzinie UTC zarówno zimą, jak i latem.
 let dateTimer;
