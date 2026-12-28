@@ -24202,3 +24202,125 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "tw-kaohsiung-peng-wan-ru-1996-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Kaohsiung (orientacyjnie)",
+      "en": "Kaohsiung (approximate)"
+    },
+    "center": [
+      22.62,
+      120.31
+    ]
+  },
+  "tw-taichung-hung-ching-2024-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Taichung (orientacyjnie)",
+      "en": "Taichung (approximate)"
+    },
+    "center": [
+      24.14,
+      120.68
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "tw-kaohsiung-peng-wan-ru-1996",
+    "place": "tw-kaohsiung-peng-wan-ru-1996-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1996
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Peng Wan-ru w Kaohsiung",
+        "summary": "Peng Wan-ru, szefowa Departamentu Spraw Kobiet Demokratycznej Partii Postępowej, zaginęła w Kaohsiung wieczorem 30 listopada 1996 r.; ostatnio widziano ją wsiadającą do taksówki. Trzy dni później znaleziono ją zgwałconą i śmiertelnie ranioną nożem. Policja sprawdziła odciski palców dziesiątek tysięcy taksówkarzy, lecz nikomu nie postawiono zarzutów. Sprawa pozostała nierozwiązana, a termin przedawnienia upłynął w 2016 r."
+      },
+      "en": {
+        "title": "Murder of Peng Wan-ru in Kaohsiung",
+        "summary": "Peng Wan-ru, head of the Democratic Progressive Party's Women's Affairs Department, disappeared in Kaohsiung on the evening of 30 November 1996; she was last seen getting into a taxi. Three days later she was found raped and fatally stabbed. Police checked the fingerprints of tens of thousands of taxi drivers, but no one was ever charged. The case remained unsolved and the limitation period expired in 2016."
+      },
+      "de": {
+        "title": "Mord an Peng Wan-ru in Kaohsiung",
+        "summary": "Peng Wan-ru, Leiterin der Abteilung für Frauenangelegenheiten der Demokratischen Fortschrittspartei, verschwand am Abend des 30. November 1996 in Kaohsiung; zuletzt wurde sie gesehen, wie sie in ein Taxi stieg. Drei Tage später wurde sie vergewaltigt und tödlich erstochen aufgefunden. Die Polizei prüfte die Fingerabdrücke zehntausender Taxifahrer, doch niemand wurde je angeklagt. Der Fall blieb ungelöst, und die Verjährungsfrist lief 2016 ab."
+      },
+      "es": {
+        "title": "Asesinato de Peng Wan-ru en Kaohsiung",
+        "summary": "Peng Wan-ru, jefa del Departamento de Asuntos de la Mujer del Partido Democrático Progresista, desapareció en Kaohsiung la noche del 30 de noviembre de 1996; fue vista por última vez subiendo a un taxi. Tres días después fue hallada violada y apuñalada mortalmente. La policía comprobó las huellas dactilares de decenas de miles de taxistas, pero nunca se acusó a nadie. El caso quedó sin resolver y el plazo de prescripción venció en 2016."
+      },
+      "it": {
+        "title": "Omicidio di Peng Wan-ru a Kaohsiung",
+        "summary": "Peng Wan-ru, responsabile del Dipartimento per gli affari femminili del Partito Democratico Progressista, scomparve a Kaohsiung la sera del 30 novembre 1996; fu vista per l'ultima volta salire su un taxi. Tre giorni dopo fu trovata violentata e pugnalata a morte. La polizia controllò le impronte digitali di decine di migliaia di tassisti, ma nessuno fu mai incriminato. Il caso rimase irrisolto e il termine di prescrizione scadde nel 2016."
+      },
+      "ja": {
+        "title": "高雄での彭婉如殺害事件",
+        "summary": "民主進歩党婦女部主任の彭婉如は1996年11月30日夜、高雄で行方不明になった。タクシーに乗る姿が最後の目撃だった。3日後、暴行を受け刺殺された姿で発見された。警察は数万人のタクシー運転手の指紋を調べたが、起訴された者はいなかった。事件は未解決のままで、時効は2016年に成立した。"
+      },
+      "ru": {
+        "title": "Убийство Пэн Ваньжу в Гаосюне",
+        "summary": "Пэн Ваньжу, глава департамента по делам женщин Демократической прогрессивной партии, исчезла в Гаосюне вечером 30 ноября 1996 года; в последний раз её видели садящейся в такси. Три дня спустя её нашли изнасилованной и смертельно раненной ножом. Полиция проверила отпечатки пальцев десятков тысяч таксистов, но никому так и не предъявили обвинений. Дело осталось нераскрытым, а срок давности истёк в 2016 году."
+      },
+      "uk": {
+        "title": "Вбивство Пен Ваньжу в Гаосюні",
+        "summary": "Пен Ваньжу, очільниця департаменту у справах жінок Демократичної прогресивної партії, зникла в Гаосюні ввечері 30 листопада 1996 року; востаннє її бачили, коли вона сідала в таксі. За три дні її знайшли зґвалтованою та смертельно пораненою ножем. Поліція перевірила відбитки пальців десятків тисяч таксистів, але нікому так і не висунули обвинувачень. Справа лишилася нерозкритою, а строк давності сплив у 2016 році."
+      }
+    },
+    "source": [
+      "taiwannewswire.com",
+      "https://taiwannewswire.com/taiwan-commemorates-29-years-since-feminist-pioneer-peng-wan-rus-unsolved-murder/"
+    ]
+  },
+  {
+    "id": "tw-taichung-hung-ching-2024",
+    "place": "tw-taichung-hung-ching-2024-city",
+    "category": "violence",
+    "status": "resolved",
+    "years": [
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak nożem w metrze w Taichung",
+        "summary": "21 maja 2024 r., w dziesiątą rocznicę ataku w metrze tajpejskim, Hung Ching zaatakował nożami pasażerów pociągu metra w Taichung. Ranił dwóch pasażerów, w tym nastolatka, i sam odniósł obrażenia; obezwładnili go pasażerowie. Nikt nie zginął. Sąd skazał go za usiłowanie zabójstwa; po apelacjach Sąd Najwyższy w sierpniu 2025 r. utrzymał karę dziewięciu lat i dziewięciu miesięcy więzienia."
+      },
+      "en": {
+        "title": "Knife attack on the Taichung metro",
+        "summary": "On 21 May 2024, the tenth anniversary of the Taipei metro attack, Hung Ching attacked passengers with knives on a Taichung metro train. He wounded two passengers, including a teenager, and was himself injured; passengers overpowered him. No one was killed. A court convicted him of attempted murder; after appeals, the Supreme Court in August 2025 upheld a sentence of nine years and nine months in prison."
+      },
+      "de": {
+        "title": "Messerangriff in der Metro von Taichung",
+        "summary": "Am 21. Mai 2024, dem zehnten Jahrestag des Angriffs in der Metro von Taipeh, griff Hung Ching Fahrgäste eines Metrozugs in Taichung mit Messern an. Er verletzte zwei Fahrgäste, darunter einen Jugendlichen, und wurde selbst verletzt; Fahrgäste überwältigten ihn. Niemand starb. Ein Gericht verurteilte ihn wegen versuchten Mordes; nach Berufungen bestätigte der Oberste Gerichtshof im August 2025 eine Strafe von neun Jahren und neun Monaten Haft."
+      },
+      "es": {
+        "title": "Ataque con cuchillo en el metro de Taichung",
+        "summary": "El 21 de mayo de 2024, décimo aniversario del ataque en el metro de Taipéi, Hung Ching atacó con cuchillos a pasajeros de un tren del metro de Taichung. Hirió a dos pasajeros, entre ellos un adolescente, y resultó herido él mismo; los pasajeros lo redujeron. Nadie murió. Un tribunal lo condenó por intento de asesinato; tras las apelaciones, el Tribunal Supremo confirmó en agosto de 2025 una pena de nueve años y nueve meses de prisión."
+      },
+      "it": {
+        "title": "Attacco con coltello nella metropolitana di Taichung",
+        "summary": "Il 21 maggio 2024, decimo anniversario dell'attacco nella metropolitana di Taipei, Hung Ching aggredì con coltelli i passeggeri di un treno della metropolitana di Taichung. Ferì due passeggeri, tra cui un adolescente, e rimase ferito a sua volta; i passeggeri lo immobilizzarono. Nessuno morì. Un tribunale lo condannò per tentato omicidio; dopo gli appelli, la Corte Suprema nell'agosto 2025 confermò una pena di nove anni e nove mesi di carcere."
+      },
+      "ja": {
+        "title": "台中地下鉄での刃物襲撃事件",
+        "summary": "2024年5月21日、台北地下鉄襲撃事件から10年の日に、洪靖は台中地下鉄の車内で乗客を刃物で襲った。10代の少年を含む乗客2人が負傷し、本人もけがをして乗客に取り押さえられた。死者はいなかった。裁判所は殺人未遂で有罪とし、上訴を経て最高法院は2025年8月、懲役9年9月の刑を維持した。"
+      },
+      "ru": {
+        "title": "Нападение с ножом в метро Тайчжуна",
+        "summary": "21 мая 2024 года, в десятую годовщину нападения в метро Тайбэя, Хун Цзин напал с ножами на пассажиров поезда метро в Тайчжуне. Он ранил двух пассажиров, включая подростка, и сам получил травмы; пассажиры его обезвредили. Никто не погиб. Суд осудил его за покушение на убийство; после апелляций Верховный суд в августе 2025 года оставил в силе наказание — девять лет и девять месяцев тюрьмы."
+      },
+      "uk": {
+        "title": "Напад із ножем у метро Тайчжуна",
+        "summary": "21 травня 2024 року, у десяті роковини нападу в метро Тайбея, Хун Цзін напав із ножами на пасажирів поїзда метро в Тайчжуні. Він поранив двох пасажирів, зокрема підлітка, і сам дістав травми; пасажири його знешкодили. Ніхто не загинув. Суд засудив його за замах на вбивство; після апеляцій Верховний суд у серпні 2025 року залишив чинним покарання — дев'ять років і дев'ять місяців в'язниці."
+      }
+    },
+    "source": [
+      "taiwannewswire.com",
+      "https://taiwannewswire.com/supreme-court-upholds-prison-term-for-taichung-mrt-attack/"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 2153,
+  "count": 2155,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23282,6 +23282,19 @@
       ]
     },
     {
+      "id": "tw-kaohsiung-peng-wan-ru-1996",
+      "place": "tw-kaohsiung-peng-wan-ru-1996-city",
+      "country": "TW",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo Peng Wan-ru w Kaohsiung",
+      "source": [
+        "taiwannewswire.com",
+        "https://taiwannewswire.com/taiwan-commemorates-29-years-since-feminist-pioneer-peng-wan-rus-unsolved-murder/"
+      ]
+    },
+    {
       "id": "tw-new-taipei-chen-chin-hsing-1997",
       "place": "tw-new-taipei-chen-chin-hsing-1997-city",
       "country": "TW",
@@ -23318,6 +23331,19 @@
       "source": [
         "tahr.org.tw",
         "https://www.tahr.org.tw/en/news/1117/"
+      ]
+    },
+    {
+      "id": "tw-taichung-hung-ching-2024",
+      "place": "tw-taichung-hung-ching-2024-city",
+      "country": "TW",
+      "years": [
+        2024
+      ],
+      "title": "Atak nożem w metrze w Taichung",
+      "source": [
+        "taiwannewswire.com",
+        "https://taiwannewswire.com/supreme-court-upholds-prison-term-for-taichung-mrt-attack/"
       ]
     },
     {
