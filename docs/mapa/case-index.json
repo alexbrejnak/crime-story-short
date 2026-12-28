@@ -1,5 +1,5 @@
 {
-  "count": 2175,
+  "count": 2177,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9035,6 +9035,19 @@
       ]
     },
     {
+      "id": "hk-sheung-shui-luo-changqing-2019",
+      "place": "hk-sheung-shui-luo-changqing-2019-city",
+      "country": "HK",
+      "years": [
+        2019
+      ],
+      "title": "Śmierć Luo Changqinga w Sheung Shui",
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Death_of_Luo_Changqing"
+      ]
+    },
+    {
       "id": "hk-tai-kok-tsui-henry-chau-2013",
       "place": "hk-tai-kok-tsui-henry-chau-2013-city",
       "country": "HK",
@@ -9123,6 +9136,19 @@
       "source": [
         "police.gov.hk",
         "https://www.police.gov.hk/offbeat/741/eng/f02.htm"
+      ]
+    },
+    {
+      "id": "hk-yuen-long-attack-2019",
+      "place": "hk-yuen-long-attack-2019-city",
+      "country": "HK",
+      "years": [
+        2019
+      ],
+      "title": "Atak na stacji w Yuen Long",
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/2019_Yuen_Long_attack"
       ]
     },
     {
