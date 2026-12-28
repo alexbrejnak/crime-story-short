@@ -1,4 +1,4 @@
-import {catalog} from './data.mjs?v=20261227-daily';
+import {catalog} from './data.mjs?v=20261228-am';
 const root=document.getElementById('crime-discovery');
 if(root){
 const pl=o=>o?.pl||Object.values(o||{})[0]||{};
@@ -11,7 +11,8 @@ const warsawDate=new Intl.DateTimeFormat('pl-PL',{timeZone:'Europe/Warsaw',year:
 const events=[];
 for(const c of entries){const text=c.summary+' '+c.title;const re=/\b(\d{1,2})\s+(stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+(\d{4})\s*(?:r\.)?/gi;let m;while((m=re.exec(text))!==null){const d=Number(m[1]),mon=monthNum[m[2].toLowerCase()],year=Number(m[3]);if(d>=1&&d<=31&&new Date(Date.UTC(year,mon,d)).getUTCDate()===d)events.push({...c,day:d,month:mon,eventYear:year});}}
 // Zweryfikowane rocznice redakcyjne, niezależne od opisów spraw na mapie.
-const editorialEvents=[{
+const karachiCopy={"pl":["Wybuch podczas procesji w Karaczi","28 grudnia 2009 r. tysiące szyitów szły ulicami Karaczi w procesji z okazji Aszury, gdy na M.A. Jinnah Road eksplodowała bomba.","Zginęło kilkadziesiąt osób, w tym dzieci. W 2010 r. trzech podejrzanych uciekło spod policyjnej eskorty na terenie sądu. Jak ustaliła po latach redakcja „Dawn”, rodziny ofiar wciąż czekały na rozstrzygnięcie sprawy."],"en":["Bombing of a procession in Karachi","On 28 December 2009 thousands of Shia Muslims were marching through Karachi for Ashura when a bomb exploded on M.A. Jinnah Road.","Dozens died, including children. In 2010 three suspects escaped police custody at the court complex. Years later, Dawn reported that the victims’ families were still awaiting a verdict."],"de":["Bombenanschlag auf eine Prozession in Karatschi","Am 28. Dezember 2009 zogen Tausende Schiiten zu Aschura durch Karatschi, als auf der M.A. Jinnah Road eine Bombe explodierte.","Dutzende Menschen starben, darunter Kinder. 2010 entkamen drei Verdächtige auf dem Gerichtsgelände aus dem Polizeigewahrsam. Laut Dawn warteten die Angehörigen noch Jahre später auf ein Urteil."],"es":["Atentado durante una procesión en Karachi","El 28 de diciembre de 2009 miles de chiíes participaban en la procesión de Ashura en Karachi cuando estalló una bomba en la avenida M.A. Jinnah.","Murieron decenas de personas, entre ellas niños. En 2010 tres sospechosos escaparon de la custodia policial en el recinto judicial. Años después, Dawn informó de que las familias seguían esperando una sentencia."],"fr":["Attentat pendant une procession à Karachi","Le 28 décembre 2009, des milliers de chiites défilaient à Karachi pour l’Achoura lorsqu’une bombe a explosé sur M.A. Jinnah Road.","Des dizaines de personnes ont été tuées, dont des enfants. En 2010, trois suspects ont échappé à la surveillance de la police dans l’enceinte du tribunal. Des années plus tard, selon Dawn, les familles attendaient toujours un jugement."],"ja":["カラチの行列を襲った爆弾事件","2009年12月28日、カラチで数千人のシーア派信徒がアーシューラーの行進をしていたとき、M.A.ジンナー通りで爆弾が爆発した。","子どもを含む数十人が死亡した。2010年に容疑者3人が裁判所の敷地内で警察の監視を逃れて逃走した。地元紙ドーンによると、数年後も遺族は判決を待ち続けていた。"],"ru":["Взрыв во время шествия в Карачи","28 декабря 2009 года тысячи шиитов шли по Карачи в день Ашуры, когда на улице М.А. Джинна взорвалась бомба.","Погибли десятки людей, в том числе дети. В 2010 году трое подозреваемых сбежали из-под стражи на территории суда. Как писала газета Dawn, даже спустя годы семьи погибших всё ещё ждали решения суда."],"zh":["卡拉奇游行爆炸案","2009年12月28日，数千名什叶派穆斯林在卡拉奇参加阿舒拉日游行时，真纳大道上发生炸弹爆炸。","包括儿童在内的数十人遇难。2010年，三名嫌疑人在法院内逃脱警方看管。据《黎明报》多年后报道，遇难者家属当时仍在等待判决。"]};
+const editorialEvents=[{"id":"editorial-karachi-2009","day":28,"month":11,"eventYear":2009,"title":"Wybuch podczas procesji w Karaczi","summary":"28 grudnia 2009 r. tysiące szyitów szły ulicami Karaczi w procesji z okazji Aszury, gdy na M.A. Jinnah Road eksplodowała bomba. Zginęło kilkadziesiąt osób, w tym dzieci. W 2010 r. trzech podejrzanych uciekło spod policyjnej eskorty na terenie sądu. Jak ustaliła po latach redakcja „Dawn”, rodziny ofiar wciąż czekały na rozstrzygnięcie sprawy.","place":{"name":{"pl":"Karaczi"},"country":"PK"},"source":["Dawn","https://www.dawn.com/news/1846284/15-years-on-no-clue-found-to-perpetrators-of-ashura-carnage"]},{
  id:'editorial-covina-2008',day:24,month:11,eventYear:2008,
  title:'Przebrany za Mikołaja zabił dziewięć osób i podpalił dom',
  summary:'24 grudnia 2008 roku Bruce Pardo, ubrany w strój Świętego Mikołaja, zaatakował uczestników rodzinnego przyjęcia w Covinie w Kalifornii. Zastrzelił dziewięć osób i podpalił dom. Następnie odebrał sobie życie.',
@@ -42,7 +43,7 @@ function renderToday(now) {
   dayLabel.dateTime=today;
   localizeAnniversary=null;
   extra.querySelector('[data-bhutto]')?.remove();
-  const found=[...editorialEvents,...events].filter(e=>e.day===d&&e.month===m).sort((a,b)=>Number(b.id==='pk-benazir-bhutto-2007')-Number(a.id==='pk-benazir-bhutto-2007')||Number(!!b.podcastSearch)-Number(!!a.podcastSearch)||a.eventYear-b.eventYear);
+  const found=[...editorialEvents,...events].filter(e=>e.day===d&&e.month===m).sort((a,b)=>Number(b.id==='editorial-karachi-2009')-Number(a.id==='editorial-karachi-2009')||Number(b.id==='pk-benazir-bhutto-2007')-Number(a.id==='pk-benazir-bhutto-2007')||Number(!!b.podcastSearch)-Number(!!a.podcastSearch)||a.eventYear-b.eventYear);
   const [c,...others]=found.filter((e,i)=>found.findIndex(x=>x.id===e.id)===i);
   dayCard.querySelector('.day-loading').hidden=true;
   dayCard.querySelector('.story').hidden=false;
@@ -102,7 +103,9 @@ function renderToday(now) {
     a.textContent=name+' ↗';
     source.append(a);
   } else source.append(name||'materiały ze sprawy');
-  if(c.id==='pk-benazir-bhutto-2007'){
+  const karachi=c.id==='editorial-karachi-2009';
+  if(karachi || c.id==='pk-benazir-bhutto-2007'){
+    const copy=karachi?karachiCopy:anniversary;
     const figure=document.createElement('div'),image=document.createElement('img'),credit=document.createElement('a');
     figure.dataset.bhutto='';
     image.src='https://upload.wikimedia.org/wikipedia/commons/9/9b/Benazir_bhutto_1989.jpg';
@@ -114,17 +117,26 @@ function renderToday(now) {
     credit.href='https://commons.wikimedia.org/wiki/File%3ABenazir_bhutto_1989.jpg';
     credit.textContent='Gerald B. Johnson / US DoD · Wikimedia Commons · Public domain';
     credit.target='_blank';credit.rel='noopener noreferrer';
+    if(karachi){
+      image.src='https://upload.wikimedia.org/wikipedia/commons/3/39/M._A._Jinnah_Road%2C_Karachi.jpg';
+      image.alt='M.A. Jinnah Road, Karachi';
+      credit.href='https://commons.wikimedia.org/wiki/File%3AM._A._Jinnah_Road%2C_Karachi.jpg';
+      credit.textContent='M.A. Jinnah Road · Siddiqi / Wikimedia Commons · CC BY-SA 4.0';
+      mapLink.href='https://www.theguardian.com/world/2009/dec/28/pakistan-suicide-attack-kills-30';
+      mapLink.textContent='Associated Press / The Guardian ↗';
+      mapLink.target='_blank';mapLink.rel='noopener noreferrer';
+    }
     figure.append(image,credit);mapLink.before(figure);
     localizeAnniversary=()=>{
       const lang=document.documentElement.lang.split('-')[0];
-      const code=Object.hasOwn(anniversary,lang)?lang:'pl';
-      const [headline,intro,detail]=anniversary[code];
+      const code=Object.hasOwn(copy,lang)?lang:'pl';
+      const [headline,intro,detail]=copy[code];
       story.querySelector('h3').textContent=headline;
       story.querySelector('.day-intro').textContent=intro;
       extra.querySelector('p').textContent=detail;
-      story.querySelector('.day-meta').textContent='Rawalpindi · '+new Intl.DisplayNames([code],{type:'region'}).of('PK')+' · '+new Intl.RelativeTimeFormat(code).format(-years,'year');
+      story.querySelector('.day-meta').textContent=(karachi?({pl:'Karaczi',ru:'Карачи',ja:'カラチ',zh:'卡拉奇',de:'Karatschi'})[code]||'Karachi':'Rawalpindi')+' · '+new Intl.DisplayNames([code],{type:'region'}).of('PK')+' · '+new Intl.RelativeTimeFormat(code).format(-years,'year');
       source.firstChild.nodeValue=({pl:'Źródło',en:'Source',de:'Quelle',fr:'Source',es:'Fuente',ru:'Источник',ja:'出典',zh:'来源'})[code]+': ';
-      source.querySelector('a').textContent=({pl:'ONZ',fr:'ONU',es:'ONU',ru:'ООН',ja:'国連',zh:'联合国'})[code]||'UN';
+      if(!karachi) source.querySelector('a').textContent=({pl:'ONZ',fr:'ONU',es:'ONU',ru:'ООН',ja:'国連',zh:'联合国'})[code]||'UN';
     };
     localizeAnniversary();
   }
