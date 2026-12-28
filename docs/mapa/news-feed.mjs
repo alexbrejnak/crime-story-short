@@ -1,3 +1,5 @@
+import {reports as polishReports} from './news-pl.mjs?v=20261228-am';
+import {worldReports as internationalReports} from './news-world.mjs?v=20261228-am';
 import {newsTranslation} from './news-i18n.mjs?v=20261223-news-map';
 import {translate,localize} from './ui-i18n.mjs?v=heading-accent-20261222';
 const uiLanguage = () => document.documentElement.lang || 'pl';
@@ -116,7 +118,11 @@ export function showNews(catalog,onCase) {
   const compact = node('div',null,'news-journal');
   const empty = node('p','Brak wiadomości dla wybranego kraju.','news-empty');
   const countries = new Set();
-  const reports = [...catalog.reports].sort((a,b)=>b.date.localeCompare(a.date));
+  // A cached catalog can still reference yesterday's news modules.
+  const currentReports = polishReports.length + internationalReports.length > catalog.reports.length
+    ? [...polishReports.map(r => r.id ? r : {...r, country:'PL'}), ...internationalReports]
+    : catalog.reports;
+  const reports = [...currentReports].sort((a,b)=>b.date.localeCompare(a.date));
   for (const report of reports) {
     const item = report.id && catalog.cases.find(e=>e.id===report.id);
     const entry = item && {...item, location:catalog.places[item.place]};
