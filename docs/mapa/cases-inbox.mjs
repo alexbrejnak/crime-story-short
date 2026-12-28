@@ -22926,3 +22926,343 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "us-lincoln-booth-1865-city": {
+    "country": "US",
+    "name": {
+      "pl": "Waszyngton (orientacyjnie)",
+      "en": "Washington, D.C. (approximate)"
+    },
+    "center": [
+      38.8977,
+      -77.0258
+    ]
+  },
+  "us-garfield-guiteau-1881-city": {
+    "country": "US",
+    "name": {
+      "pl": "Waszyngton (orientacyjnie)",
+      "en": "Washington, D.C. (approximate)"
+    },
+    "center": [
+      38.892,
+      -77.023
+    ]
+  },
+  "us-mckinley-czolgosz-1901-city": {
+    "country": "US",
+    "name": {
+      "pl": "Buffalo (orientacyjnie)",
+      "en": "Buffalo (approximate)"
+    },
+    "center": [
+      42.938,
+      -78.873
+    ]
+  },
+  "us-medgar-evers-1963-city": {
+    "country": "US",
+    "name": {
+      "pl": "Jackson, Mississippi (orientacyjnie)",
+      "en": "Jackson, Mississippi (approximate)"
+    },
+    "center": [
+      32.342,
+      -90.212
+    ]
+  },
+  "us-neshoba-freedom-summer-1964-city": {
+    "country": "US",
+    "name": {
+      "pl": "Philadelphia, stan Missisipi (orientacyjnie)",
+      "en": "Philadelphia, Mississippi (approximate)"
+    },
+    "center": [
+      32.772,
+      -89.116
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-lincoln-booth-1865",
+    "place": "us-lincoln-booth-1865-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1865
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na Abrahama Lincolna w teatrze Forda",
+        "summary": "14 kwietnia 1865 · W teatrze Forda John Wilkes Booth postrzelił prezydenta Lincolna. Lincoln zmarł następnego ranka w domu po drugiej stronie ulicy."
+      },
+      "en": {
+        "title": "Abraham Lincoln — Killing",
+        "summary": "April 14, 1865 · John Wilkes Booth shot President Lincoln at Ford’s Theatre. Lincoln died the next morning in a house across the street."
+      },
+      "de": {
+        "title": "Abraham Lincoln — Tötung",
+        "summary": "14. April 1865 · John Wilkes Booth schoss im Ford’s Theatre auf Präsident Lincoln. Lincoln starb am nächsten Morgen im Haus gegenüber."
+      },
+      "es": {
+        "title": "Abraham Lincoln — Homicidio",
+        "summary": "14 de abril de 1865 · John Wilkes Booth disparó al presidente Lincoln en el Teatro Ford. Lincoln murió a la mañana siguiente en una casa al otro lado de la calle."
+      },
+      "it": {
+        "title": "Abraham Lincoln — Omicidio",
+        "summary": "14 aprile 1865 · John Wilkes Booth sparò al presidente Lincoln al Ford’s Theatre. Lincoln morì la mattina dopo in una casa di fronte."
+      },
+      "ja": {
+        "title": "Abraham Lincoln — 殺害事件",
+        "summary": "1865年4月14日 · フォード劇場でジョン・ウィルクス・ブースがリンカーン大統領を撃った。大統領は翌朝、通りの向かいの家で亡くなった。"
+      },
+      "ru": {
+        "title": "Abraham Lincoln — Убийство",
+        "summary": "14 апреля 1865 г. · В театре Форда Джон Уилкс Бут выстрелил в президента Линкольна. На следующее утро Линкольн умер в доме напротив."
+      },
+      "uk": {
+        "title": "Abraham Lincoln — Вбивство",
+        "summary": "14 квітня 1865 р. · У театрі Форда Джон Вілкс Бут вистрілив у президента Лінкольна. Наступного ранку Лінкольн помер у будинку навпроти."
+      }
+    },
+    "source": [
+      "National Park Service",
+      "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm"
+    ],
+    "keywords": [
+      "Abraham Lincoln",
+      "John Wilkes Booth",
+      "Ford’s Theatre",
+      "Petersen House",
+      "Washington, D.C.",
+      "1865-04-14"
+    ]
+  },
+  {
+    "id": "us-garfield-guiteau-1881",
+    "place": "us-garfield-guiteau-1881-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1881,
+      1882
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na Jamesa Garfielda na dworcu",
+        "summary": "2 lipca 1881 · Charles Guiteau postrzelił prezydenta Garfielda na dworcu. Garfield zmarł 19 września. Ława przysięgłych uznała Guiteau za winnego."
+      },
+      "en": {
+        "title": "James A. Garfield — Killing",
+        "summary": "July 2, 1881 · Charles Guiteau shot President Garfield at a railway station. Garfield died on September 19. A jury convicted Guiteau."
+      },
+      "de": {
+        "title": "James A. Garfield — Tötung",
+        "summary": "2. Juli 1881 · Charles Guiteau schoss am Bahnhof auf Präsident Garfield. Garfield starb am 19. September. Die Geschworenen sprachen Guiteau schuldig."
+      },
+      "es": {
+        "title": "James A. Garfield — Homicidio",
+        "summary": "2 de julio de 1881 · Charles Guiteau disparó al presidente Garfield en la estación. Garfield murió el 19 de septiembre. Un jurado declaró culpable a Guiteau."
+      },
+      "it": {
+        "title": "James A. Garfield — Omicidio",
+        "summary": "2 luglio 1881 · Charles Guiteau sparò al presidente Garfield in stazione. Garfield morì il 19 settembre. La giuria riconobbe Guiteau colpevole."
+      },
+      "ja": {
+        "title": "James A. Garfield — 殺害事件",
+        "summary": "1881年7月2日 · 駅でチャールズ・ギトーがガーフィールド大統領を撃った。大統領は9月19日に亡くなり、陪審はギトーに有罪評決を下した。"
+      },
+      "ru": {
+        "title": "James A. Garfield — Убийство",
+        "summary": "2 июля 1881 г. · Шарль Гито выстрелил в президента Гарфилда на вокзале. Гарфилд умер 19 сентября. Присяжные признали Гито виновным."
+      },
+      "uk": {
+        "title": "James A. Garfield — Вбивство",
+        "summary": "2 липня 1881 р. · Шарль Гіто вистрілив у президента Гарфілда на вокзалі. Гарфілд помер 19 вересня. Присяжні визнали Гіто винним."
+      }
+    },
+    "source": [
+      "Miller Center, University of Virginia",
+      "https://millercenter.org/president/garfield/death-of-the-president"
+    ],
+    "keywords": [
+      "James A. Garfield",
+      "Charles Guiteau",
+      "Baltimore and Potomac",
+      "Washington, D.C.",
+      "1881-07-02"
+    ]
+  },
+  {
+    "id": "us-mckinley-czolgosz-1901",
+    "place": "us-mckinley-czolgosz-1901-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1901
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na Williama McKinleya w Buffalo",
+        "summary": "6 września 1901 · Na wystawie panamerykańskiej Leon Czolgosz postrzelił prezydenta McKinleya. Prezydent zmarł osiem dni później. Czolgosza skazano na śmierć."
+      },
+      "en": {
+        "title": "William McKinley — Killing",
+        "summary": "September 6, 1901 · Leon Czolgosz shot President McKinley at the Pan-American Exposition. McKinley died eight days later. Czolgosz was sentenced to death."
+      },
+      "de": {
+        "title": "William McKinley — Tötung",
+        "summary": "6. September 1901 · Leon Czolgosz schoss auf der Panamerikanischen Ausstellung auf Präsident McKinley. Dieser starb acht Tage später. Czolgosz wurde zum Tode verurteilt."
+      },
+      "es": {
+        "title": "William McKinley — Homicidio",
+        "summary": "6 de septiembre de 1901 · Leon Czolgosz disparó al presidente McKinley en la Exposición Panamericana. Murió ocho días después. Czolgosz fue condenado a muerte."
+      },
+      "it": {
+        "title": "William McKinley — Omicidio",
+        "summary": "6 settembre 1901 · Leon Czolgosz sparò al presidente McKinley all’Esposizione panamericana. Il presidente morì otto giorni dopo. Czolgosz fu condannato a morte."
+      },
+      "ja": {
+        "title": "William McKinley — 殺害事件",
+        "summary": "1901年9月6日 · パンアメリカン博覧会でレオン・チョルゴッシュがマッキンリー大統領を撃った。大統領は8日後に死亡し、チョルゴッシュは死刑判決を受けた。"
+      },
+      "ru": {
+        "title": "William McKinley — Убийство",
+        "summary": "6 сентября 1901 г. · Леон Чолгош выстрелил в президента Мак-Кинли на Панамериканской выставке. Президент умер через восемь дней. Чолгоша приговорили к смерти."
+      },
+      "uk": {
+        "title": "William McKinley — Вбивство",
+        "summary": "6 вересня 1901 р. · Леон Чолгош вистрілив у президента Мак-Кінлі на Панамериканській виставці. Президент помер за вісім днів. Чолгоша засудили до страти."
+      }
+    },
+    "source": [
+      "Library of Congress",
+      "https://guides.loc.gov/chronicling-america-william-mckinley-assassination"
+    ],
+    "keywords": [
+      "William McKinley",
+      "Leon Czolgosz",
+      "Temple of Music",
+      "Pan-American Exposition",
+      "Buffalo",
+      "1901-09-06"
+    ]
+  },
+  {
+    "id": "us-medgar-evers-1963",
+    "place": "us-medgar-evers-1963-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1963,
+      1994
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Medgara Eversa",
+        "summary": "12 czerwca 1963 · Działacz na rzecz praw obywatelskich Medgar Evers został zastrzelony przed domem. Dopiero w 1994 r. Byron De La Beckwith usłyszał wyrok dożywocia."
+      },
+      "en": {
+        "title": "Medgar Evers — Killing",
+        "summary": "June 12, 1963 · Civil rights activist Medgar Evers was shot outside his home. It took until 1994 for Byron De La Beckwith to receive a life sentence."
+      },
+      "de": {
+        "title": "Medgar Evers — Tötung",
+        "summary": "12. Juni 1963 · Der Bürgerrechtler Medgar Evers wurde vor seinem Haus erschossen. Erst 1994 wurde Byron De La Beckwith zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Medgar Evers — Homicidio",
+        "summary": "12 de junio de 1963 · El activista por los derechos civiles Medgar Evers fue asesinado a tiros frente a su casa. Byron De La Beckwith fue condenado a cadena perpetua en 1994."
+      },
+      "it": {
+        "title": "Medgar Evers — Omicidio",
+        "summary": "12 giugno 1963 · L’attivista per i diritti civili Medgar Evers fu ucciso davanti a casa. Solo nel 1994 Byron De La Beckwith fu condannato all’ergastolo."
+      },
+      "ja": {
+        "title": "Medgar Evers — 殺害事件",
+        "summary": "1963年6月12日 · 公民権運動家メドガー・エヴァースが自宅前で射殺された。バイロン・デ・ラ・ベックウィズが終身刑を言い渡されたのは1994年だった。"
+      },
+      "ru": {
+        "title": "Medgar Evers — Убийство",
+        "summary": "12 июня 1963 г. · Правозащитника Медгара Эверса застрелили у дома. Лишь в 1994 году Байрона де ла Беквита приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Medgar Evers — Вбивство",
+        "summary": "12 червня 1963 р. · Правозахисника Медгара Еверса застрелили біля дому. Лише 1994 року Байрона де ла Беквіта засудили до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/medgar-evers"
+    ],
+    "keywords": [
+      "Medgar Evers",
+      "Byron De La Beckwith",
+      "NAACP",
+      "Jackson, Mississippi",
+      "1963-06-12"
+    ]
+  },
+  {
+    "id": "us-neshoba-freedom-summer-1964",
+    "place": "us-neshoba-freedom-summer-1964-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1964,
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Mississippi Burning. Zabójstwo trzech działaczy",
+        "summary": "21 czerwca 1964 · Po wyjściu z aresztu w Filadelfii w stanie Missisipi zginęli James Chaney, Andrew Goodman i Michael Schwerner. Dokładnie 41 lat później ława przysięgłych uznała Edgara Raya Killena za winnego spowodowania ich śmierci."
+      },
+      "en": {
+        "title": "Mississippi Burning — Three activists killed",
+        "summary": "June 21, 1964 · James Chaney, Andrew Goodman and Michael Schwerner were killed after leaving jail in Philadelphia, Mississippi. Exactly 41 years later Edgar Ray Killen was convicted of manslaughter."
+      },
+      "de": {
+        "title": "Mississippi Burning — Drei Aktivisten getötet",
+        "summary": "21. Juni 1964 · Nach der Haftentlassung wurden James Chaney, Andrew Goodman und Michael Schwerner getötet. Genau 41 Jahre später wurde Edgar Ray Killen wegen Totschlags verurteilt."
+      },
+      "es": {
+        "title": "Mississippi Burning — Tres activistas asesinados",
+        "summary": "21 de junio de 1964 · James Chaney, Andrew Goodman y Michael Schwerner fueron asesinados tras salir de la cárcel. Exactamente 41 años después se condenó a Edgar Ray Killen por homicidio."
+      },
+      "it": {
+        "title": "Mississippi Burning — Tre attivisti uccisi",
+        "summary": "21 giugno 1964 · James Chaney, Andrew Goodman e Michael Schwerner furono uccisi dopo la scarcerazione. Esattamente 41 anni dopo Edgar Ray Killen fu condannato per omicidio."
+      },
+      "ja": {
+        "title": "Mississippi Burning — 活動家3人殺害事件",
+        "summary": "1964年6月21日 · 釈放後にジェームズ・チェイニー、アンドリュー・グッドマン、マイケル・シュワーナーが殺害された。ちょうど41年後、エドガー・レイ・キレンが故殺罪で有罪となった。"
+      },
+      "ru": {
+        "title": "Mississippi Burning — Убийство троих активистов",
+        "summary": "21 июня 1964 г. · После освобождения из-под стражи были убиты Джеймс Чейни, Эндрю Гудман и Майкл Швернер. Ровно через 41 год Эдгара Рэя Киллена признали виновным в их гибели."
+      },
+      "uk": {
+        "title": "Mississippi Burning — Убивство трьох активістів",
+        "summary": "21 червня 1964 р. · Після звільнення з-під варти загинули Джеймс Чейні, Ендрю Гудман і Майкл Швернер. Рівно через 41 рік Едгара Рея Кіллена визнали винним у їхній загибелі."
+      }
+    },
+    "source": [
+      "FBI",
+      "https://www.fbi.gov/history/cases-and-criminals/mississippi-burning"
+    ],
+    "keywords": [
+      "Mississippi Burning",
+      "James Chaney",
+      "Andrew Goodman",
+      "Michael Schwerner",
+      "Edgar Ray Killen",
+      "Freedom Summer",
+      "Neshoba",
+      "Philadelphia, Mississippi",
+      "1964-06-21"
+    ]
+  }
+]);

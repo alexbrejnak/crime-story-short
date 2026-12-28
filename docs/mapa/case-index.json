@@ -1,5 +1,5 @@
 {
-  "count": 2133,
+  "count": 2138,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23901,6 +23901,27 @@
       ]
     },
     {
+      "id": "us-garfield-guiteau-1881",
+      "place": "us-garfield-guiteau-1881-city",
+      "country": "US",
+      "years": [
+        1881,
+        1882
+      ],
+      "title": "Zamach na Jamesa Garfielda na dworcu",
+      "keywords": [
+        "James A. Garfield",
+        "Charles Guiteau",
+        "Baltimore and Potomac",
+        "Washington, D.C.",
+        "1881-07-02"
+      ],
+      "source": [
+        "Miller Center, University of Virginia",
+        "https://millercenter.org/president/garfield/death-of-the-president"
+      ]
+    },
+    {
       "id": "us-garland-ruby-slippers-2005",
       "place": "us-garland-ruby-slippers-2005-city",
       "country": "US",
@@ -24337,6 +24358,27 @@
       ]
     },
     {
+      "id": "us-lincoln-booth-1865",
+      "place": "us-lincoln-booth-1865-city",
+      "country": "US",
+      "years": [
+        1865
+      ],
+      "title": "Zamach na Abrahama Lincolna w teatrze Forda",
+      "keywords": [
+        "Abraham Lincoln",
+        "John Wilkes Booth",
+        "Ford’s Theatre",
+        "Petersen House",
+        "Washington, D.C.",
+        "1865-04-14"
+      ],
+      "source": [
+        "National Park Service",
+        "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm"
+      ]
+    },
+    {
       "id": "us-linda-muegge-2007",
       "place": "us-linda-muegge-city",
       "country": "US",
@@ -24416,6 +24458,27 @@
       ]
     },
     {
+      "id": "us-mckinley-czolgosz-1901",
+      "place": "us-mckinley-czolgosz-1901-city",
+      "country": "US",
+      "years": [
+        1901
+      ],
+      "title": "Zamach na Williama McKinleya w Buffalo",
+      "keywords": [
+        "William McKinley",
+        "Leon Czolgosz",
+        "Temple of Music",
+        "Pan-American Exposition",
+        "Buffalo",
+        "1901-09-06"
+      ],
+      "source": [
+        "Library of Congress",
+        "https://guides.loc.gov/chronicling-america-william-mckinley-assassination"
+      ]
+    },
+    {
       "id": "us-mdc-brooklyn-cele-2026",
       "place": "us-mdc-brooklyn-cele-2026-city",
       "country": "US",
@@ -24426,6 +24489,27 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edny/pr/seven-inmates-indicted-violent-ambush-metropolitan-detention-center-brooklyn"
+      ]
+    },
+    {
+      "id": "us-medgar-evers-1963",
+      "place": "us-medgar-evers-1963-city",
+      "country": "US",
+      "years": [
+        1963,
+        1994
+      ],
+      "title": "Zabójstwo Medgara Eversa",
+      "keywords": [
+        "Medgar Evers",
+        "Byron De La Beckwith",
+        "NAACP",
+        "Jackson, Mississippi",
+        "1963-06-12"
+      ],
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/medgar-evers"
       ]
     },
     {
@@ -24493,6 +24577,31 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/contact-us/field-offices/newyork/news/fbi-new-york-offering-reward-in-cold-case-homicide"
+      ]
+    },
+    {
+      "id": "us-neshoba-freedom-summer-1964",
+      "place": "us-neshoba-freedom-summer-1964-city",
+      "country": "US",
+      "years": [
+        1964,
+        2005
+      ],
+      "title": "Mississippi Burning. Zabójstwo trzech działaczy",
+      "keywords": [
+        "Mississippi Burning",
+        "James Chaney",
+        "Andrew Goodman",
+        "Michael Schwerner",
+        "Edgar Ray Killen",
+        "Freedom Summer",
+        "Neshoba",
+        "Philadelphia, Mississippi",
+        "1964-06-21"
+      ],
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/mississippi-burning"
       ]
     },
     {
