@@ -1,6 +1,6 @@
 // News feed runs independently of the interactive map, so a map error cannot hide news.
 import {catalog} from './data.mjs?v=20261228-am';
-import {showNews} from './news-feed.mjs?v=credit-expanded-20261223';
+import {showNews} from './news-feed.mjs?v=20261228-news';
 try {
   showNews(catalog, null);
 } catch (error) {
