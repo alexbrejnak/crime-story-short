@@ -23610,3 +23610,299 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "tw-new-taipei-cheng-chieh-2014-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Nowe Tajpej (orientacyjnie)",
+      "en": "New Taipei (approximate)"
+    },
+    "center": [
+      25.01,
+      121.46
+    ]
+  },
+  "tw-new-taipei-chen-chin-hsing-1997-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Nowe Tajpej (orientacyjnie)",
+      "en": "New Taipei (approximate)"
+    },
+    "center": [
+      25.01,
+      121.46
+    ]
+  },
+  "tw-taoyuan-weng-jen-hsien-2016-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Taoyuan (orientacyjnie)",
+      "en": "Taoyuan (approximate)"
+    },
+    "center": [
+      24.99,
+      121.3
+    ]
+  },
+  "tw-taipei-wang-ching-yu-2016-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Tajpej (orientacyjnie)",
+      "en": "Taipei (approximate)"
+    },
+    "center": [
+      25.03,
+      121.56
+    ]
+  },
+  "tw-taipei-chen-shui-bian-2009-city": {
+    "country": "TW",
+    "name": {
+      "pl": "Tajpej (orientacyjnie)",
+      "en": "Taipei (approximate)"
+    },
+    "center": [
+      25.03,
+      121.56
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "tw-new-taipei-cheng-chieh-2014",
+    "place": "tw-new-taipei-cheng-chieh-2014-city",
+    "category": "violence",
+    "status": "resolved",
+    "years": [
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak nożem w metrze. Sprawa Cheng Chieha",
+        "summary": "21 maja 2014 r. student Cheng Chieh zaatakował nożem pasażerów pociągu metra jadącego z Tajpej do Nowego Tajpej. Zginęły cztery osoby, a ponad dwadzieścia zostało rannych. Sąd w Nowym Tajpej skazał go na karę śmierci, Sąd Najwyższy oddalił ostateczną apelację, a wyrok wykonano 10 maja 2016 r."
+      },
+      "en": {
+        "title": "Metro knife attack: the Cheng Chieh case",
+        "summary": "On 21 May 2014, student Cheng Chieh attacked passengers with a knife on a metro train travelling from Taipei to New Taipei. Four people were killed and more than twenty were injured. A New Taipei court sentenced him to death, the Supreme Court dismissed his final appeal, and he was executed on 10 May 2016."
+      },
+      "de": {
+        "title": "Messerangriff in der Metro: der Fall Cheng Chieh",
+        "summary": "Am 21. Mai 2014 griff der Student Cheng Chieh Fahrgäste eines Metrozugs von Taipeh nach Neu-Taipeh mit einem Messer an. Vier Menschen starben, mehr als zwanzig wurden verletzt. Ein Gericht in Neu-Taipeh verurteilte ihn zum Tode, der Oberste Gerichtshof wies die letzte Berufung ab, und das Urteil wurde am 10. Mai 2016 vollstreckt."
+      },
+      "es": {
+        "title": "Ataque con cuchillo en el metro: el caso Cheng Chieh",
+        "summary": "El 21 de mayo de 2014, el estudiante Cheng Chieh atacó con un cuchillo a pasajeros de un tren del metro que viajaba de Taipéi a Nuevo Taipéi. Murieron cuatro personas y más de veinte resultaron heridas. Un tribunal de Nuevo Taipéi lo condenó a muerte, el Tribunal Supremo rechazó su última apelación y fue ejecutado el 10 de mayo de 2016."
+      },
+      "it": {
+        "title": "Attacco con coltello in metropolitana: il caso Cheng Chieh",
+        "summary": "Il 21 maggio 2014 lo studente Cheng Chieh aggredì con un coltello i passeggeri di un treno della metropolitana diretto da Taipei a Nuova Taipei. Quattro persone morirono e più di venti rimasero ferite. Un tribunale di Nuova Taipei lo condannò a morte, la Corte Suprema respinse l'ultimo appello e la sentenza fu eseguita il 10 maggio 2016."
+      },
+      "ja": {
+        "title": "地下鉄での刃物襲撃：鄭捷事件",
+        "summary": "2014年5月21日、学生の鄭捷は台北から新北へ向かう地下鉄車内で乗客を刃物で襲った。4人が死亡し、20人以上が負傷した。新北の裁判所は死刑を言い渡し、最高法院が最終上訴を棄却、刑は2016年5月10日に執行された。"
+      },
+      "ru": {
+        "title": "Нападение с ножом в метро: дело Чэн Цзе",
+        "summary": "21 мая 2014 года студент Чэн Цзе напал с ножом на пассажиров поезда метро, шедшего из Тайбэя в Новый Тайбэй. Четыре человека погибли, более двадцати получили ранения. Суд Нового Тайбэя приговорил его к смертной казни, Верховный суд отклонил последнюю апелляцию, и приговор был приведён в исполнение 10 мая 2016 года."
+      },
+      "uk": {
+        "title": "Напад із ножем у метро: справа Чен Цзє",
+        "summary": "21 травня 2014 року студент Чен Цзє напав із ножем на пасажирів поїзда метро, що їхав із Тайбея до Нового Тайбея. Четверо людей загинули, понад двадцять дістали поранення. Суд Нового Тайбея засудив його до смертної кари, Верховний суд відхилив останню апеляцію, і вирок виконали 10 травня 2016 року."
+      }
+    },
+    "source": [
+      "corrections1.com",
+      "https://www.corrections1.com//arrests-and-sentencing/articles/taiwan-subway-slasher-sentenced-to-death-for-killing-4-WpGu9tV5DfG9bKrx/"
+    ]
+  },
+  {
+    "id": "tw-new-taipei-chen-chin-hsing-1997",
+    "place": "tw-new-taipei-chen-chin-hsing-1997-city",
+    "category": "kidnapping",
+    "status": "resolved",
+    "years": [
+      1997
+    ],
+    "text": {
+      "pl": {
+        "title": "Porwanie Pai Hsiao-yen. Sprawa Chen Chin-hsinga",
+        "summary": "14 kwietnia 1997 r. w drodze do szkoły w dzisiejszym Nowym Tajpej porwano nastolatkę Pai Hsiao-yen, córkę znanej prezenterki telewizyjnej, żądając okupu. Jej ciało znaleziono pod koniec kwietnia. Przywódca grupy Chen Chin-hsing ukrywał się miesiącami, w listopadzie wziął zakładników i poddał się policji. Skazany za porwania i zabójstwa, został stracony 6 października 1999 r."
+      },
+      "en": {
+        "title": "Kidnapping of Pai Hsiao-yen: the Chen Chin-hsing case",
+        "summary": "On 14 April 1997, teenager Pai Hsiao-yen, daughter of a well-known television presenter, was kidnapped on her way to school in present-day New Taipei and held for ransom. Her body was found in late April. Gang leader Chen Chin-hsing hid for months, took hostages in November and surrendered to police. Convicted of kidnappings and murders, he was executed on 6 October 1999."
+      },
+      "de": {
+        "title": "Entführung von Pai Hsiao-yen: der Fall Chen Chin-hsing",
+        "summary": "Am 14. April 1997 wurde die Jugendliche Pai Hsiao-yen, Tochter einer bekannten Fernsehmoderatorin, auf dem Schulweg im heutigen Neu-Taipeh entführt; die Täter forderten Lösegeld. Ihre Leiche wurde Ende April gefunden. Bandenanführer Chen Chin-hsing versteckte sich monatelang, nahm im November Geiseln und ergab sich der Polizei. Wegen Entführungen und Morden verurteilt, wurde er am 6. Oktober 1999 hingerichtet."
+      },
+      "es": {
+        "title": "Secuestro de Pai Hsiao-yen: el caso Chen Chin-hsing",
+        "summary": "El 14 de abril de 1997, la adolescente Pai Hsiao-yen, hija de una conocida presentadora de televisión, fue secuestrada camino de la escuela en el actual Nuevo Taipéi y retenida por un rescate. Su cuerpo apareció a finales de abril. El jefe de la banda, Chen Chin-hsing, se ocultó durante meses, tomó rehenes en noviembre y se entregó a la policía. Condenado por secuestros y asesinatos, fue ejecutado el 6 de octubre de 1999."
+      },
+      "it": {
+        "title": "Rapimento di Pai Hsiao-yen: il caso Chen Chin-hsing",
+        "summary": "Il 14 aprile 1997 l'adolescente Pai Hsiao-yen, figlia di una nota presentatrice televisiva, fu rapita mentre andava a scuola nell'odierna Nuova Taipei e trattenuta per un riscatto. Il suo corpo fu trovato a fine aprile. Il capo della banda, Chen Chin-hsing, si nascose per mesi, prese ostaggi a novembre e si arrese alla polizia. Condannato per rapimenti e omicidi, fu giustiziato il 6 ottobre 1999."
+      },
+      "ja": {
+        "title": "白暁燕誘拐事件：陳進興事件",
+        "summary": "1997年4月14日、著名なテレビ司会者の娘である十代の白暁燕が、現在の新北市で登校途中に誘拐され、身代金が要求された。遺体は4月下旬に発見された。主犯の陳進興は数か月逃亡し、11月に人質を取った末に警察へ投降した。誘拐と殺人で有罪となり、1999年10月6日に処刑された。"
+      },
+      "ru": {
+        "title": "Похищение Пай Сяоянь: дело Чэнь Цзиньсина",
+        "summary": "14 апреля 1997 года подросток Пай Сяоянь, дочь известной телеведущей, была похищена по дороге в школу в нынешнем Новом Тайбэе ради выкупа. Её тело нашли в конце апреля. Главарь группы Чэнь Цзиньсин месяцами скрывался, в ноябре взял заложников и сдался полиции. Осуждённый за похищения и убийства, он был казнён 6 октября 1999 года."
+      },
+      "uk": {
+        "title": "Викрадення Пай Сяоянь: справа Чень Цзіньсіна",
+        "summary": "14 квітня 1997 року підлітка Пай Сяоянь, доньку відомої телеведучої, викрали дорогою до школи в нинішньому Новому Тайбеї заради викупу. Її тіло знайшли наприкінці квітня. Ватажок групи Чень Цзіньсін місяцями переховувався, у листопаді взяв заручників і здався поліції. Засуджений за викрадення та вбивства, він був страчений 6 жовтня 1999 року."
+      }
+    },
+    "source": [
+      "rawbw.com",
+      "http://www.rawbw.com/~zero/news/v1/news136.html"
+    ]
+  },
+  {
+    "id": "tw-taoyuan-weng-jen-hsien-2016",
+    "place": "tw-taoyuan-weng-jen-hsien-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Podpalenie domu rodzinnego w Taoyuan",
+        "summary": "W lutym 2016 r., w wigilię Księżycowego Nowego Roku, Weng Jen-hsien podpalił benzyną dom rodzinny w Taoyuan. Zginęło sześć osób: pięcioro członków rodziny i opiekunka. Sąd skazał go na karę śmierci w 2017 r., Sąd Najwyższy utrzymał wyrok, a egzekucję wykonano 1 kwietnia 2020 r. Była to pierwsza egzekucja za prezydentury Tsai Ing-wen."
+      },
+      "en": {
+        "title": "Arson attack on a family home in Taoyuan",
+        "summary": "In February 2016, on Lunar New Year's Eve, Weng Jen-hsien set fire to his family home in Taoyuan with petrol. Six people died: five family members and a carer. A court sentenced him to death in 2017, the Supreme Court upheld the verdict, and he was executed on 1 April 2020. It was the first execution under President Tsai Ing-wen."
+      },
+      "de": {
+        "title": "Brandanschlag auf ein Familienhaus in Taoyuan",
+        "summary": "Im Februar 2016, am Vorabend des Mondneujahrs, setzte Weng Jen-hsien das Familienhaus in Taoyuan mit Benzin in Brand. Sechs Menschen starben: fünf Familienmitglieder und eine Betreuerin. Ein Gericht verurteilte ihn 2017 zum Tode, der Oberste Gerichtshof bestätigte das Urteil, und er wurde am 1. April 2020 hingerichtet. Es war die erste Hinrichtung unter Präsidentin Tsai Ing-wen."
+      },
+      "es": {
+        "title": "Incendio provocado de una casa familiar en Taoyuan",
+        "summary": "En febrero de 2016, en la víspera del Año Nuevo lunar, Weng Jen-hsien prendió fuego con gasolina a la casa familiar en Taoyuan. Murieron seis personas: cinco familiares y una cuidadora. Un tribunal lo condenó a muerte en 2017, el Tribunal Supremo confirmó la sentencia y fue ejecutado el 1 de abril de 2020. Fue la primera ejecución bajo la presidenta Tsai Ing-wen."
+      },
+      "it": {
+        "title": "Incendio doloso di una casa di famiglia a Taoyuan",
+        "summary": "Nel febbraio 2016, alla vigilia del Capodanno lunare, Weng Jen-hsien diede fuoco con benzina alla casa di famiglia a Taoyuan. Morirono sei persone: cinque familiari e una badante. Un tribunale lo condannò a morte nel 2017, la Corte Suprema confermò la sentenza e fu giustiziato il 1º aprile 2020. Fu la prima esecuzione sotto la presidente Tsai Ing-wen."
+      },
+      "ja": {
+        "title": "桃園の実家放火事件",
+        "summary": "2016年2月、旧正月の大晦日に翁仁賢は桃園の実家にガソリンをまいて火を放った。家族5人と介護者の計6人が死亡した。裁判所は2017年に死刑を言い渡し、最高法院が判決を維持、刑は2020年4月1日に執行された。蔡英文総統の下で初の死刑執行だった。"
+      },
+      "ru": {
+        "title": "Поджог семейного дома в Таоюане",
+        "summary": "В феврале 2016 года, в канун Лунного Нового года, Вэн Жэньсянь поджёг бензином семейный дом в Таоюане. Погибли шесть человек: пятеро членов семьи и сиделка. Суд приговорил его к смертной казни в 2017 году, Верховный суд оставил приговор в силе, и он был казнён 1 апреля 2020 года. Это была первая казнь при президенте Цай Инвэнь."
+      },
+      "uk": {
+        "title": "Підпал родинного будинку в Таоюані",
+        "summary": "У лютому 2016 року, напередодні Місячного Нового року, Вен Женьсянь підпалив бензином родинний будинок у Таоюані. Загинули шестеро людей: п'ятеро членів родини та доглядальниця. Суд засудив його до смертної кари у 2017 році, Верховний суд залишив вирок чинним, і його стратили 1 квітня 2020 року. Це була перша страта за президентства Цай Інвень."
+      }
+    },
+    "source": [
+      "fidh.org",
+      "https://www.fidh.org/en/region/asia/taiwan/taiwan-first-execution-under-president-lai-condemned"
+    ]
+  },
+  {
+    "id": "tw-taipei-wang-ching-yu-2016",
+    "place": "tw-taipei-wang-ching-yu-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dziecka w dzielnicy Neihu w Tajpej",
+        "summary": "28 marca 2016 r. w dzielnicy Neihu w Tajpej Wang Ching-yu zabił nożem kuchennym małe dziecko jadące z matką w pobliżu stacji metra. Zatrzymano go na miejscu. Prokuratura żądała kary śmierci, lecz sąd w 2017 r. orzekł dożywocie, powołując się na zaburzenie psychiczne sprawcy. Wyrok utrzymano w apelacji, a w 2020 r. Sąd Najwyższy oddalił kolejną apelację."
+      },
+      "en": {
+        "title": "Killing of a child in Taipei's Neihu district",
+        "summary": "On 28 March 2016, in Taipei's Neihu district, Wang Ching-yu killed a young child with a kitchen knife near a metro station while the child was with her mother. He was arrested at the scene. Prosecutors sought the death penalty, but in 2017 the court imposed life imprisonment, citing the perpetrator's mental disorder. The sentence was upheld on appeal, and in 2020 the Supreme Court dismissed a further appeal."
+      },
+      "de": {
+        "title": "Tötung eines Kindes im Stadtteil Neihu in Taipeh",
+        "summary": "Am 28. März 2016 tötete Wang Ching-yu im Taipeher Stadtteil Neihu ein kleines Kind mit einem Küchenmesser in der Nähe einer Metrostation; das Kind war mit seiner Mutter unterwegs. Er wurde am Tatort festgenommen. Die Staatsanwaltschaft forderte die Todesstrafe, doch das Gericht verhängte 2017 lebenslange Haft und verwies auf die psychische Störung des Täters. Das Urteil wurde in der Berufung bestätigt, und 2020 wies der Oberste Gerichtshof eine weitere Berufung ab."
+      },
+      "es": {
+        "title": "Asesinato de una niña en el distrito de Neihu, Taipéi",
+        "summary": "El 28 de marzo de 2016, en el distrito de Neihu de Taipéi, Wang Ching-yu mató con un cuchillo de cocina a una niña pequeña que iba con su madre cerca de una estación de metro. Fue detenido en el lugar. La fiscalía pidió la pena de muerte, pero en 2017 el tribunal impuso cadena perpetua citando el trastorno mental del autor. La sentencia se confirmó en apelación y en 2020 el Tribunal Supremo rechazó otro recurso."
+      },
+      "it": {
+        "title": "Uccisione di una bambina nel distretto di Neihu a Taipei",
+        "summary": "Il 28 marzo 2016, nel distretto di Neihu a Taipei, Wang Ching-yu uccise con un coltello da cucina una bambina che era con la madre vicino a una stazione della metropolitana. Fu arrestato sul posto. L'accusa chiese la pena di morte, ma nel 2017 il tribunale impose l'ergastolo citando il disturbo mentale dell'autore. La sentenza fu confermata in appello e nel 2020 la Corte Suprema respinse un ulteriore ricorso."
+      },
+      "ja": {
+        "title": "台北市内湖区での幼児殺害事件",
+        "summary": "2016年3月28日、台北市内湖区で王景玉は、地下鉄駅近くで母親と一緒にいた幼い子どもを包丁で殺害した。彼は現場で逮捕された。検察は死刑を求刑したが、裁判所は2017年、犯人の精神障害を理由に無期懲役を言い渡した。判決は控訴審でも維持され、2020年に最高法院がさらなる上訴を棄却した。"
+      },
+      "ru": {
+        "title": "Убийство ребёнка в районе Нэйху в Тайбэе",
+        "summary": "28 марта 2016 года в районе Нэйху в Тайбэе Ван Цзинюй убил кухонным ножом маленького ребёнка, который был с матерью возле станции метро. Его задержали на месте. Прокуратура требовала смертной казни, но в 2017 году суд назначил пожизненное заключение, сославшись на психическое расстройство преступника. Приговор оставили в силе в апелляции, а в 2020 году Верховный суд отклонил очередную апелляцию."
+      },
+      "uk": {
+        "title": "Вбивство дитини в районі Нейху в Тайбеї",
+        "summary": "28 березня 2016 року в районі Нейху в Тайбеї Ван Цзін'юй убив кухонним ножем маленьку дитину, яка була з матір'ю біля станції метро. Його затримали на місці. Прокуратура вимагала смертної кари, але у 2017 році суд призначив довічне ув'язнення, посилаючись на психічний розлад злочинця. Вирок залишили чинним в апеляції, а у 2020 році Верховний суд відхилив чергову апеляцію."
+      }
+    },
+    "source": [
+      "localnewsingapore.com",
+      "https://localnewsingapore.com/taiwan-child-killer-escapes-death-penalty/"
+    ]
+  },
+  {
+    "id": "tw-taipei-chen-shui-bian-2009",
+    "place": "tw-taipei-chen-shui-bian-2009-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa korupcyjna byłego prezydenta Chen Shui-biana",
+        "summary": "Były prezydent Tajwanu Chen Shui-bian po utracie immunitetu w 2008 r. stanął przed sądem w Tajpej za sprzeniewierzenie funduszu prezydenckiego, łapówki i pranie pieniędzy. We wrześniu 2009 r. skazano go na dożywocie, a w 2010 r. sąd wyższej instancji zmniejszył karę do dwudziestu lat więzienia. Od stycznia 2015 r. odbywa karę na zwolnieniu lekarskim."
+      },
+      "en": {
+        "title": "Corruption case of former president Chen Shui-bian",
+        "summary": "Former Taiwan president Chen Shui-bian, after losing presidential immunity in 2008, stood trial in Taipei for embezzling a presidential fund, taking bribes and money laundering. In September 2009 he was sentenced to life imprisonment, and in 2010 a higher court reduced the sentence to twenty years. Since January 2015 he has served the sentence on medical parole."
+      },
+      "de": {
+        "title": "Korruptionsfall des früheren Präsidenten Chen Shui-bian",
+        "summary": "Der frühere taiwanische Präsident Chen Shui-bian musste sich nach dem Verlust seiner Immunität 2008 in Taipeh wegen Veruntreuung eines Präsidialfonds, Bestechung und Geldwäsche verantworten. Im September 2009 wurde er zu lebenslanger Haft verurteilt, 2010 senkte ein höheres Gericht die Strafe auf zwanzig Jahre. Seit Januar 2015 verbüßt er die Strafe auf medizinischer Haftentlassung."
+      },
+      "es": {
+        "title": "Caso de corrupción del expresidente Chen Shui-bian",
+        "summary": "El expresidente de Taiwán Chen Shui-bian, tras perder la inmunidad presidencial en 2008, fue juzgado en Taipéi por malversar un fondo presidencial, aceptar sobornos y blanquear dinero. En septiembre de 2009 fue condenado a cadena perpetua y en 2010 un tribunal superior redujo la pena a veinte años. Desde enero de 2015 cumple la condena en libertad condicional por motivos médicos."
+      },
+      "it": {
+        "title": "Caso di corruzione dell'ex presidente Chen Shui-bian",
+        "summary": "L'ex presidente di Taiwan Chen Shui-bian, dopo aver perso l'immunità presidenziale nel 2008, fu processato a Taipei per appropriazione di un fondo presidenziale, tangenti e riciclaggio di denaro. Nel settembre 2009 fu condannato all'ergastolo e nel 2010 una corte superiore ridusse la pena a vent'anni. Dal gennaio 2015 sconta la pena in libertà condizionale per motivi medici."
+      },
+      "ja": {
+        "title": "陳水扁元総統の汚職事件",
+        "summary": "台湾の陳水扁元総統は2008年に総統の免責特権を失った後、総統府機密費の横領、収賄、マネーロンダリングで台北で裁判を受けた。2009年9月に無期懲役を言い渡され、2010年に高等法院が刑を懲役20年に減刑した。2015年1月から医療仮釈放で刑に服している。"
+      },
+      "ru": {
+        "title": "Коррупционное дело бывшего президента Чэнь Шуйбяня",
+        "summary": "Бывший президент Тайваня Чэнь Шуйбянь после утраты президентского иммунитета в 2008 году предстал перед судом в Тайбэе за растрату президентского фонда, взятки и отмывание денег. В сентябре 2009 года его приговорили к пожизненному заключению, а в 2010 году вышестоящий суд сократил срок до двадцати лет. С января 2015 года он отбывает наказание на освобождении по состоянию здоровья."
+      },
+      "uk": {
+        "title": "Корупційна справа колишнього президента Чень Шуйбяня",
+        "summary": "Колишній президент Тайваню Чень Шуйбянь після втрати президентського імунітету у 2008 році постав перед судом у Тайбеї за розтрату президентського фонду, хабарі та відмивання грошей. У вересні 2009 року його засудили до довічного ув'язнення, а у 2010 році вищий суд скоротив строк до двадцяти років. Із січня 2015 року він відбуває покарання на звільненні за станом здоров'я."
+      }
+    },
+    "source": [
+      "taiwantt.org.tw",
+      "https://taiwantt.org.tw/taipeitimes/2010/06/20100612-01.htm"
+    ]
+  }
+]);

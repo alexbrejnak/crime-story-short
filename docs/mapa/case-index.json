@@ -1,5 +1,5 @@
 {
-  "count": 2143,
+  "count": 2148,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23253,6 +23253,71 @@
       "source": [
         "Islands Business",
         "https://islandsbusiness.com/2016/2016-june/tuvalu-court-jails-former-pm/"
+      ]
+    },
+    {
+      "id": "tw-new-taipei-chen-chin-hsing-1997",
+      "place": "tw-new-taipei-chen-chin-hsing-1997-city",
+      "country": "TW",
+      "years": [
+        1997
+      ],
+      "title": "Porwanie Pai Hsiao-yen. Sprawa Chen Chin-hsinga",
+      "source": [
+        "rawbw.com",
+        "http://www.rawbw.com/~zero/news/v1/news136.html"
+      ]
+    },
+    {
+      "id": "tw-new-taipei-cheng-chieh-2014",
+      "place": "tw-new-taipei-cheng-chieh-2014-city",
+      "country": "TW",
+      "years": [
+        2014
+      ],
+      "title": "Atak nożem w metrze. Sprawa Cheng Chieha",
+      "source": [
+        "corrections1.com",
+        "https://www.corrections1.com//arrests-and-sentencing/articles/taiwan-subway-slasher-sentenced-to-death-for-killing-4-WpGu9tV5DfG9bKrx/"
+      ]
+    },
+    {
+      "id": "tw-taipei-chen-shui-bian-2009",
+      "place": "tw-taipei-chen-shui-bian-2009-city",
+      "country": "TW",
+      "years": [
+        2009
+      ],
+      "title": "Sprawa korupcyjna byłego prezydenta Chen Shui-biana",
+      "source": [
+        "taiwantt.org.tw",
+        "https://taiwantt.org.tw/taipeitimes/2010/06/20100612-01.htm"
+      ]
+    },
+    {
+      "id": "tw-taipei-wang-ching-yu-2016",
+      "place": "tw-taipei-wang-ching-yu-2016-city",
+      "country": "TW",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo dziecka w dzielnicy Neihu w Tajpej",
+      "source": [
+        "localnewsingapore.com",
+        "https://localnewsingapore.com/taiwan-child-killer-escapes-death-penalty/"
+      ]
+    },
+    {
+      "id": "tw-taoyuan-weng-jen-hsien-2016",
+      "place": "tw-taoyuan-weng-jen-hsien-2016-city",
+      "country": "TW",
+      "years": [
+        2016
+      ],
+      "title": "Podpalenie domu rodzinnego w Taoyuan",
+      "source": [
+        "fidh.org",
+        "https://www.fidh.org/en/region/asia/taiwan/taiwan-first-execution-under-president-lai-condemned"
       ]
     },
     {
