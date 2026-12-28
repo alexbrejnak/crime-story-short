@@ -1,5 +1,5 @@
 {
-  "count": 2155,
+  "count": 2160,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23721,6 +23721,19 @@
       ]
     },
     {
+      "id": "us-arthur-nadel-2010",
+      "place": "us-arthur-nadel-2010-city",
+      "country": "US",
+      "years": [
+        2010
+      ],
+      "title": "Sześć funduszy w piramidzie — Arthur Nadel",
+      "source": [
+        "archives.fbi.gov",
+        "https://archives.fbi.gov/archives/newyork/press-releases/2010/nyfo102110b.htm"
+      ]
+    },
+    {
       "id": "us-asha-degree-2000",
       "place": "us-asha-degree-2000-city",
       "country": "US",
@@ -24606,6 +24619,19 @@
       ]
     },
     {
+      "id": "us-lou-pearlman-2008",
+      "place": "us-lou-pearlman-2008-city",
+      "country": "US",
+      "years": [
+        2008
+      ],
+      "title": "Oszustwa producenta muzycznego — Lou Pearlman",
+      "source": [
+        "deseret.com",
+        "https://www.deseret.com/2008/5/22/20253725/boy-band-mogul-sentenced-to-prison-in-financial-scam/"
+      ]
+    },
+    {
       "id": "us-marlene-warren-1990",
       "place": "us-marlene-warren-1990-city",
       "country": "US",
@@ -24847,6 +24873,20 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/history/cases-and-criminals/mississippi-burning"
+      ]
+    },
+    {
+      "id": "us-nevin-shapiro-2011",
+      "place": "us-nevin-shapiro-2011-city",
+      "country": "US",
+      "years": [
+        2011,
+        2024
+      ],
+      "title": "Fikcyjny handel żywnością — Nevin Shapiro",
+      "source": [
+        "justice.gov",
+        "https://www.justice.gov/archive/usao/nj/Press/files/Shapiro%2C%20Nevin%20News%20Release.html"
       ]
     },
     {
@@ -25390,6 +25430,19 @@
       ]
     },
     {
+      "id": "us-tom-petters-2010",
+      "place": "us-tom-petters-2010-city",
+      "country": "US",
+      "years": [
+        2010
+      ],
+      "title": "Piramida finansowa — Tom Petters",
+      "source": [
+        "archives.fbi.gov",
+        "https://archives.fbi.gov/archives/minneapolis/press-releases/2010/mp040810.htm"
+      ]
+    },
+    {
       "id": "us-uss-ashland-mohamed-farah-2010",
       "place": "us-uss-ashland-mohamed-farah-2010-city",
       "country": "US",
@@ -25443,6 +25496,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/opa/pr/chinese-national-sentenced-prison-trafficking-reptiles"
+      ]
+    },
+    {
+      "id": "us-william-doc-gallagher-2021",
+      "place": "us-william-doc-gallagher-2021-city",
+      "country": "US",
+      "years": [
+        2021
+      ],
+      "title": "Radiowy doradca i oszukani emeryci — William “Doc” Gallagher",
+      "source": [
+        "keranews.org",
+        "https://www.keranews.org/criminal-justice/2024-07-30/woman-connected-to-christian-radio-swindler-doc-gallagher-sentenced-to-life-in-prison"
       ]
     },
     {
