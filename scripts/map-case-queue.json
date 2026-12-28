@@ -1,1 +1,824 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Waszyngton (orientacyjnie)",
+        "en": "Washington, D.C. (approximate)"
+      },
+      "center": [
+        38.8977,
+        -77.0258
+      ]
+    },
+    "case": {
+      "id": "us-lincoln-booth-1865",
+      "place": "us-lincoln-booth-1865-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1865
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Abrahama Lincolna w teatrze Forda",
+          "summary": "14 kwietnia 1865 · W teatrze Forda John Wilkes Booth postrzelił prezydenta Lincolna. Lincoln zmarł następnego ranka w domu po drugiej stronie ulicy."
+        },
+        "en": {
+          "title": "Abraham Lincoln — Killing",
+          "summary": "April 14, 1865 · John Wilkes Booth shot President Lincoln at Ford’s Theatre. Lincoln died the next morning in a house across the street."
+        },
+        "de": {
+          "title": "Abraham Lincoln — Tötung",
+          "summary": "14. April 1865 · John Wilkes Booth schoss im Ford’s Theatre auf Präsident Lincoln. Lincoln starb am nächsten Morgen im Haus gegenüber."
+        },
+        "es": {
+          "title": "Abraham Lincoln — Homicidio",
+          "summary": "14 de abril de 1865 · John Wilkes Booth disparó al presidente Lincoln en el Teatro Ford. Lincoln murió a la mañana siguiente en una casa al otro lado de la calle."
+        },
+        "it": {
+          "title": "Abraham Lincoln — Omicidio",
+          "summary": "14 aprile 1865 · John Wilkes Booth sparò al presidente Lincoln al Ford’s Theatre. Lincoln morì la mattina dopo in una casa di fronte."
+        },
+        "ja": {
+          "title": "Abraham Lincoln — 殺害事件",
+          "summary": "1865年4月14日 · フォード劇場でジョン・ウィルクス・ブースがリンカーン大統領を撃った。大統領は翌朝、通りの向かいの家で亡くなった。"
+        },
+        "ru": {
+          "title": "Abraham Lincoln — Убийство",
+          "summary": "14 апреля 1865 г. · В театре Форда Джон Уилкс Бут выстрелил в президента Линкольна. На следующее утро Линкольн умер в доме напротив."
+        },
+        "uk": {
+          "title": "Abraham Lincoln — Вбивство",
+          "summary": "14 квітня 1865 р. · У театрі Форда Джон Вілкс Бут вистрілив у президента Лінкольна. Наступного ранку Лінкольн помер у будинку навпроти."
+        }
+      },
+      "source": [
+        "National Park Service",
+        "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm"
+      ],
+      "keywords": [
+        "Abraham Lincoln",
+        "John Wilkes Booth",
+        "Ford’s Theatre",
+        "Petersen House",
+        "Washington, D.C.",
+        "1865-04-14"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "National Park Service",
+        "url": "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm"
+      },
+      {
+        "label": "White House Archives",
+        "url": "https://trumpwhitehouse.archives.gov/about-the-white-house/presidents/abraham-lincoln/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Waszyngton (orientacyjnie)",
+        "en": "Washington, D.C. (approximate)"
+      },
+      "center": [
+        38.892,
+        -77.023
+      ]
+    },
+    "case": {
+      "id": "us-garfield-guiteau-1881",
+      "place": "us-garfield-guiteau-1881-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1881,
+        1882
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Jamesa Garfielda na dworcu",
+          "summary": "2 lipca 1881 · Charles Guiteau postrzelił prezydenta Garfielda na dworcu. Garfield zmarł 19 września. Ława przysięgłych uznała Guiteau za winnego."
+        },
+        "en": {
+          "title": "James A. Garfield — Killing",
+          "summary": "July 2, 1881 · Charles Guiteau shot President Garfield at a railway station. Garfield died on September 19. A jury convicted Guiteau."
+        },
+        "de": {
+          "title": "James A. Garfield — Tötung",
+          "summary": "2. Juli 1881 · Charles Guiteau schoss am Bahnhof auf Präsident Garfield. Garfield starb am 19. September. Die Geschworenen sprachen Guiteau schuldig."
+        },
+        "es": {
+          "title": "James A. Garfield — Homicidio",
+          "summary": "2 de julio de 1881 · Charles Guiteau disparó al presidente Garfield en la estación. Garfield murió el 19 de septiembre. Un jurado declaró culpable a Guiteau."
+        },
+        "it": {
+          "title": "James A. Garfield — Omicidio",
+          "summary": "2 luglio 1881 · Charles Guiteau sparò al presidente Garfield in stazione. Garfield morì il 19 settembre. La giuria riconobbe Guiteau colpevole."
+        },
+        "ja": {
+          "title": "James A. Garfield — 殺害事件",
+          "summary": "1881年7月2日 · 駅でチャールズ・ギトーがガーフィールド大統領を撃った。大統領は9月19日に亡くなり、陪審はギトーに有罪評決を下した。"
+        },
+        "ru": {
+          "title": "James A. Garfield — Убийство",
+          "summary": "2 июля 1881 г. · Шарль Гито выстрелил в президента Гарфилда на вокзале. Гарфилд умер 19 сентября. Присяжные признали Гито виновным."
+        },
+        "uk": {
+          "title": "James A. Garfield — Вбивство",
+          "summary": "2 липня 1881 р. · Шарль Гіто вистрілив у президента Гарфілда на вокзалі. Гарфілд помер 19 вересня. Присяжні визнали Гіто винним."
+        }
+      },
+      "source": [
+        "Miller Center, University of Virginia",
+        "https://millercenter.org/president/garfield/death-of-the-president"
+      ],
+      "keywords": [
+        "James A. Garfield",
+        "Charles Guiteau",
+        "Baltimore and Potomac",
+        "Washington, D.C.",
+        "1881-07-02"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Miller Center, University of Virginia",
+        "url": "https://millercenter.org/president/garfield/death-of-the-president"
+      },
+      {
+        "label": "National Park Service",
+        "url": "https://www.nps.gov/jaga/learn/historyculture/assassination-and-death-of-president-james-a-garfield.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Buffalo (orientacyjnie)",
+        "en": "Buffalo (approximate)"
+      },
+      "center": [
+        42.938,
+        -78.873
+      ]
+    },
+    "case": {
+      "id": "us-mckinley-czolgosz-1901",
+      "place": "us-mckinley-czolgosz-1901-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1901
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Williama McKinleya w Buffalo",
+          "summary": "6 września 1901 · Na wystawie panamerykańskiej Leon Czolgosz postrzelił prezydenta McKinleya. Prezydent zmarł osiem dni później. Czolgosza skazano na śmierć."
+        },
+        "en": {
+          "title": "William McKinley — Killing",
+          "summary": "September 6, 1901 · Leon Czolgosz shot President McKinley at the Pan-American Exposition. McKinley died eight days later. Czolgosz was sentenced to death."
+        },
+        "de": {
+          "title": "William McKinley — Tötung",
+          "summary": "6. September 1901 · Leon Czolgosz schoss auf der Panamerikanischen Ausstellung auf Präsident McKinley. Dieser starb acht Tage später. Czolgosz wurde zum Tode verurteilt."
+        },
+        "es": {
+          "title": "William McKinley — Homicidio",
+          "summary": "6 de septiembre de 1901 · Leon Czolgosz disparó al presidente McKinley en la Exposición Panamericana. Murió ocho días después. Czolgosz fue condenado a muerte."
+        },
+        "it": {
+          "title": "William McKinley — Omicidio",
+          "summary": "6 settembre 1901 · Leon Czolgosz sparò al presidente McKinley all’Esposizione panamericana. Il presidente morì otto giorni dopo. Czolgosz fu condannato a morte."
+        },
+        "ja": {
+          "title": "William McKinley — 殺害事件",
+          "summary": "1901年9月6日 · パンアメリカン博覧会でレオン・チョルゴッシュがマッキンリー大統領を撃った。大統領は8日後に死亡し、チョルゴッシュは死刑判決を受けた。"
+        },
+        "ru": {
+          "title": "William McKinley — Убийство",
+          "summary": "6 сентября 1901 г. · Леон Чолгош выстрелил в президента Мак-Кинли на Панамериканской выставке. Президент умер через восемь дней. Чолгоша приговорили к смерти."
+        },
+        "uk": {
+          "title": "William McKinley — Вбивство",
+          "summary": "6 вересня 1901 р. · Леон Чолгош вистрілив у президента Мак-Кінлі на Панамериканській виставці. Президент помер за вісім днів. Чолгоша засудили до страти."
+        }
+      },
+      "source": [
+        "Library of Congress",
+        "https://guides.loc.gov/chronicling-america-william-mckinley-assassination"
+      ],
+      "keywords": [
+        "William McKinley",
+        "Leon Czolgosz",
+        "Temple of Music",
+        "Pan-American Exposition",
+        "Buffalo",
+        "1901-09-06"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Library of Congress",
+        "url": "https://guides.loc.gov/chronicling-america-william-mckinley-assassination"
+      },
+      {
+        "label": "National Park Service",
+        "url": "https://www.nps.gov/articles/theodore-roosevelt-inaugural-site-birthplace-of-the-modern-presidency-teaching-with-historic-places.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Jackson, Mississippi (orientacyjnie)",
+        "en": "Jackson, Mississippi (approximate)"
+      },
+      "center": [
+        32.342,
+        -90.212
+      ]
+    },
+    "case": {
+      "id": "us-medgar-evers-1963",
+      "place": "us-medgar-evers-1963-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1963,
+        1994
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Medgara Eversa",
+          "summary": "12 czerwca 1963 · Działacz na rzecz praw obywatelskich Medgar Evers został zastrzelony przed domem. Dopiero w 1994 r. Byron De La Beckwith usłyszał wyrok dożywocia."
+        },
+        "en": {
+          "title": "Medgar Evers — Killing",
+          "summary": "June 12, 1963 · Civil rights activist Medgar Evers was shot outside his home. It took until 1994 for Byron De La Beckwith to receive a life sentence."
+        },
+        "de": {
+          "title": "Medgar Evers — Tötung",
+          "summary": "12. Juni 1963 · Der Bürgerrechtler Medgar Evers wurde vor seinem Haus erschossen. Erst 1994 wurde Byron De La Beckwith zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Medgar Evers — Homicidio",
+          "summary": "12 de junio de 1963 · El activista por los derechos civiles Medgar Evers fue asesinado a tiros frente a su casa. Byron De La Beckwith fue condenado a cadena perpetua en 1994."
+        },
+        "it": {
+          "title": "Medgar Evers — Omicidio",
+          "summary": "12 giugno 1963 · L’attivista per i diritti civili Medgar Evers fu ucciso davanti a casa. Solo nel 1994 Byron De La Beckwith fu condannato all’ergastolo."
+        },
+        "ja": {
+          "title": "Medgar Evers — 殺害事件",
+          "summary": "1963年6月12日 · 公民権運動家メドガー・エヴァースが自宅前で射殺された。バイロン・デ・ラ・ベックウィズが終身刑を言い渡されたのは1994年だった。"
+        },
+        "ru": {
+          "title": "Medgar Evers — Убийство",
+          "summary": "12 июня 1963 г. · Правозащитника Медгара Эверса застрелили у дома. Лишь в 1994 году Байрона де ла Беквита приговорили к пожизненному заключению."
+        },
+        "uk": {
+          "title": "Medgar Evers — Вбивство",
+          "summary": "12 червня 1963 р. · Правозахисника Медгара Еверса застрелили біля дому. Лише 1994 року Байрона де ла Беквіта засудили до довічного ув’язнення."
+        }
+      },
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/medgar-evers"
+      ],
+      "keywords": [
+        "Medgar Evers",
+        "Byron De La Beckwith",
+        "NAACP",
+        "Jackson, Mississippi",
+        "1963-06-12"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "FBI",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/medgar-evers"
+      },
+      {
+        "label": "Los Angeles Times",
+        "url": "https://www.latimes.com/archives/la-xpm-1994-02-06-mn-19819-story.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Philadelphia, stan Missisipi (orientacyjnie)",
+        "en": "Philadelphia, Mississippi (approximate)"
+      },
+      "center": [
+        32.772,
+        -89.116
+      ]
+    },
+    "case": {
+      "id": "us-neshoba-freedom-summer-1964",
+      "place": "us-neshoba-freedom-summer-1964-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1964,
+        2005
+      ],
+      "text": {
+        "pl": {
+          "title": "Mississippi Burning. Zabójstwo trzech działaczy",
+          "summary": "21 czerwca 1964 · Po wyjściu z aresztu w Filadelfii w stanie Missisipi zginęli James Chaney, Andrew Goodman i Michael Schwerner. Dokładnie 41 lat później ława przysięgłych uznała Edgara Raya Killena za winnego spowodowania ich śmierci."
+        },
+        "en": {
+          "title": "Mississippi Burning — Three activists killed",
+          "summary": "June 21, 1964 · James Chaney, Andrew Goodman and Michael Schwerner were killed after leaving jail in Philadelphia, Mississippi. Exactly 41 years later Edgar Ray Killen was convicted of manslaughter."
+        },
+        "de": {
+          "title": "Mississippi Burning — Drei Aktivisten getötet",
+          "summary": "21. Juni 1964 · Nach der Haftentlassung wurden James Chaney, Andrew Goodman und Michael Schwerner getötet. Genau 41 Jahre später wurde Edgar Ray Killen wegen Totschlags verurteilt."
+        },
+        "es": {
+          "title": "Mississippi Burning — Tres activistas asesinados",
+          "summary": "21 de junio de 1964 · James Chaney, Andrew Goodman y Michael Schwerner fueron asesinados tras salir de la cárcel. Exactamente 41 años después se condenó a Edgar Ray Killen por homicidio."
+        },
+        "it": {
+          "title": "Mississippi Burning — Tre attivisti uccisi",
+          "summary": "21 giugno 1964 · James Chaney, Andrew Goodman e Michael Schwerner furono uccisi dopo la scarcerazione. Esattamente 41 anni dopo Edgar Ray Killen fu condannato per omicidio."
+        },
+        "ja": {
+          "title": "Mississippi Burning — 活動家3人殺害事件",
+          "summary": "1964年6月21日 · 釈放後にジェームズ・チェイニー、アンドリュー・グッドマン、マイケル・シュワーナーが殺害された。ちょうど41年後、エドガー・レイ・キレンが故殺罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Mississippi Burning — Убийство троих активистов",
+          "summary": "21 июня 1964 г. · После освобождения из-под стражи были убиты Джеймс Чейни, Эндрю Гудман и Майкл Швернер. Ровно через 41 год Эдгара Рэя Киллена признали виновным в их гибели."
+        },
+        "uk": {
+          "title": "Mississippi Burning — Убивство трьох активістів",
+          "summary": "21 червня 1964 р. · Після звільнення з-під варти загинули Джеймс Чейні, Ендрю Гудман і Майкл Швернер. Рівно через 41 рік Едгара Рея Кіллена визнали винним у їхній загибелі."
+        }
+      },
+      "source": [
+        "FBI",
+        "https://www.fbi.gov/history/cases-and-criminals/mississippi-burning"
+      ],
+      "keywords": [
+        "Mississippi Burning",
+        "James Chaney",
+        "Andrew Goodman",
+        "Michael Schwerner",
+        "Edgar Ray Killen",
+        "Freedom Summer",
+        "Neshoba",
+        "Philadelphia, Mississippi",
+        "1964-06-21"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "FBI",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/mississippi-burning"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/world/2005/jun/21/usa1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Birmingham, Alabama (orientacyjnie)",
+        "en": "Birmingham, Alabama (approximate)"
+      },
+      "center": [
+        33.516,
+        -86.815
+      ]
+    },
+    "case": {
+      "id": "us-birmingham-church-1963",
+      "place": "us-birmingham-church-1963-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        1963,
+        1977
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na kościół baptystów w Birmingham",
+          "summary": "15 września 1963 · W niedzielę rano w kościele baptystów wybuchła bomba. Zginęły cztery dziewczynki. W kolejnych procesach trzech sprawców skazano na dożywocie."
+        },
+        "en": {
+          "title": "16th Street Baptist Church — Bombing",
+          "summary": "September 15, 1963 · A Sunday morning bombing at the Baptist church killed four girls. Three men were sentenced to life in separate trials."
+        },
+        "de": {
+          "title": "16th Street Baptist Church — Bombenanschlag",
+          "summary": "15. September 1963 · Am Sonntagmorgen tötete eine Bombe in der Baptistenkirche vier Mädchen. Drei Männer wurden in getrennten Verfahren zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "16th Street Baptist Church — Atentado",
+          "summary": "15 de septiembre de 1963 · Una bomba en la iglesia bautista mató a cuatro niñas un domingo por la mañana. Tres hombres fueron condenados a cadena perpetua en juicios separados."
+        },
+        "it": {
+          "title": "16th Street Baptist Church — Attentato",
+          "summary": "15 settembre 1963 · Una bomba nella chiesa battista uccise quattro bambine una domenica mattina. Tre uomini furono condannati all’ergastolo in processi separati."
+        },
+        "ja": {
+          "title": "16th Street Baptist Church — 爆破事件",
+          "summary": "1963年9月15日 · 日曜の朝、バプテスト教会で爆弾が爆発し、少女4人が死亡した。別々の裁判で3人の男に終身刑が言い渡された。"
+        },
+        "ru": {
+          "title": "16th Street Baptist Church — Взрыв",
+          "summary": "15 сентября 1963 г. · В воскресенье утром в баптистской церкви взорвалась бомба. Погибли четыре девочки. В ходе отдельных процессов троих мужчин приговорили к пожизненному заключению."
+        },
+        "uk": {
+          "title": "16th Street Baptist Church — Вибух",
+          "summary": "15 вересня 1963 р. · У неділю вранці в баптистській церкві вибухнула бомба. Загинули чотири дівчинки. У різних судових процесах трьох чоловіків засудили до довічного ув’язнення."
+        }
+      },
+      "source": [
+        "National Park Service",
+        "https://www.nps.gov/places/sixteenth-street-baptist-church.htm"
+      ],
+      "keywords": [
+        "16th Street Baptist Church",
+        "Sixteenth Street Baptist Church",
+        "Robert Chambliss",
+        "Thomas Blanton",
+        "Bobby Frank Cherry",
+        "Birmingham, Alabama",
+        "1963-09-15"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "National Park Service",
+        "url": "https://www.nps.gov/places/sixteenth-street-baptist-church.htm"
+      },
+      {
+        "label": "FBI",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/baptist-street-church-bombing"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Memphis (orientacyjnie)",
+        "en": "Memphis (approximate)"
+      },
+      "center": [
+        35.1345,
+        -90.0575
+      ]
+    },
+    "case": {
+      "id": "us-mlk-memphis-1968",
+      "place": "us-mlk-memphis-1968-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1968,
+        1969
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Martina Luthera Kinga",
+          "summary": "4 kwietnia 1968 · Martina Luthera Kinga zastrzelono na balkonie motelu Lorraine. W 1969 r. James Earl Ray przyznał się do zabójstwa i otrzymał karę 99 lat więzienia. Później wycofał przyznanie się do winy."
+        },
+        "en": {
+          "title": "Martin Luther King Jr. — Killing",
+          "summary": "April 4, 1968 · King was shot dead on the Lorraine Motel balcony. In 1969 James Earl Ray pleaded guilty to murder and received 99 years in prison. He later recanted."
+        },
+        "de": {
+          "title": "Martin Luther King Jr. — Tötung",
+          "summary": "4. April 1968 · King wurde auf dem Balkon des Lorraine Motels erschossen. James Earl Ray bekannte sich 1969 des Mordes schuldig und erhielt 99 Jahre Haft. Später widerrief er sein Geständnis."
+        },
+        "es": {
+          "title": "Martin Luther King Jr. — Homicidio",
+          "summary": "4 de abril de 1968 · King murió de un disparo en el balcón del motel Lorraine. En 1969 James Earl Ray se declaró culpable y recibió una condena de 99 años. Después se retractó."
+        },
+        "it": {
+          "title": "Martin Luther King Jr. — Omicidio",
+          "summary": "4 aprile 1968 · King fu ucciso sul balcone del Lorraine Motel. Nel 1969 James Earl Ray si dichiarò colpevole e fu condannato a 99 anni. In seguito ritrattò."
+        },
+        "ja": {
+          "title": "Martin Luther King Jr. — 殺害事件",
+          "summary": "1968年4月4日 · キング牧師はロレイン・モーテルのバルコニーで射殺された。1969年にジェームズ・アール・レイは罪を認め、禁錮99年を言い渡されたが、後に自白を撤回した。"
+        },
+        "ru": {
+          "title": "Martin Luther King Jr. — Убийство",
+          "summary": "4 апреля 1968 г. · Кинга застрелили на балконе мотеля «Лоррейн». В 1969 году Джеймс Эрл Рэй признал вину и получил 99 лет заключения. Позже он отказался от признания."
+        },
+        "uk": {
+          "title": "Martin Luther King Jr. — Вбивство",
+          "summary": "4 квітня 1968 р. · Кінга застрелили на балконі мотелю «Лоррейн». У 1969 році Джеймс Ерл Рей визнав провину й отримав 99 років ув’язнення. Згодом він відмовився від зізнання."
+        }
+      },
+      "source": [
+        "King Institute, Stanford University",
+        "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
+      ],
+      "keywords": [
+        "Martin Luther King Jr.",
+        "James Earl Ray",
+        "Lorraine Motel",
+        "MLK",
+        "Memphis",
+        "1968-04-04"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "King Institute, Stanford University",
+        "url": "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
+      },
+      {
+        "label": "U.S. Department of Justice",
+        "url": "https://www.justice.gov/hatecrimes/resource/department-justices-investigation-allegations-regarding-assassination-dr-martin"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Los Angeles (orientacyjnie)",
+        "en": "Los Angeles (approximate)"
+      },
+      "center": [
+        34.06,
+        -118.297
+      ]
+    },
+    "case": {
+      "id": "us-robert-kennedy-1968",
+      "place": "us-robert-kennedy-1968-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1968,
+        1972
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Roberta F. Kennedy’ego",
+          "summary": "5 czerwca 1968 · Senator Robert Kennedy został postrzelony w hotelu Ambassador. Zmarł następnego dnia. W 1972 r. karę śmierci dla Sirhana Sirhana zamieniono na dożywocie."
+        },
+        "en": {
+          "title": "Robert F. Kennedy — Killing",
+          "summary": "June 5, 1968 · Senator Robert Kennedy was shot at the Ambassador Hotel and died the next day. Sirhan Sirhan’s death sentence was commuted to life in 1972."
+        },
+        "de": {
+          "title": "Robert F. Kennedy — Tötung",
+          "summary": "5. Juni 1968 · Senator Robert Kennedy wurde im Ambassador Hotel angeschossen und starb am nächsten Tag. Sirhan Sirhans Todesstrafe wurde 1972 in lebenslange Haft umgewandelt."
+        },
+        "es": {
+          "title": "Robert F. Kennedy — Homicidio",
+          "summary": "5 de junio de 1968 · El senador Robert Kennedy recibió disparos en el hotel Ambassador y murió al día siguiente. En 1972 se conmutó la pena de muerte de Sirhan Sirhan por cadena perpetua."
+        },
+        "it": {
+          "title": "Robert F. Kennedy — Omicidio",
+          "summary": "5 giugno 1968 · Il senatore Robert Kennedy fu ferito a colpi di pistola all’Ambassador Hotel e morì il giorno dopo. Nel 1972 la pena capitale di Sirhan Sirhan fu commutata in ergastolo."
+        },
+        "ja": {
+          "title": "Robert F. Kennedy — 殺害事件",
+          "summary": "1968年6月5日 · アンバサダーホテルで銃撃されたロバート・ケネディ上院議員は翌日死亡した。サーハン・サーハンの死刑判決は1972年に終身刑に減刑された。"
+        },
+        "ru": {
+          "title": "Robert F. Kennedy — Убийство",
+          "summary": "5 июня 1968 г. · Сенатора Роберта Кеннеди ранили в отеле «Амбассадор». Он умер на следующий день. В 1972 году смертную казнь Серхану Серхану заменили пожизненным заключением."
+        },
+        "uk": {
+          "title": "Robert F. Kennedy — Вбивство",
+          "summary": "5 червня 1968 р. · Сенатора Роберта Кеннеді поранили в готелі «Амбасадор». Він помер наступного дня. У 1972 році смертну кару Серхану Серхану замінили довічним ув’язненням."
+        }
+      },
+      "source": [
+        "U.S. National Archives",
+        "https://www.archives.gov/files/research/rfk/releases/2025/0418/166-12c-1_section_7-part_6_of_6.pdf"
+      ],
+      "keywords": [
+        "Robert F. Kennedy",
+        "Robert Francis Kennedy",
+        "Bobby Kennedy",
+        "RFK",
+        "Sirhan Sirhan",
+        "Ambassador Hotel",
+        "Los Angeles",
+        "1968-06-05"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "U.S. National Archives",
+        "url": "https://www.archives.gov/files/research/rfk/releases/2025/0418/166-12c-1_section_7-part_6_of_6.pdf"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2021/aug/27/sirhan-sirhan-bobby-kennedy-assassination-parole"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "San Francisco (orientacyjnie)",
+        "en": "San Francisco (approximate)"
+      },
+      "center": [
+        37.7793,
+        -122.4193
+      ]
+    },
+    "case": {
+      "id": "us-milk-moscone-1978",
+      "place": "us-milk-moscone-1978-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1978
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Harveya Milka i George’a Moscone",
+          "summary": "27 listopada 1978 · W ratuszu Dan White zastrzelił burmistrza George’a Moscone i radnego Harveya Milka. Ława przysięgłych uznała go za winnego dwóch czynów zakwalifikowanych jako voluntary manslaughter."
+        },
+        "en": {
+          "title": "Harvey Milk / George Moscone — Killing",
+          "summary": "November 27, 1978 · Dan White shot Mayor George Moscone and Supervisor Harvey Milk dead at City Hall. The jury convicted him of two counts of voluntary manslaughter."
+        },
+        "de": {
+          "title": "Harvey Milk / George Moscone — Tötung",
+          "summary": "27. November 1978 · Dan White erschoss Bürgermeister George Moscone und Stadtrat Harvey Milk im Rathaus. Die Jury sprach ihn des zweifachen Totschlags schuldig."
+        },
+        "es": {
+          "title": "Harvey Milk / George Moscone — Homicidio",
+          "summary": "27 de noviembre de 1978 · Dan White mató a tiros al alcalde George Moscone y al concejal Harvey Milk en el ayuntamiento. El jurado lo declaró culpable de dos homicidios voluntarios."
+        },
+        "it": {
+          "title": "Harvey Milk / George Moscone — Omicidio",
+          "summary": "27 novembre 1978 · Dan White uccise a colpi di pistola il sindaco George Moscone e il consigliere Harvey Milk in municipio. La giuria lo riconobbe colpevole di due omicidi volontari."
+        },
+        "ja": {
+          "title": "Harvey Milk / George Moscone — 殺害事件",
+          "summary": "1978年11月27日 · 市庁舎でダン・ホワイトがジョージ・モスコーニ市長とハーヴェイ・ミルク市議を射殺した。陪審は2件の故殺罪で有罪評決を下した。"
+        },
+        "ru": {
+          "title": "Harvey Milk / George Moscone — Убийство",
+          "summary": "27 ноября 1978 г. · Дэн Уайт застрелил в мэрии мэра Джорджа Москоне и члена городского совета Харви Милка. Присяжные признали его виновным по двум пунктам обвинения в убийстве при смягчающих обстоятельствах."
+        },
+        "uk": {
+          "title": "Harvey Milk / George Moscone — Вбивство",
+          "summary": "27 листопада 1978 р. · Ден Вайт застрелив у ратуші мера Джорджа Москоне та депутата міськради Гарві Мілка. Присяжні визнали його винним у двох убивствах за пом’якшувальних обставин."
+        }
+      },
+      "source": [
+        "KQED",
+        "https://www.kqed.org/news/11707429/death-at-city-hall-40-years-after-harvey-milk-and-george-moscone"
+      ],
+      "keywords": [
+        "Harvey Milk i George Moscone",
+        "Dan White",
+        "Harvey Milk",
+        "George Moscone",
+        "City Hall",
+        "San Francisco",
+        "1978-11-27"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "KQED",
+        "url": "https://www.kqed.org/news/11707429/death-at-city-hall-40-years-after-harvey-milk-and-george-moscone"
+      },
+      {
+        "label": "PBS",
+        "url": "https://www.pbs.org/outofthepast/past/p5/1978.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-28",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Money, Mississippi (orientacyjnie)",
+        "en": "Money, Mississippi (approximate)"
+      },
+      "center": [
+        33.65,
+        -90.21
+      ]
+    },
+    "case": {
+      "id": "us-emmett-till-1955",
+      "place": "us-emmett-till-1955-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1955
+      ],
+      "text": {
+        "pl": {
+          "title": "Porwanie i zabójstwo Emmetta Tilla",
+          "summary": "28 sierpnia 1955 · Czternastoletniego Emmetta Tilla uprowadzono z domu krewnych w okolicach Money. Trzy dni później znaleziono jego ciało w rzece Tallahatchie. Ława przysięgłych uniewinniła Roya Bryanta i J.W. Milama, którzy później przyznali się do zabójstwa w wywiadzie."
+        },
+        "en": {
+          "title": "Emmett Till — Killing",
+          "summary": "August 28, 1955 · Fourteen-year-old Emmett Till was abducted from relatives near Money. His body was found in the Tallahatchie River three days later. A jury acquitted Roy Bryant and J.W. Milam, who later admitted the killing in an interview."
+        },
+        "de": {
+          "title": "Emmett Till — Tötung",
+          "summary": "28. August 1955 · Der 14-jährige Emmett Till wurde bei Verwandten nahe Money entführt. Drei Tage später fand man seine Leiche im Tallahatchie. Roy Bryant und J.W. Milam wurden freigesprochen und gestanden die Tat später in einem Interview."
+        },
+        "es": {
+          "title": "Emmett Till — Homicidio",
+          "summary": "28 de agosto de 1955 · Emmett Till, de 14 años, fue secuestrado en casa de familiares cerca de Money. Tres días después hallaron su cuerpo en el río Tallahatchie. Roy Bryant y J.W. Milam fueron absueltos y luego admitieron el crimen en una entrevista."
+        },
+        "it": {
+          "title": "Emmett Till — Omicidio",
+          "summary": "28 agosto 1955 · Emmett Till, 14 anni, fu rapito a casa di parenti vicino a Money. Tre giorni dopo il corpo fu trovato nel fiume Tallahatchie. Roy Bryant e J.W. Milam furono assolti e poi ammisero il delitto in un’intervista."
+        },
+        "ja": {
+          "title": "Emmett Till — 殺害事件",
+          "summary": "1955年8月28日 · 14歳のエメット・ティルがマネー近郊の親戚宅から連れ去られ、3日後にタラハチー川で遺体が見つかった。無罪評決を受けたロイ・ブライアントとJ・W・ミラムは後に取材で殺害を認めた。"
+        },
+        "ru": {
+          "title": "Emmett Till — Убийство",
+          "summary": "28 августа 1955 г. · 14-летнего Эмметта Тилла похитили из дома родственников близ Мани. Через три дня его тело нашли в реке Таллахатчи. Присяжные оправдали Роя Брайанта и Дж. У. Милама, которые затем признались в убийстве в интервью."
+        },
+        "uk": {
+          "title": "Emmett Till — Вбивство",
+          "summary": "28 серпня 1955 р. · 14-річного Емметта Тілла викрали з дому родичів поблизу Мані. За три дні тіло знайшли в річці Таллахатчі. Присяжні виправдали Роя Браянта та Дж. В. Мілама, які згодом в інтерв’ю зізналися у вбивстві."
+        }
+      },
+      "source": [
+        "U.S. Department of Justice",
+        "https://www.justice.gov/crt/case-document/file/1453101/dl"
+      ],
+      "keywords": [
+        "Emmett Till",
+        "Roy Bryant",
+        "J.W. Milam",
+        "Mose Wright",
+        "Tallahatchie",
+        "Money, Mississippi",
+        "1955-08-28"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "U.S. Department of Justice",
+        "url": "https://www.justice.gov/crt/case-document/file/1453101/dl"
+      },
+      {
+        "label": "National Park Service",
+        "url": "https://www.nps.gov/people/emmett-till.htm"
+      }
+    ]
+  }
+]
