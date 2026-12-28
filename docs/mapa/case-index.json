@@ -1,5 +1,5 @@
 {
-  "count": 2160,
+  "count": 2165,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23747,6 +23747,32 @@
       ]
     },
     {
+      "id": "us-barry-minkow-2014",
+      "place": "us-barry-minkow-2014-city",
+      "country": "US",
+      "years": [
+        2014
+      ],
+      "title": "Darowizna na nieistniejący szpital — Barry Minkow",
+      "source": [
+        "justice.gov",
+        "https://www.justice.gov/usao-sdca/pr/notorious-conman-turned-pastor-barry-minkow-sentenced-five-years-prison-bilking"
+      ]
+    },
+    {
+      "id": "us-bernard-ebbers-2005",
+      "place": "us-bernard-ebbers-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Fałszywe sprawozdania WorldCom — Bernard Ebbers",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/ebbers-sentenced-to-25-years/"
+      ]
+    },
+    {
       "id": "us-birmingham-church-1963",
       "place": "us-birmingham-church-1963-city",
       "country": "US",
@@ -23945,6 +23971,19 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edca/pr/dc-solar-owner-sentenced-30-years-prison-billion-dollar-ponzi-scheme"
+      ]
+    },
+    {
+      "id": "us-dennis-kozlowski-2005",
+      "place": "us-dennis-kozlowski-2005-city",
+      "country": "US",
+      "years": [
+        2005
+      ],
+      "title": "Pieniądze Tyco na prywatne wydatki — Dennis Kozlowski",
+      "source": [
+        "cbsnews.com",
+        "https://www.cbsnews.com/news/tyco-execs-sentenced/"
       ]
     },
     {
@@ -24452,6 +24491,20 @@
       ]
     },
     {
+      "id": "us-john-rigas-2005",
+      "place": "us-john-rigas-2005-city",
+      "country": "US",
+      "years": [
+        2005,
+        2008
+      ],
+      "title": "Ukryte długi Adelphii — John Rigas",
+      "source": [
+        "justice.gov",
+        "https://www.justice.gov/archive/usao/nys/pressreleases/June08/rigasresentencingpr.pdf#page=1"
+      ]
+    },
+    {
       "id": "us-john-slattery-2019",
       "place": "us-john-slattery-2019-city",
       "country": "US",
@@ -24629,6 +24682,19 @@
       "source": [
         "deseret.com",
         "https://www.deseret.com/2008/5/22/20253725/boy-band-mogul-sentenced-to-prison-in-financial-scam/"
+      ]
+    },
+    {
+      "id": "us-marc-dreier-2009",
+      "place": "us-marc-dreier-2009-city",
+      "country": "US",
+      "years": [
+        2009
+      ],
+      "title": "Fałszywe weksle — Marc Dreier",
+      "source": [
+        "justice.gov",
+        "https://www.justice.gov/archive/usao/nys/pressreleases/July09/dreiermarcsentencingpr.pdf#page=1"
       ]
     },
     {

@@ -24621,3 +24621,300 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "us-bernard-ebbers-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork (miejsce wydania wyroku, orientacyjnie)",
+      "en": "New York (sentencing location, approximate)"
+    },
+    "center": [
+      40.715,
+      -74.003
+    ]
+  },
+  "us-dennis-kozlowski-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork (miejsce wydania wyroku, orientacyjnie)",
+      "en": "New York (sentencing location, approximate)"
+    },
+    "center": [
+      40.715,
+      -74.003
+    ]
+  },
+  "us-john-rigas-2005-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork (miejsce wydania wyroku, orientacyjnie)",
+      "en": "New York (sentencing location, approximate)"
+    },
+    "center": [
+      40.715,
+      -74.003
+    ]
+  },
+  "us-barry-minkow-2014-city": {
+    "country": "US",
+    "name": {
+      "pl": "San Diego (miejsce wydania wyroku, orientacyjnie)",
+      "en": "San Diego (sentencing location, approximate)"
+    },
+    "center": [
+      32.72,
+      -117.16
+    ]
+  },
+  "us-marc-dreier-2009-city": {
+    "country": "US",
+    "name": {
+      "pl": "Nowy Jork (miejsce wydania wyroku, orientacyjnie)",
+      "en": "New York (sentencing location, approximate)"
+    },
+    "center": [
+      40.715,
+      -74.003
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "us-bernard-ebbers-2005",
+    "place": "us-bernard-ebbers-2005-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Fałszywe sprawozdania WorldCom — Bernard Ebbers",
+        "summary": "W 2005 r. ława przysięgłych uznała byłego szefa WorldCom za winnego m.in. oszustwa i składania fałszywych raportów. Sąd na Manhattanie wymierzył mu wtedy 25 lat więzienia."
+      },
+      "en": {
+        "title": "False filings at WorldCom — Bernard Ebbers",
+        "summary": "In 2005 a jury convicted the former WorldCom chief of fraud and filing false reports, among other charges. A Manhattan court sentenced him to 25 years in prison that year."
+      },
+      "de": {
+        "title": "Falsche Berichte bei WorldCom — Bernard Ebbers",
+        "summary": "2005 befanden Geschworene den früheren WorldCom-Chef unter anderem des Betrugs und der Vorlage falscher Berichte für schuldig. Ein Gericht in Manhattan verhängte damals 25 Jahre Haft."
+      },
+      "es": {
+        "title": "Informes falsos en WorldCom — Bernard Ebbers",
+        "summary": "En 2005 un jurado declaró culpable al exdirector de WorldCom de fraude y presentación de informes falsos, entre otros delitos. Ese año un tribunal de Manhattan lo condenó a 25 años de prisión."
+      },
+      "it": {
+        "title": "Falsi rendiconti di WorldCom — Bernard Ebbers",
+        "summary": "Nel 2005 una giuria riconobbe l’ex capo di WorldCom colpevole, tra l’altro, di frode e presentazione di rapporti falsi. Quell’anno un tribunale di Manhattan gli inflisse 25 anni di carcere."
+      },
+      "ja": {
+        "title": "ワールドコムの虚偽報告 — Bernard Ebbers",
+        "summary": "2005年、陪審はワールドコムの元経営トップに詐欺や虚偽報告書の提出などで有罪評決を下した。同年、マンハッタンの裁判所は懲役25年を言い渡した。"
+      },
+      "ru": {
+        "title": "Ложная отчётность WorldCom — Bernard Ebbers",
+        "summary": "В 2005 году присяжные признали бывшего главу WorldCom виновным в том числе в мошенничестве и подаче ложных отчётов. Тогда суд на Манхэттене назначил ему 25 лет заключения."
+      },
+      "uk": {
+        "title": "Неправдива звітність WorldCom — Bernard Ebbers",
+        "summary": "У 2005 році присяжні визнали колишнього керівника WorldCom винним, зокрема, у шахрайстві й поданні неправдивих звітів. Тоді суд на Мангеттені призначив йому 25 років ув’язнення."
+      }
+    },
+    "source": [
+      "cbsnews.com",
+      "https://www.cbsnews.com/news/ebbers-sentenced-to-25-years/"
+    ]
+  },
+  {
+    "id": "us-dennis-kozlowski-2005",
+    "place": "us-dennis-kozlowski-2005-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Pieniądze Tyco na prywatne wydatki — Dennis Kozlowski",
+        "summary": "Dennis Kozlowski i Mark Swartz przywłaszczyli pieniądze firmy Tyco. W 2005 r. nowojorski sąd wymierzył każdemu karę od 8 lat i 4 miesięcy do 25 lat więzienia."
+      },
+      "en": {
+        "title": "Tyco funds for personal spending — Dennis Kozlowski",
+        "summary": "Dennis Kozlowski and Mark Swartz stole money from Tyco. In 2005 a New York court sentenced each to between 8 years and 4 months and 25 years in prison."
+      },
+      "de": {
+        "title": "Tyco-Gelder für private Ausgaben — Dennis Kozlowski",
+        "summary": "Dennis Kozlowski und Mark Swartz stahlen Geld von Tyco. 2005 verurteilte ein New Yorker Gericht beide zu jeweils mindestens 8 Jahren und 4 Monaten und höchstens 25 Jahren Haft."
+      },
+      "es": {
+        "title": "Fondos de Tyco para gastos privados — Dennis Kozlowski",
+        "summary": "Dennis Kozlowski y Mark Swartz se apropiaron de dinero de Tyco. En 2005 un tribunal de Nueva York impuso a cada uno una pena de entre 8 años y 4 meses y 25 años de prisión."
+      },
+      "it": {
+        "title": "Fondi Tyco per spese private — Dennis Kozlowski",
+        "summary": "Dennis Kozlowski e Mark Swartz si appropriarono di denaro di Tyco. Nel 2005 un tribunale di New York condannò ciascuno a un minimo di 8 anni e 4 mesi e un massimo di 25 anni di carcere."
+      },
+      "ja": {
+        "title": "タイコの資金を私的に流用 — Dennis Kozlowski",
+        "summary": "デニス・コズロフスキーとマーク・シュワルツはタイコの資金を盗んだ。2005年、ニューヨークの裁判所はそれぞれに最低8年4か月、最高25年の懲役刑を言い渡した。"
+      },
+      "ru": {
+        "title": "Деньги Tyco на личные расходы — Dennis Kozlowski",
+        "summary": "Деннис Козловски и Марк Шварц присвоили деньги Tyco. В 2005 году суд Нью-Йорка приговорил каждого к лишению свободы на срок от 8 лет и 4 месяцев до 25 лет."
+      },
+      "uk": {
+        "title": "Кошти Tyco на особисті витрати — Dennis Kozlowski",
+        "summary": "Денніс Козловскі та Марк Шварц привласнили гроші Tyco. У 2005 році суд Нью-Йорка засудив кожного до позбавлення волі на строк від 8 років і 4 місяців до 25 років."
+      }
+    },
+    "source": [
+      "cbsnews.com",
+      "https://www.cbsnews.com/news/tyco-execs-sentenced/"
+    ]
+  },
+  {
+    "id": "us-john-rigas-2005",
+    "place": "us-john-rigas-2005-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2005,
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Ukryte długi Adelphii — John Rigas",
+        "summary": "John i Timothy Rigas wprowadzali inwestorów w błąd co do zadłużenia Adelphii. Po apelacji w 2008 r. sąd na Manhattanie wymierzył ojcu 12 lat więzienia, a synowi 17."
+      },
+      "en": {
+        "title": "Adelphia’s hidden debt — John Rigas",
+        "summary": "John and Timothy Rigas misled investors about Adelphia’s debt. After an appeal, a Manhattan court resentenced the father to 12 years in prison and his son to 17 in 2008."
+      },
+      "de": {
+        "title": "Verheimlichte Schulden bei Adelphia — John Rigas",
+        "summary": "John und Timothy Rigas täuschten Anleger über die Schulden von Adelphia. Nach einem Berufungsverfahren setzte ein Gericht in Manhattan 2008 die Haftstrafen neu fest. Der Vater erhielt 12 Jahre, der Sohn 17."
+      },
+      "es": {
+        "title": "La deuda oculta de Adelphia — John Rigas",
+        "summary": "John y Timothy Rigas engañaron a los inversores sobre la deuda de Adelphia. Tras un recurso, en 2008 un tribunal de Manhattan fijó nuevas penas de 12 años de prisión para el padre y 17 para el hijo."
+      },
+      "it": {
+        "title": "I debiti nascosti di Adelphia — John Rigas",
+        "summary": "John e Timothy Rigas ingannarono gli investitori sui debiti di Adelphia. Dopo il ricorso, nel 2008 un tribunale di Manhattan rideterminò le pene in 12 anni di carcere per il padre e 17 per il figlio."
+      },
+      "ja": {
+        "title": "アデルフィアの債務隠し — John Rigas",
+        "summary": "ジョン・リガスと息子のティモシーはアデルフィアの負債について投資家を欺いた。控訴を経て2008年、マンハッタンの裁判所は改めて父に懲役12年、息子に17年を言い渡した。"
+      },
+      "ru": {
+        "title": "Скрытые долги Adelphia — John Rigas",
+        "summary": "Джон и Тимоти Ригасы вводили инвесторов в заблуждение о долгах Adelphia. После апелляции суд на Манхэттене в 2008 году заново назначил сроки заключения. Отец получил 12 лет, сын — 17."
+      },
+      "uk": {
+        "title": "Приховані борги Adelphia — John Rigas",
+        "summary": "Джон і Тімоті Рігаси вводили інвесторів в оману щодо боргів Adelphia. Після апеляції суд на Мангеттені у 2008 році заново визначив строки ув’язнення. Батько отримав 12 років, син — 17."
+      }
+    },
+    "source": [
+      "justice.gov",
+      "https://www.justice.gov/archive/usao/nys/pressreleases/June08/rigasresentencingpr.pdf#page=1"
+    ]
+  },
+  {
+    "id": "us-barry-minkow-2014",
+    "place": "us-barry-minkow-2014-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Darowizna na nieistniejący szpital — Barry Minkow",
+        "summary": "Były pastor przyznał, że zatrzymał 75 tys. dolarów od wdowca na nieistniejący szpital. W 2014 r. sąd w San Diego skazał go za oszustwa wobec wiernych na pięć lat więzienia."
+      },
+      "en": {
+        "title": "Donation for a fictitious hospital — Barry Minkow",
+        "summary": "The former pastor admitted keeping a widower’s $75,000 donation for a hospital that did not exist. In 2014 a San Diego court sentenced him to five years in prison for defrauding his congregation."
+      },
+      "de": {
+        "title": "Spende für ein erfundenes Krankenhaus — Barry Minkow",
+        "summary": "Der frühere Pastor gab zu, 75.000 Dollar behalten zu haben, die ein Witwer für ein erfundenes Krankenhaus gespendet hatte. 2014 verurteilte ihn ein Gericht in San Diego wegen Betrugs an seiner Gemeinde zu fünf Jahren Haft."
+      },
+      "es": {
+        "title": "Donación para un hospital inexistente — Barry Minkow",
+        "summary": "El expastor admitió que se quedó con 75.000 dólares donados por un viudo para un hospital inexistente. En 2014 un tribunal de San Diego lo condenó a cinco años de prisión por estafar a sus feligreses."
+      },
+      "it": {
+        "title": "Donazione per un ospedale inesistente — Barry Minkow",
+        "summary": "L’ex pastore ammise di aver trattenuto 75.000 dollari donati da un vedovo per un ospedale inesistente. Nel 2014 un tribunale di San Diego lo condannò a cinque anni di carcere per aver truffato i fedeli."
+      },
+      "ja": {
+        "title": "架空の病院への寄付 — Barry Minkow",
+        "summary": "元牧師は、妻を亡くした男性が架空の病院のために寄付した7万5000ドルを着服したと認めた。2014年、サンディエゴの裁判所は信徒に対する詐欺で懲役5年を言い渡した。"
+      },
+      "ru": {
+        "title": "Пожертвование на несуществующую больницу — Barry Minkow",
+        "summary": "Бывший пастор признал, что присвоил 75 тысяч долларов, которые вдовец пожертвовал на несуществующую больницу. В 2014 году суд в Сан-Диего приговорил его к пяти годам заключения за обман прихожан."
+      },
+      "uk": {
+        "title": "Пожертва на неіснуючу лікарню — Barry Minkow",
+        "summary": "Колишній пастор визнав, що привласнив 75 тисяч доларів, які вдівець пожертвував на неіснуючу лікарню. У 2014 році суд у Сан-Дієго засудив його до п’яти років ув’язнення за обман парафіян."
+      }
+    },
+    "source": [
+      "justice.gov",
+      "https://www.justice.gov/usao-sdca/pr/notorious-conman-turned-pastor-barry-minkow-sentenced-five-years-prison-bilking"
+    ]
+  },
+  {
+    "id": "us-marc-dreier-2009",
+    "place": "us-marc-dreier-2009-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Fałszywe weksle — Marc Dreier",
+        "summary": "Nowojorski prawnik sprzedawał fałszywe weksle, rzekomo wystawione m.in. przez dewelopera. Przyznał się do winy. W 2009 r. sąd federalny na Manhattanie skazał go na 20 lat więzienia."
+      },
+      "en": {
+        "title": "Fake promissory notes — Marc Dreier",
+        "summary": "The New York lawyer sold fake promissory notes supposedly issued by a property developer and others. He pleaded guilty. In 2009 a Manhattan federal court sentenced him to 20 years in prison."
+      },
+      "de": {
+        "title": "Gefälschte Schuldscheine — Marc Dreier",
+        "summary": "Der New Yorker Anwalt verkaufte gefälschte Schuldscheine, die unter anderem von einem Immobilienentwickler stammen sollten. Er bekannte sich schuldig. 2009 verurteilte ihn ein Bundesgericht in Manhattan zu 20 Jahren Haft."
+      },
+      "es": {
+        "title": "Pagarés falsos — Marc Dreier",
+        "summary": "El abogado neoyorquino vendía pagarés falsos supuestamente emitidos por una promotora inmobiliaria, entre otros. Se declaró culpable. En 2009 un tribunal federal de Manhattan lo condenó a 20 años de prisión."
+      },
+      "it": {
+        "title": "Cambiali false — Marc Dreier",
+        "summary": "L’avvocato di New York vendeva cambiali false che attribuiva, tra gli altri, a un operatore immobiliare. Si dichiarò colpevole. Nel 2009 un tribunale federale di Manhattan lo condannò a 20 anni di carcere."
+      },
+      "ja": {
+        "title": "偽の約束手形 — Marc Dreier",
+        "summary": "ニューヨークの弁護士は、不動産開発業者などが発行したと偽って約束手形を売った。罪を認め、2009年にマンハッタンの連邦裁判所で懲役20年を言い渡された。"
+      },
+      "ru": {
+        "title": "Поддельные векселя — Marc Dreier",
+        "summary": "Нью-йоркский адвокат продавал поддельные векселя якобы от имени застройщика и других лиц. Он признал вину. В 2009 году федеральный суд на Манхэттене приговорил его к 20 годам заключения."
+      },
+      "uk": {
+        "title": "Підроблені векселі — Marc Dreier",
+        "summary": "Нью-йоркський адвокат продавав підроблені векселі нібито від імені забудовника та інших осіб. Він визнав провину. У 2009 році федеральний суд на Мангеттені засудив його до 20 років ув’язнення."
+      }
+    },
+    "source": [
+      "justice.gov",
+      "https://www.justice.gov/archive/usao/nys/pressreleases/July09/dreiermarcsentencingpr.pdf#page=1"
+    ]
+  }
+]);
