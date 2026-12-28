@@ -1,5 +1,5 @@
 {
-  "count": 2138,
+  "count": 2143,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -23578,6 +23578,29 @@
       ]
     },
     {
+      "id": "us-birmingham-church-1963",
+      "place": "us-birmingham-church-1963-city",
+      "country": "US",
+      "years": [
+        1963,
+        1977
+      ],
+      "title": "Zamach na kościół baptystów w Birmingham",
+      "keywords": [
+        "16th Street Baptist Church",
+        "Sixteenth Street Baptist Church",
+        "Robert Chambliss",
+        "Thomas Blanton",
+        "Bobby Frank Cherry",
+        "Birmingham, Alabama",
+        "1963-09-15"
+      ],
+      "source": [
+        "National Park Service",
+        "https://www.nps.gov/places/sixteenth-street-baptist-church.htm"
+      ]
+    },
+    {
       "id": "us-boston-marathon-tsarnaev-2013",
       "place": "us-boston-marathon-tsarnaev-2013-city",
       "country": "US",
@@ -23832,6 +23855,28 @@
       "source": [
         "kbia.org",
         "https://www.kbia.org/2012-02-08/bustamante-sentenced-to-life-in-prison"
+      ]
+    },
+    {
+      "id": "us-emmett-till-1955",
+      "place": "us-emmett-till-1955-city",
+      "country": "US",
+      "years": [
+        1955
+      ],
+      "title": "Porwanie i zabójstwo Emmetta Tilla",
+      "keywords": [
+        "Emmett Till",
+        "Roy Bryant",
+        "J.W. Milam",
+        "Mose Wright",
+        "Tallahatchie",
+        "Money, Mississippi",
+        "1955-08-28"
+      ],
+      "source": [
+        "U.S. Department of Justice",
+        "https://www.justice.gov/crt/case-document/file/1453101/dl"
       ]
     },
     {
@@ -24541,6 +24586,28 @@
       ]
     },
     {
+      "id": "us-milk-moscone-1978",
+      "place": "us-milk-moscone-1978-city",
+      "country": "US",
+      "years": [
+        1978
+      ],
+      "title": "Zabójstwo Harveya Milka i George’a Moscone",
+      "keywords": [
+        "Harvey Milk i George Moscone",
+        "Dan White",
+        "Harvey Milk",
+        "George Moscone",
+        "City Hall",
+        "San Francisco",
+        "1978-11-27"
+      ],
+      "source": [
+        "KQED",
+        "https://www.kqed.org/news/11707429/death-at-city-hall-40-years-after-harvey-milk-and-george-moscone"
+      ]
+    },
+    {
       "id": "us-mindy-clevidence-1996",
       "place": "us-mindy-clevidence-city",
       "country": "US",
@@ -24551,6 +24618,28 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/wanted/vicap/homicides-and-sexual-assaults/mindy-clevidence---highland-park-michigan/vicap-alert-2023-11-09_clevidence.pdf"
+      ]
+    },
+    {
+      "id": "us-mlk-memphis-1968",
+      "place": "us-mlk-memphis-1968-city",
+      "country": "US",
+      "years": [
+        1968,
+        1969
+      ],
+      "title": "Zabójstwo Martina Luthera Kinga",
+      "keywords": [
+        "Martin Luther King Jr.",
+        "James Earl Ray",
+        "Lorraine Motel",
+        "MLK",
+        "Memphis",
+        "1968-04-04"
+      ],
+      "source": [
+        "King Institute, Stanford University",
+        "https://kinginstitute.stanford.edu/assassination-martin-luther-king-jr"
       ]
     },
     {
@@ -24892,6 +24981,30 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/history/cases-and-criminals/robert-hanssen"
+      ]
+    },
+    {
+      "id": "us-robert-kennedy-1968",
+      "place": "us-robert-kennedy-1968-city",
+      "country": "US",
+      "years": [
+        1968,
+        1972
+      ],
+      "title": "Zamach na Roberta F. Kennedy’ego",
+      "keywords": [
+        "Robert F. Kennedy",
+        "Robert Francis Kennedy",
+        "Bobby Kennedy",
+        "RFK",
+        "Sirhan Sirhan",
+        "Ambassador Hotel",
+        "Los Angeles",
+        "1968-06-05"
+      ],
+      "source": [
+        "U.S. National Archives",
+        "https://www.archives.gov/files/research/rfk/releases/2025/0418/166-12c-1_section_7-part_6_of_6.pdf"
       ]
     },
     {
