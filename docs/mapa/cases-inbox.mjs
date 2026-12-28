@@ -25214,3 +25214,301 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "hk-cheung-tze-keung-kidnappings-1996-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Hongkong (orientacyjnie)",
+      "en": "Hong Kong (approximate)"
+    },
+    "center": [
+      22.32,
+      114.17
+    ]
+  },
+  "hk-teddy-wang-kidnapping-1990-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Hongkong (orientacyjnie)",
+      "en": "Hong Kong (approximate)"
+    },
+    "center": [
+      22.32,
+      114.17
+    ]
+  },
+  "hk-tsim-sha-tsui-top-one-karaoke-1997-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Tsim Sha Tsui, Hongkong (orientacyjnie)",
+      "en": "Tsim Sha Tsui, Hong Kong (approximate)"
+    },
+    "center": [
+      22.3,
+      114.17
+    ]
+  },
+  "hk-mong-kok-acid-attacks-2008-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Mong Kok, Hongkong (orientacyjnie)",
+      "en": "Mong Kok, Hong Kong (approximate)"
+    },
+    "center": [
+      22.32,
+      114.17
+    ]
+  },
+  "hk-tai-po-abby-choi-2023-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Tai Po, Hongkong (orientacyjnie)",
+      "en": "Tai Po, Hong Kong (approximate)"
+    },
+    "center": [
+      22.45,
+      114.16
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "hk-cheung-tze-keung-kidnappings-1996",
+    "place": "hk-cheung-tze-keung-kidnappings-1996-city",
+    "category": "kidnapping",
+    "status": "resolved",
+    "years": [
+      1996,
+      1997
+    ],
+    "text": {
+      "pl": {
+        "title": "Porwania gangu Cheunga Tze-keunga",
+        "summary": "Gang Cheunga Tze-keunga porwał w 1996 r. Victora Li, syna Li Ka-shinga, a w 1997 r. Waltera Kwoka, przewodniczącego Sun Hung Kai Properties. Rodziny zapłaciły rekordowe okupy, łącznie ponad miliard dolarów hongkońskich, i obaj porwani wrócili. Cheung uciekł do Chin kontynentalnych, gdzie w 1998 r. został skazany i stracony w Kantonie."
+      },
+      "en": {
+        "title": "The Cheung Tze-keung gang kidnappings",
+        "summary": "Cheung Tze-keung's gang kidnapped Victor Li, son of Li Ka-shing, in 1996 and Walter Kwok, chairman of Sun Hung Kai Properties, in 1997. The families paid record ransoms totalling more than a billion Hong Kong dollars, and both men returned. Cheung fled to mainland China, where in 1998 he was convicted and executed in Guangzhou."
+      },
+      "de": {
+        "title": "Die Entführungen der Cheung-Tze-keung-Bande",
+        "summary": "Die Bande von Cheung Tze-keung entführte 1996 Victor Li, den Sohn von Li Ka-shing, und 1997 Walter Kwok, den Vorsitzenden von Sun Hung Kai Properties. Die Familien zahlten Rekordlösegelder von insgesamt über einer Milliarde Hongkong-Dollar, und beide Männer kehrten zurück. Cheung floh nach Festlandchina, wo er 1998 verurteilt und in Guangzhou hingerichtet wurde."
+      },
+      "es": {
+        "title": "Los secuestros de la banda de Cheung Tze-keung",
+        "summary": "La banda de Cheung Tze-keung secuestró en 1996 a Victor Li, hijo de Li Ka-shing, y en 1997 a Walter Kwok, presidente de Sun Hung Kai Properties. Las familias pagaron rescates récord que sumaron más de mil millones de dólares de Hong Kong y ambos regresaron. Cheung huyó a la China continental, donde en 1998 fue condenado y ejecutado en Cantón."
+      },
+      "it": {
+        "title": "I sequestri della banda di Cheung Tze-keung",
+        "summary": "La banda di Cheung Tze-keung rapì nel 1996 Victor Li, figlio di Li Ka-shing, e nel 1997 Walter Kwok, presidente di Sun Hung Kai Properties. Le famiglie pagarono riscatti record per oltre un miliardo di dollari di Hong Kong ed entrambi tornarono. Cheung fuggì nella Cina continentale, dove nel 1998 fu condannato e giustiziato a Canton."
+      },
+      "ja": {
+        "title": "張子強一味による誘拐事件",
+        "summary": "張子強の一味は1996年に李嘉誠の息子・李澤鉅を、1997年に新鴻基地産会長の郭炳湘を誘拐した。家族は合計10億香港ドルを超える記録的な身代金を支払い、2人とも戻った。張は中国本土へ逃れたが、1998年に広州で有罪判決を受け処刑された。"
+      },
+      "ru": {
+        "title": "Похищения банды Чэун Цзыкэуна",
+        "summary": "Банда Чэун Цзыкэуна похитила в 1996 году Виктора Ли, сына Ли Кашина, а в 1997 году — Уолтера Квока, председателя Sun Hung Kai Properties. Семьи заплатили рекордные выкупы на сумму более миллиарда гонконгских долларов, и оба вернулись. Чэун бежал в материковый Китай, где в 1998 году был осуждён и казнён в Гуанчжоу."
+      },
+      "uk": {
+        "title": "Викрадення банди Чхен Цзикеуна",
+        "summary": "Банда Чхен Цзикеуна викрала 1996 року Віктора Лі, сина Лі Кашина, а 1997 року — Волтера Квока, голову Sun Hung Kai Properties. Родини заплатили рекордні викупи на суму понад мільярд гонконзьких доларів, і обидва повернулися. Чхен утік до материкового Китаю, де 1998 року був засуджений і страчений у Гуанчжоу."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Cheung_Tze-keung"
+    ]
+  },
+  {
+    "id": "hk-teddy-wang-kidnapping-1990",
+    "place": "hk-teddy-wang-kidnapping-1990-city",
+    "category": "kidnapping",
+    "status": "unresolved",
+    "years": [
+      1990
+    ],
+    "text": {
+      "pl": {
+        "title": "Porwanie Teddy'ego Wanga",
+        "summary": "Teddy Wang, założyciel Chinachem Group, został porwany 10 kwietnia 1990 r. po wyjściu z Jockey Clubu w Hongkongu. Część okupu zapłacono, lecz Wang nigdy nie wrócił, a jego ciała nie znaleziono. W 1999 r. sąd zezwolił na uznanie go za zmarłego. Sprawa porwania pozostała nierozwiązana i nie zapadł potwierdzony wyrok skazujący sprawców."
+      },
+      "en": {
+        "title": "The kidnapping of Teddy Wang",
+        "summary": "Teddy Wang, founder of the Chinachem Group, was kidnapped on 10 April 1990 after leaving the Jockey Club in Hong Kong. Part of the ransom was paid, but Wang never returned and his body was never found. In 1999, a court allowed him to be declared dead. The kidnapping remained unsolved, with no confirmed conviction of the perpetrators."
+      },
+      "de": {
+        "title": "Die Entführung von Teddy Wang",
+        "summary": "Teddy Wang, Gründer der Chinachem Group, wurde am 10. April 1990 nach dem Verlassen des Jockey Clubs in Hongkong entführt. Ein Teil des Lösegelds wurde gezahlt, doch Wang kehrte nie zurück, und seine Leiche wurde nie gefunden. 1999 erlaubte ein Gericht, ihn für tot zu erklären. Die Entführung blieb ungelöst, ohne bestätigte Verurteilung der Täter."
+      },
+      "es": {
+        "title": "El secuestro de Teddy Wang",
+        "summary": "Teddy Wang, fundador del grupo Chinachem, fue secuestrado el 10 de abril de 1990 al salir del Jockey Club de Hong Kong. Se pagó parte del rescate, pero Wang nunca regresó y su cuerpo nunca apareció. En 1999, un tribunal permitió declararlo fallecido. El secuestro quedó sin resolver, sin condena confirmada de los autores."
+      },
+      "it": {
+        "title": "Il sequestro di Teddy Wang",
+        "summary": "Teddy Wang, fondatore del gruppo Chinachem, fu rapito il 10 aprile 1990 dopo aver lasciato il Jockey Club di Hong Kong. Parte del riscatto fu pagata, ma Wang non tornò mai e il suo corpo non fu mai trovato. Nel 1999 un tribunale permise di dichiararlo morto. Il sequestro rimase irrisolto, senza condanne confermate dei responsabili."
+      },
+      "ja": {
+        "title": "王徳輝誘拐事件",
+        "summary": "華懋集団の創業者・王徳輝は1990年4月10日、香港のジョッキークラブを出た後に誘拐された。身代金の一部は支払われたが、王は戻らず遺体も見つからなかった。1999年、裁判所は死亡宣告を認めた。誘拐事件は未解決のままで、犯人の有罪判決も確認されていない。"
+      },
+      "ru": {
+        "title": "Похищение Тедди Вана",
+        "summary": "Тедди Ван, основатель Chinachem Group, был похищен 10 апреля 1990 года после выхода из Жокей-клуба в Гонконге. Часть выкупа заплатили, но Ван так и не вернулся, а его тело не нашли. В 1999 году суд разрешил признать его умершим. Похищение осталось нераскрытым, подтверждённых приговоров преступникам не было."
+      },
+      "uk": {
+        "title": "Викрадення Тедді Вана",
+        "summary": "Тедді Ван, засновник Chinachem Group, був викрадений 10 квітня 1990 року після виходу з Жокей-клубу в Гонконзі. Частину викупу заплатили, але Ван так і не повернувся, а його тіло не знайшли. У 1999 році суд дозволив визнати його померлим. Викрадення лишилося нерозкритим, підтверджених вироків злочинцям не було."
+      }
+    },
+    "source": [
+      "legalref.judiciary.hk",
+      "https://legalref.judiciary.hk/doc/judg/html/vetted/other/en/2004/FACV000012_2004_files/FACV000012_2004ES.htm"
+    ]
+  },
+  {
+    "id": "hk-tsim-sha-tsui-top-one-karaoke-1997",
+    "place": "hk-tsim-sha-tsui-top-one-karaoke-1997-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      1997
+    ],
+    "text": {
+      "pl": {
+        "title": "Pożar karaoke Top One",
+        "summary": "25 stycznia 1997 r. nad ranem do lokalu Top One Karaoke w Tsim Sha Tsui rzucono bomby benzynowe. Pożar zabił 17 osób. Kilku sprawców skazano za morderstwo na dożywocie, a domniemanego organizatora zatrzymano po latach na kontynencie. W 2024 r. kolejnego podejrzanego przekazano Hongkongowi, a jeden poszukiwany nadal unikał zatrzymania, więc sprawa pozostała otwarta."
+      },
+      "en": {
+        "title": "The Top One karaoke fire",
+        "summary": "In the early hours of 25 January 1997, petrol bombs were thrown into the Top One Karaoke venue in Tsim Sha Tsui. The fire killed 17 people. Several perpetrators were sentenced to life for murder, and the alleged organiser was detained years later on the mainland. In 2024, another suspect was returned to Hong Kong while one fugitive remained at large, leaving the case open."
+      },
+      "de": {
+        "title": "Der Brand im Karaoke Top One",
+        "summary": "In den frühen Morgenstunden des 25. Januar 1997 wurden Brandbomben in das Karaoke-Lokal Top One in Tsim Sha Tsui geworfen. Das Feuer tötete 17 Menschen. Mehrere Täter erhielten lebenslange Haft wegen Mordes, und der mutmaßliche Organisator wurde Jahre später auf dem Festland festgenommen. 2024 wurde ein weiterer Verdächtiger nach Hongkong überstellt, während ein Flüchtiger weiter gesucht wurde; der Fall blieb offen."
+      },
+      "es": {
+        "title": "El incendio del karaoke Top One",
+        "summary": "En la madrugada del 25 de enero de 1997 se lanzaron bombas incendiarias contra el karaoke Top One de Tsim Sha Tsui. El incendio mató a 17 personas. Varios autores recibieron cadena perpetua por asesinato y el presunto organizador fue detenido años después en el continente. En 2024, otro sospechoso fue devuelto a Hong Kong y un fugitivo seguía buscado, por lo que el caso continuó abierto."
+      },
+      "it": {
+        "title": "L'incendio del karaoke Top One",
+        "summary": "Nelle prime ore del 25 gennaio 1997 furono lanciate bombe incendiarie nel karaoke Top One di Tsim Sha Tsui. L'incendio uccise 17 persone. Diversi autori ricevettero l'ergastolo per omicidio e il presunto organizzatore fu arrestato anni dopo nella Cina continentale. Nel 2024 un altro sospettato fu rimandato a Hong Kong mentre un latitante restava ricercato, e il caso rimase aperto."
+      },
+      "ja": {
+        "title": "尖沙咀カラオケ放火事件",
+        "summary": "1997年1月25日未明、尖沙咀のカラオケ店「Top One」に火炎瓶が投げ込まれ、火災で17人が死亡した。複数の犯人は殺人罪で終身刑となり、首謀者とされる男は数年後に本土で拘束された。2024年には別の容疑者が香港へ送還された一方、逃亡者1人の行方はなお不明で、事件は未終結である。"
+      },
+      "ru": {
+        "title": "Пожар в караоке Top One",
+        "summary": "Ранним утром 25 января 1997 года в караоке Top One в Цимшацзуе бросили зажигательные бомбы. Пожар унёс жизни 17 человек. Несколько преступников получили пожизненные сроки за убийство, а предполагаемого организатора задержали спустя годы на материке. В 2024 году ещё одного подозреваемого вернули в Гонконг, а один беглец оставался в розыске, поэтому дело не закрыто."
+      },
+      "uk": {
+        "title": "Пожежа в караоке Top One",
+        "summary": "Рано-вранці 25 січня 1997 року в караоке Top One у Цімшацзуї кинули запальні бомби. Пожежа забрала життя 17 людей. Кілька злочинців отримали довічні строки за вбивство, а ймовірного організатора затримали за кілька років на материку. У 2024 році ще одного підозрюваного повернули до Гонконгу, а один утікач лишався в розшуку, тож справу не закрито."
+      }
+    },
+    "source": [
+      "police.gov.hk",
+      "https://www.police.gov.hk/offbeat/741/eng/f02.htm"
+    ]
+  },
+  {
+    "id": "hk-mong-kok-acid-attacks-2008",
+    "place": "hk-mong-kok-acid-attacks-2008-city",
+    "category": "series",
+    "status": "unresolved",
+    "years": [
+      2008,
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Ataki kwasem w Mong Kok",
+        "summary": "Od grudnia 2008 do czerwca 2009 r. nieznany sprawca trzykrotnie zrzucał butelki z żrącą cieczą na przechodniów w Mong Kok, głównie przy Sai Yeung Choi Street South. Rannych zostało łącznie 100 osób. Policja wyznaczyła wysoką nagrodę za informacje, lecz nikogo nie aresztowano, a seria ataków pozostała nierozwiązana mimo wieloletniego śledztwa i licznych apeli do świadków."
+      },
+      "en": {
+        "title": "The Mong Kok acid attacks",
+        "summary": "Between December 2008 and June 2009, an unknown attacker three times dropped bottles of corrosive liquid onto pedestrians in Mong Kok, mainly around Sai Yeung Choi Street South. A total of 100 people were injured. Police offered a large reward for information, but no one was arrested and the series of attacks remained unsolved despite a long investigation and repeated appeals to witnesses."
+      },
+      "de": {
+        "title": "Die Säureangriffe in Mong Kok",
+        "summary": "Zwischen Dezember 2008 und Juni 2009 warf ein unbekannter Täter dreimal Flaschen mit ätzender Flüssigkeit auf Passanten in Mong Kok, vor allem an der Sai Yeung Choi Street South. Insgesamt wurden 100 Menschen verletzt. Die Polizei setzte eine hohe Belohnung aus, doch niemand wurde festgenommen, und die Angriffsserie blieb trotz langer Ermittlungen und wiederholter Zeugenaufrufe ungelöst."
+      },
+      "es": {
+        "title": "Los ataques con ácido de Mong Kok",
+        "summary": "Entre diciembre de 2008 y junio de 2009, un atacante desconocido arrojó tres veces botellas con líquido corrosivo sobre peatones en Mong Kok, sobre todo en Sai Yeung Choi Street South. En total resultaron heridas 100 personas. La policía ofreció una alta recompensa, pero no hubo detenidos y la serie de ataques quedó sin resolver pese a una larga investigación y repetidos llamamientos a testigos."
+      },
+      "it": {
+        "title": "Gli attacchi con acido a Mong Kok",
+        "summary": "Tra dicembre 2008 e giugno 2009, un aggressore sconosciuto gettò tre volte bottiglie di liquido corrosivo sui pedoni a Mong Kok, soprattutto in Sai Yeung Choi Street South. In totale 100 persone rimasero ferite. La polizia offrì una forte ricompensa, ma nessuno fu arrestato e la serie di attacchi rimase irrisolta nonostante una lunga indagine e ripetuti appelli ai testimoni."
+      },
+      "ja": {
+        "title": "旺角の腐食性液体襲撃事件",
+        "summary": "2008年12月から2009年6月にかけて、身元不明の犯人が旺角、主に西洋菜南街で通行人に腐食性液体の瓶を3回投げ落とし、計100人が負傷した。警察は高額の懸賞金を提示したが逮捕者はおらず、長期の捜査と目撃者への呼びかけにもかかわらず事件は未解決のままである。"
+      },
+      "ru": {
+        "title": "Кислотные атаки в Монгкоке",
+        "summary": "С декабря 2008 по июнь 2009 года неизвестный преступник трижды сбрасывал бутылки с едкой жидкостью на прохожих в Монгкоке, главным образом у Сайёнчой-стрит-Саут. Всего пострадали 100 человек. Полиция назначила крупное вознаграждение, но никого не арестовали, и серия атак осталась нераскрытой, несмотря на долгое расследование и неоднократные обращения к свидетелям."
+      },
+      "uk": {
+        "title": "Кислотні атаки в Монгкоці",
+        "summary": "З грудня 2008 до червня 2009 року невідомий злочинець тричі скидав пляшки з їдкою рідиною на перехожих у Монгкоці, переважно біля Сайєнчой-стріт-Саут. Загалом постраждали 100 людей. Поліція призначила велику винагороду, але нікого не заарештували, і серія атак лишилася нерозкритою попри тривале розслідування та неодноразові звернення до свідків."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Hong_Kong_acid_attacks"
+    ]
+  },
+  {
+    "id": "hk-tai-po-abby-choi-2023",
+    "place": "hk-tai-po-abby-choi-2023-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Abby Choi",
+        "summary": "Modelka Abby Choi zaginęła 21 lutego 2023 r., a trzy dni później policja znalazła jej szczątki w domu we wsi Lung Mei w Tai Po. Oskarżono byłego męża Alex Kwonga, jego ojca Kwonga Kau i brata Anthony'ego Kwonga. 4 grudnia 2026 r. ława przysięgłych uznała wszystkich trzech winnymi morderstwa, a sąd skazał ich na dożywocie."
+      },
+      "en": {
+        "title": "The murder of Abby Choi",
+        "summary": "Model Abby Choi disappeared on 21 February 2023, and three days later police found her remains in a house in Lung Mei village, Tai Po. Her ex-husband Alex Kwong, his father Kwong Kau and his brother Anthony Kwong were charged. On 4 December 2026, a jury found all three guilty of murder and the court sentenced them to life imprisonment."
+      },
+      "de": {
+        "title": "Der Mord an Abby Choi",
+        "summary": "Das Model Abby Choi verschwand am 21. Februar 2023; drei Tage später fand die Polizei ihre Überreste in einem Haus im Dorf Lung Mei in Tai Po. Angeklagt wurden ihr Ex-Mann Alex Kwong, dessen Vater Kwong Kau und dessen Bruder Anthony Kwong. Am 4. Dezember 2026 sprach eine Jury alle drei des Mordes schuldig, und das Gericht verurteilte sie zu lebenslanger Haft."
+      },
+      "es": {
+        "title": "El asesinato de Abby Choi",
+        "summary": "La modelo Abby Choi desapareció el 21 de febrero de 2023 y tres días después la policía halló sus restos en una casa de la aldea de Lung Mei, en Tai Po. Fueron acusados su exmarido Alex Kwong, su padre Kwong Kau y su hermano Anthony Kwong. El 4 de diciembre de 2026, un jurado declaró a los tres culpables de asesinato y el tribunal los condenó a cadena perpetua."
+      },
+      "it": {
+        "title": "L'omicidio di Abby Choi",
+        "summary": "La modella Abby Choi scomparve il 21 febbraio 2023 e tre giorni dopo la polizia trovò i suoi resti in una casa del villaggio di Lung Mei, a Tai Po. Furono accusati l'ex marito Alex Kwong, suo padre Kwong Kau e suo fratello Anthony Kwong. Il 4 dicembre 2026 una giuria dichiarò tutti e tre colpevoli di omicidio e il tribunale li condannò all'ergastolo."
+      },
+      "ja": {
+        "title": "蔡天鳳殺害事件",
+        "summary": "モデルでインフルエンサーの蔡天鳳は2023年2月21日に行方不明となり、3日後に警察が大埔・龍尾村の家屋で彼女の遺体の一部を発見した。元夫の鄺港智、その父の鄺球、兄の鄺港傑が起訴された。2026年12月4日、陪審は3人全員に殺人罪で有罪を言い渡し、裁判所は終身刑を科した。"
+      },
+      "ru": {
+        "title": "Убийство Эбби Чой",
+        "summary": "Модель Эбби Чой пропала 21 февраля 2023 года, а три дня спустя полиция нашла её останки в доме в деревне Лунмэй в Тайпо. Обвинения предъявили её бывшему мужу Алексу Квону, его отцу Квону Кау и брату Энтони Квону. 4 декабря 2026 года присяжные признали всех троих виновными в убийстве, и суд приговорил их к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Вбивство Еббі Чой",
+        "summary": "Модель Еббі Чой зникла 21 лютого 2023 року, а за три дні поліція знайшла її останки в будинку в селі Лунмей у Тайпо. Звинувачення висунули її колишньому чоловікові Алексу Квону, його батькові Квону Кау та братові Ентоні Квону. 4 грудня 2026 року присяжні визнали всіх трьох винними у вбивстві, і суд засудив їх до довічного ув'язнення."
+      }
+    },
+    "source": [
+      "reflector.com",
+      "https://www.reflector.com/news/national/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of/article_e3a3c89d-fa45-57a4-b6e2-7a766887874d.html"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 2170,
+  "count": 2175,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -8980,6 +8980,20 @@
       ]
     },
     {
+      "id": "hk-cheung-tze-keung-kidnappings-1996",
+      "place": "hk-cheung-tze-keung-kidnappings-1996-city",
+      "country": "HK",
+      "years": [
+        1996,
+        1997
+      ],
+      "title": "Porwania gangu Cheunga Tze-keunga",
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Cheung_Tze-keung"
+      ]
+    },
+    {
       "id": "hk-dhaka-rhino-horns-2025",
       "place": "hk-dhaka-rhino-horns-2025-city",
       "country": "HK",
@@ -9007,6 +9021,20 @@
       ]
     },
     {
+      "id": "hk-mong-kok-acid-attacks-2008",
+      "place": "hk-mong-kok-acid-attacks-2008-city",
+      "country": "HK",
+      "years": [
+        2008,
+        2009
+      ],
+      "title": "Ataki kwasem w Mong Kok",
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Hong_Kong_acid_attacks"
+      ]
+    },
+    {
       "id": "hk-tai-kok-tsui-henry-chau-2013",
       "place": "hk-tai-kok-tsui-henry-chau-2013-city",
       "country": "HK",
@@ -9020,6 +9048,19 @@
       ]
     },
     {
+      "id": "hk-tai-po-abby-choi-2023",
+      "place": "hk-tai-po-abby-choi-2023-city",
+      "country": "HK",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo Abby Choi",
+      "source": [
+        "reflector.com",
+        "https://www.reflector.com/news/national/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of/article_e3a3c89d-fa45-57a4-b6e2-7a766887874d.html"
+      ]
+    },
+    {
       "id": "hk-tai-tam-nancy-kissel-2003",
       "place": "hk-tai-tam-nancy-kissel-2003-city",
       "country": "HK",
@@ -9030,6 +9071,19 @@
       "source": [
         "legalref.judiciary.hk",
         "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=90467&AH=&QS=&FN=&currpage=&loc="
+      ]
+    },
+    {
+      "id": "hk-teddy-wang-kidnapping-1990",
+      "place": "hk-teddy-wang-kidnapping-1990-city",
+      "country": "HK",
+      "years": [
+        1990
+      ],
+      "title": "Porwanie Teddy'ego Wanga",
+      "source": [
+        "legalref.judiciary.hk",
+        "https://legalref.judiciary.hk/doc/judg/html/vetted/other/en/2004/FACV000012_2004_files/FACV000012_2004ES.htm"
       ]
     },
     {
@@ -9056,6 +9110,19 @@
       "source": [
         "en.wikipedia.org",
         "https://en.wikipedia.org/wiki/Hello_Kitty_murder_case"
+      ]
+    },
+    {
+      "id": "hk-tsim-sha-tsui-top-one-karaoke-1997",
+      "place": "hk-tsim-sha-tsui-top-one-karaoke-1997-city",
+      "country": "HK",
+      "years": [
+        1997
+      ],
+      "title": "Pożar karaoke Top One",
+      "source": [
+        "police.gov.hk",
+        "https://www.police.gov.hk/offbeat/741/eng/f02.htm"
       ]
     },
     {
