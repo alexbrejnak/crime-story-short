@@ -24918,3 +24918,299 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "hk-tsim-sha-tsui-hello-kitty-1999-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Tsim Sha Tsui, Hongkong (orientacyjnie)",
+      "en": "Tsim Sha Tsui, Hong Kong (approximate)"
+    },
+    "center": [
+      22.3,
+      114.17
+    ]
+  },
+  "hk-braemar-hill-murders-1985-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Braemar Hill, Hongkong (orientacyjnie)",
+      "en": "Braemar Hill, Hong Kong (approximate)"
+    },
+    "center": [
+      22.29,
+      114.2
+    ]
+  },
+  "hk-tai-tam-nancy-kissel-2003-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Tai Tam, Hongkong (orientacyjnie)",
+      "en": "Tai Tam, Hong Kong (approximate)"
+    },
+    "center": [
+      22.26,
+      114.2
+    ]
+  },
+  "hk-tai-kok-tsui-henry-chau-2013-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Tai Kok Tsui, Hongkong (orientacyjnie)",
+      "en": "Tai Kok Tsui, Hong Kong (approximate)"
+    },
+    "center": [
+      22.32,
+      114.16
+    ]
+  },
+  "hk-tony-chan-nina-wang-2006-city": {
+    "country": "HK",
+    "name": {
+      "pl": "Hongkong (orientacyjnie)",
+      "en": "Hong Kong (approximate)"
+    },
+    "center": [
+      22.32,
+      114.17
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "hk-tsim-sha-tsui-hello-kitty-1999",
+    "place": "hk-tsim-sha-tsui-hello-kitty-1999-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1999
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa Hello Kitty w Tsim Sha Tsui",
+        "summary": "W marcu 1999 r. 23-letnia Fan Man-yee została porwana i przez około miesiąc więziona w mieszkaniu w Tsim Sha Tsui, gdzie zmarła w połowie kwietnia. Jej czaszkę znaleziono później ukrytą w pluszowej zabawce Hello Kitty. Chan Man-lok i Leung Wai-lun dostali dożywocie za nieumyślne spowodowanie śmierci, a Leung Shing-cho po ponownym procesie 18 lat więzienia."
+      },
+      "en": {
+        "title": "The Hello Kitty case in Tsim Sha Tsui",
+        "summary": "In March 1999, 23-year-old Fan Man-yee was abducted and held for about a month in a flat in Tsim Sha Tsui, where she died in mid-April. Her skull was later found hidden inside a Hello Kitty plush toy. Chan Man-lok and Leung Wai-lun received life sentences for manslaughter, and Leung Shing-cho received 18 years after a retrial."
+      },
+      "de": {
+        "title": "Der Hello-Kitty-Fall in Tsim Sha Tsui",
+        "summary": "Im März 1999 wurde die 23-jährige Fan Man-yee entführt und etwa einen Monat in einer Wohnung in Tsim Sha Tsui festgehalten, wo sie Mitte April starb. Ihr Schädel wurde später in einem Hello-Kitty-Plüschtier versteckt gefunden. Chan Man-lok und Leung Wai-lun erhielten lebenslange Haft wegen Totschlags, Leung Shing-cho nach einem neuen Prozess 18 Jahre."
+      },
+      "es": {
+        "title": "El caso Hello Kitty en Tsim Sha Tsui",
+        "summary": "En marzo de 1999, Fan Man-yee, de 23 años, fue secuestrada y retenida durante cerca de un mes en un piso de Tsim Sha Tsui, donde murió a mediados de abril. Su cráneo apareció después oculto en un peluche de Hello Kitty. Chan Man-lok y Leung Wai-lun recibieron cadena perpetua por homicidio involuntario y Leung Shing-cho, 18 años tras un nuevo juicio."
+      },
+      "it": {
+        "title": "Il caso Hello Kitty a Tsim Sha Tsui",
+        "summary": "Nel marzo 1999 Fan Man-yee, 23 anni, fu rapita e tenuta per circa un mese in un appartamento di Tsim Sha Tsui, dove morì a metà aprile. Il suo cranio fu poi trovato nascosto in un peluche di Hello Kitty. Chan Man-lok e Leung Wai-lun ricevettero l'ergastolo per omicidio preterintenzionale e Leung Shing-cho 18 anni dopo un nuovo processo."
+      },
+      "ja": {
+        "title": "尖沙咀のハローキティ事件",
+        "summary": "1999年3月、23歳の樊敏儀は誘拐され、尖沙咀の住居に約1か月監禁された末、4月中旬に死亡した。彼女の頭蓋骨は後にハローキティのぬいぐるみの中から発見された。陳文樂と梁偉倫は故殺罪で終身刑、梁勝祖は再審の末に懲役18年の判決を受けた。"
+      },
+      "ru": {
+        "title": "Дело Hello Kitty в Цимшацзуе",
+        "summary": "В марте 1999 года 23-летнюю Фань Маньи похитили и около месяца удерживали в квартире в Цимшацзуе, где она умерла в середине апреля. Позже её череп нашли спрятанным в плюшевой игрушке Hello Kitty. Чань Маньлок и Лён Вайлунь получили пожизненные сроки за непредумышленное убийство, а Лён Синчо после повторного процесса — 18 лет тюрьмы."
+      },
+      "uk": {
+        "title": "Справа Hello Kitty у Цімшацзуї",
+        "summary": "У березні 1999 року 23-річну Фань Ман'ї викрали й близько місяця утримували в квартирі в Цімшацзуї, де вона померла в середині квітня. Пізніше її череп знайшли захованим у плюшевій іграшці Hello Kitty. Чань Маньлок і Льон Вайлунь отримали довічне ув'язнення за ненавмисне вбивство, а Льон Сінчо після повторного процесу — 18 років."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Hello_Kitty_murder_case"
+    ]
+  },
+  {
+    "id": "hk-braemar-hill-murders-1985",
+    "place": "hk-braemar-hill-murders-1985-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1985
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwa na Braemar Hill",
+        "summary": "20 kwietnia 1985 r. na wzgórzu Braemar Hill zamordowano uczniów Island School: 17-letniego Kennetha McBride'a i 18-letnią Nicolę Myers. Pięciu młodych sprawców ujęto, a przywódca grupy Pang Shun-yee i dwaj dorośli wspólnicy zostali skazani na karę śmierci, zamienioną w 1993 r. na dożywocie. Nieletni sprawcy odbyli wieloletnie kary i wyszli na wolność."
+      },
+      "en": {
+        "title": "The Braemar Hill murders",
+        "summary": "On 20 April 1985, Island School students Kenneth McBride, 17, and Nicola Myers, 18, were murdered on Braemar Hill. Five young offenders were caught; the gang leader Pang Shun-yee and two adult accomplices were sentenced to death, commuted to life imprisonment in 1993. The juvenile offenders served long sentences and were eventually released."
+      },
+      "de": {
+        "title": "Die Morde am Braemar Hill",
+        "summary": "Am 20. April 1985 wurden die Island-School-Schüler Kenneth McBride, 17, und Nicola Myers, 18, am Braemar Hill ermordet. Fünf junge Täter wurden gefasst; der Anführer Pang Shun-yee und zwei erwachsene Mittäter erhielten die Todesstrafe, die 1993 in lebenslange Haft umgewandelt wurde. Die minderjährigen Täter verbüßten lange Strafen und kamen schließlich frei."
+      },
+      "es": {
+        "title": "Los asesinatos de Braemar Hill",
+        "summary": "El 20 de abril de 1985, los alumnos de la Island School Kenneth McBride, de 17 años, y Nicola Myers, de 18, fueron asesinados en Braemar Hill. Cinco jóvenes autores fueron detenidos; el cabecilla Pang Shun-yee y dos cómplices adultos fueron condenados a muerte, pena conmutada por cadena perpetua en 1993. Los menores cumplieron largas condenas y salieron en libertad."
+      },
+      "it": {
+        "title": "Gli omicidi di Braemar Hill",
+        "summary": "Il 20 aprile 1985 gli studenti della Island School Kenneth McBride, 17 anni, e Nicola Myers, 18, furono uccisi a Braemar Hill. Cinque giovani autori furono arrestati; il capo Pang Shun-yee e due complici adulti furono condannati a morte, pena commutata in ergastolo nel 1993. I minorenni scontarono lunghe pene e furono infine rilasciati."
+      },
+      "ja": {
+        "title": "宝馬山殺人事件",
+        "summary": "1985年4月20日、アイランド・スクールの生徒ケネス・マクブライド（17）とニコラ・マイヤーズ（18）が宝馬山で殺害された。若い犯人5人が逮捕され、主犯の彭順義と成人2名には死刑が言い渡されたが、1993年に終身刑へ減刑された。未成年の犯人は長年の刑期を終えて釈放された。"
+      },
+      "ru": {
+        "title": "Убийства на Бремар-Хилл",
+        "summary": "20 апреля 1985 года на холме Бремар-Хилл были убиты ученики Island School: 17-летний Кеннет Макбрайд и 18-летняя Никола Майерс. Пятерых молодых преступников задержали; главарь Пань Шуньи и двое взрослых сообщников получили смертные приговоры, заменённые в 1993 году пожизненным заключением. Несовершеннолетние отбыли долгие сроки и вышли на свободу."
+      },
+      "uk": {
+        "title": "Вбивства на Бремар-Гілл",
+        "summary": "20 квітня 1985 року на пагорбі Бремар-Гілл убили учнів Island School: 17-річного Кеннета Макбрайда і 18-річну Ніколу Маєрс. П'ятьох молодих злочинців затримали; ватажок Пань Шуньї та двоє дорослих спільників отримали смертні вироки, замінені 1993 року довічним ув'язненням. Неповнолітні відбули тривалі строки й вийшли на волю."
+      }
+    },
+    "source": [
+      "legalref.judiciary.hk",
+      "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=52128&AH=&QS=&FN=&currpage=&loc="
+    ]
+  },
+  {
+    "id": "hk-tai-tam-nancy-kissel-2003",
+    "place": "hk-tai-tam-nancy-kissel-2003-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2003
+    ],
+    "text": {
+      "pl": {
+        "title": "Koktajl mleczny Nancy Kissel",
+        "summary": "2 listopada 2003 r. w kompleksie Parkview w Tai Tam Nancy Kissel podała mężowi Robertowi, bankierowi Merrill Lynch, koktajl mleczny ze środkami uspokajającymi, a następnie zabiła go ciężką ozdobą. Ciało znaleziono kilka dni później w schowku. Po uchyleniu pierwszego wyroku ława przysięgłych w ponownym procesie w 2011 r. znów uznała ją winną morderstwa; dostała dożywocie."
+      },
+      "en": {
+        "title": "Nancy Kissel's milkshake murder",
+        "summary": "On 2 November 2003, at the Parkview complex in Tai Tam, Nancy Kissel gave her husband Robert, a Merrill Lynch banker, a milkshake laced with sedatives and then killed him with a heavy ornament. His body was found days later in a storeroom. After the first conviction was quashed, a jury at her 2011 retrial again found her guilty of murder; she received a life sentence."
+      },
+      "de": {
+        "title": "Nancy Kissels Milchshake-Mord",
+        "summary": "Am 2. November 2003 gab Nancy Kissel im Parkview-Komplex in Tai Tam ihrem Mann Robert, einem Banker bei Merrill Lynch, einen mit Beruhigungsmitteln versetzten Milchshake und tötete ihn dann mit einem schweren Ziergegenstand. Die Leiche wurde Tage später in einem Abstellraum gefunden. Nach Aufhebung des ersten Urteils sprach eine Jury sie 2011 erneut des Mordes schuldig; sie erhielt lebenslange Haft."
+      },
+      "es": {
+        "title": "El asesinato del batido de Nancy Kissel",
+        "summary": "El 2 de noviembre de 2003, en el complejo Parkview de Tai Tam, Nancy Kissel dio a su marido Robert, banquero de Merrill Lynch, un batido con sedantes y luego lo mató con un adorno pesado. El cuerpo apareció días después en un trastero. Tras anularse la primera condena, un jurado la declaró de nuevo culpable de asesinato en 2011; recibió cadena perpetua."
+      },
+      "it": {
+        "title": "L'omicidio del frullato di Nancy Kissel",
+        "summary": "Il 2 novembre 2003, nel complesso Parkview a Tai Tam, Nancy Kissel diede al marito Robert, banchiere di Merrill Lynch, un frullato con sedativi e poi lo uccise con un pesante ornamento. Il corpo fu trovato giorni dopo in un ripostiglio. Dopo l'annullamento della prima condanna, una giuria nel nuovo processo del 2011 la dichiarò di nuovo colpevole di omicidio; ricevette l'ergastolo."
+      },
+      "ja": {
+        "title": "ナンシー・キッセルのミルクシェイク殺人",
+        "summary": "2003年11月2日、大潭のパークビューでナンシー・キッセルはメリルリンチの銀行員である夫ロバートに鎮静剤入りのミルクシェイクを飲ませ、重い置物で殺害した。遺体は数日後に物置で発見された。最初の有罪判決が破棄された後、2011年の再審でも陪審は殺人罪で有罪とし、終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "«Молочный коктейль» Нэнси Киссел",
+        "summary": "2 ноября 2003 года в комплексе Parkview в Тайтаме Нэнси Киссел дала мужу Роберту, банкиру Merrill Lynch, молочный коктейль с успокоительными, а затем убила его тяжёлым предметом. Тело нашли через несколько дней в кладовой. После отмены первого приговора присяжные на повторном процессе в 2011 году снова признали её виновной в убийстве; она получила пожизненный срок."
+      },
+      "uk": {
+        "title": "«Молочний коктейль» Ненсі Кіссел",
+        "summary": "2 листопада 2003 року в комплексі Parkview у Тайтамі Ненсі Кіссел дала чоловікові Роберту, банкіру Merrill Lynch, молочний коктейль із заспокійливими, а потім убила його важким предметом. Тіло знайшли за кілька днів у коморі. Після скасування першого вироку присяжні на повторному процесі 2011 року знову визнали її винною у вбивстві; вона отримала довічне ув'язнення."
+      }
+    },
+    "source": [
+      "legalref.judiciary.hk",
+      "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=90467&AH=&QS=&FN=&currpage=&loc="
+    ]
+  },
+  {
+    "id": "hk-tai-kok-tsui-henry-chau-2013",
+    "place": "hk-tai-kok-tsui-henry-chau-2013-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Henry Chau i zabójstwo rodziców",
+        "summary": "W marcu 2013 r. Henry Chau zabił rodziców, Glory'ego Chau i Moon Siu, a szczątki ukryto w mieszkaniu w Tai Kok Tsui, gdzie znaleziono je 15 marca. W 2015 r. sąd skazał Henry'ego Chau za podwójne morderstwo na dożywocie. Angus Tse został uniewinniony od morderstw i wyszedł na wolność po odbyciu kary za uniemożliwienie pochówku."
+      },
+      "en": {
+        "title": "Henry Chau and the murder of his parents",
+        "summary": "In March 2013, Henry Chau killed his parents, Glory Chau and Moon Siu, and their remains were hidden in a flat in Tai Kok Tsui, where they were found on 15 March. In 2015, a court sentenced Henry Chau to life imprisonment for the double murder. Angus Tse was acquitted of the murders and released after serving his sentence for preventing a lawful burial."
+      },
+      "de": {
+        "title": "Henry Chau und der Mord an seinen Eltern",
+        "summary": "Im März 2013 tötete Henry Chau seine Eltern Glory Chau und Moon Siu; ihre Überreste wurden in einer Wohnung in Tai Kok Tsui versteckt und dort am 15. März gefunden. 2015 verurteilte ein Gericht Henry Chau wegen Doppelmordes zu lebenslanger Haft. Angus Tse wurde von den Morden freigesprochen und nach Verbüßung seiner Strafe wegen Verhinderung einer Bestattung freigelassen."
+      },
+      "es": {
+        "title": "Henry Chau y el asesinato de sus padres",
+        "summary": "En marzo de 2013, Henry Chau mató a sus padres, Glory Chau y Moon Siu, y los restos se ocultaron en un piso de Tai Kok Tsui, donde se hallaron el 15 de marzo. En 2015, un tribunal condenó a Henry Chau a cadena perpetua por el doble asesinato. Angus Tse fue absuelto de los asesinatos y salió libre tras cumplir su pena por impedir un entierro legal."
+      },
+      "it": {
+        "title": "Henry Chau e l'omicidio dei genitori",
+        "summary": "Nel marzo 2013 Henry Chau uccise i genitori, Glory Chau e Moon Siu, e i resti furono nascosti in un appartamento di Tai Kok Tsui, dove furono trovati il 15 marzo. Nel 2015 un tribunale condannò Henry Chau all'ergastolo per il doppio omicidio. Angus Tse fu assolto dagli omicidi e rilasciato dopo aver scontato la pena per aver impedito una sepoltura legale."
+      },
+      "ja": {
+        "title": "周凱亮による両親殺害事件",
+        "summary": "2013年3月、周凱亮は両親の周榮基と蕭月兒を殺害し、遺体は大角咀の住居に隠され、3月15日に発見された。2015年、裁判所は周凱亮に二重殺人の罪で終身刑を言い渡した。謝臻麒は殺人罪では無罪となり、埋葬妨害の刑期を終えて釈放された。"
+      },
+      "ru": {
+        "title": "Генри Чау и убийство родителей",
+        "summary": "В марте 2013 года Генри Чау убил родителей, Глори Чау и Мун Сю, а останки спрятали в квартире в Тайкокцзуе, где их нашли 15 марта. В 2015 году суд приговорил Генри Чау к пожизненному заключению за двойное убийство. Ангус Це был оправдан по обвинениям в убийствах и вышел на свободу, отбыв срок за препятствование законному погребению."
+      },
+      "uk": {
+        "title": "Генрі Чау і вбивство батьків",
+        "summary": "У березні 2013 року Генрі Чау вбив батьків, Глорі Чау і Мун Сю, а останки сховали в квартирі в Тайкокцзуї, де їх знайшли 15 березня. У 2015 році суд засудив Генрі Чау до довічного ув'язнення за подвійне вбивство. Ангуса Це виправдали за звинуваченнями у вбивствах, і він вийшов на волю, відбувши строк за перешкоджання законному похованню."
+      }
+    },
+    "source": [
+      "hklii.hk",
+      "https://www.hklii.hk/eng/hk/cases/hkcfi/2015/782.html"
+    ]
+  },
+  {
+    "id": "hk-tony-chan-nina-wang-2006",
+    "place": "hk-tony-chan-nina-wang-2006-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2006
+    ],
+    "text": {
+      "pl": {
+        "title": "Sfałszowany testament Niny Wang",
+        "summary": "Po śmierci miliarderki Niny Wang w 2007 r. jej dawny doradca feng shui Tony Chan przedstawił testament z 2006 r., który czynił go jedynym spadkobiercą jej majątku. Sąd uznał dokument za sfałszowany, a majątek przypadł fundacji Chinachem. W 2013 r. Chan został skazany za fałszerstwo na 12 lat więzienia; wyszedł na wolność w 2021 r."
+      },
+      "en": {
+        "title": "The forged will of Nina Wang",
+        "summary": "After billionaire Nina Wang died in 2007, her former feng shui adviser Tony Chan produced a 2006 will naming him sole heir to her fortune. A court ruled the document was forged and the estate went to the Chinachem foundation. In 2013, Chan was sentenced to 12 years in prison for forgery; he was released in 2021."
+      },
+      "de": {
+        "title": "Das gefälschte Testament der Nina Wang",
+        "summary": "Nach dem Tod der Milliardärin Nina Wang 2007 legte ihr früherer Feng-Shui-Berater Tony Chan ein Testament von 2006 vor, das ihn zum Alleinerben ihres Vermögens machte. Ein Gericht erklärte das Dokument für gefälscht, und der Nachlass ging an die Chinachem-Stiftung. 2013 wurde Chan wegen Fälschung zu zwölf Jahren Haft verurteilt; 2021 kam er frei."
+      },
+      "es": {
+        "title": "El testamento falsificado de Nina Wang",
+        "summary": "Tras la muerte de la multimillonaria Nina Wang en 2007, su antiguo asesor de feng shui Tony Chan presentó un testamento de 2006 que lo hacía único heredero de su fortuna. Un tribunal declaró el documento falsificado y la herencia pasó a la fundación Chinachem. En 2013, Chan fue condenado a 12 años de prisión por falsificación; salió en libertad en 2021."
+      },
+      "it": {
+        "title": "Il testamento falsificato di Nina Wang",
+        "summary": "Dopo la morte della miliardaria Nina Wang nel 2007, il suo ex consulente di feng shui Tony Chan presentò un testamento del 2006 che lo rendeva unico erede del suo patrimonio. Un tribunale dichiarò il documento falso e l'eredità andò alla fondazione Chinachem. Nel 2013 Chan fu condannato a 12 anni di carcere per falsificazione; fu rilasciato nel 2021."
+      },
+      "ja": {
+        "title": "龔如心の偽造遺言事件",
+        "summary": "2007年に億万長者の龔如心が死去した後、元風水師の陳振聰は自身を唯一の相続人とする2006年付の遺言書を提示した。裁判所は文書を偽造と認定し、遺産は華懋慈善基金に帰属した。2013年、陳は偽造罪で懲役12年の判決を受け、2021年に釈放された。"
+      },
+      "ru": {
+        "title": "Поддельное завещание Нины Ван",
+        "summary": "После смерти миллиардерши Нины Ван в 2007 году её бывший консультант по фэншуй Тони Чань предъявил завещание 2006 года, делавшее его единственным наследником её состояния. Суд признал документ поддельным, а наследство отошло фонду Chinachem. В 2013 году Чаня приговорили к 12 годам тюрьмы за подлог; он вышел на свободу в 2021 году."
+      },
+      "uk": {
+        "title": "Підроблений заповіт Ніни Ван",
+        "summary": "Після смерті мільярдерки Ніни Ван у 2007 році її колишній консультант із феншуй Тоні Чань пред'явив заповіт 2006 року, який робив його єдиним спадкоємцем її статків. Суд визнав документ підробленим, а спадщина відійшла фонду Chinachem. У 2013 році Чаня засудили до 12 років в'язниці за підробку; він вийшов на волю 2021 року."
+      }
+    },
+    "source": [
+      "legalref.judiciary.hk",
+      "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=101120&AH=&QS=&FN=&currpage=&loc="
+    ]
+  }
+]);

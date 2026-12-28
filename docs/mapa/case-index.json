@@ -1,5 +1,5 @@
 {
-  "count": 2165,
+  "count": 2170,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -8967,6 +8967,19 @@
       ]
     },
     {
+      "id": "hk-braemar-hill-murders-1985",
+      "place": "hk-braemar-hill-murders-1985-city",
+      "country": "HK",
+      "years": [
+        1985
+      ],
+      "title": "Zabójstwa na Braemar Hill",
+      "source": [
+        "legalref.judiciary.hk",
+        "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=52128&AH=&QS=&FN=&currpage=&loc="
+      ]
+    },
+    {
       "id": "hk-dhaka-rhino-horns-2025",
       "place": "hk-dhaka-rhino-horns-2025-city",
       "country": "HK",
@@ -8991,6 +9004,58 @@
       "source": [
         "The Standard, Hongkong",
         "https://www.thestandard.com.hk/news/article/190136/Trio-jailed-for-Hong-Kongs-priciest-art-heist"
+      ]
+    },
+    {
+      "id": "hk-tai-kok-tsui-henry-chau-2013",
+      "place": "hk-tai-kok-tsui-henry-chau-2013-city",
+      "country": "HK",
+      "years": [
+        2013
+      ],
+      "title": "Henry Chau i zabójstwo rodziców",
+      "source": [
+        "hklii.hk",
+        "https://www.hklii.hk/eng/hk/cases/hkcfi/2015/782.html"
+      ]
+    },
+    {
+      "id": "hk-tai-tam-nancy-kissel-2003",
+      "place": "hk-tai-tam-nancy-kissel-2003-city",
+      "country": "HK",
+      "years": [
+        2003
+      ],
+      "title": "Koktajl mleczny Nancy Kissel",
+      "source": [
+        "legalref.judiciary.hk",
+        "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=90467&AH=&QS=&FN=&currpage=&loc="
+      ]
+    },
+    {
+      "id": "hk-tony-chan-nina-wang-2006",
+      "place": "hk-tony-chan-nina-wang-2006-city",
+      "country": "HK",
+      "years": [
+        2006
+      ],
+      "title": "Sfałszowany testament Niny Wang",
+      "source": [
+        "legalref.judiciary.hk",
+        "https://legalref.judiciary.hk/lrs/common/ju/ju_body.jsp?DIS=101120&AH=&QS=&FN=&currpage=&loc="
+      ]
+    },
+    {
+      "id": "hk-tsim-sha-tsui-hello-kitty-1999",
+      "place": "hk-tsim-sha-tsui-hello-kitty-1999-city",
+      "country": "HK",
+      "years": [
+        1999
+      ],
+      "title": "Sprawa Hello Kitty w Tsim Sha Tsui",
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Hello_Kitty_murder_case"
       ]
     },
     {
