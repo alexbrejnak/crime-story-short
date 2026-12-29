@@ -26541,3 +26541,300 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "th-somkid-pumpuang-2005-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Khon Kaen (orientacyjnie)",
+      "en": "Khon Kaen (approximate)"
+    },
+    "center": [
+      16.44,
+      102.83
+    ]
+  },
+  "th-akeyuth-anchanbutr-2013-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Bangkok (orientacyjnie)",
+      "en": "Bangkok (approximate)"
+    },
+    "center": [
+      13.76,
+      100.5
+    ]
+  },
+  "th-wichian-klanprasert-2012-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Bangkok (orientacyjnie)",
+      "en": "Bangkok (approximate)"
+    },
+    "center": [
+      13.76,
+      100.5
+    ]
+  },
+  "th-porlajee-rakchongcharoen-2014-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Kaeng Krachan (orientacyjnie)",
+      "en": "Kaeng Krachan (approximate)"
+    },
+    "center": [
+      12.92,
+      99.64
+    ]
+  },
+  "th-erawan-shrine-bombing-2015-city": {
+    "country": "TH",
+    "name": {
+      "pl": "Bangkok (orientacyjnie)",
+      "en": "Bangkok (approximate)"
+    },
+    "center": [
+      13.76,
+      100.5
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "th-somkid-pumpuang-2005",
+    "place": "th-somkid-pumpuang-2005-city",
+    "category": "serial-killer",
+    "status": "ongoing",
+    "years": [
+      2005,
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Somkid Pumpuang, seryjny zabójca zwolniony z więzienia",
+        "summary": "Somkid Pumpuang został skazany za zabójstwo pięciu kobiet w różnych prowincjach Tajlandii w pierwszej połowie 2005 r. Po wielokrotnym łagodzeniu kary wyszedł na wolność w maju 2019 r. Siedem miesięcy później w prowincji Khon Kaen znaleziono martwą 51-letnią Rassamee Mulichan, z którą mieszkał. Somkida zatrzymano w pociągu, a w marcu 2021 r. sąd w Khon Kaen skazał go za to zabójstwo na karę śmierci."
+      },
+      "en": {
+        "title": "Somkid Pumpuang, the serial killer released from prison",
+        "summary": "Somkid Pumpuang was convicted of murdering five women in different Thai provinces in the first half of 2005. After repeated sentence reductions he was released in May 2019. Seven months later 51-year-old Rassamee Mulichan, with whom he had been living, was found dead in Khon Kaen province. Somkid was arrested on a train, and in March 2021 a Khon Kaen court sentenced him to death for her murder."
+      },
+      "de": {
+        "title": "Somkid Pumpuang, der aus dem Gefängnis entlassene Serienmörder",
+        "summary": "Somkid Pumpuang wurde wegen der Ermordung von fünf Frauen in verschiedenen thailändischen Provinzen in der ersten Hälfte des Jahres 2005 verurteilt. Nach wiederholten Strafmilderungen wurde er im Mai 2019 entlassen. Sieben Monate später wurde die 51-jährige Rassamee Mulichan, mit der er gelebt hatte, in der Provinz Khon Kaen tot aufgefunden. Somkid wurde in einem Zug festgenommen, und im März 2021 verurteilte ihn ein Gericht in Khon Kaen wegen ihres Mordes zum Tode."
+      },
+      "es": {
+        "title": "Somkid Pumpuang, el asesino en serie liberado de prisión",
+        "summary": "Somkid Pumpuang fue condenado por asesinar a cinco mujeres en distintas provincias tailandesas en la primera mitad de 2005. Tras varias reducciones de pena salió en libertad en mayo de 2019. Siete meses después, Rassamee Mulichan, de 51 años, con quien vivía, apareció muerta en la provincia de Khon Kaen. Somkid fue detenido en un tren y en marzo de 2021 un tribunal de Khon Kaen lo condenó a muerte por ese asesinato."
+      },
+      "it": {
+        "title": "Somkid Pumpuang, il serial killer uscito di prigione",
+        "summary": "Somkid Pumpuang fu condannato per l'omicidio di cinque donne in diverse province thailandesi nella prima metà del 2005. Dopo ripetute riduzioni di pena fu rilasciato nel maggio 2019. Sette mesi dopo Rassamee Mulichan, 51 anni, con cui viveva, fu trovata morta nella provincia di Khon Kaen. Somkid fu arrestato su un treno e nel marzo 2021 un tribunale di Khon Kaen lo condannò a morte per quell'omicidio."
+      },
+      "ja": {
+        "title": "刑務所から釈放された連続殺人犯ソムキッド・プムプアン",
+        "summary": "ソムキッド・プムプアンは2005年前半にタイの複数の県で女性5人を殺害した罪で有罪となった。度重なる減刑の末、2019年5月に釈放された。7か月後、同居していた51歳のラッサミー・ムリチャンがコンケーン県で遺体で発見された。ソムキッドは列車で逮捕され、2021年3月にコンケーンの裁判所はこの殺害で死刑を言い渡した。"
+      },
+      "ru": {
+        "title": "Сомкид Пумпуанг, серийный убийца, освобождённый из тюрьмы",
+        "summary": "Сомкида Пумпуанга осудили за убийства пяти женщин в разных провинциях Таиланда в первой половине 2005 года. После неоднократного смягчения наказания его освободили в мае 2019 года. Семь месяцев спустя 51-летнюю Рассами Муличан, с которой он жил, нашли мёртвой в провинции Кхонкэн. Сомкида задержали в поезде, а в марте 2021 года суд в Кхонкэне приговорил его к смерти за это убийство."
+      },
+      "uk": {
+        "title": "Сомкід Пумпуанг, серійний вбивця, звільнений із в'язниці",
+        "summary": "Сомкіда Пумпуанга засудили за вбивства п'яти жінок у різних провінціях Таїланду в першій половині 2005 року. Після неодноразового пом'якшення покарання його звільнили у травні 2019 року. Сім місяців потому 51-річну Рассамі Мулічан, з якою він жив, знайшли мертвою в провінції Кхонкен. Сомкіда затримали в поїзді, а в березні 2021 року суд у Кхонкені засудив його до смерті за це вбивство."
+      }
+    },
+    "source": [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Somkid_Pumpuang"
+    ]
+  },
+  {
+    "id": "th-akeyuth-anchanbutr-2013",
+    "place": "th-akeyuth-anchanbutr-2013-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo biznesmena Akeyutha Anchanbutra",
+        "summary": "Biznesmen i krytyk rządu Akeyuth Anchanbutr zaginął w czerwcu 2013 r., a jego ciało znaleziono kilka dni później zakopane w prowincji Phatthalung. Kierowca Santiphap Pengduang przyznał się do zabójstwa z motywów finansowych, choć prawnik rodziny sugerował motyw polityczny. W grudniu 2014 r. Santiphap i jego wspólnik zostali skazani; karę śmierci zamieniono im na dożywocie ze względu na przyznanie się do winy."
+      },
+      "en": {
+        "title": "The murder of businessman Akeyuth Anchanbutr",
+        "summary": "Businessman and government critic Akeyuth Anchanbutr disappeared in June 2013 and his body was found days later buried in Phatthalung province. His driver Santiphap Pengduang confessed to killing him for financial motives, although the family's lawyer suggested a political motive. In December 2014 Santiphap and an accomplice were convicted; their death sentences were reduced to life imprisonment because of their confessions."
+      },
+      "de": {
+        "title": "Die Ermordung des Geschäftsmanns Akeyuth Anchanbutr",
+        "summary": "Der Geschäftsmann und Regierungskritiker Akeyuth Anchanbutr verschwand im Juni 2013, seine Leiche wurde Tage später vergraben in der Provinz Phatthalung gefunden. Sein Fahrer Santiphap Pengduang gestand, ihn aus finanziellen Motiven getötet zu haben, während der Anwalt der Familie ein politisches Motiv vermutete. Im Dezember 2014 wurden Santiphap und ein Komplize verurteilt; ihre Todesstrafen wurden wegen der Geständnisse in lebenslange Haft umgewandelt."
+      },
+      "es": {
+        "title": "El asesinato del empresario Akeyuth Anchanbutr",
+        "summary": "El empresario y crítico del gobierno Akeyuth Anchanbutr desapareció en junio de 2013 y su cuerpo apareció días después enterrado en la provincia de Phatthalung. Su chófer Santiphap Pengduang confesó haberlo matado por motivos económicos, aunque el abogado de la familia sugirió un móvil político. En diciembre de 2014 Santiphap y un cómplice fueron condenados; sus penas de muerte se redujeron a cadena perpetua por sus confesiones."
+      },
+      "it": {
+        "title": "L'omicidio dell'imprenditore Akeyuth Anchanbutr",
+        "summary": "L'imprenditore e critico del governo Akeyuth Anchanbutr scomparve nel giugno 2013 e il suo corpo fu trovato giorni dopo sepolto nella provincia di Phatthalung. L'autista Santiphap Pengduang confessò di averlo ucciso per motivi economici, mentre l'avvocato della famiglia suggerì un movente politico. Nel dicembre 2014 Santiphap e un complice furono condannati; le pene di morte furono ridotte all'ergastolo per le confessioni."
+      },
+      "ja": {
+        "title": "実業家アケユット・アンチャンブットの殺害",
+        "summary": "実業家で政府批判者でもあったアケユット・アンチャンブットは2013年6月に失踪し、数日後にパッタルン県に埋められた遺体が発見された。運転手サンティパップ・ペンドゥアンは金銭目的で殺害したと自白したが、家族の弁護士は政治的動機を示唆した。2014年12月、サンティパップと共犯者は有罪となり、自白を理由に死刑は終身刑に減刑された。"
+      },
+      "ru": {
+        "title": "Убийство бизнесмена Акейута Анчанбутра",
+        "summary": "Бизнесмен и критик правительства Акейут Анчанбутр исчез в июне 2013 года, а его тело через несколько дней нашли закопанным в провинции Пхаттхалунг. Водитель Сантипхап Пхенгдуанг признался, что убил его ради денег, хотя адвокат семьи предполагал политический мотив. В декабре 2014 года Сантипхапа и сообщника осудили; смертные приговоры заменили пожизненным заключением из-за признаний."
+      },
+      "uk": {
+        "title": "Вбивство бізнесмена Акейута Анчанбутра",
+        "summary": "Бізнесмен і критик уряду Акейут Анчанбутр зник у червні 2013 року, а його тіло за кілька днів знайшли закопаним у провінції Пхаттхалунг. Водій Сантіпхап Пхенгдуанг зізнався, що вбив його заради грошей, хоча адвокат родини припускав політичний мотив. У грудні 2014 року Сантіпхапа і спільника засудили; смертні вироки замінили довічним ув'язненням через зізнання."
+      }
+    },
+    "source": [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Akeyuth_Anchanbutr"
+    ]
+  },
+  {
+    "id": "th-wichian-klanprasert-2012",
+    "place": "th-wichian-klanprasert-2012-city",
+    "category": "justice",
+    "status": "ongoing",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Śmierć policjanta Wichiana Klanpraserta",
+        "summary": "3 września 2012 r. w Bangkoku ferrari prowadzone przez Vorayutha Yoovidhyę, spadkobiercę rodziny Red Bulla, uderzyło w motocykl policjanta Wichiana Klanpraserta, który zginął. Vorayuth wielokrotnie nie stawiał się na wezwania i wyjechał z kraju; część zarzutów przedawniła się, a zarzut spowodowania śmierci przez lekkomyślną jazdę ma wygasnąć w 2027 r. W 2025 r. dwóch byłych prokuratorów skazano za nadużycie władzy w tej sprawie."
+      },
+      "en": {
+        "title": "The death of police officer Wichian Klanprasert",
+        "summary": "On 3 September 2012 in Bangkok, a Ferrari driven by Vorayuth Yoovidhya, an heir of the Red Bull family, struck police officer Wichian Klanprasert's motorcycle, killing him. Vorayuth repeatedly failed to answer summonses and left the country; some charges expired, while the reckless-driving-causing-death charge is due to expire in 2027. In 2025 two former prosecutors were convicted of abuse of power in the case."
+      },
+      "de": {
+        "title": "Der Tod des Polizisten Wichian Klanprasert",
+        "summary": "Am 3. September 2012 prallte in Bangkok ein Ferrari, gesteuert von Vorayuth Yoovidhya, einem Erben der Red-Bull-Familie, gegen das Motorrad des Polizisten Wichian Klanprasert, der starb. Vorayuth erschien wiederholt nicht zu Vorladungen und verließ das Land; einige Anklagen verjährten, der Vorwurf der fahrlässigen Tötung im Straßenverkehr soll 2027 verjähren. 2025 wurden zwei ehemalige Staatsanwälte wegen Amtsmissbrauchs in dem Fall verurteilt."
+      },
+      "es": {
+        "title": "La muerte del policía Wichian Klanprasert",
+        "summary": "El 3 de septiembre de 2012 en Bangkok, un Ferrari conducido por Vorayuth Yoovidhya, heredero de la familia Red Bull, golpeó la motocicleta del policía Wichian Klanprasert, que murió. Vorayuth no compareció repetidamente y salió del país; algunos cargos prescribieron y el de causar la muerte por conducción temeraria debe expirar en 2027. En 2025 dos exfiscales fueron condenados por abuso de poder en el caso."
+      },
+      "it": {
+        "title": "La morte dell'agente Wichian Klanprasert",
+        "summary": "Il 3 settembre 2012 a Bangkok una Ferrari guidata da Vorayuth Yoovidhya, erede della famiglia Red Bull, colpì la motocicletta dell'agente Wichian Klanprasert, che morì. Vorayuth non si presentò ripetutamente alle convocazioni e lasciò il Paese; alcune accuse caddero in prescrizione, mentre quella di omicidio stradale colposo dovrebbe scadere nel 2027. Nel 2025 due ex pubblici ministeri furono condannati per abuso di potere nel caso."
+      },
+      "ja": {
+        "title": "警察官ウィチアン・クランプラサートの死",
+        "summary": "2012年9月3日、バンコクでレッドブル一族の相続人ヴォラユット・ユーウィッタヤーが運転するフェラーリが警察官ウィチアン・クランプラサートのオートバイに衝突し、彼は死亡した。ヴォラユットは再三の出頭要請に応じず出国した。一部の容疑は時効となり、無謀運転致死の容疑は2027年に期限を迎える見込みである。2025年には元検察官2人がこの事件での職権乱用で有罪となった。"
+      },
+      "ru": {
+        "title": "Гибель полицейского Вичиана Кланпрасерта",
+        "summary": "3 сентября 2012 года в Бангкоке Ferrari под управлением Вораюта Ювидхьи, наследника семьи Red Bull, сбил мотоцикл полицейского Вичиана Кланпрасерта, который погиб. Ворают неоднократно не являлся по вызовам и покинул страну; часть обвинений истекла по сроку давности, а обвинение в причинении смерти неосторожным вождением должно истечь в 2027 году. В 2025 году двух бывших прокуроров осудили за злоупотребление властью в этом деле."
+      },
+      "uk": {
+        "title": "Загибель поліцейського Вічіана Кланпрасерта",
+        "summary": "3 вересня 2012 року в Бангкоку Ferrari під керуванням Вораюта Ювідх'ї, спадкоємця родини Red Bull, збив мотоцикл поліцейського Вічіана Кланпрасерта, який загинув. Ворают неодноразово не з'являвся за викликами і залишив країну; частина обвинувачень спливла за строком давності, а обвинувачення у спричиненні смерті необережним водінням має спливти у 2027 році. У 2025 році двох колишніх прокурорів засудили за зловживання владою в цій справі."
+      }
+    },
+    "source": [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Death_of_Wichian_Klanprasert"
+    ]
+  },
+  {
+    "id": "th-porlajee-rakchongcharoen-2014",
+    "place": "th-porlajee-rakchongcharoen-2014-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Zaginięcie aktywisty Porlajee „Billy'ego” Rakchongcharoena",
+        "summary": "Kareński aktywista Porlajee Rakchongcharoen, znany jako Billy, był ostatnio widziany 17 kwietnia 2014 r., gdy zatrzymali go strażnicy Parku Narodowego Kaeng Krachan. W 2019 r. śledczy znaleźli w zbiorniku fragmenty kości, które powiązali z jego matką badaniem DNA. W 2023 r. sąd uniewinnił czterech urzędników parku od zarzutów zabójstwa z braku dowodów, a byłego szefa parku skazał na trzy lata za niedopełnienie obowiązków przy zatrzymaniu."
+      },
+      "en": {
+        "title": "The disappearance of activist Porlajee 'Billy' Rakchongcharoen",
+        "summary": "Karen activist Porlajee Rakchongcharoen, known as Billy, was last seen on 17 April 2014 after Kaeng Krachan National Park rangers detained him. In 2019 investigators found bone fragments in a reservoir that DNA linked to his mother. In 2023 a court acquitted four park officials of murder for lack of evidence and sentenced the former park chief to three years for failing in his duties over the detention."
+      },
+      "de": {
+        "title": "Das Verschwinden des Aktivisten Porlajee „Billy“ Rakchongcharoen",
+        "summary": "Der Karen-Aktivist Porlajee Rakchongcharoen, bekannt als Billy, wurde zuletzt am 17. April 2014 gesehen, nachdem Ranger des Nationalparks Kaeng Krachan ihn festgenommen hatten. 2019 fanden Ermittler in einem Stausee Knochenfragmente, die per DNA mit seiner Mutter in Verbindung standen. 2023 sprach ein Gericht vier Parkbeamte aus Mangel an Beweisen vom Mordvorwurf frei und verurteilte den früheren Parkchef wegen Pflichtverletzung bei der Festnahme zu drei Jahren Haft."
+      },
+      "es": {
+        "title": "La desaparición del activista Porlajee «Billy» Rakchongcharoen",
+        "summary": "El activista karen Porlajee Rakchongcharoen, conocido como Billy, fue visto por última vez el 17 de abril de 2014 tras ser detenido por guardas del Parque Nacional Kaeng Krachan. En 2019 los investigadores hallaron en un embalse fragmentos óseos que el ADN vinculó con su madre. En 2023 un tribunal absolvió a cuatro funcionarios del parque del asesinato por falta de pruebas y condenó al exjefe del parque a tres años por incumplir sus deberes en la detención."
+      },
+      "it": {
+        "title": "La scomparsa dell'attivista Porlajee «Billy» Rakchongcharoen",
+        "summary": "L'attivista karen Porlajee Rakchongcharoen, noto come Billy, fu visto l'ultima volta il 17 aprile 2014 dopo essere stato fermato dai guardiaparco del Parco Nazionale Kaeng Krachan. Nel 2019 gli investigatori trovarono in un bacino frammenti ossei che il DNA collegò a sua madre. Nel 2023 un tribunale assolse quattro funzionari del parco dall'omicidio per mancanza di prove e condannò l'ex capo del parco a tre anni per inadempienze nella detenzione."
+      },
+      "ja": {
+        "title": "活動家ポルラジー「ビリー」・ラックチョンジャルーンの失踪",
+        "summary": "カレン族の活動家ポルラジー・ラックチョンジャルーン（ビリー）は2014年4月17日、カーンクラチャン国立公園の職員に拘束されたのを最後に目撃されなくなった。2019年、捜査当局は貯水池で骨片を発見し、DNAにより彼の母親と関係があるとされた。2023年、裁判所は証拠不足として公園職員4人に殺人の無罪を言い渡し、元公園所長には拘束に関する職務怠慢で懲役3年を科した。"
+      },
+      "ru": {
+        "title": "Исчезновение активиста Порладжи «Билли» Ракчонгчароена",
+        "summary": "Каренского активиста Порладжи Ракчонгчароена, известного как Билли, последний раз видели 17 апреля 2014 года после задержания рейнджерами национального парка Кэнгкрачан. В 2019 году следователи нашли в водохранилище фрагменты костей, которые ДНК связала с его матерью. В 2023 году суд оправдал четырёх чиновников парка по обвинению в убийстве за недостатком доказательств, а бывшего главу парка приговорил к трём годам за нарушения при задержании."
+      },
+      "uk": {
+        "title": "Зникнення активіста Порладжі «Біллі» Ракчонгчароена",
+        "summary": "Каренського активіста Порладжі Ракчонгчароена, відомого як Біллі, востаннє бачили 17 квітня 2014 року після затримання рейнджерами національного парку Кенгкрачан. У 2019 році слідчі знайшли у водоймі фрагменти кісток, які ДНК пов'язала з його матір'ю. У 2023 році суд виправдав чотирьох посадовців парку за обвинуваченням у вбивстві через брак доказів, а колишнього керівника парку засудив до трьох років за порушення під час затримання."
+      }
+    },
+    "source": [
+      "International Commission of Jurists",
+      "https://www.icj.org/thailand-justice-in-the-case-of-slain-karen-activist-billy-is-again-deferred-as-park-officials-are-acquitted-of-responsibility-for-his-killing/"
+    ]
+  },
+  {
+    "id": "th-erawan-shrine-bombing-2015",
+    "place": "th-erawan-shrine-bombing-2015-city",
+    "category": "terrorism",
+    "status": "ongoing",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach przy świątyni Erawan w Bangkoku",
+        "summary": "17 sierpnia 2015 r. wybuch przy świątyni Erawan w centrum Bangkoku zabił 20 osób i ranił ponad 120. Po niemal jedenastu latach procesu, 11 czerwca 2026 r., sąd skazał Yusufa Mierailiego i Bilala Mohammada, znanego też jako Adem Karadag, za zabójstwo z premedytacją i wymierzył im karę śmierci. Obaj nie przyznawali się do winy, a ich obrońca zapowiedział apelację, więc wyrok nie jest prawomocny."
+      },
+      "en": {
+        "title": "The Erawan Shrine bombing in Bangkok",
+        "summary": "On 17 August 2015 an explosion at the Erawan Shrine in central Bangkok killed 20 people and injured more than 120. After nearly eleven years of proceedings, on 11 June 2026 a court convicted Yusufu Mieraili and Bilal Mohammad, also known as Adem Karadag, of premeditated murder and sentenced them to death. Both denied guilt and their lawyer announced an appeal, so the verdict is not final."
+      },
+      "de": {
+        "title": "Der Anschlag am Erawan-Schrein in Bangkok",
+        "summary": "Am 17. August 2015 tötete eine Explosion am Erawan-Schrein im Zentrum von Bangkok 20 Menschen und verletzte mehr als 120. Nach fast elf Jahren Verfahren verurteilte ein Gericht am 11. Juni 2026 Yusufu Mieraili und Bilal Mohammad, auch bekannt als Adem Karadag, wegen vorsätzlichen Mordes zum Tode. Beide bestritten ihre Schuld, und ihr Anwalt kündigte Berufung an, sodass das Urteil nicht rechtskräftig ist."
+      },
+      "es": {
+        "title": "El atentado en el santuario Erawan de Bangkok",
+        "summary": "El 17 de agosto de 2015 una explosión en el santuario Erawan, en el centro de Bangkok, mató a 20 personas e hirió a más de 120. Tras casi once años de proceso, el 11 de junio de 2026 un tribunal condenó a Yusufu Mieraili y Bilal Mohammad, también conocido como Adem Karadag, por asesinato premeditado y les impuso la pena de muerte. Ambos negaron su culpabilidad y su abogado anunció una apelación, por lo que la sentencia no es firme."
+      },
+      "it": {
+        "title": "L'attentato al santuario Erawan di Bangkok",
+        "summary": "Il 17 agosto 2015 un'esplosione al santuario Erawan, nel centro di Bangkok, uccise 20 persone e ne ferì più di 120. Dopo quasi undici anni di processo, l'11 giugno 2026 un tribunale condannò Yusufu Mieraili e Bilal Mohammad, noto anche come Adem Karadag, per omicidio premeditato e li condannò a morte. Entrambi negarono la colpa e il loro avvocato annunciò appello, quindi la sentenza non è definitiva."
+      },
+      "ja": {
+        "title": "バンコクのエラワン廟爆破事件",
+        "summary": "2015年8月17日、バンコク中心部のエラワン廟での爆発により20人が死亡し、120人以上が負傷した。ほぼ11年に及ぶ審理の末、2026年6月11日に裁判所はユスフ・ミエライリとアデム・カラダグとしても知られるビラル・モハンマドに計画殺人で死刑を言い渡した。2人とも無罪を主張し、弁護士は控訴を表明したため、判決は確定していない。"
+      },
+      "ru": {
+        "title": "Взрыв у храма Эраван в Бангкоке",
+        "summary": "17 августа 2015 года взрыв у храма Эраван в центре Бангкока убил 20 человек и ранил более 120. После почти одиннадцати лет процесса 11 июня 2026 года суд признал Юсуфу Миерайли и Билала Мохаммада, известного также как Адем Карадаг, виновными в предумышленном убийстве и приговорил их к смерти. Оба отрицали вину, а их адвокат заявил об апелляции, поэтому приговор не окончательный."
+      },
+      "uk": {
+        "title": "Вибух біля храму Ераван у Бангкоку",
+        "summary": "17 серпня 2015 року вибух біля храму Ераван у центрі Бангкока вбив 20 людей і поранив понад 120. Після майже одинадцяти років процесу 11 червня 2026 року суд визнав Юсуфу Мієрайлі та Білала Мохаммада, відомого також як Адем Карадаг, винними у навмисному вбивстві й засудив їх до смерті. Обидва заперечували провину, а їхній адвокат заявив про апеляцію, тож вирок не остаточний."
+      }
+    },
+    "source": [
+      "Reuters",
+      "https://www.reuters.com/world/asia-pacific/thai-court-sentences-two-uyghur-men-death-2015-bangkok-bombing-2026-06-11/"
+    ]
+  }
+]);

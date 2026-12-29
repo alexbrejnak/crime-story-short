@@ -1,5 +1,5 @@
 {
-  "count": 2192,
+  "count": 2197,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -22716,6 +22716,19 @@
       ]
     },
     {
+      "id": "th-akeyuth-anchanbutr-2013",
+      "place": "th-akeyuth-anchanbutr-2013-city",
+      "country": "TH",
+      "years": [
+        2013
+      ],
+      "title": "Zabójstwo biznesmena Akeyutha Anchanbutra",
+      "source": [
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Akeyuth_Anchanbutr"
+      ]
+    },
+    {
       "id": "th-blue-diamond-affair-1989",
       "place": "th-blue-diamond-affair-1989-city",
       "country": "TH",
@@ -22740,6 +22753,19 @@
       "source": [
         "El País",
         "https://english.elpais.com/international/2026-09-25/thailand-rejects-daniel-sancho-appeals-and-upholds-life-sentence-for-murder-of-colombian-plastic-surgeon.html"
+      ]
+    },
+    {
+      "id": "th-erawan-shrine-bombing-2015",
+      "place": "th-erawan-shrine-bombing-2015-city",
+      "country": "TH",
+      "years": [
+        2015
+      ],
+      "title": "Zamach przy świątyni Erawan w Bangkoku",
+      "source": [
+        "Reuters",
+        "https://www.reuters.com/world/asia-pacific/thai-court-sentences-two-uyghur-men-death-2015-bangkok-bombing-2026-06-11/"
       ]
     },
     {
@@ -22782,6 +22808,19 @@
       ]
     },
     {
+      "id": "th-porlajee-rakchongcharoen-2014",
+      "place": "th-porlajee-rakchongcharoen-2014-city",
+      "country": "TH",
+      "years": [
+        2014
+      ],
+      "title": "Zaginięcie aktywisty Porlajee „Billy'ego” Rakchongcharoena",
+      "source": [
+        "International Commission of Jurists",
+        "https://www.icj.org/thailand-justice-in-the-case-of-slain-karen-activist-billy-is-again-deferred-as-park-officials-are-acquitted-of-responsibility-for-his-killing/"
+      ]
+    },
+    {
       "id": "th-si-quey-1954",
       "place": "th-si-quey-1954-city",
       "country": "TH",
@@ -22806,6 +22845,33 @@
       "source": [
         "Amnesty International",
         "https://www.amnesty.org/en/wp-content/uploads/2021/05/ASA3931322015ENGLISH.pdf"
+      ]
+    },
+    {
+      "id": "th-somkid-pumpuang-2005",
+      "place": "th-somkid-pumpuang-2005-city",
+      "country": "TH",
+      "years": [
+        2005,
+        2019
+      ],
+      "title": "Somkid Pumpuang, seryjny zabójca zwolniony z więzienia",
+      "source": [
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Somkid_Pumpuang"
+      ]
+    },
+    {
+      "id": "th-wichian-klanprasert-2012",
+      "place": "th-wichian-klanprasert-2012-city",
+      "country": "TH",
+      "years": [
+        2012
+      ],
+      "title": "Śmierć policjanta Wichiana Klanpraserta",
+      "source": [
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Death_of_Wichian_Klanprasert"
       ]
     },
     {
