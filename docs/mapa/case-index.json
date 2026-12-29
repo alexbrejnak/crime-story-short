@@ -1,5 +1,5 @@
 {
-  "count": 2199,
+  "count": 2204,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7363,6 +7363,20 @@
       ]
     },
     {
+      "id": "gb-elianne-andam-2023",
+      "place": "gb-elianne-andam-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2025
+      ],
+      "title": "Zabójstwo Elianne Andam",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/london-north/news/updated-sentence-teenager-found-guilty-murder-15-year-old-schoolgirl"
+      ]
+    },
+    {
       "id": "gb-elizabeth-colligan-2026",
       "place": "gb-elizabeth-colligan-2026-city",
       "country": "GB",
@@ -7373,6 +7387,20 @@
       "source": [
         "Police Scotland",
         "https://www.scotland.police.uk/what-s-happening/news/2026/december/man-pleads-guilty-to-the-murder-of-elizabeth-colligan-in-glasgow/"
+      ]
+    },
+    {
+      "id": "gb-elle-edwards-2022",
+      "place": "gb-elle-edwards-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Zabójstwo Elle Edwards",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Chapman-Waring-Sentencing-remarks-070723.pdf#page=3"
       ]
     },
     {
@@ -7494,6 +7522,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2005/sep/17/ukcrime.audreygillan"
+      ]
+    },
+    {
+      "id": "gb-helen-bailey-2016",
+      "place": "gb-helen-bailey-2016-city",
+      "country": "GB",
+      "years": [
+        2016,
+        2017
+      ],
+      "title": "Zabójstwo Helen Bailey",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2017/02/r-v-ian-stewart-sentencing.pdf#page=1"
       ]
     },
     {
@@ -7640,6 +7682,20 @@
       "source": [
         "Metropolitan Police",
         "https://news.met.police.uk/news/woman-due-in-court-following-ealing-murder-516299"
+      ]
+    },
+    {
+      "id": "gb-julia-james-2021",
+      "place": "gb-julia-james-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Zabójstwo Julii James",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Wheeler-sentencing-080722.pdf#page=1"
       ]
     },
     {
@@ -7931,6 +7987,21 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk/2008/dec/16/rhys-jones-murder-guilty"
+      ]
+    },
+    {
+      "id": "gb-rikki-neave-1994",
+      "place": "gb-rikki-neave-1994-city",
+      "country": "GB",
+      "years": [
+        1994,
+        2022,
+        2023
+      ],
+      "title": "Zabójstwo Rikkiego Neave’a",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/09/James-Watson-v-R-2023-EWCA-Crim-1016.pdf#page=3"
       ]
     },
     {

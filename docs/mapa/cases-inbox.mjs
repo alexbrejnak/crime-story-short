@@ -26960,3 +26960,305 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-julia-james-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Snowdown, Kent (orientacyjnie)",
+      "en": "Snowdown, Kent (approximate)"
+    },
+    "center": [
+      51.21,
+      1.21
+    ]
+  },
+  "gb-rikki-neave-1994-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Peterborough (orientacyjnie)",
+      "en": "Peterborough (approximate)"
+    },
+    "center": [
+      52.58,
+      -0.24
+    ]
+  },
+  "gb-helen-bailey-2016-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Royston, Hertfordshire (orientacyjnie)",
+      "en": "Royston, Hertfordshire (approximate)"
+    },
+    "center": [
+      52.05,
+      -0.02
+    ]
+  },
+  "gb-elle-edwards-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Wallasey, Wirral (orientacyjnie)",
+      "en": "Wallasey, Wirral (approximate)"
+    },
+    "center": [
+      53.43,
+      -3.07
+    ]
+  },
+  "gb-elianne-andam-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Croydon, Londyn (orientacyjnie)",
+      "en": "Croydon, London (approximate)"
+    },
+    "center": [
+      51.37,
+      -0.1
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-julia-james-2021",
+    "place": "gb-julia-james-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021,
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Julii James",
+        "summary": "27 kwietnia 2021 r. Julia James wyszła z psem do lasu Ackholt Woods w pobliżu domu. Zaatakował ją Callum Wheeler. W 2022 r. za jej zabójstwo sąd skazał go na dożywocie z minimum 37 latami więzienia."
+      },
+      "en": {
+        "title": "Julia James — Murder",
+        "summary": "On 27 April 2021 Julia James took her dog for a walk in Ackholt Woods near her home. Callum Wheeler attacked her. In 2022 he was sentenced to life with a minimum term of 37 years for her murder."
+      },
+      "de": {
+        "title": "Julia James — Mord",
+        "summary": "Am 27. April 2021 ging Julia James mit ihrem Hund in den nahen Ackholt Woods spazieren. Callum Wheeler griff sie an. 2022 wurde er wegen Mordes zu lebenslanger Haft mit einer Mindesthaftzeit von 37 Jahren verurteilt."
+      },
+      "es": {
+        "title": "Julia James — Asesinato",
+        "summary": "El 27 de abril de 2021 Julia James salió con su perro a pasear por el bosque de Ackholt, cerca de casa. Callum Wheeler la atacó. En 2022 fue condenado por su asesinato a cadena perpetua con un mínimo de 37 años de prisión."
+      },
+      "it": {
+        "title": "Julia James — Omicidio",
+        "summary": "Il 27 aprile 2021 Julia James uscì con il cane nel bosco di Ackholt, vicino a casa. Callum Wheeler la aggredì. Nel 2022 fu condannato per il suo omicidio all’ergastolo con un minimo di 37 anni di reclusione."
+      },
+      "ja": {
+        "title": "Julia James — 殺人事件",
+        "summary": "2021年4月27日、ジュリア・ジェームズは自宅近くのアックホルトの森で犬の散歩中にカラム・ウィーラーに襲われた。2022年、ウィーラーは殺人罪で最低服役期間37年の終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Julia James — Убийство",
+        "summary": "27 апреля 2021 года Джулия Джеймс вышла с собакой в лес Акхолт недалеко от дома. На неё напал Каллум Уилер. В 2022 году за её убийство его приговорили к пожизненному заключению с минимальным сроком 37 лет."
+      },
+      "uk": {
+        "title": "Julia James — Вбивство",
+        "summary": "27 квітня 2021 року Джулія Джеймс вийшла з собакою до лісу Акголт неподалік від дому. На неї напав Каллум Вілер. У 2022 році за її вбивство його засудили до довічного ув’язнення з мінімальним строком 37 років."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Wheeler-sentencing-080722.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-rikki-neave-1994",
+    "place": "gb-rikki-neave-1994-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1994,
+      2022,
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Rikkiego Neave’a",
+        "summary": "28 listopada 1994 r. w Peterborough uduszono sześcioletniego Rikkiego Neave’a. Na jego ubraniu wykryto DNA Jamesa Watsona. W 2022 r. ława przysięgłych uznała Watsona za winnego zabójstwa. Rok później sąd oddalił jego apelację."
+      },
+      "en": {
+        "title": "Rikki Neave — Murder",
+        "summary": "Six-year-old Rikki Neave was strangled in Peterborough on 28 November 1994. James Watson’s DNA was found on his clothes. A jury convicted Watson of murder in 2022. His appeal was dismissed the following year."
+      },
+      "de": {
+        "title": "Rikki Neave — Mord",
+        "summary": "Am 28. November 1994 wurde der sechsjährige Rikki Neave in Peterborough erwürgt. Auf seiner Kleidung fand man DNA von James Watson. 2022 sprachen ihn Geschworene des Mordes schuldig. 2023 scheiterte seine Berufung."
+      },
+      "es": {
+        "title": "Rikki Neave — Asesinato",
+        "summary": "El 28 de noviembre de 1994 Rikki Neave, de seis años, murió estrangulado en Peterborough. En su ropa se encontró ADN de James Watson. En 2022 un jurado declaró a Watson culpable de asesinato. En 2023 se desestimó su recurso."
+      },
+      "it": {
+        "title": "Rikki Neave — Omicidio",
+        "summary": "Il 28 novembre 1994 Rikki Neave, sei anni, fu strangolato a Peterborough. Sui vestiti fu trovato il DNA di James Watson. Nel 2022 la giuria lo riconobbe colpevole di omicidio. Nel 2023 il suo ricorso fu respinto."
+      },
+      "ja": {
+        "title": "Rikki Neave — 殺人事件",
+        "summary": "1994年11月28日、ピーターバラで6歳のリッキー・ニーヴが絞殺された。衣服からジェームズ・ワトソンのDNAが検出された。2022年に陪審はワトソンに殺人罪で有罪評決を下し、翌年に控訴は棄却された。"
+      },
+      "ru": {
+        "title": "Rikki Neave — Убийство",
+        "summary": "28 ноября 1994 года в Питерборо задушили шестилетнего Рикки Нива. На его одежде нашли ДНК Джеймса Уотсона. В 2022 году присяжные признали Уотсона виновным в убийстве. В 2023 году суд отклонил его апелляцию."
+      },
+      "uk": {
+        "title": "Rikki Neave — Вбивство",
+        "summary": "28 листопада 1994 року в Пітерборо задушили шестирічного Ріккі Ніва. На його одязі виявили ДНК Джеймса Вотсона. У 2022 році присяжні визнали Вотсона винним у вбивстві. У 2023 році суд відхилив його апеляцію."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2023/09/James-Watson-v-R-2023-EWCA-Crim-1016.pdf#page=3"
+    ]
+  },
+  {
+    "id": "gb-helen-bailey-2016",
+    "place": "gb-helen-bailey-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016,
+      2017
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Helen Bailey",
+        "summary": "W kwietniu 2016 r. narzeczony pisarki Helen Bailey, Ian Stewart, podał jej lek nasenny. Po zabójstwie ukrył ciało w szambie pod garażem w Royston. W 2017 r. sąd skazał go za to zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Helen Bailey — Murder",
+        "summary": "In April 2016 author Helen Bailey’s fiancé Ian Stewart gave her a sleeping drug. After killing her he hid her body in a cesspit beneath the garage in Royston. He was sentenced to life for her murder in 2017."
+      },
+      "de": {
+        "title": "Helen Bailey — Mord",
+        "summary": "Im April 2016 gab Ian Stewart seiner Verlobten, der Schriftstellerin Helen Bailey, ein Schlafmittel. Nach dem Mord versteckte er ihre Leiche in einer Abwassergrube unter der Garage in Royston. 2017 erhielt er dafür lebenslange Haft."
+      },
+      "es": {
+        "title": "Helen Bailey — Asesinato",
+        "summary": "En abril de 2016 Ian Stewart administró un somnífero a su prometida, la escritora Helen Bailey. Tras matarla, ocultó el cuerpo en un pozo negro bajo el garaje de Royston. En 2017 fue condenado a cadena perpetua por el asesinato."
+      },
+      "it": {
+        "title": "Helen Bailey — Omicidio",
+        "summary": "Nell’aprile 2016 Ian Stewart somministrò un sonnifero alla fidanzata, la scrittrice Helen Bailey. Dopo averla uccisa nascose il corpo in un pozzo nero sotto il garage a Royston. Nel 2017 fu condannato all’ergastolo per l’omicidio."
+      },
+      "ja": {
+        "title": "Helen Bailey — 殺人事件",
+        "summary": "2016年4月、イアン・スチュワートは婚約者の作家ヘレン・ベイリーに睡眠薬を飲ませた。殺害後、ロイストンの車庫の下にある汚水槽に遺体を隠した。2017年に殺人罪で終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Helen Bailey — Убийство",
+        "summary": "В апреле 2016 года Иэн Стюарт дал своей невесте, писательнице Хелен Бейли, снотворное. После убийства он спрятал тело в выгребной яме под гаражом в Ройстоне. В 2017 году за это убийство его приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Helen Bailey — Вбивство",
+        "summary": "У квітні 2016 року Ієн Стюарт дав своїй нареченій, письменниці Гелен Бейлі, снодійне. Після вбивства він сховав тіло у вигрібній ямі під гаражем у Ройстоні. У 2017 році за це вбивство його засудили до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2017/02/r-v-ian-stewart-sentencing.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-elle-edwards-2022",
+    "place": "gb-elle-edwards-2022-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2022,
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Elle Edwards",
+        "summary": "W Wigilię 2022 r. Connor Chapman otworzył ogień przed pubem Lighthouse w Wallasey. Zginęła 26-letnia Elle Edwards, choć celem byli dwaj mężczyźni. W 2023 r. Chapman dostał dożywocie z minimalnym okresem 48 lat więzienia."
+      },
+      "en": {
+        "title": "Elle Edwards — Murder",
+        "summary": "On Christmas Eve 2022 Connor Chapman opened fire outside the Lighthouse pub in Wallasey. He was targeting two men but killed Elle Edwards, 26. In 2023 he was sentenced to life with a minimum term of 48 years."
+      },
+      "de": {
+        "title": "Elle Edwards — Mord",
+        "summary": "An Heiligabend 2022 eröffnete Connor Chapman vor dem Pub Lighthouse in Wallasey das Feuer. Er zielte auf zwei Männer, tötete aber die 26-jährige Elle Edwards. 2023 erhielt er lebenslange Haft mit einer Mindesthaftzeit von 48 Jahren."
+      },
+      "es": {
+        "title": "Elle Edwards — Asesinato",
+        "summary": "En Nochebuena de 2022 Connor Chapman abrió fuego frente al pub Lighthouse de Wallasey. Buscaba matar a dos hombres, pero mató a Elle Edwards, de 26 años. En 2023 fue condenado a cadena perpetua con un mínimo de 48 años de prisión."
+      },
+      "it": {
+        "title": "Elle Edwards — Omicidio",
+        "summary": "La vigilia di Natale del 2022 Connor Chapman aprì il fuoco davanti al pub Lighthouse di Wallasey. Mirava a due uomini ma uccise Elle Edwards, 26 anni. Nel 2023 fu condannato all’ergastolo con un minimo di 48 anni di reclusione."
+      },
+      "ja": {
+        "title": "Elle Edwards — 殺人事件",
+        "summary": "2022年のクリスマスイブ、コナー・チャップマンがウォラシーのパブ「ライトハウス」の前で発砲した。標的は男性2人だったが、26歳のエル・エドワーズが死亡した。2023年に最低服役期間48年の終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Elle Edwards — Убийство",
+        "summary": "24 декабря 2022 года Коннор Чапман открыл огонь у паба Lighthouse в Уолласи. Он целился в двух мужчин, но убил 26-летнюю Элль Эдвардс. В 2023 году его приговорили к пожизненному заключению с минимальным сроком 48 лет."
+      },
+      "uk": {
+        "title": "Elle Edwards — Вбивство",
+        "summary": "24 грудня 2022 року Коннор Чапман відкрив вогонь біля пабу Lighthouse у Волласі. Він цілився у двох чоловіків, але вбив 26-річну Елль Едвардс. У 2023 році його засудили до довічного ув’язнення з мінімальним строком 48 років."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Chapman-Waring-Sentencing-remarks-070723.pdf#page=3"
+    ]
+  },
+  {
+    "id": "gb-elianne-andam-2023",
+    "place": "gb-elianne-andam-2023-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2023,
+      2025
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Elianne Andam",
+        "summary": "27 września 2023 r. przed centrum handlowym w Croydon Hassan Sentamu zaatakował nożem 15-letnią Elianne Andam. Za jej zabójstwo w marcu 2025 r. sąd skazał go na dożywocie z minimalnym okresem 23 lat więzienia."
+      },
+      "en": {
+        "title": "Elianne Andam — Murder",
+        "summary": "On 27 September 2023 Hassan Sentamu stabbed 15-year-old Elianne Andam outside a shopping centre in Croydon. In March 2025 he was sentenced to life with a minimum term of 23 years for her murder."
+      },
+      "de": {
+        "title": "Elianne Andam — Mord",
+        "summary": "Am 27. September 2023 griff Hassan Sentamu die 15-jährige Elianne Andam vor einem Einkaufszentrum in Croydon mit einem Messer an. Im März 2025 erhielt er wegen Mordes lebenslange Haft mit einer Mindesthaftzeit von 23 Jahren."
+      },
+      "es": {
+        "title": "Elianne Andam — Asesinato",
+        "summary": "El 27 de septiembre de 2023 Hassan Sentamu apuñaló a Elianne Andam, de 15 años, frente a un centro comercial de Croydon. En marzo de 2025 fue condenado por su asesinato a cadena perpetua con un mínimo de 23 años de prisión."
+      },
+      "it": {
+        "title": "Elianne Andam — Omicidio",
+        "summary": "Il 27 settembre 2023 Hassan Sentamu accoltellò la quindicenne Elianne Andam davanti a un centro commerciale di Croydon. Nel marzo 2025 fu condannato per l’omicidio all’ergastolo con un minimo di 23 anni di reclusione."
+      },
+      "ja": {
+        "title": "Elianne Andam — 殺人事件",
+        "summary": "2023年9月27日、クロイドンの商業施設前でハッサン・センタムが15歳のエリアンヌ・アンダムを刺した。2025年3月、殺人罪で最低服役期間23年の終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Elianne Andam — Убийство",
+        "summary": "27 сентября 2023 года Хассан Сентаму напал с ножом на 15-летнюю Элианн Андам возле торгового центра в Кройдоне. В марте 2025 года за её убийство его приговорили к пожизненному заключению с минимальным сроком 23 года."
+      },
+      "uk": {
+        "title": "Elianne Andam — Вбивство",
+        "summary": "27 вересня 2023 року Хассан Сентаму напав із ножем на 15-річну Еліанн Андам біля торгового центру в Кройдоні. У березні 2025 року за її вбивство його засудили до довічного ув’язнення з мінімальним строком 23 роки."
+      }
+    },
+    "source": [
+      "Crown Prosecution Service",
+      "https://www.cps.gov.uk/london-north/news/updated-sentence-teenager-found-guilty-murder-15-year-old-schoolgirl"
+    ]
+  }
+]);
