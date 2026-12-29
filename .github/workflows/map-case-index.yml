@@ -43,7 +43,7 @@ jobs:
         run: |
           git pull --ff-only origin main
           node scripts/map-case-pages.mjs
-          git add -A -- 'docs/mapa/sprawa-*.html' docs/mapa/sprawy.html 'docs/mapa/sprawy-kraj-*.html' docs/mapa/seo-generated-files.json docs/mapa/seo-cases.json docs/mapa/sitemap-sprawy.xml
+          git add -A -- 'docs/mapa/sprawa-*.html' docs/mapa/sprawy.html 'docs/mapa/sprawy-kraj-*.html' docs/mapa/seo-generated-files.json docs/mapa/seo-cases.json docs/mapa/sitemap-sprawy.xml docs/mapa/sitemap-sprawy.txt
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'chore(map): refresh static case pages'
           git push origin HEAD:main

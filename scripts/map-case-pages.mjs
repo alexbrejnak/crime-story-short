@@ -62,6 +62,7 @@ function build(){
   files.set(ROOT+'/'+MARKER,JSON.stringify([...files.keys()],null,2)+'\n');
   files.set('docs/mapa/seo-cases.json',JSON.stringify({count:selected.length,ids:selected.map(c=>c.id).sort()},null,2)+'\n');
   files.set('docs/mapa/sitemap-sprawy.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+esc(u)+'</loc></url>').join('\n')+'\n</urlset>\n');
+  files.set('docs/mapa/sitemap-sprawy.txt',urls.join('\n')+'\n');
   for(const [name,value] of files){if(!name.startsWith('docs/')||!value||name.includes('..'))throw Error('Invalid output '+name)}
   const ownerFile=join(WORKDIR,ROOT,MARKER);
   const previous=existsSync(ownerFile)?JSON.parse(readFileSync(ownerFile,'utf8')):[];
