@@ -1,5 +1,5 @@
 import {newsTranslation} from './news-i18n.mjs?v=20261223-news-map';
-import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=heading-accent-20261222';
+import {setUILanguage,uiLanguage,localize,observeUI,translate} from './ui-i18n.mjs?v=seo-pilot-20261229';
 import { setupMapLanguage, placeName, effectiveLanguage, browserLanguage } from './map-language.mjs?v=world-20261222';
 import { catalog } from './data.mjs?v=20261228-am';
 import { searchWords, makeSearchIndex, matchesSearch } from './case-search.mjs?v=case-search-20261215';
@@ -16,7 +16,11 @@ const statusLabels = {
 };
 const statusName = value => translate(local(statusLabels[value]));
 const recentOnly = document.getElementById('recent-only');
-const changes = await fetch('./changes.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>null);
+const [changes, seoManifest] = await Promise.all([
+  fetch('./changes.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>null),
+  fetch('./seo-cases.json', {cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
+]);
+const seoCases = new Set(Array.isArray(seoManifest?.ids) ? seoManifest.ids : []);
 if (!changes) {
   recentOnly.disabled = true;
   document.getElementById('recent-legend').textContent = 'Daty zmian są chwilowo niedostępne.';
@@ -491,6 +495,7 @@ function cardFor(entry) {
     sources.querySelector('a').focus({preventScroll:true});
   };
   actions.append(jump);
+  if (seoCases.has(entry.id)) actions.append(link('Więcej o sprawie', '../sprawy/' + encodeURIComponent(entry.id) + '/', 'case-page-link'));
   card.append(sources, actions);
   return card;
 }

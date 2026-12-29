@@ -5,6 +5,8 @@ rows.push(
   ["Mapa","Map","Carte","Karte","Mapa","Карта","地图","地図"],
   ["Wiadomości","News","Actualités","Nachrichten","Noticias","Новости","新闻","ニュース"],
   ["Twoja okolica","Near you","À proximité","Umgebung","Cerca de ti","Рядом","附近","周辺"],
+  ["Katalog spraw","Case directory (PL)","Catalogue des affaires (PL)","Fallkatalog (PL)","Catálogo de casos (PL)","Каталог дел (PL)","案件目录（波兰语）","事件一覧（ポーランド語）"],
+  ["Więcej o sprawie","More about this case (PL)","En savoir plus (PL)","Mehr zum Fall (PL)","Más sobre el caso (PL)","Подробнее о деле (PL)","案件详情（波兰语）","事件の詳細（ポーランド語）"],
   ["Pokaż starsze wiadomości ↓","Show older news ↓","Actualités précédentes ↓","Ältere Nachrichten ↓","Noticias anteriores ↓","Более ранние новости ↓","显示更早的新闻 ↓","以前のニュースを表示 ↓"]
 );
 const langs=['pl','en','fr','de','es','ru','zh','ja'];

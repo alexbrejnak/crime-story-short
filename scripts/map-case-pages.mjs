@@ -1,0 +1,71 @@
+// Static Polish case pages; the existing interactive map remains the source of truth.
+import { catalog } from '../docs/mapa/data.mjs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const WORKDIR=fileURLToPath(new URL('../',import.meta.url));
+const BASE='https://crimestoryshort.us.ci';
+const ROOT='docs/sprawy';
+const CONFIG='scripts/map-case-pages-pilot.json';
+const MARKER='.generated-by-map-case-pages';
+const esc=s=>String(s??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
+const json=s=>JSON.stringify(s).replace(/</g,'\\u003c');
+const validId=s=>typeof s==='string'&&/^[a-z0-9][a-z0-9-]*$/.test(s);
+const sourcePair=s=>{if(!Array.isArray(s)||!s[1])return null;try{const u=new URL(s[1]);return ['http:','https:'].includes(u.protocol)?{label:String(s[0]||u.hostname),url:u.href,domain:u.hostname}:null}catch{return null}};
+const statusLabels={resolved:'Rozwiązana',unresolved:'Niewyjaśniona',ongoing:'W toku',unconfirmed:'Brak potwierdzenia'};
+const caseUrl=id=>'/sprawy/'+id+'/';
+const countryUrl=code=>'/sprawy/kraj/'+code.toLowerCase()+'/';
+const date=()=>new Date().toISOString().slice(0,10);
+const text=v=>typeof v==='string'?v.trim():'';
+function metaDescription(value){const s=text(value).replace(/\s+/g,' ');if(s.length<=160)return s;const cut=s.slice(0,157);return cut.slice(0,cut.lastIndexOf(' '))+'…'}
+const css=':root{color-scheme:dark;--bg:#11171d;--surface:#1a222b;--border:#35404b;--red:#ff817a;--white:#e9edf0;--muted:#b9c0c8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.65 "DM Sans",system-ui,sans-serif}a{color:var(--red);text-underline-offset:3px}a:hover{text-decoration:none}header,main,footer{max-width:980px;margin:auto;padding:20px 24px}header{border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.brand{font-weight:850;font-size:1.15rem;color:var(--white);text-decoration:none}.brand:before{display:inline-block;content:"";width:13px;height:13px;border-radius:50%;background:#df302e;margin-right:8px}nav{display:flex;flex-wrap:wrap;gap:18px}nav a{font-size:.92rem}main{padding-top:32px;padding-bottom:54px}.crumb{font-size:.9rem;color:var(--muted);margin:0 0 22px}h1{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.14;letter-spacing:-.03em;margin:12px 0 24px}h2{font-size:1.3rem;margin:32px 0 10px}p{color:#d3d9df}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;background:var(--surface);padding:20px;border:1px solid var(--border);border-radius:8px;margin:0 0 24px}dt{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}dd{margin:3px 0 0;font-weight:650}.summary{font-size:1.12rem;max-width:75ch}.button{display:inline-block;padding:10px 18px;background:#a8282b;color:#fff;text-decoration:none;border-radius:6px;font-weight:750;margin:10px 0}ul{padding-left:22px}.countries{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;list-style:none;padding:0}.countries li{border:1px solid var(--border);border-radius:6px;background:var(--surface)}.countries a{display:flex;justify-content:space-between;gap:10px;padding:12px 15px;text-decoration:none;color:var(--white)}.countries small{color:var(--muted)}.case-list{list-style:none;padding:0}.case-list li{padding:14px 0;border-bottom:1px solid var(--border)}.case-list span{display:block;color:var(--muted);font-size:.88rem}.note{font-size:.88rem;color:var(--muted)}footer{border-top:1px solid var(--border);font-size:.88rem}';
+const nav='<header><a class="brand" href="/">Crime Story Short</a><nav aria-label="Nawigacja"><a href="/#atlas">Mapa</a><a href="/sprawy/">Katalog spraw</a><a href="/#wiadomosci">Wiadomości</a></nav></header>';
+const footer='<footer><nav><a href="/mapa/regulamin.html">Regulamin</a><a href="/mapa/polityka-prywatnosci.html">Polityka prywatności</a><a href="/mapa/zasady-redakcyjne.html">Zasady redakcyjne</a></nav><p>Kontakt: crimestoryshort@gmail.com · Crime Story Short</p></footer>';
+function html({title,description,route,body,schema}){return '<!doctype html>\n<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><title>'+esc(title)+' | Crime Story Short</title><meta name="description" content="'+esc(metaDescription(description))+'"><link rel="canonical" href="'+BASE+route+'"><link rel="icon" href="/mapa/favicon-css.png"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(metaDescription(description))+'"><meta property="og:url" content="'+BASE+route+'"><meta property="og:type" content="'+(schema?'article':'website')+'"><style>'+css+'</style>'+(schema?'<script type="application/ld+json">'+json(schema)+'</script>':'')+'<script defer src="/mapa/analytics-consent-localized.js?v=1"></script></head><body>'+nav+'<main>'+body+'</main>'+footer+'</body></html>\n'}
+function list(entries){return '<ul class="case-list">'+entries.map(c=>'<li><a href="'+caseUrl(c.id)+'">'+esc(c.title)+'</a><span>'+esc([c.place,c.years,c.category].filter(Boolean).join(' · '))+'</span></li>').join('')+'</ul>'}
+function build(){
+  const cfg=JSON.parse(readFileSync(join(WORKDIR,CONFIG),'utf8'));
+  if(cfg.mode!=='pilot'||!Array.isArray(cfg.ids)||!cfg.ids.length||new Set(cfg.ids).size!==cfg.ids.length||cfg.ids.some(id=>!validId(id)))throw Error('Invalid pilot selection');
+  const byId=new Map(catalog.cases.map(c=>[c.id,c]));
+  if(byId.size!==catalog.cases.length)throw Error('Duplicate case IDs');
+  const selected=[];
+  for(const id of cfg.ids){
+    const c=byId.get(id);
+    if(!c) {console.warn('Removed case skipped:',id);continue}
+    const loc=catalog.places[c.place], pl=c.text?.pl, source=sourcePair(c.source);
+    if(!loc||!text(loc.name?.pl)||!text(pl?.title)||!text(pl?.summary)||!source||!catalog.countries[loc.country]||!/^[A-Z0-9]{2,3}$/.test(loc.country))throw Error('Incomplete selected case: '+id);
+    selected.push({id,title:text(pl.title),summary:text(pl.summary),place:text(loc.name.pl),code:loc.country,country:catalog.countries[loc.country].pl||loc.country,years:(c.years||[]).filter(y=>Number.isInteger(y)).join(', '),category:catalog.categories[c.category]?.pl||'Sprawa kryminalna',status:statusLabels[c.status]||'Brak potwierdzenia',source,statusSource:sourcePair(c.statusSource),statusNote:text(c.statusNote?.pl)});
+  }
+  selected.sort((a,b)=>a.title.localeCompare(b.title,'pl')||a.id.localeCompare(b.id));
+  const groups=new Map();
+  for(const c of selected){if(!groups.has(c.code))groups.set(c.code,[]);groups.get(c.code).push(c)}
+  const files=new Map(), urls=[];
+  const add=(route,content)=>{const file='docs'+route+'index.html';if(files.has(file))throw Error('Duplicate generated route '+route);files.set(file,content);urls.push(BASE+route)};
+  const rootRoute='/sprawy/';
+  const countryRows=[...groups].sort((a,b)=>a[1][0].country.localeCompare(b[1][0].country,'pl'));
+  add(rootRoute,html({title:'Katalog spraw kryminalnych',description:'Udokumentowane sprawy kryminalne według krajów. Przeglądaj źródła, lokalizacje i statusy spraw na Kryminalnej Mapie Świata.',route:rootRoute,body:'<h1>Katalog spraw kryminalnych</h1><p>Przeglądaj sprawy według krajów. Katalog obejmuje wybrane sprawy z mapy ('+selected.length+'); będzie stopniowo rozbudowywany.</p><a class="button" href="/#atlas">Przejdź do mapy</a><h2>Kraje i terytoria</h2><ul class="countries">'+countryRows.map(([code,items])=>'<li><a href="'+countryUrl(code)+'"><span>'+esc(items[0].country)+'</span><small>'+items.length+'</small></a></li>').join('')+'</ul>'}));
+  for(const [code,items] of countryRows){
+    const country=items[0].country,route=countryUrl(code);
+    add(route,html({title:'Sprawy kryminalne – '+country,description:'Sprawy kryminalne: '+country+'. Opisy, statusy, miejsca i źródła spraw w katalogu Kryminalnej Mapy Świata.',route,body:'<p class="crumb"><a href="/sprawy/">Katalog spraw</a> / '+esc(country)+'</p><h1>Sprawy kryminalne – '+esc(country)+'</h1><p>Wybrane sprawy w katalogu: '+items.length+'.</p>'+list(items)}));
+  }
+  for(const c of selected){
+    const route=caseUrl(c.id), mapUrl='/?sprawa='+encodeURIComponent(c.id)+'#atlas';
+    const title=[c.title,c.place,c.years].filter(Boolean).join(' – ');
+    const related=[...(groups.get(c.code)||[]).filter(x=>x.id!==c.id),...selected.filter(x=>x.code!==c.code&&x.category===c.category)].slice(0,5);
+    const refs=[c.source,...(c.statusSource&&c.statusSource.url!==c.source.url?[c.statusSource]:[])];
+    const schema={'@context':'https://schema.org','@type':'Article',headline:title,description:c.summary,inLanguage:'pl',mainEntityOfPage:BASE+route,author:{'@type':'Organization',name:'Crime Story Short'},publisher:{'@type':'Organization',name:'Crime Story Short'},citation:refs.map(r=>r.url)};
+    if(cfg.datePublished&&/^\d{4}-\d\d-\d\d$/.test(cfg.datePublished))schema.datePublished=cfg.datePublished;
+    const metadata=[['Miejsce powiązane ze sprawą',c.place],['Kraj / terytorium',c.country],['Rok',c.years||'Nie podano'],['Kategoria',c.category],['Status sprawy',c.status]];
+    const body='<p class="crumb"><a href="/sprawy/">Katalog spraw</a> / <a href="'+countryUrl(c.code)+'">'+esc(c.country)+'</a></p><article><h1>'+esc(title)+'</h1><dl>'+metadata.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl><p class="summary">'+esc(c.summary)+'</p>'+(c.statusNote?'<h2>Informacja o statusie</h2><p>'+esc(c.statusNote)+'</p>':'')+'<a class="button" href="'+esc(mapUrl)+'">Zobacz na mapie →</a><p class="note">Pinezka wskazuje miejsce powiązane ze sprawą; może być orientacyjna.</p><h2>Źródła</h2><ul>'+refs.map(r=>'<li><a href="'+esc(r.url)+'" rel="noopener noreferrer">'+esc(r.label)+'</a> <span class="note">('+esc(r.domain)+')</span></li>').join('')+'</ul>'+(related.length?'<h2>Powiązane sprawy</h2>'+list(related):'')+'</article>';
+    add(route,html({title,description:c.summary,route,body,schema}));
+  }
+  files.set(ROOT+'/'+MARKER,'Generated by scripts/map-case-pages.mjs\n');
+  files.set('docs/mapa/seo-cases.json',JSON.stringify({count:selected.length,ids:selected.map(c=>c.id).sort()},null,2)+'\n');
+  files.set('docs/sitemap-sprawy.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+esc(u)+'</loc></url>').join('\n')+'\n</urlset>\n');
+  for(const [name,value] of files){if(!name.startsWith('docs/')||!value||name.includes('..'))throw Error('Invalid output '+name)}
+  if(existsSync(join(WORKDIR,ROOT))&&!existsSync(join(WORKDIR,ROOT,MARKER)))throw Error('Refusing to overwrite an unowned catalogue directory');
+  if(existsSync(join(WORKDIR,ROOT)))rmSync(join(WORKDIR,ROOT),{recursive:true});
+  for(const [name,value] of files){mkdirSync(dirname(join(WORKDIR,name)),{recursive:true});writeFileSync(join(WORKDIR,name),value,'utf8')}
+  console.log(JSON.stringify({cases:selected.length,countries:groups.size,sitemapUrls:urls.length,files:files.size}));
+}
+build();
