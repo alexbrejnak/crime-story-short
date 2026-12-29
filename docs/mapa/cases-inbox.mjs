@@ -27262,3 +27262,303 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-ellie-gould-2019-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Calne, Wiltshire (orientacyjnie)",
+      "en": "Calne, Wiltshire (approximate)"
+    },
+    "center": [
+      51.44,
+      -2
+    ]
+  },
+  "gb-ashley-dale-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Old Swan, Liverpool (orientacyjnie)",
+      "en": "Old Swan, Liverpool (approximate)"
+    },
+    "center": [
+      53.41,
+      -2.91
+    ]
+  },
+  "gb-mee-kuen-chong-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Wembley, Londyn (orientacyjnie)",
+      "en": "Wembley, London (approximate)"
+    },
+    "center": [
+      51.55,
+      -0.29
+    ]
+  },
+  "gb-louise-kam-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Barnet, Londyn (orientacyjnie)",
+      "en": "Barnet, London (approximate)"
+    },
+    "center": [
+      51.64,
+      -0.16
+    ]
+  },
+  "gb-bibaa-henry-nicole-smallman-2020-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Fryent Country Park, Londyn (orientacyjnie)",
+      "en": "Fryent Country Park, London (approximate)"
+    },
+    "center": [
+      51.57,
+      -0.27
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-ellie-gould-2019",
+    "place": "gb-ellie-gould-2019-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Ellie Gould",
+        "summary": "3 maja 2019 r., dzień po rozstaniu, Thomas Griffiths zabił 17-letnią Ellie Gould w jej domu w Calne. Przyznał się do zabójstwa. W listopadzie sąd skazał go na dożywocie."
+      },
+      "en": {
+        "title": "Ellie Gould — Murder",
+        "summary": "On 3 May 2019, a day after their break-up, Thomas Griffiths killed 17-year-old Ellie Gould at her home in Calne. He pleaded guilty to murder and was sentenced to life in November."
+      },
+      "de": {
+        "title": "Ellie Gould — Mord",
+        "summary": "Am 3. Mai 2019, einen Tag nach der Trennung, tötete Thomas Griffiths die 17-jährige Ellie Gould in ihrem Zuhause in Calne. Er bekannte sich des Mordes schuldig und erhielt im November lebenslange Haft."
+      },
+      "es": {
+        "title": "Ellie Gould — Asesinato",
+        "summary": "El 3 de mayo de 2019, un día después de la ruptura, Thomas Griffiths mató a Ellie Gould, de 17 años, en casa de ella en Calne. Se declaró culpable de asesinato y en noviembre fue condenado a cadena perpetua."
+      },
+      "it": {
+        "title": "Ellie Gould — Omicidio",
+        "summary": "Il 3 maggio 2019, il giorno dopo la fine della loro relazione, Thomas Griffiths uccise la diciassettenne Ellie Gould a casa di lei a Calne. Si dichiarò colpevole di omicidio e in novembre fu condannato all’ergastolo."
+      },
+      "ja": {
+        "title": "Ellie Gould — 殺人事件",
+        "summary": "2019年5月3日、別れた翌日にトーマス・グリフィスはカルンにある17歳のエリー・グールドの自宅で彼女を殺害した。殺人罪を認め、11月に終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Ellie Gould — Убийство",
+        "summary": "3 мая 2019 года, на следующий день после расставания, Томас Гриффитс убил 17-летнюю Элли Гулд у неё дома в Калне. Он признал вину в убийстве и в ноябре получил пожизненный срок."
+      },
+      "uk": {
+        "title": "Ellie Gould — Вбивство",
+        "summary": "3 травня 2019 року, наступного дня після розриву стосунків, Томас Гріффітс убив 17-річну Еллі Гулд у неї вдома в Калні. Він визнав провину у вбивстві й у листопаді отримав довічне ув’язнення."
+      }
+    },
+    "source": [
+      "Sky News",
+      "https://news.sky.com/story/ellie-gould-teenager-jailed-for-murdering-17-year-old-girlfriend-11857144"
+    ]
+  },
+  {
+    "id": "gb-ashley-dale-2022",
+    "place": "gb-ashley-dale-2022-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2022,
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Ashley Dale",
+        "summary": "W sierpniu 2022 r. w domu w dzielnicy Old Swan w Liverpoolu zastrzelono 28-letnią Ashley Dale. W listopadzie 2023 r. sąd skazał za jej zabójstwo czterech mężczyzn. Każdy usłyszał wyrok dożywocia."
+      },
+      "en": {
+        "title": "Ashley Dale — Murder",
+        "summary": "In August 2022 Ashley Dale, 28, was shot dead at home in Old Swan, Liverpool. In November 2023 four men were sentenced to life imprisonment for her murder."
+      },
+      "de": {
+        "title": "Ashley Dale — Mord",
+        "summary": "Im August 2022 wurde die 28-jährige Ashley Dale in ihrem Haus im Liverpooler Stadtteil Old Swan erschossen. Im November 2023 wurden vier Männer wegen des Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Ashley Dale — Asesinato",
+        "summary": "En agosto de 2022 Ashley Dale, de 28 años, murió a tiros en su casa de Old Swan, en Liverpool. En noviembre de 2023 cuatro hombres fueron condenados a cadena perpetua por su asesinato."
+      },
+      "it": {
+        "title": "Ashley Dale — Omicidio",
+        "summary": "Nell’agosto 2022 Ashley Dale, 28 anni, fu uccisa a colpi d’arma da fuoco nella sua casa di Old Swan a Liverpool. Nel novembre 2023 quattro uomini furono condannati all’ergastolo per l’omicidio."
+      },
+      "ja": {
+        "title": "Ashley Dale — 殺人事件",
+        "summary": "2022年8月、リバプールのオールドスワン地区の自宅で28歳のアシュリー・デイルが射殺された。2023年11月、男4人がこの事件で殺人罪により終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Ashley Dale — Убийство",
+        "summary": "В августе 2022 года 28-летнюю Эшли Дейл застрелили у неё дома в районе Олд-Суон в Ливерпуле. В ноябре 2023 года за её убийство четверых мужчин приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Ashley Dale — Вбивство",
+        "summary": "У серпні 2022 року 28-річну Ешлі Дейл застрелили у неї вдома в районі Олд-Свон у Ліверпулі. У листопаді 2023 року за її вбивство чотирьох чоловіків засудили до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2023/11/Sentence-note-FINAL.pdf#page=5"
+    ]
+  },
+  {
+    "id": "gb-mee-kuen-chong-2021",
+    "place": "gb-mee-kuen-chong-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021,
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Mee Kuen Chong",
+        "summary": "11 czerwca 2021 r. Jemma Mitchell zabiła w Londynie swoją znajomą Mee Kuen Chong, znaną też jako Deborah. Dwa tygodnie później wywiozła jej ciało do Salcombe w hrabstwie Devon. W 2022 r. za zabójstwo dostała dożywocie."
+      },
+      "en": {
+        "title": "Mee Kuen Chong — Murder",
+        "summary": "On 11 June 2021 Jemma Mitchell murdered her friend Mee Kuen Chong, also known as Deborah, in London. Two weeks later she took the body to Salcombe in Devon. Mitchell was sentenced to life in 2022."
+      },
+      "de": {
+        "title": "Mee Kuen Chong — Mord",
+        "summary": "Am 11. Juni 2021 ermordete Jemma Mitchell in London ihre Freundin Mee Kuen Chong, auch Deborah genannt. Zwei Wochen später brachte sie die Leiche nach Salcombe in Devon. 2022 wurde Mitchell zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Mee Kuen Chong — Asesinato",
+        "summary": "El 11 de junio de 2021 Jemma Mitchell asesinó en Londres a su amiga Mee Kuen Chong, también conocida como Deborah. Dos semanas después llevó el cuerpo a Salcombe, en Devon. En 2022 fue condenada a cadena perpetua."
+      },
+      "it": {
+        "title": "Mee Kuen Chong — Omicidio",
+        "summary": "L’11 giugno 2021 Jemma Mitchell uccise a Londra l’amica Mee Kuen Chong, nota anche come Deborah. Due settimane dopo portò il corpo a Salcombe, nel Devon. Nel 2022 fu condannata all’ergastolo."
+      },
+      "ja": {
+        "title": "Mee Kuen Chong — 殺人事件",
+        "summary": "2021年6月11日、ジェマ・ミッチェルはロンドンでデボラの名でも知られた友人ミー・クエン・チョンを殺害した。2週間後、遺体をデヴォン州ソルカムへ運んだ。2022年に終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Mee Kuen Chong — Убийство",
+        "summary": "11 июня 2021 года Джемма Митчелл убила в Лондоне свою знакомую Ми Куэн Чонг, известную также как Дебора. Через две недели она вывезла тело в Солкомб в графстве Девон. В 2022 году Митчелл приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Mee Kuen Chong — Вбивство",
+        "summary": "11 червня 2021 року Джемма Мітчелл убила в Лондоні свою знайому Мі Куен Чонг, відому також як Дебора. Через два тижні вона вивезла тіло до Солкомба в графстві Девон. У 2022 році Мітчелл засудили до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2022/10/R-v-Mitchell-sentencing-remarks-281022.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-louise-kam-2021",
+    "place": "gb-louise-kam-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021,
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Louise Kam",
+        "summary": "W lipcu 2021 r. 71-letnią Louise Kam zwabiono do należącego do niej domu w Barnet i uduszono. Sprawcy próbowali przejąć jej nieruchomości. W 2023 r. Kusai Al-Jundi i Mohamed El-Abboud zostali skazani za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Louise Kam — Murder",
+        "summary": "In July 2021 Louise Kam, 71, was lured to a house she owned in Barnet and strangled. Her killers sought control of her properties. In 2023 Kusai Al-Jundi and Mohamed El-Abboud were sentenced to life for her murder."
+      },
+      "de": {
+        "title": "Louise Kam — Mord",
+        "summary": "Im Juli 2021 wurde die 71-jährige Louise Kam in ihr Haus in Barnet gelockt und erwürgt. Die Täter wollten ihre Immobilien an sich bringen. 2023 erhielten Kusai Al-Jundi und Mohamed El-Abboud wegen Mordes lebenslange Haft."
+      },
+      "es": {
+        "title": "Louise Kam — Asesinato",
+        "summary": "En julio de 2021 Louise Kam, de 71 años, fue atraída con engaños a una casa de su propiedad en Barnet y estrangulada. Los autores buscaban apoderarse de sus inmuebles. En 2023 Kusai Al-Jundi y Mohamed El-Abboud fueron condenados a cadena perpetua por el asesinato."
+      },
+      "it": {
+        "title": "Louise Kam — Omicidio",
+        "summary": "Nel luglio 2021 Louise Kam, 71 anni, fu attirata con un inganno in una casa di sua proprietà a Barnet e strangolata. Gli assassini volevano impadronirsi dei suoi immobili. Nel 2023 Kusai Al-Jundi e Mohamed El-Abboud furono condannati all’ergastolo per l’omicidio."
+      },
+      "ja": {
+        "title": "Louise Kam — 殺人事件",
+        "summary": "2021年7月、71歳のルイーズ・カムはバーネットに所有する住宅に誘い出され、絞殺された。犯人の狙いは彼女の不動産だった。2023年、クサイ・アルジュンディとモハメド・エルアブードは殺人罪で終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Louise Kam — Убийство",
+        "summary": "В июле 2021 года 71-летнюю Луизу Кам заманили в принадлежавший ей дом в Барнете и задушили. Преступники пытались завладеть её недвижимостью. В 2023 году Кусая Аль-Джунди и Мохамеда Эль-Аббуда приговорили за убийство к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Louise Kam — Вбивство",
+        "summary": "У липні 2021 року 71-річну Луїзу Кам заманили до її будинку в Барнеті та задушили. Злочинці намагалися заволодіти її нерухомістю. У 2023 році Кусая Аль-Джунді й Мохамеда Ель-Аббуда засудили за вбивство до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2023/02/R-v-Al-Jundi-and-El-Abboud-sentencing-remarks.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-bibaa-henry-nicole-smallman-2020",
+    "place": "gb-bibaa-henry-nicole-smallman-2020-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2020,
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo sióstr w parku Fryent",
+        "summary": "W czerwcu 2020 r. siostry Bibaa Henry i Nicole Smallman świętowały urodziny starszej z nich w londyńskim Fryent Country Park. Zginęły od ciosów nożem. W 2021 r. za oba zabójstwa Danyal Hussein usłyszał dwa wyroki dożywocia, które odbywa równocześnie."
+      },
+      "en": {
+        "title": "Bibaa Henry & Nicole Smallman — Murder",
+        "summary": "In June 2020 sisters Bibaa Henry and Nicole Smallman celebrated Henry’s birthday in London’s Fryent Country Park. Both were stabbed to death. In 2021 Danyal Hussein received two concurrent life sentences for their murders."
+      },
+      "de": {
+        "title": "Bibaa Henry & Nicole Smallman — Mord",
+        "summary": "Im Juni 2020 feierten die Schwestern Bibaa Henry und Nicole Smallman im Londoner Fryent Country Park Henrys Geburtstag. Beide wurden erstochen. 2021 erhielt Danyal Hussein für die Morde zwei gleichzeitig zu verbüßende lebenslange Haftstrafen."
+      },
+      "es": {
+        "title": "Bibaa Henry & Nicole Smallman — Asesinato",
+        "summary": "En junio de 2020 las hermanas Bibaa Henry y Nicole Smallman celebraron el cumpleaños de Henry en Fryent Country Park, Londres. Ambas murieron apuñaladas. En 2021 Danyal Hussein recibió dos condenas a cadena perpetua de cumplimiento simultáneo por los asesinatos."
+      },
+      "it": {
+        "title": "Bibaa Henry & Nicole Smallman — Omicidio",
+        "summary": "Nel giugno 2020 le sorelle Bibaa Henry e Nicole Smallman festeggiarono il compleanno di Henry al Fryent Country Park di Londra. Entrambe furono uccise a coltellate. Nel 2021 Danyal Hussein ricevette due condanne all’ergastolo da scontare contemporaneamente."
+      },
+      "ja": {
+        "title": "Bibaa Henry & Nicole Smallman — 殺人事件",
+        "summary": "2020年6月、姉妹のビバー・ヘンリーとニコール・スモールマンはロンドンのフライエント・カントリーパークでヘンリーの誕生日を祝っていた。2人は刺殺された。2021年、ダニヤル・フセインは両事件で同時に服する二つの終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Bibaa Henry & Nicole Smallman — Убийство",
+        "summary": "В июне 2020 года сёстры Биба Генри и Николь Смоллман отмечали день рождения Бибы в лондонском парке Фрайент. Обеих убили ножом. В 2021 году Даниялу Хусейну назначили за эти убийства два пожизненных срока с одновременным отбыванием."
+      },
+      "uk": {
+        "title": "Bibaa Henry & Nicole Smallman — Вбивство",
+        "summary": "У червні 2020 року сестри Біба Генрі й Ніколь Смоллман святкували день народження Біби в лондонському парку Фраєент. Обох убили ножем. У 2021 році Даніялу Хусейну за ці вбивства призначили два довічні строки з одночасним відбуванням."
+      }
+    },
+    "source": [
+      "The Independent",
+      "https://www.the-independent.com/news/uk/crime/danyal-hussein-sentence-nicole-smallman-bibaa-henry-b1946908.html"
+    ]
+  }
+]);

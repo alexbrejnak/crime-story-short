@@ -1,5 +1,5 @@
 {
-  "count": 2204,
+  "count": 2209,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7175,6 +7175,20 @@
       ]
     },
     {
+      "id": "gb-ashley-dale-2022",
+      "place": "gb-ashley-dale-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Zabójstwo Ashley Dale",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/11/Sentence-note-FINAL.pdf#page=5"
+      ]
+    },
+    {
       "id": "gb-banaz-mahmod-2006",
       "place": "gb-banaz-mahmod-2006-city",
       "country": "GB",
@@ -7198,6 +7212,20 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk-news/2015/nov/11/becky-watts-stepbrother-nathan-matthews-guilty-murder"
+      ]
+    },
+    {
+      "id": "gb-bibaa-henry-nicole-smallman-2020",
+      "place": "gb-bibaa-henry-nicole-smallman-2020-city",
+      "country": "GB",
+      "years": [
+        2020,
+        2021
+      ],
+      "title": "Zabójstwo sióstr w parku Fryent",
+      "source": [
+        "The Independent",
+        "https://www.the-independent.com/news/uk/crime/danyal-hussein-sentence-nicole-smallman-bibaa-henry-b1946908.html"
       ]
     },
     {
@@ -7401,6 +7429,19 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Chapman-Waring-Sentencing-remarks-070723.pdf#page=3"
+      ]
+    },
+    {
+      "id": "gb-ellie-gould-2019",
+      "place": "gb-ellie-gould-2019-city",
+      "country": "GB",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo Ellie Gould",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/ellie-gould-teenager-jailed-for-murdering-17-year-old-girlfriend-11857144"
       ]
     },
     {
@@ -7777,6 +7818,20 @@
       ]
     },
     {
+      "id": "gb-louise-kam-2021",
+      "place": "gb-louise-kam-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2023
+      ],
+      "title": "Zabójstwo Louise Kam",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/02/R-v-Al-Jundi-and-El-Abboud-sentencing-remarks.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-luke-durbin-2006",
       "place": "gb-luke-durbin-2006-city",
       "country": "GB",
@@ -7853,6 +7908,20 @@
       "source": [
         "Police Scotland",
         "https://www.scotland.police.uk/what-s-happening/news/2026/december/men-charged-in-connection-with-the-death-of-a-man-in-coatbridge/"
+      ]
+    },
+    {
+      "id": "gb-mee-kuen-chong-2021",
+      "place": "gb-mee-kuen-chong-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Zabójstwo Mee Kuen Chong",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/10/R-v-Mitchell-sentencing-remarks-281022.pdf#page=1"
       ]
     },
     {
