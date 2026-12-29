@@ -1,5 +1,5 @@
 {
-  "count": 2187,
+  "count": 2192,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -22716,6 +22716,20 @@
       ]
     },
     {
+      "id": "th-blue-diamond-affair-1989",
+      "place": "th-blue-diamond-affair-1989-city",
+      "country": "TH",
+      "years": [
+        1989,
+        1990
+      ],
+      "title": "Afera Błękitnego Diamentu",
+      "source": [
+        "Wikipedia",
+        "https://en.wikipedia.org/wiki/Blue_Diamond_Affair"
+      ]
+    },
+    {
       "id": "th-edwin-arrieta-daniel-sancho-2023",
       "place": "th-edwin-arrieta-daniel-sancho-2023-city",
       "country": "TH",
@@ -22739,6 +22753,59 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/film-executive-and-spouse-found-guilty-paying-bribes-senior-thai-tourism-official-obtain"
+      ]
+    },
+    {
+      "id": "th-kirsty-jones-2000",
+      "place": "th-kirsty-jones-2000-city",
+      "country": "TH",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo Kirsty Jones w Chiang Mai",
+      "source": [
+        "UK Parliament Hansard",
+        "https://hansard.parliament.uk/commons/2007-06-21/debates/07062146000003/KirstyJones"
+      ]
+    },
+    {
+      "id": "th-lloyd-arscott-2004",
+      "place": "th-lloyd-arscott-2004-city",
+      "country": "TH",
+      "years": [
+        2004
+      ],
+      "title": "Zabójstwo Adama Lloyda i Vanessy Arscott",
+      "source": [
+        "Western Mail (The Free Library)",
+        "https://www.thefreelibrary.com/Thai+policeman+given+life+for+shooting+tourists.-a0132794202"
+      ]
+    },
+    {
+      "id": "th-si-quey-1954",
+      "place": "th-si-quey-1954-city",
+      "country": "TH",
+      "years": [
+        1954,
+        1958
+      ],
+      "title": "Si Quey i śmierć dzieci w Tajlandii",
+      "source": [
+        "Associated Press (LemonWire)",
+        "https://lemonwire.com/2020/07/23/thai-serial-killer-cremated-after-decades-as-museum-display/"
+      ]
+    },
+    {
+      "id": "th-somchai-neelapaijit-2004",
+      "place": "th-somchai-neelapaijit-2004-city",
+      "country": "TH",
+      "years": [
+        2004
+      ],
+      "title": "Zaginięcie prawnika Somchaia Neelapaijita",
+      "source": [
+        "Amnesty International",
+        "https://www.amnesty.org/en/wp-content/uploads/2021/05/ASA3931322015ENGLISH.pdf"
       ]
     },
     {

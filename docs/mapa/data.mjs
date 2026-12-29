@@ -1,7 +1,7 @@
 import { dailyPlaces, dailyCases } from './cases-20261226.mjs?v=20261227-canada';
 import { nyExtraPlaces, nyExtraCases } from './cases-new-york-extra.mjs?v=20261222';
 import { cssPlaces, cssCases, cssEpisodes } from './cases-css.mjs?v=css-20261226-pl';
-import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=04f5b589d6aa';
+import { inboxPlaces, inboxCases } from './cases-inbox.mjs?v=bc3bdb147a3c';
 import { greenlandExtraCases, greenlandExtraPlaces } from './cases-greenland-extra.mjs?v=20261215';
 import { philippinesExtraCases, philippinesExtraPlaces } from './cases-philippines-extra.mjs?v=20261215';
 import { pngCases, pngPlaces } from './cases-papua-new-guinea.mjs?v=20261215';
