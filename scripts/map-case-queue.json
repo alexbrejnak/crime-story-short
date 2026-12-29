@@ -1,1 +1,880 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Sidoarjo (orientacyjnie)",
+        "en": "Sidoarjo (approximate)"
+      },
+      "center": [
+        -7.45,
+        112.72
+      ]
+    },
+    "case": {
+      "id": "id-marsinah-1993",
+      "place": "id-marsinah-1993-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1993
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo działaczki związkowej Marsinah",
+          "summary": "24-letnia Marsinah, pracownica fabryki zegarków w Sidoarjo, była negocjatorką podczas strajku o podwyżkę płacy minimalnej w maju 1993 r. Zaginęła 5 maja po wizycie w siedzibie dowództwa wojskowego, a jej ciało ze śladami tortur znaleziono w okolicy Nganjuk. W 1994 r. skazano dziewięciu pracowników fabryki, lecz Sąd Najwyższy uniewinnił ich w 1995 r. Zabójstwa do dziś nie wyjaśniono sądownie."
+        },
+        "en": {
+          "title": "The murder of labour activist Marsinah",
+          "summary": "Marsinah, 24, a watch-factory worker in Sidoarjo, negotiated for strikers demanding a minimum-wage rise in May 1993. She disappeared on 5 May after visiting a military command office, and her body, bearing signs of torture, was found near Nganjuk. Nine factory staff were convicted in 1994, but the Supreme Court acquitted them in 1995. Her murder remains judicially unresolved."
+        },
+        "de": {
+          "title": "Die Ermordung der Gewerkschafterin Marsinah",
+          "summary": "Die 24-jährige Marsinah, Arbeiterin in einer Uhrenfabrik in Sidoarjo, verhandelte im Mai 1993 für Streikende, die eine Mindestlohnerhöhung forderten. Sie verschwand am 5. Mai nach einem Besuch bei einer Militärkommandantur; ihre Leiche mit Folterspuren wurde bei Nganjuk gefunden. Neun Fabrikangestellte wurden 1994 verurteilt, doch der Oberste Gerichtshof sprach sie 1995 frei. Der Mord ist gerichtlich ungeklärt."
+        },
+        "es": {
+          "title": "El asesinato de la sindicalista Marsinah",
+          "summary": "Marsinah, de 24 años, obrera de una fábrica de relojes en Sidoarjo, negociaba en mayo de 1993 en nombre de huelguistas que pedían subir el salario mínimo. Desapareció el 5 de mayo tras acudir a una comandancia militar y su cuerpo, con signos de tortura, apareció cerca de Nganjuk. Nueve empleados fueron condenados en 1994, pero el Tribunal Supremo los absolvió en 1995. El asesinato sigue sin esclarecerse judicialmente."
+        },
+        "it": {
+          "title": "L'omicidio della sindacalista Marsinah",
+          "summary": "Marsinah, 24 anni, operaia di una fabbrica di orologi a Sidoarjo, nel maggio 1993 negoziava per gli scioperanti che chiedevano l'aumento del salario minimo. Scomparve il 5 maggio dopo essersi recata in un comando militare; il suo corpo, con segni di tortura, fu trovato vicino a Nganjuk. Nove dipendenti furono condannati nel 1994, ma la Corte Suprema li assolse nel 1995. L'omicidio resta giudiziariamente irrisolto."
+        },
+        "ja": {
+          "title": "労働運動家マルシナ殺害事件",
+          "summary": "シドアルジョの時計工場で働く24歳のマルシナは、1993年5月、最低賃金引き上げを求めるストライキの交渉役だった。5月5日に軍司令部を訪れた後に行方不明となり、拷問の痕のある遺体がンガンジュク近郊で発見された。1994年に工場関係者9人が有罪となったが、最高裁は1995年に全員を無罪とした。殺害は司法上未解決のままである。"
+        },
+        "ru": {
+          "title": "Убийство профсоюзной активистки Марсины",
+          "summary": "24-летняя Марсина, работница часового завода в Сидоарджо, в мае 1993 года вела переговоры от имени бастующих, требовавших повышения минимальной зарплаты. Она исчезла 5 мая после визита в военное командование, а её тело со следами пыток нашли близ Нганджука. В 1994 году девять сотрудников завода осудили, но Верховный суд оправдал их в 1995 году. Убийство остаётся судебно нераскрытым."
+        },
+        "uk": {
+          "title": "Вбивство профспілкової активістки Марсіни",
+          "summary": "24-річна Марсіна, працівниця годинникового заводу в Сідоарджо, у травні 1993 року вела переговори від імені страйкарів, які вимагали підвищення мінімальної зарплати. Вона зникла 5 травня після візиту до військового командування, а її тіло зі слідами тортур знайшли поблизу Нганджука. У 1994 році дев'ятьох працівників заводу засудили, але Верховний суд виправдав їх у 1995 році. Вбивство лишається судово нерозкритим."
+        }
+      },
+      "source": [
+        "Lowy Institute",
+        "https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Lowy Institute",
+        "url": "https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence"
+      },
+      {
+        "label": "Amnesty International",
+        "url": "https://amnesty.org/ru/wp-content/uploads/2021/06/nws210051994en.pdf"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Yogyakarta (orientacyjnie)",
+        "en": "Yogyakarta (approximate)"
+      },
+      "center": [
+        -7.8,
+        110.37
+      ]
+    },
+    "case": {
+      "id": "id-fuad-syafruddin-udin-1996",
+      "place": "id-fuad-syafruddin-udin-1996-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1996
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo dziennikarza Udina w Yogyakarcie",
+          "summary": "Fuad Muhammad Syafruddin, zwany Udinem, reporter dziennika „Bernas”, pisał o sporach o ziemię i domniemanej korupcji władz regencji Bantul. 13 sierpnia 1996 r. dwóch nieznanych mężczyzn pobiło go metalowym prętem przed domem; zmarł w szpitalu 16 sierpnia, nie odzyskawszy przytomności. Zatrzymanego kierowcę uniewinniono w 1997 r. z braku dowodów, a sprawców i ewentualnych zleceniodawców nigdy nie ustalono sądownie."
+        },
+        "en": {
+          "title": "The killing of journalist Udin in Yogyakarta",
+          "summary": "Fuad Muhammad Syafruddin, known as Udin, a reporter for the daily Bernas, covered land disputes and alleged corruption in Bantul Regency. On 13 August 1996 two unidentified men beat him with a metal rod outside his home; he died in hospital on 16 August without regaining consciousness. A detained driver was acquitted in 1997 for lack of evidence, and the attackers were never judicially identified."
+        },
+        "de": {
+          "title": "Die Ermordung des Journalisten Udin in Yogyakarta",
+          "summary": "Fuad Muhammad Syafruddin, genannt Udin, Reporter der Tageszeitung Bernas, berichtete über Landstreitigkeiten und Korruptionsvorwürfe im Regierungsbezirk Bantul. Am 13. August 1996 schlugen ihn zwei Unbekannte vor seinem Haus mit einer Metallstange nieder; er starb am 16. August im Krankenhaus, ohne das Bewusstsein wiederzuerlangen. Ein festgenommener Fahrer wurde 1997 mangels Beweisen freigesprochen; die Täter wurden gerichtlich nie ermittelt."
+        },
+        "es": {
+          "title": "El asesinato del periodista Udin en Yogyakarta",
+          "summary": "Fuad Muhammad Syafruddin, conocido como Udin, reportero del diario Bernas, cubría disputas de tierras y presunta corrupción en la regencia de Bantul. El 13 de agosto de 1996 dos desconocidos lo golpearon con una barra de metal frente a su casa; murió en el hospital el 16 de agosto sin recobrar el conocimiento. Un conductor detenido fue absuelto en 1997 por falta de pruebas y los agresores nunca fueron identificados judicialmente."
+        },
+        "it": {
+          "title": "L'uccisione del giornalista Udin a Yogyakarta",
+          "summary": "Fuad Muhammad Syafruddin, detto Udin, cronista del quotidiano Bernas, seguiva dispute fondiarie e presunta corruzione nella reggenza di Bantul. Il 13 agosto 1996 due sconosciuti lo picchiarono con una sbarra di metallo davanti a casa; morì in ospedale il 16 agosto senza riprendere conoscenza. Un autista arrestato fu assolto nel 1997 per mancanza di prove e gli aggressori non furono mai identificati giudiziariamente."
+        },
+        "ja": {
+          "title": "ジョグジャカルタの記者ウディン殺害事件",
+          "summary": "日刊紙ベルナスの記者フアド・ムハンマド・シャフルディン（通称ウディン）は、バントゥル県の土地紛争や汚職疑惑を取材していた。1996年8月13日、正体不明の男2人が自宅前で金属棒で彼を殴打し、彼は意識を取り戻さないまま8月16日に病院で死亡した。拘束された運転手は1997年に証拠不十分で無罪となり、襲撃者は司法上特定されていない。"
+        },
+        "ru": {
+          "title": "Убийство журналиста Удина в Джокьякарте",
+          "summary": "Фуад Мухаммад Сяфруддин, известный как Удин, репортёр газеты «Бернас», писал о земельных спорах и предполагаемой коррупции в регентстве Бантул. 13 августа 1996 года двое неизвестных избили его металлическим прутом у дома; он умер в больнице 16 августа, не приходя в сознание. Задержанного водителя оправдали в 1997 году за недостатком доказательств, а нападавших судебно так и не установили."
+        },
+        "uk": {
+          "title": "Вбивство журналіста Удіна в Джок'якарті",
+          "summary": "Фуад Мухаммад Сяфруддін, відомий як Удін, репортер газети «Бернас», писав про земельні спори та ймовірну корупцію в регентстві Бантул. 13 серпня 1996 року двоє невідомих побили його металевим прутом біля дому; він помер у лікарні 16 серпня, не приходячи до тями. Затриманого водія виправдали 1997 року через брак доказів, а нападників судово так і не встановили."
+        }
+      },
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/fuad-muhammad-syafruddin/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Committee to Protect Journalists",
+        "url": "https://cpj.org/data/people/fuad-muhammad-syafruddin/"
+      },
+      {
+        "label": "ARTICLE 19",
+        "url": "https://www.article19.org/resources/indonesia-murder-of-journalist-must-have-full-and-thorough-investigation/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Dżakarta (orientacyjnie)",
+        "en": "Jakarta (approximate)"
+      },
+      "center": [
+        -6.21,
+        106.85
+      ]
+    },
+    "case": {
+      "id": "id-trisakti-shootings-1998",
+      "place": "id-trisakti-shootings-1998-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1998
+      ],
+      "text": {
+        "pl": {
+          "title": "Strzały do studentów uniwersytetu Trisakti",
+          "summary": "12 maja 1998 r. siły bezpieczeństwa otworzyły ogień do nieuzbrojonych studentów protestujących pokojowo przy uniwersytecie Trisakti w Dżakarcie i domagających się ustąpienia prezydenta Suharto. Zginęło czterech studentów, a dziesiątki odniosły rany; sekcje wykazały użycie ostrej amunicji. Dwóch poruczników policji skazano jedynie za przekroczenie rozkazów, na 10 i 4 miesiące. Odpowiedzialności za same zabójstwa nigdy sądownie nie wyjaśniono."
+        },
+        "en": {
+          "title": "The Trisakti University student shootings",
+          "summary": "On 12 May 1998 security forces opened fire on unarmed students protesting peacefully at Trisakti University in Jakarta and demanding President Suharto's resignation. Four students were killed and dozens wounded; autopsies showed live ammunition had been used. Two police lieutenants were convicted only of exceeding orders, receiving 10 and 4 months. Responsibility for the killings themselves was never judicially established."
+        },
+        "de": {
+          "title": "Die Schüsse auf Studenten der Trisakti-Universität",
+          "summary": "Am 12. Mai 1998 eröffneten Sicherheitskräfte das Feuer auf unbewaffnete Studenten, die an der Trisakti-Universität in Jakarta friedlich protestierten und den Rücktritt von Präsident Suharto forderten. Vier Studenten starben, Dutzende wurden verletzt; Obduktionen belegten scharfe Munition. Zwei Polizeileutnants wurden nur wegen Befehlsüberschreitung zu 10 und 4 Monaten verurteilt. Die Verantwortung für die Tötungen selbst wurde gerichtlich nie geklärt."
+        },
+        "es": {
+          "title": "Los disparos contra estudiantes de la Universidad Trisakti",
+          "summary": "El 12 de mayo de 1998 las fuerzas de seguridad dispararon contra estudiantes desarmados que protestaban pacíficamente en la Universidad Trisakti de Yakarta y exigían la dimisión del presidente Suharto. Murieron cuatro estudiantes y decenas resultaron heridos; las autopsias mostraron munición real. Dos tenientes de policía fueron condenados solo por excederse en las órdenes, a 10 y 4 meses. La responsabilidad por las muertes nunca se esclareció judicialmente."
+        },
+        "it": {
+          "title": "Gli spari agli studenti dell'Università Trisakti",
+          "summary": "Il 12 maggio 1998 le forze di sicurezza aprirono il fuoco su studenti disarmati che protestavano pacificamente all'Università Trisakti di Giacarta chiedendo le dimissioni del presidente Suharto. Quattro studenti morirono e decine rimasero feriti; le autopsie mostrarono munizioni vere. Due tenenti di polizia furono condannati solo per aver ecceduto gli ordini, a 10 e 4 mesi. La responsabilità delle uccisioni non fu mai accertata giudiziariamente."
+        },
+        "ja": {
+          "title": "トリサクティ大学学生射殺事件",
+          "summary": "1998年5月12日、ジャカルタのトリサクティ大学でスハルト大統領の辞任を求めて平和的に抗議する非武装の学生に治安部隊が発砲した。学生4人が死亡し数十人が負傷した。解剖では実弾の使用が確認された。警察中尉2人は命令違反のみで10か月と4か月の刑を受けた。殺害自体の責任は司法上明らかにされていない。"
+        },
+        "ru": {
+          "title": "Расстрел студентов университета Трисакти",
+          "summary": "12 мая 1998 года силы безопасности открыли огонь по безоружным студентам, мирно протестовавшим у университета Трисакти в Джакарте и требовавшим отставки президента Сухарто. Четверо студентов погибли, десятки были ранены; вскрытия показали применение боевых патронов. Двух полицейских лейтенантов осудили лишь за превышение приказов — на 10 и 4 месяца. Ответственность за сами убийства судебно так и не установили."
+        },
+        "uk": {
+          "title": "Розстріл студентів університету Трісакті",
+          "summary": "12 травня 1998 року сили безпеки відкрили вогонь по беззбройних студентах, які мирно протестували біля університету Трісакті в Джакарті й вимагали відставки президента Сухарто. Четверо студентів загинули, десятки дістали поранення; розтини показали застосування бойових набоїв. Двох поліцейських лейтенантів засудили лише за перевищення наказів — на 10 і 4 місяці. Відповідальність за самі вбивства судово так і не встановили."
+        }
+      },
+      "source": [
+        "U.S. Department of State",
+        "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "U.S. Department of State",
+        "url": "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
+      },
+      {
+        "label": "The Jakarta Post",
+        "url": "https://jawawa.id/newsitem/jp-editorial-on-may-riots-forgive-but-do-not-forget-1368205200"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Jayapura (orientacyjnie)",
+        "en": "Jayapura (approximate)"
+      },
+      "center": [
+        -2.55,
+        140.7
+      ]
+    },
+    "case": {
+      "id": "id-theys-eluay-2001",
+      "place": "id-theys-eluay-2001-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2001
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo papuaskiego lidera Theysa Eluaya",
+          "summary": "Theys Hiyo Eluay, papuaski przywódca tradycyjny i szef Rady Prezydium Papui, opowiadał się pokojowo za niepodległością Papui. W nocy 10 listopada 2001 r., po spotkaniu w siedzibie sił specjalnych Kopassus w Jayapurze, został uprowadzony w drodze do domu; ciało ze śladami duszenia znaleziono następnego dnia, a kierowca zaginął. Siedmiu żołnierzy Kopassus skazano w 2003 r. za znęcanie się skutkujące śmiercią, na 2–3,5 roku; zleceniodawcy nie ustalono."
+        },
+        "en": {
+          "title": "The killing of Papuan leader Theys Eluay",
+          "summary": "Theys Hiyo Eluay, a Papuan traditional leader and head of the Papua Presidium Council, peacefully advocated Papuan independence. On the night of 10 November 2001, after an event at the Kopassus special forces headquarters in Jayapura, he was abducted on his way home; his body, showing signs of strangulation, was found the next day and his driver disappeared. Seven Kopassus soldiers were convicted in 2003 of mistreatment leading to death, receiving 2 to 3.5 years; who ordered the killing was not established."
+        },
+        "de": {
+          "title": "Die Ermordung des Papua-Führers Theys Eluay",
+          "summary": "Theys Hiyo Eluay, traditioneller Führer der Papua und Vorsitzender des Präsidialrats von Papua, trat friedlich für die Unabhängigkeit Papuas ein. In der Nacht zum 10. November 2001 wurde er nach einer Veranstaltung im Hauptquartier der Spezialkräfte Kopassus in Jayapura auf dem Heimweg entführt; seine Leiche mit Würgemalen fand man am nächsten Tag, sein Fahrer verschwand. Sieben Kopassus-Soldaten wurden 2003 wegen Misshandlung mit Todesfolge zu 2 bis 3,5 Jahren verurteilt; der Auftraggeber blieb ungeklärt."
+        },
+        "es": {
+          "title": "El asesinato del líder papú Theys Eluay",
+          "summary": "Theys Hiyo Eluay, líder tradicional papú y presidente del Consejo del Presídium de Papúa, defendía pacíficamente la independencia papú. La noche del 10 de noviembre de 2001, tras un acto en el cuartel de las fuerzas especiales Kopassus en Jayapura, fue secuestrado camino a casa; su cuerpo, con signos de estrangulamiento, apareció al día siguiente y su conductor desapareció. Siete soldados de Kopassus fueron condenados en 2003 por malos tratos con resultado de muerte, a entre 2 y 3,5 años; no se estableció quién ordenó el crimen."
+        },
+        "it": {
+          "title": "L'uccisione del leader papuano Theys Eluay",
+          "summary": "Theys Hiyo Eluay, leader tradizionale papuano e presidente del Consiglio del Presidium di Papua, sosteneva pacificamente l'indipendenza papuana. La notte del 10 novembre 2001, dopo un evento nel quartier generale delle forze speciali Kopassus a Jayapura, fu rapito mentre tornava a casa; il corpo, con segni di strangolamento, fu trovato il giorno dopo e l'autista scomparve. Sette soldati Kopassus furono condannati nel 2003 per maltrattamenti con esito mortale, da 2 a 3,5 anni; il mandante non fu accertato."
+        },
+        "ja": {
+          "title": "パプア指導者テイス・エルアイ殺害事件",
+          "summary": "パプアの伝統的指導者でパプア幹部評議会議長のテイス・ヒヨ・エルアイは、平和的にパプア独立を訴えていた。2001年11月10日夜、ジャヤプラの特殊部隊コパスス司令部での行事の帰途に拉致され、絞殺の痕のある遺体が翌日発見された。運転手も行方不明となった。2003年、コパスス兵士7人が死に至る虐待で2年から3年6月の刑を受けたが、指示者は特定されなかった。"
+        },
+        "ru": {
+          "title": "Убийство папуасского лидера Тейса Элуая",
+          "summary": "Тейс Хийо Элуай, традиционный папуасский лидер и глава Совета президиума Папуа, мирно выступал за независимость Папуа. Ночью 10 ноября 2001 года после мероприятия в штабе спецназа «Копассус» в Джаяпуре его похитили по дороге домой; тело со следами удушения нашли на следующий день, а водитель исчез. В 2003 году семерых солдат «Копассус» осудили за жестокое обращение, повлёкшее смерть, на сроки от 2 до 3,5 года; заказчик не установлен."
+        },
+        "uk": {
+          "title": "Вбивство папуаського лідера Тейса Елуая",
+          "summary": "Тейс Хійо Елуай, традиційний папуаський лідер і голова Ради президії Папуа, мирно виступав за незалежність Папуа. Уночі 10 листопада 2001 року після заходу в штабі спецпідрозділу «Копассус» у Джаяпурі його викрали дорогою додому; тіло зі слідами удушення знайшли наступного дня, а водій зник. У 2003 році сімох солдатів «Копассус» засудили за жорстоке поводження, що спричинило смерть, на строки від 2 до 3,5 року; замовника не встановлено."
+        }
+      },
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2010/02/04/letter-us-department-defense-regarding-us-military-assistance-indonesia"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Human Rights Watch",
+        "url": "https://www.hrw.org/news/2010/02/04/letter-us-department-defense-regarding-us-military-assistance-indonesia"
+      },
+      {
+        "label": "AFP",
+        "url": "https://jawawa.id/newsitem/theys-killers-get-light-sentences-1447893297"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Dżakarta (orientacyjnie)",
+        "en": "Jakarta (approximate)"
+      },
+      "center": [
+        -6.21,
+        106.85
+      ]
+    },
+    "case": {
+      "id": "id-jakarta-marriott-bombing-2003",
+      "place": "id-jakarta-marriott-bombing-2003-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2003
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na hotel JW Marriott w Dżakarcie",
+          "summary": "5 sierpnia 2003 r. zamachowiec samobójca Asmar Latin Sani zdetonował samochód-pułapkę przed hotelem JW Marriott w południowej Dżakarcie. Zginęło 12 osób, a około 150 odniosło rany. Atak przypisano organizacji Dżama'a Islamijja. Do września 2004 r. skazano 15 współpracowników, na kary od 3 do 12 lat więzienia za udział w zamachu, posiadanie materiałów wybuchowych lub niepowiadomienie władz."
+        },
+        "en": {
+          "title": "The JW Marriott hotel bombing in Jakarta",
+          "summary": "On 5 August 2003 suicide bomber Asmar Latin Sani detonated a car bomb outside the JW Marriott hotel in South Jakarta. Twelve people were killed and about 150 wounded. The attack was attributed to Jemaah Islamiyah. By September 2004 fifteen accomplices had been convicted, receiving 3 to 12 years for taking part in the attack, possessing explosives or failing to alert the authorities."
+        },
+        "de": {
+          "title": "Der Anschlag auf das Hotel JW Marriott in Jakarta",
+          "summary": "Am 5. August 2003 sprengte sich der Selbstmordattentäter Asmar Latin Sani mit einer Autobombe vor dem Hotel JW Marriott in Süd-Jakarta. Zwölf Menschen starben, etwa 150 wurden verletzt. Der Anschlag wurde der Jemaah Islamiyah zugeschrieben. Bis September 2004 wurden fünfzehn Helfer verurteilt, zu 3 bis 12 Jahren für Beteiligung, Besitz von Sprengstoff oder unterlassene Warnung der Behörden."
+        },
+        "es": {
+          "title": "El atentado contra el hotel JW Marriott de Yakarta",
+          "summary": "El 5 de agosto de 2003 el suicida Asmar Latin Sani detonó un coche bomba frente al hotel JW Marriott, en el sur de Yakarta. Murieron doce personas y unas 150 resultaron heridas. El ataque se atribuyó a Yama'a Islamiyya. Hasta septiembre de 2004 fueron condenados quince cómplices, a entre 3 y 12 años por participar en el atentado, poseer explosivos o no avisar a las autoridades."
+        },
+        "it": {
+          "title": "L'attentato all'hotel JW Marriott di Giacarta",
+          "summary": "Il 5 agosto 2003 l'attentatore suicida Asmar Latin Sani fece esplodere un'autobomba davanti all'hotel JW Marriott, nella Giacarta meridionale. Morirono dodici persone e circa 150 rimasero ferite. L'attacco fu attribuito alla Jemaah Islamiyah. Entro settembre 2004 quindici complici furono condannati, da 3 a 12 anni, per partecipazione all'attentato, detenzione di esplosivi o mancata segnalazione alle autorità."
+        },
+        "ja": {
+          "title": "ジャカルタのJWマリオットホテル爆破事件",
+          "summary": "2003年8月5日、自爆犯アスマル・ラティン・サニが南ジャカルタのJWマリオットホテル前で自動車爆弾を爆発させた。12人が死亡し、約150人が負傷した。攻撃はジェマ・イスラミヤの犯行とされた。2004年9月までに共犯者15人が、攻撃への関与、爆発物所持、当局への不通報などで3年から12年の刑を受けた。"
+        },
+        "ru": {
+          "title": "Взрыв у отеля JW Marriott в Джакарте",
+          "summary": "5 августа 2003 года смертник Асмар Латин Сани взорвал заминированный автомобиль у отеля JW Marriott в Южной Джакарте. Погибли двенадцать человек, около 150 были ранены. Атаку приписали «Джемаа Исламия». К сентябрю 2004 года осудили пятнадцать сообщников на сроки от 3 до 12 лет за участие в теракте, хранение взрывчатки или несообщение властям."
+        },
+        "uk": {
+          "title": "Вибух біля готелю JW Marriott у Джакарті",
+          "summary": "5 серпня 2003 року смертник Асмар Латін Сані підірвав замінований автомобіль біля готелю JW Marriott у Південній Джакарті. Загинули дванадцять людей, близько 150 дістали поранення. Атаку приписали «Джемаа Ісламія». До вересня 2004 року засудили п'ятнадцятьох спільників на строки від 3 до 12 років за участь у теракті, зберігання вибухівки або неповідомлення влади."
+        }
+      },
+      "source": [
+        "The Jakarta Post",
+        "https://jawawa.id/newsitem/jw-marriott-bombing-accomplice-gets-gets-12-years-1447893297"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Jakarta Post",
+        "url": "https://jawawa.id/newsitem/jw-marriott-bombing-accomplice-gets-gets-12-years-1447893297"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/247528087_Jemaah_Islamiyah's_radical_madrassah_networks"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Dżakarta (orientacyjnie)",
+        "en": "Jakarta (approximate)"
+      },
+      "center": [
+        -6.21,
+        106.85
+      ]
+    },
+    "case": {
+      "id": "id-munir-said-thalib-2004",
+      "place": "id-munir-said-thalib-2004-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2004
+      ],
+      "text": {
+        "pl": {
+          "title": "Otrucie obrońcy praw człowieka Munira",
+          "summary": "Munir Said Thalib, znany obrońca praw człowieka i współzałożyciel organizacji KontraS, zmarł 7 września 2004 r. podczas lotu Garuda Indonesia z Dżakarty do Amsterdamu. Sekcja w Holandii wykazała zatrucie arszenikiem. Pilot Pollycarpus Priyanto, lecący tym samym samolotem jako pasażer, został ostatecznie skazany za zabójstwo, lecz wyszedł warunkowo w 2014 r. Byłego zastępcę szefa wywiadu oskarżonego o zlecenie zbrodni uniewinniono, więc sprawa pozostaje częściowo niewyjaśniona."
+        },
+        "en": {
+          "title": "The poisoning of human rights defender Munir",
+          "summary": "Munir Said Thalib, a prominent human rights defender and co-founder of KontraS, died on 7 September 2004 aboard a Garuda Indonesia flight from Jakarta to Amsterdam. An autopsy in the Netherlands found arsenic poisoning. Pilot Pollycarpus Priyanto, travelling on the same flight as a passenger, was ultimately convicted of the murder but released on parole in 2014. A former intelligence deputy accused of ordering the crime was acquitted, leaving the case partly unresolved."
+        },
+        "de": {
+          "title": "Die Vergiftung des Menschenrechtsverteidigers Munir",
+          "summary": "Munir Said Thalib, bekannter Menschenrechtsverteidiger und Mitgründer von KontraS, starb am 7. September 2004 an Bord eines Flugs der Garuda Indonesia von Jakarta nach Amsterdam. Eine Obduktion in den Niederlanden ergab eine Arsenvergiftung. Der Pilot Pollycarpus Priyanto, Passagier desselben Flugs, wurde letztlich wegen Mordes verurteilt, kam aber 2014 auf Bewährung frei. Ein ehemaliger Geheimdienstvize, der Auftraggeberschaft beschuldigt, wurde freigesprochen; der Fall bleibt teilweise ungeklärt."
+        },
+        "es": {
+          "title": "El envenenamiento del defensor de derechos humanos Munir",
+          "summary": "Munir Said Thalib, destacado defensor de derechos humanos y cofundador de KontraS, murió el 7 de septiembre de 2004 en un vuelo de Garuda Indonesia de Yakarta a Ámsterdam. La autopsia en Países Bajos reveló envenenamiento con arsénico. El piloto Pollycarpus Priyanto, pasajero del mismo vuelo, fue finalmente condenado por el asesinato, pero salió en libertad condicional en 2014. Un ex subjefe de inteligencia acusado de ordenar el crimen fue absuelto, por lo que el caso sigue parcialmente sin resolver."
+        },
+        "it": {
+          "title": "L'avvelenamento del difensore dei diritti umani Munir",
+          "summary": "Munir Said Thalib, noto difensore dei diritti umani e cofondatore di KontraS, morì il 7 settembre 2004 su un volo Garuda Indonesia da Giacarta ad Amsterdam. L'autopsia nei Paesi Bassi rivelò avvelenamento da arsenico. Il pilota Pollycarpus Priyanto, passeggero dello stesso volo, fu infine condannato per omicidio ma uscì in libertà condizionale nel 2014. Un ex vicecapo dell'intelligence accusato di aver ordinato il delitto fu assolto; il caso resta in parte irrisolto."
+        },
+        "ja": {
+          "title": "人権活動家ムニール毒殺事件",
+          "summary": "著名な人権活動家でコントラス共同創設者のムニール・サイド・タリブは、2004年9月7日、ジャカルタからアムステルダムへ向かうガルーダ・インドネシア機内で死亡した。オランダでの解剖でヒ素中毒が判明した。同機に乗客として搭乗していたパイロットのポリカルプス・プリヤントは最終的に殺人罪で有罪となったが、2014年に仮釈放された。犯行を指示したとされた元情報機関副長官は無罪となり、事件は一部未解決のままである。"
+        },
+        "ru": {
+          "title": "Отравление правозащитника Мунира",
+          "summary": "Мунир Саид Талиб, известный правозащитник и сооснователь KontraS, умер 7 сентября 2004 года на борту рейса Garuda Indonesia из Джакарты в Амстердам. Вскрытие в Нидерландах выявило отравление мышьяком. Пилот Полликарпус Приянто, летевший тем же рейсом пассажиром, в итоге был осуждён за убийство, но вышел условно-досрочно в 2014 году. Бывшего заместителя главы разведки, обвинённого в заказе преступления, оправдали, и дело остаётся частично нераскрытым."
+        },
+        "uk": {
+          "title": "Отруєння правозахисника Муніра",
+          "summary": "Мунір Саїд Таліб, відомий правозахисник і співзасновник KontraS, помер 7 вересня 2004 року на борту рейсу Garuda Indonesia з Джакарти до Амстердама. Розтин у Нідерландах виявив отруєння миш'яком. Пілот Поллікарпус Пріянто, який летів тим самим рейсом пасажиром, зрештою був засуджений за вбивство, але вийшов умовно-достроково 2014 року. Колишнього заступника голови розвідки, звинуваченого в замовленні злочину, виправдали, тож справа лишається частково нерозкритою."
+        }
+      },
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2010/02/11/indonesia-reopen-inquiry-activists-murder"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Human Rights Watch",
+        "url": "https://www.hrw.org/news/2010/02/11/indonesia-reopen-inquiry-activists-murder"
+      },
+      {
+        "label": "East Timor and Indonesia Action Network",
+        "url": "https://www.etan.org/factsheets/munir.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Jimbaran (orientacyjnie)",
+        "en": "Jimbaran (approximate)"
+      },
+      "center": [
+        -8.78,
+        115.17
+      ]
+    },
+    "case": {
+      "id": "id-bali-bombings-2005",
+      "place": "id-bali-bombings-2005-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2005
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamachy na Bali w 2005 roku",
+          "summary": "1 października 2005 r. trzech zamachowców samobójczych zaatakowało restauracje w Kucie i Jimbaran na Bali. Zginęło około 20 osób, a ponad 100 odniosło rany; źródła różnią się co do dokładnej liczby ofiar. Ataki powiązano z Dżama'a Islamijją i Noordinem Mohammadem Topem. We wrześniu 2006 r. sąd w Denpasarze skazał czterech współpracowników organizacji na kary od 8 do 18 lat więzienia."
+        },
+        "en": {
+          "title": "The 2005 Bali bombings",
+          "summary": "On 1 October 2005 three suicide bombers attacked restaurants in Kuta and Jimbaran, Bali. About 20 people were killed and more than 100 wounded; sources differ on the exact death toll. The attacks were linked to Jemaah Islamiyah and Noordin Mohammad Top. In September 2006 a Denpasar court sentenced four of the group's accomplices to between 8 and 18 years in prison."
+        },
+        "de": {
+          "title": "Die Bali-Anschläge von 2005",
+          "summary": "Am 1. Oktober 2005 griffen drei Selbstmordattentäter Restaurants in Kuta und Jimbaran auf Bali an. Etwa 20 Menschen starben, über 100 wurden verletzt; die Quellen weichen bei der genauen Opferzahl ab. Die Anschläge wurden mit der Jemaah Islamiyah und Noordin Mohammad Top in Verbindung gebracht. Im September 2006 verurteilte ein Gericht in Denpasar vier Helfer der Gruppe zu 8 bis 18 Jahren Haft."
+        },
+        "es": {
+          "title": "Los atentados de Bali de 2005",
+          "summary": "El 1 de octubre de 2005 tres suicidas atacaron restaurantes en Kuta y Jimbaran, en Bali. Murieron unas 20 personas y más de 100 resultaron heridas; las fuentes difieren en la cifra exacta de muertos. Los ataques se vincularon a Yama'a Islamiyya y a Noordin Mohammad Top. En septiembre de 2006 un tribunal de Denpasar condenó a cuatro cómplices del grupo a entre 8 y 18 años de prisión."
+        },
+        "it": {
+          "title": "Gli attentati di Bali del 2005",
+          "summary": "Il 1° ottobre 2005 tre attentatori suicidi colpirono ristoranti a Kuta e Jimbaran, a Bali. Morirono circa 20 persone e oltre 100 rimasero ferite; le fonti differiscono sul numero esatto delle vittime. Gli attacchi furono collegati alla Jemaah Islamiyah e a Noordin Mohammad Top. Nel settembre 2006 un tribunale di Denpasar condannò quattro complici del gruppo a pene da 8 a 18 anni."
+        },
+        "ja": {
+          "title": "2005年バリ島爆破事件",
+          "summary": "2005年10月1日、3人の自爆犯がバリ島クタとジンバランのレストランを攻撃した。約20人が死亡し100人以上が負傷したが、正確な死者数は資料により異なる。攻撃はジェマ・イスラミヤとヌルディン・モハンマド・トップに関連付けられた。2006年9月、デンパサールの裁判所は同組織の共犯者4人に8年から18年の刑を言い渡した。"
+        },
+        "ru": {
+          "title": "Теракты на Бали в 2005 году",
+          "summary": "1 октября 2005 года трое смертников атаковали рестораны в Куте и Джимбаране на Бали. Погибли около 20 человек, более 100 были ранены; источники расходятся в точном числе жертв. Атаки связали с «Джемаа Исламия» и Нурдином Мохаммадом Топом. В сентябре 2006 года суд в Денпасаре приговорил четырёх сообщников группировки к срокам от 8 до 18 лет."
+        },
+        "uk": {
+          "title": "Теракти на Балі 2005 року",
+          "summary": "1 жовтня 2005 року троє смертників атакували ресторани в Куті та Джимбарані на Балі. Загинули близько 20 людей, понад 100 дістали поранення; джерела розходяться щодо точної кількості жертв. Атаки пов'язали з «Джемаа Ісламія» та Нурдіном Мохаммадом Топом. У вересні 2006 року суд у Денпасарі засудив чотирьох спільників угруповання на строки від 8 до 18 років."
+        }
+      },
+      "source": [
+        "Center for Strategic and International Studies",
+        "https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/tnt_sep_final_06.pdf"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Center for Strategic and International Studies",
+        "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/tnt_sep_final_06.pdf"
+      },
+      {
+        "label": "U.S. Department of State",
+        "url": "https://www.asia-pacific-solidarity.net/reports/2007-03-06/indonesia-country-reports-human-rights-practices-2006.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Jombang (orientacyjnie)",
+        "en": "Jombang (approximate)"
+      },
+      "center": [
+        -7.55,
+        112.23
+      ]
+    },
+    "case": {
+      "id": "id-ryan-jombang-2008",
+      "place": "id-ryan-jombang-2008-city",
+      "category": "serial-killer",
+      "status": "resolved",
+      "years": [
+        2006,
+        2007,
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Seryjny zabójca Ryan z Jombang",
+          "summary": "Very Idham Henyansyah, zwany Ryanem, został powiązany z 11 zabójstwami popełnionymi w latach 2006–2008 w Dżakarcie i Jombang. Po śmierci ostatniej ofiary, Heriego Santoso, policja znalazła 10 ciał zakopanych za domem rodzinnym Ryana w Jombang. 6 kwietnia 2009 r. sąd w Depok skazał go na karę śmierci; apelacje i wniosek o przegląd nadzwyczajny odrzucono, a wyroku według źródeł nie wykonano."
+        },
+        "en": {
+          "title": "Serial killer Ryan of Jombang",
+          "summary": "Very Idham Henyansyah, known as Ryan, was linked to 11 murders committed in Jakarta and Jombang between 2006 and 2008. After the death of his last known victim, Heri Santoso, police found 10 bodies buried behind Ryan's family home in Jombang. On 6 April 2009 a Depok court sentenced him to death; appeals and a judicial review were rejected, and sources report the sentence has not been carried out."
+        },
+        "de": {
+          "title": "Serienmörder Ryan aus Jombang",
+          "summary": "Very Idham Henyansyah, genannt Ryan, wurde mit 11 Morden in Jakarta und Jombang zwischen 2006 und 2008 in Verbindung gebracht. Nach dem Tod seines letzten bekannten Opfers Heri Santoso fand die Polizei 10 Leichen hinter Ryans Elternhaus in Jombang. Am 6. April 2009 verurteilte ihn ein Gericht in Depok zum Tode; Berufungen und eine Wiederaufnahme wurden abgelehnt, das Urteil wurde Quellen zufolge nicht vollstreckt."
+        },
+        "es": {
+          "title": "El asesino en serie Ryan de Jombang",
+          "summary": "Very Idham Henyansyah, conocido como Ryan, fue vinculado a 11 asesinatos cometidos en Yakarta y Jombang entre 2006 y 2008. Tras la muerte de su última víctima conocida, Heri Santoso, la policía halló 10 cuerpos enterrados tras la casa familiar de Ryan en Jombang. El 6 de abril de 2009 un tribunal de Depok lo condenó a muerte; las apelaciones y la revisión judicial fueron rechazadas y, según las fuentes, la sentencia no se ha ejecutado."
+        },
+        "it": {
+          "title": "Il serial killer Ryan di Jombang",
+          "summary": "Very Idham Henyansyah, detto Ryan, fu collegato a 11 omicidi commessi a Giacarta e Jombang tra il 2006 e il 2008. Dopo la morte dell'ultima vittima nota, Heri Santoso, la polizia trovò 10 corpi sepolti dietro la casa di famiglia di Ryan a Jombang. Il 6 aprile 2009 un tribunale di Depok lo condannò a morte; appelli e revisione furono respinti e, secondo le fonti, la sentenza non è stata eseguita."
+        },
+        "ja": {
+          "title": "ジョンバンの連続殺人犯ライアン",
+          "summary": "ライアンと呼ばれるヴェリー・イドハム・ヘニャンシャーは、2006年から2008年にジャカルタとジョンバンで起きた11件の殺人と関連付けられた。最後の被害者ヘリ・サントソの死後、警察はジョンバンの実家裏に埋められた10人の遺体を発見した。2009年4月6日、デポックの裁判所は死刑を言い渡した。控訴と再審請求は退けられ、資料によれば刑は執行されていない。"
+        },
+        "ru": {
+          "title": "Серийный убийца Райан из Джомбанга",
+          "summary": "Вери Идхам Хеньяншах, известный как Райан, был связан с 11 убийствами, совершёнными в Джакарте и Джомбанге в 2006–2008 годах. После смерти последней известной жертвы, Хери Сантосо, полиция нашла 10 тел, закопанных за семейным домом Райана в Джомбанге. 6 апреля 2009 года суд в Депоке приговорил его к смерти; апелляции и пересмотр отклонили, а приговор, по данным источников, не исполнен."
+        },
+        "uk": {
+          "title": "Серійний вбивця Раян із Джомбанга",
+          "summary": "Вері Ідхам Хеньяншах, відомий як Раян, був пов'язаний з 11 вбивствами, скоєними в Джакарті та Джомбанзі у 2006–2008 роках. Після смерті останньої відомої жертви, Хері Сантосо, поліція знайшла 10 тіл, закопаних за родинним будинком Раяна в Джомбанзі. 6 квітня 2009 року суд у Депоку засудив його до смерті; апеляції та перегляд відхилили, а вирок, за джерелами, не виконано."
+        }
+      },
+      "source": [
+        "Hukumindo",
+        "https://www.hukumindo.com/2023/06/7-most-sadistic-serial-killer-cases-in_14.html?m=0"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Hukumindo",
+        "url": "https://www.hukumindo.com/2023/06/7-most-sadistic-serial-killer-cases-in_14.html?m=0"
+      },
+      {
+        "label": "Universitas Negeri Medan",
+        "url": "https://jurnal.unimed.ac.id/2012/index.php/js/article/download/14246/11738/0"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Denpasar (orientacyjnie)",
+        "en": "Denpasar (approximate)"
+      },
+      "center": [
+        -8.65,
+        115.22
+      ]
+    },
+    "case": {
+      "id": "id-angeline-denpasar-2015",
+      "place": "id-angeline-denpasar-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo ośmioletniej Angeline na Bali",
+          "summary": "Ośmioletnia Angeline mieszkała w Denpasarze z przybraną matką Margriet Christiną Megawe. Zgłoszono jej zaginięcie 16 maja 2015 r., a 10 czerwca ciało dziewczynki znaleziono zakopane na terenie posesji. 29 lutego 2016 r. sąd w Denpasarze skazał Margriet za zabójstwo z premedytacją na dożywocie, a byłego pracownika domowego Agusa Tae Hamdę Maya na 10 lat więzienia. Skazana zmarła w więzieniu w grudniu 2024 r."
+        },
+        "en": {
+          "title": "The murder of eight-year-old Angeline in Bali",
+          "summary": "Angeline, aged eight, lived in Denpasar with her adoptive mother Margriet Christina Megawe. She was reported missing on 16 May 2015, and on 10 June her body was found buried at the property. On 29 February 2016 a Denpasar court sentenced Margriet to life imprisonment for premeditated murder and former domestic worker Agus Tae Hamda May to 10 years. Margriet died in prison in December 2024."
+        },
+        "de": {
+          "title": "Die Ermordung der achtjährigen Angeline auf Bali",
+          "summary": "Die achtjährige Angeline lebte in Denpasar bei ihrer Adoptivmutter Margriet Christina Megawe. Sie wurde am 16. Mai 2015 als vermisst gemeldet; am 10. Juni fand man ihre Leiche auf dem Grundstück vergraben. Am 29. Februar 2016 verurteilte ein Gericht in Denpasar Margriet wegen vorsätzlichen Mordes zu lebenslanger Haft und den früheren Hausangestellten Agus Tae Hamda May zu 10 Jahren. Margriet starb im Dezember 2024 im Gefängnis."
+        },
+        "es": {
+          "title": "El asesinato de Angeline, de ocho años, en Bali",
+          "summary": "Angeline, de ocho años, vivía en Denpasar con su madre adoptiva, Margriet Christina Megawe. Fue reportada desaparecida el 16 de mayo de 2015 y el 10 de junio su cuerpo apareció enterrado en la propiedad. El 29 de febrero de 2016 un tribunal de Denpasar condenó a Margriet a cadena perpetua por asesinato premeditado y al ex empleado doméstico Agus Tae Hamda May a 10 años. Margriet murió en prisión en diciembre de 2024."
+        },
+        "it": {
+          "title": "L'omicidio di Angeline, otto anni, a Bali",
+          "summary": "Angeline, otto anni, viveva a Denpasar con la madre adottiva Margriet Christina Megawe. Fu denunciata la sua scomparsa il 16 maggio 2015 e il 10 giugno il corpo fu trovato sepolto nella proprietà. Il 29 febbraio 2016 un tribunale di Denpasar condannò Margriet all'ergastolo per omicidio premeditato e l'ex domestico Agus Tae Hamda May a 10 anni. Margriet morì in carcere nel dicembre 2024."
+        },
+        "ja": {
+          "title": "バリ島の8歳アンジェリン殺害事件",
+          "summary": "8歳のアンジェリンはデンパサールで養母マルグリート・クリスティーナ・メガウェと暮らしていた。2015年5月16日に行方不明届が出され、6月10日に敷地内に埋められた遺体が発見された。2016年2月29日、デンパサールの裁判所はマルグリートに計画殺人で終身刑、元家事使用人アグス・タエ・ハムダ・マユに懲役10年を言い渡した。マルグリートは2024年12月に刑務所で死亡した。"
+        },
+        "ru": {
+          "title": "Убийство восьмилетней Анжелин на Бали",
+          "summary": "Восьмилетняя Анжелин жила в Денпасаре с приёмной матерью Маргрит Кристиной Мегаве. О её исчезновении сообщили 16 мая 2015 года, а 10 июня тело девочки нашли закопанным на участке. 29 февраля 2016 года суд в Денпасаре приговорил Маргрит к пожизненному заключению за предумышленное убийство, а бывшего домашнего работника Агуса Таэ Хамду Мая — к 10 годам. Маргрит умерла в тюрьме в декабре 2024 года."
+        },
+        "uk": {
+          "title": "Вбивство восьмирічної Анжелін на Балі",
+          "summary": "Восьмирічна Анжелін жила в Денпасарі з прийомною матір'ю Маргріт Крістіною Мегаве. Про її зникнення повідомили 16 травня 2015 року, а 10 червня тіло дівчинки знайшли закопаним на ділянці. 29 лютого 2016 року суд у Денпасарі засудив Маргріт до довічного ув'язнення за умисне вбивство, а колишнього домашнього працівника Агуса Тае Хамду Мая — до 10 років. Маргріт померла у в'язниці в грудні 2024 року."
+        }
+      },
+      "source": [
+        "Indonesian National Police",
+        "https://inp.polri.go.id/artikel/convicted-murderer-of-angeline-passes-away-in-bali"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Indonesian National Police",
+        "url": "https://inp.polri.go.id/artikel/convicted-murderer-of-angeline-passes-away-in-bali"
+      },
+      {
+        "label": "Universitas Sam Ratulangi",
+        "url": "https://ejournal.unsrat.ac.id/v3/index.php/administratum/article/download/45369/40895/102874"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Lumajang (orientacyjnie)",
+        "en": "Lumajang (approximate)"
+      },
+      "center": [
+        -8.13,
+        113.22
+      ]
+    },
+    "case": {
+      "id": "id-salim-kancil-2015",
+      "place": "id-salim-kancil-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo aktywisty Salima Kancila",
+          "summary": "Salim Kancil, rolnik i obrońca ziemi, protestował przeciwko nielegalnemu wydobyciu piasku przy plaży Watu Pecak w regencji Lumajang. 26 września 2015 r. grupa napastników zaatakowała jego i towarzysza Tosana we wsi Selok Awar-Awar; Salim zginął, a Tosan ciężko ranny przeżył. 23 czerwca 2016 r. sąd w Surabai skazał naczelnika wsi Hariyona i Mat Dasira na kary po 20 lat więzienia."
+        },
+        "en": {
+          "title": "The murder of activist Salim Kancil",
+          "summary": "Salim Kancil, a farmer and land defender, opposed illegal sand mining near Watu Pecak beach in Lumajang Regency. On 26 September 2015 a group attacked him and fellow activist Tosan in Selok Awar-Awar village; Salim was killed and Tosan survived with serious injuries. On 23 June 2016 a Surabaya court sentenced village head Hariyono and Mat Dasir to 20 years each."
+        },
+        "de": {
+          "title": "Die Ermordung des Aktivisten Salim Kancil",
+          "summary": "Salim Kancil, Bauer und Landverteidiger, protestierte gegen illegalen Sandabbau am Strand von Watu Pecak im Regierungsbezirk Lumajang. Am 26. September 2015 griff eine Gruppe ihn und seinen Mitstreiter Tosan im Dorf Selok Awar-Awar an; Salim starb, Tosan überlebte schwer verletzt. Am 23. Juni 2016 verurteilte ein Gericht in Surabaya Dorfchef Hariyono und Mat Dasir zu je 20 Jahren Haft."
+        },
+        "es": {
+          "title": "El asesinato del activista Salim Kancil",
+          "summary": "Salim Kancil, agricultor y defensor de la tierra, se oponía a la extracción ilegal de arena cerca de la playa de Watu Pecak, en la regencia de Lumajang. El 26 de septiembre de 2015 un grupo lo atacó a él y a su compañero Tosan en la aldea de Selok Awar-Awar; Salim murió y Tosan sobrevivió con heridas graves. El 23 de junio de 2016 un tribunal de Surabaya condenó al jefe aldeano Hariyono y a Mat Dasir a 20 años cada uno."
+        },
+        "it": {
+          "title": "L'uccisione dell'attivista Salim Kancil",
+          "summary": "Salim Kancil, agricoltore e difensore della terra, si opponeva all'estrazione illegale di sabbia vicino alla spiaggia di Watu Pecak, nella reggenza di Lumajang. Il 26 settembre 2015 un gruppo aggredì lui e il compagno Tosan nel villaggio di Selok Awar-Awar; Salim morì e Tosan sopravvisse con gravi ferite. Il 23 giugno 2016 un tribunale di Surabaya condannò il capovillaggio Hariyono e Mat Dasir a 20 anni ciascuno."
+        },
+        "ja": {
+          "title": "活動家サリム・カンチル殺害事件",
+          "summary": "農民で土地防衛活動家のサリム・カンチルは、ルマジャン県ワトゥ・プチャック海岸付近の違法な砂採掘に反対していた。2015年9月26日、スロク・アワルアワル村で集団が彼と仲間のトサンを襲撃し、サリムは死亡、トサンは重傷を負いながら生き延びた。2016年6月23日、スラバヤの裁判所は村長ハリヨノとマト・ダシルに各懲役20年を言い渡した。"
+        },
+        "ru": {
+          "title": "Убийство активиста Салима Канчила",
+          "summary": "Салим Канчил, фермер и защитник земли, выступал против незаконной добычи песка у пляжа Вату-Печак в регентстве Лумаджанг. 26 сентября 2015 года группа напала на него и соратника Тосана в деревне Селок-Авар-Авар; Салим погиб, Тосан выжил с тяжёлыми ранениями. 23 июня 2016 года суд в Сурабае приговорил главу деревни Харийоно и Мат Дасира к 20 годам каждого."
+        },
+        "uk": {
+          "title": "Вбивство активіста Саліма Канчіла",
+          "summary": "Салім Канчіл, фермер і захисник землі, виступав проти незаконного видобутку піску біля пляжу Вату-Печак у регентстві Лумаджанг. 26 вересня 2015 року група напала на нього та соратника Тосана в селі Селок-Авар-Авар; Салім загинув, Тосан вижив із тяжкими пораненнями. 23 червня 2016 року суд у Сурабаї засудив голову села Харійоно та Мат Дасіра до 20 років кожного."
+        }
+      },
+      "source": [
+        "Asian Human Rights Commission",
+        "http://www.humanrights.asia/news/urgent-appeals/AHRC-UAU-013-2016/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Asian Human Rights Commission",
+        "url": "http://www.humanrights.asia/news/urgent-appeals/AHRC-UAU-013-2016/"
+      },
+      {
+        "label": "Espos",
+        "url": "https://news.espos.id/komnas-ham-tragedi-pembunuhan-salim-kancil-jangan-terulang-1365662"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Bengkulu (orientacyjnie)",
+        "en": "Bengkulu (approximate)"
+      },
+      "center": [
+        -3.8,
+        102.26
+      ]
+    },
+    "case": {
+      "id": "id-yuyun-bengkulu-2016",
+      "place": "id-yuyun-bengkulu-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo czternastoletniej Yuyun w Bengkulu",
+          "summary": "2 kwietnia 2016 r. czternastoletnia Yuyun, wracająca ze szkoły w okolicy Rejang Lebong w prowincji Bengkulu, została napadnięta przez grupę mężczyzn i chłopców, zgwałcona i zamordowana; ciało znaleziono dwa dni później. Policja zatrzymała 14 osób w wieku 13–23 lat. Najstarszego, Zainala, skazano na karę śmierci, a pozostałych na długie kary więzienia lub środki wychowawcze. Sprawa przyczyniła się do zaostrzenia kar za przestępstwa seksualne wobec dzieci."
+        },
+        "en": {
+          "title": "The murder of fourteen-year-old Yuyun in Bengkulu",
+          "summary": "On 2 April 2016 Yuyun, aged fourteen, was attacked by a group of men and boys while returning from school near Rejang Lebong in Bengkulu province, sexually assaulted and murdered; her body was found two days later. Police arrested 14 suspects aged 13 to 23. The oldest, Zainal, was sentenced to death and the others received long prison terms or juvenile measures. The case helped prompt tougher penalties for sexual offences against children."
+        },
+        "de": {
+          "title": "Die Ermordung der vierzehnjährigen Yuyun in Bengkulu",
+          "summary": "Am 2. April 2016 wurde die vierzehnjährige Yuyun auf dem Schulweg nahe Rejang Lebong in der Provinz Bengkulu von einer Gruppe Männer und Jungen angegriffen, sexuell missbraucht und ermordet; ihre Leiche fand man zwei Tage später. Die Polizei nahm 14 Verdächtige im Alter von 13 bis 23 Jahren fest. Der Älteste, Zainal, erhielt die Todesstrafe, die übrigen lange Haftstrafen oder Jugendmaßnahmen. Der Fall trug zu härteren Strafen für Sexualdelikte an Kindern bei."
+        },
+        "es": {
+          "title": "El asesinato de Yuyun, de catorce años, en Bengkulu",
+          "summary": "El 2 de abril de 2016 Yuyun, de catorce años, fue atacada por un grupo de hombres y muchachos cuando volvía de la escuela cerca de Rejang Lebong, en la provincia de Bengkulu, agredida sexualmente y asesinada; su cuerpo apareció dos días después. La policía detuvo a 14 sospechosos de 13 a 23 años. El mayor, Zainal, fue condenado a muerte y los demás a largas penas o medidas juveniles. El caso impulsó penas más duras por delitos sexuales contra menores."
+        },
+        "it": {
+          "title": "L'omicidio di Yuyun, quattordici anni, a Bengkulu",
+          "summary": "Il 2 aprile 2016 Yuyun, quattordici anni, fu aggredita da un gruppo di uomini e ragazzi mentre tornava da scuola vicino a Rejang Lebong, nella provincia di Bengkulu, violentata e uccisa; il corpo fu trovato due giorni dopo. La polizia arrestò 14 sospetti tra 13 e 23 anni. Il più anziano, Zainal, fu condannato a morte, gli altri a lunghe pene o misure minorili. Il caso favorì pene più severe per i reati sessuali contro i minori."
+        },
+        "ja": {
+          "title": "ベンクルの14歳ユユン殺害事件",
+          "summary": "2016年4月2日、ベンクル州ルジャン・ルボン近郊で下校中の14歳のユユンが男と少年の集団に襲われ、性的暴行を受けて殺害された。遺体は2日後に発見された。警察は13歳から23歳の容疑者14人を逮捕した。最年長のザイナルには死刑、その他には長期刑や少年措置が言い渡された。事件は子どもへの性犯罪の厳罰化を後押しした。"
+        },
+        "ru": {
+          "title": "Убийство четырнадцатилетней Ююн в Бенгкулу",
+          "summary": "2 апреля 2016 года четырнадцатилетняя Ююн, возвращавшаяся из школы близ Реджанг-Лебонга в провинции Бенгкулу, подверглась нападению группы мужчин и подростков, была изнасилована и убита; тело нашли через два дня. Полиция задержала 14 подозреваемых в возрасте от 13 до 23 лет. Старшего, Зайнала, приговорили к смерти, остальных — к длительным срокам или мерам для несовершеннолетних. Дело способствовало ужесточению наказаний за сексуальные преступления против детей."
+        },
+        "uk": {
+          "title": "Вбивство чотирнадцятирічної Ююн у Бенгкулу",
+          "summary": "2 квітня 2016 року чотирнадцятирічна Ююн, яка поверталася зі школи поблизу Реджанг-Лебонга в провінції Бенгкулу, зазнала нападу групи чоловіків і підлітків, була зґвалтована і вбита; тіло знайшли за два дні. Поліція затримала 14 підозрюваних віком від 13 до 23 років. Найстаршого, Зайнала, засудили до смерті, решту — до тривалих строків або заходів для неповнолітніх. Справа сприяла посиленню покарань за сексуальні злочини проти дітей."
+        }
+      },
+      "source": [
+        "International Women's Media Foundation",
+        "https://www.iwmf.org/reporting/an-indonesian-girls-gang-rape-and-murder-sparked-calls-for-change-things-only-got-worse/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "International Women's Media Foundation",
+        "url": "https://www.iwmf.org/reporting/an-indonesian-girls-gang-rape-and-murder-sparked-calls-for-change-things-only-got-worse/"
+      },
+      {
+        "label": "Institute of Development Studies",
+        "url": "https://www.ids.ac.uk/opinions/why-chemical-castration-will-not-end-gender-and-sexuality-based-violence-in-indonesia/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "ID",
+      "name": {
+        "pl": "Surabaya (orientacyjnie)",
+        "en": "Surabaya (approximate)"
+      },
+      "center": [
+        -7.25,
+        112.75
+      ]
+    },
+    "case": {
+      "id": "id-surabaya-church-bombings-2018",
+      "place": "id-surabaya-church-bombings-2018-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamachy na kościoły w Surabai",
+          "summary": "Rankiem 13 maja 2018 r. samobójcze zamachy uderzyły w trzy kościoły w Surabai. Według policji sprawcami była rodzina powiązana z siecią Dżama'a Anszarut Daula, sprzymierzoną z Państwem Islamskim, która wykorzystała w atakach także dzieci. W serii zamachów z 13–14 maja zginęło co najmniej 12 osób poza sprawcami, a ponad 50 odniosło rany. W 2019 r. dwoje współpracowników skazano na 8 lat oraz 3 lata i 4 miesiące więzienia."
+        },
+        "en": {
+          "title": "The Surabaya church bombings",
+          "summary": "On the morning of 13 May 2018 suicide bombings struck three churches in Surabaya. Police identified the attackers as a family linked to Jamaah Ansharut Daulah, an Islamic State-aligned network, which also used children in the attacks. In the 13–14 May series at least 12 people besides the attackers were killed and more than 50 wounded. In 2019 two accomplices were sentenced to 8 years and to 3 years and 4 months."
+        },
+        "de": {
+          "title": "Die Kirchenanschläge von Surabaya",
+          "summary": "Am Morgen des 13. Mai 2018 trafen Selbstmordanschläge drei Kirchen in Surabaya. Die Polizei identifizierte die Täter als Familie mit Verbindung zur Jamaah Ansharut Daulah, einem mit dem Islamischen Staat verbündeten Netzwerk, das auch Kinder einsetzte. In der Anschlagsserie vom 13. und 14. Mai starben mindestens 12 Menschen außer den Tätern, über 50 wurden verletzt. 2019 erhielten zwei Helfer 8 Jahre sowie 3 Jahre und 4 Monate Haft."
+        },
+        "es": {
+          "title": "Los atentados contra iglesias de Surabaya",
+          "summary": "La mañana del 13 de mayo de 2018 atentados suicidas golpearon tres iglesias de Surabaya. La policía identificó a los atacantes como una familia vinculada a Yama'a Ansharut Daula, red aliada del Estado Islámico, que también utilizó a niños en los ataques. En la serie del 13 y 14 de mayo murieron al menos 12 personas además de los atacantes y más de 50 resultaron heridas. En 2019 dos cómplices fueron condenados a 8 años y a 3 años y 4 meses."
+        },
+        "it": {
+          "title": "Gli attentati alle chiese di Surabaya",
+          "summary": "La mattina del 13 maggio 2018 attentati suicidi colpirono tre chiese di Surabaya. La polizia identificò gli attentatori in una famiglia legata alla Jamaah Ansharut Daulah, rete alleata dello Stato Islamico, che impiegò anche bambini negli attacchi. Nella serie del 13 e 14 maggio morirono almeno 12 persone oltre agli attentatori e più di 50 rimasero ferite. Nel 2019 due complici furono condannati a 8 anni e a 3 anni e 4 mesi."
+        },
+        "ja": {
+          "title": "スラバヤ教会爆破事件",
+          "summary": "2018年5月13日朝、スラバヤの教会3か所で自爆テロが起きた。警察は犯人を、イスラム国と連携するジャマ・アンシャルット・ダウラとつながる一家と特定した。攻撃には子どもも使われた。5月13日から14日の一連の攻撃では、犯人以外に少なくとも12人が死亡し50人以上が負傷した。2019年、共犯者2人に懲役8年と3年4か月が言い渡された。"
+        },
+        "ru": {
+          "title": "Теракты в церквях Сурабаи",
+          "summary": "Утром 13 мая 2018 года взрывы смертников поразили три церкви в Сурабае. Полиция установила, что нападавшими была семья, связанная с «Джемаа Аншарут Даула» — сетью, союзной «Исламскому государству», которая использовала в атаках и детей. В серии терактов 13–14 мая погибли не менее 12 человек, помимо нападавших, и более 50 были ранены. В 2019 году двух сообщников приговорили к 8 годам и к 3 годам 4 месяцам."
+        },
+        "uk": {
+          "title": "Теракти в церквах Сурабаї",
+          "summary": "Уранці 13 травня 2018 року вибухи смертників уразили три церкви в Сурабаї. Поліція встановила, що нападниками була родина, пов'язана з «Джемаа Аншарут Даула» — мережею, союзною «Ісламській державі», яка використовувала в атаках і дітей. У серії терактів 13–14 травня загинули щонайменше 12 людей, крім нападників, і понад 50 дістали поранення. У 2019 році двох спільників засудили до 8 років і до 3 років 4 місяців."
+        }
+      },
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2018/05/16/indonesia-isis-suicide-bombers-use-children-4-attacks"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Human Rights Watch",
+        "url": "https://www.hrw.org/news/2018/05/16/indonesia-isis-suicide-bombers-use-children-4-attacks"
+      },
+      {
+        "label": "CSW",
+        "url": "https://www.csw.org.uk/es/presionar/sentences-handed-to-surabaya-suspects-4251/"
+      }
+    ]
+  }
+]
