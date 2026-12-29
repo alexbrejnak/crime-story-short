@@ -18,7 +18,7 @@ const statusName = value => translate(local(statusLabels[value]));
 const recentOnly = document.getElementById('recent-only');
 const [changes, seoManifest] = await Promise.all([
   fetch('./changes.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>null),
-  fetch('./seo-cases.json', {cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
+  fetch(new URL('seo-cases.json', import.meta.url), {cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),
 ]);
 const seoCases = new Set(Array.isArray(seoManifest?.ids) ? seoManifest.ids : []);
 if (!changes) {
@@ -495,7 +495,7 @@ function cardFor(entry) {
     sources.querySelector('a').focus({preventScroll:true});
   };
   actions.append(jump);
-  if (seoCases.has(entry.id)) actions.append(link('Więcej o sprawie', '../sprawy/' + encodeURIComponent(entry.id) + '/', 'case-page-link'));
+  if (seoCases.has(entry.id)) actions.append(link('Więcej o sprawie', new URL('sprawa-' + encodeURIComponent(entry.id) + '.html', import.meta.url).href, 'case-page-link'));
   card.append(sources, actions);
   return card;
 }
@@ -779,7 +779,7 @@ function scheduleExpiry() {
 scheduleExpiry();
 
 // Keep the navigation underline in step with the section being read.
-const navLinks = [...document.querySelectorAll('.map-masthead nav a')];
+const navLinks = [...document.querySelectorAll('.map-masthead nav a')].filter(link=>['#atlas','#wiadomosci','#crime-nearby'].includes(link.hash));
 for (const link of navLinks) {
   const target = new URL(location.href);
   target.searchParams.delete('sprawa');
