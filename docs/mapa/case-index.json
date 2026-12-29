@@ -1,5 +1,5 @@
 {
-  "count": 2197,
+  "count": 2199,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -22795,6 +22795,19 @@
       ]
     },
     {
+      "id": "th-korat-shooting-2020",
+      "place": "th-korat-shooting-2020-city",
+      "country": "TH",
+      "years": [
+        2020
+      ],
+      "title": "Strzelanina w Korat",
+      "source": [
+        "Reuters (TBS News)",
+        "https://www.tbsnews.net/international/thai-soldier-kills-29-rampage-being-shot-43077?amp"
+      ]
+    },
+    {
       "id": "th-lloyd-arscott-2004",
       "place": "th-lloyd-arscott-2004-city",
       "country": "TH",
@@ -22805,6 +22818,19 @@
       "source": [
         "Western Mail (The Free Library)",
         "https://www.thefreelibrary.com/Thai+policeman+given+life+for+shooting+tourists.-a0132794202"
+      ]
+    },
+    {
+      "id": "th-nong-bua-lamphu-2022",
+      "place": "th-nong-bua-lamphu-2022-city",
+      "country": "TH",
+      "years": [
+        2022
+      ],
+      "title": "Masakra w przedszkolu w Nong Bua Lamphu",
+      "source": [
+        "Reuters (TBS News)",
+        "https://www.tbsnews.net/world/south-asia/thailands-worst-massacre-began-gunmans-fight-girlfriend-512342"
       ]
     },
     {
