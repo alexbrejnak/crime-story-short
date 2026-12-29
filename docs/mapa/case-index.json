@@ -1,5 +1,5 @@
 {
-  "count": 2177,
+  "count": 2182,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -24705,6 +24705,21 @@
       ]
     },
     {
+      "id": "us-josiah-sutton-1998",
+      "place": "us-josiah-sutton-1998-city",
+      "country": "US",
+      "years": [
+        1998,
+        2003,
+        2004
+      ],
+      "title": "Josiah Sutton — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/josiah-sutton/"
+      ]
+    },
+    {
       "id": "us-kendall-gwendolyn-myers-2010",
       "place": "us-kendall-gwendolyn-myers-2010-city",
       "country": "US",
@@ -24715,6 +24730,35 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/archives/opa/pr/former-state-department-official-sentenced-life-prison-nearly-30-year-espionage-conspiracy"
+      ]
+    },
+    {
+      "id": "us-kennedy-brewer-1992",
+      "place": "us-kennedy-brewer-1992-city",
+      "country": "US",
+      "years": [
+        1992,
+        1995,
+        2008
+      ],
+      "title": "Kennedy Brewer — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/kennedy-brewer/"
+      ]
+    },
+    {
+      "id": "us-kirk-bloodsworth-1984",
+      "place": "us-kirk-bloodsworth-1984-city",
+      "country": "US",
+      "years": [
+        1984,
+        1993
+      ],
+      "title": "Kirk Bloodsworth — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/kirk-bloodsworth/"
       ]
     },
     {
@@ -24976,6 +25020,20 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-cdca/pr/orange-county-businessman-sentenced-over-10-years-federal-prison-defrauding-investors"
+      ]
+    },
+    {
+      "id": "us-michael-morton-1986",
+      "place": "us-michael-morton-1986-city",
+      "country": "US",
+      "years": [
+        1986,
+        2011
+      ],
+      "title": "Michael Morton — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/michael-morton/"
       ]
     },
     {
@@ -25651,6 +25709,21 @@
       "source": [
         "wicourts.gov",
         "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=399779#page=2"
+      ]
+    },
+    {
+      "id": "us-timothy-cole-1985",
+      "place": "us-timothy-cole-1985-city",
+      "country": "US",
+      "years": [
+        1985,
+        1999,
+        2009
+      ],
+      "title": "Timothy Cole — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/timothy-cole/"
       ]
     },
     {
