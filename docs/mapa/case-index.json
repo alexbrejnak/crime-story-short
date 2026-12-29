@@ -1,5 +1,5 @@
 {
-  "count": 2219,
+  "count": 2221,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9817,6 +9817,19 @@
       ]
     },
     {
+      "id": "id-surabaya-church-bombings-2018",
+      "place": "id-surabaya-church-bombings-2018-city",
+      "country": "ID",
+      "years": [
+        2018
+      ],
+      "title": "Zamachy na kościoły w Surabai",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2018/05/16/indonesia-isis-suicide-bombers-use-children-4-attacks"
+      ]
+    },
+    {
       "id": "id-theys-eluay-2001",
       "place": "id-theys-eluay-2001-city",
       "country": "ID",
@@ -9840,6 +9853,19 @@
       "source": [
         "U.S. Department of State",
         "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
+      ]
+    },
+    {
+      "id": "id-yuyun-bengkulu-2016",
+      "place": "id-yuyun-bengkulu-2016-city",
+      "country": "ID",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo czternastoletniej Yuyun w Bengkulu",
+      "source": [
+        "International Women's Media Foundation",
+        "https://www.iwmf.org/reporting/an-indonesian-girls-gang-rape-and-murder-sparked-calls-for-change-things-only-got-worse/"
       ]
     },
     {
