@@ -27562,3 +27562,299 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "id-marsinah-1993-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Sidoarjo (orientacyjnie)",
+      "en": "Sidoarjo (approximate)"
+    },
+    "center": [
+      -7.45,
+      112.72
+    ]
+  },
+  "id-fuad-syafruddin-udin-1996-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Yogyakarta (orientacyjnie)",
+      "en": "Yogyakarta (approximate)"
+    },
+    "center": [
+      -7.8,
+      110.37
+    ]
+  },
+  "id-trisakti-shootings-1998-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Dżakarta (orientacyjnie)",
+      "en": "Jakarta (approximate)"
+    },
+    "center": [
+      -6.21,
+      106.85
+    ]
+  },
+  "id-theys-eluay-2001-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Jayapura (orientacyjnie)",
+      "en": "Jayapura (approximate)"
+    },
+    "center": [
+      -2.55,
+      140.7
+    ]
+  },
+  "id-jakarta-marriott-bombing-2003-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Dżakarta (orientacyjnie)",
+      "en": "Jakarta (approximate)"
+    },
+    "center": [
+      -6.21,
+      106.85
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "id-marsinah-1993",
+    "place": "id-marsinah-1993-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1993
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo działaczki związkowej Marsinah",
+        "summary": "24-letnia Marsinah, pracownica fabryki zegarków w Sidoarjo, była negocjatorką podczas strajku o podwyżkę płacy minimalnej w maju 1993 r. Zaginęła 5 maja po wizycie w siedzibie dowództwa wojskowego, a jej ciało ze śladami tortur znaleziono w okolicy Nganjuk. W 1994 r. skazano dziewięciu pracowników fabryki, lecz Sąd Najwyższy uniewinnił ich w 1995 r. Zabójstwa do dziś nie wyjaśniono sądownie."
+      },
+      "en": {
+        "title": "The murder of labour activist Marsinah",
+        "summary": "Marsinah, 24, a watch-factory worker in Sidoarjo, negotiated for strikers demanding a minimum-wage rise in May 1993. She disappeared on 5 May after visiting a military command office, and her body, bearing signs of torture, was found near Nganjuk. Nine factory staff were convicted in 1994, but the Supreme Court acquitted them in 1995. Her murder remains judicially unresolved."
+      },
+      "de": {
+        "title": "Die Ermordung der Gewerkschafterin Marsinah",
+        "summary": "Die 24-jährige Marsinah, Arbeiterin in einer Uhrenfabrik in Sidoarjo, verhandelte im Mai 1993 für Streikende, die eine Mindestlohnerhöhung forderten. Sie verschwand am 5. Mai nach einem Besuch bei einer Militärkommandantur; ihre Leiche mit Folterspuren wurde bei Nganjuk gefunden. Neun Fabrikangestellte wurden 1994 verurteilt, doch der Oberste Gerichtshof sprach sie 1995 frei. Der Mord ist gerichtlich ungeklärt."
+      },
+      "es": {
+        "title": "El asesinato de la sindicalista Marsinah",
+        "summary": "Marsinah, de 24 años, obrera de una fábrica de relojes en Sidoarjo, negociaba en mayo de 1993 en nombre de huelguistas que pedían subir el salario mínimo. Desapareció el 5 de mayo tras acudir a una comandancia militar y su cuerpo, con signos de tortura, apareció cerca de Nganjuk. Nueve empleados fueron condenados en 1994, pero el Tribunal Supremo los absolvió en 1995. El asesinato sigue sin esclarecerse judicialmente."
+      },
+      "it": {
+        "title": "L'omicidio della sindacalista Marsinah",
+        "summary": "Marsinah, 24 anni, operaia di una fabbrica di orologi a Sidoarjo, nel maggio 1993 negoziava per gli scioperanti che chiedevano l'aumento del salario minimo. Scomparve il 5 maggio dopo essersi recata in un comando militare; il suo corpo, con segni di tortura, fu trovato vicino a Nganjuk. Nove dipendenti furono condannati nel 1994, ma la Corte Suprema li assolse nel 1995. L'omicidio resta giudiziariamente irrisolto."
+      },
+      "ja": {
+        "title": "労働運動家マルシナ殺害事件",
+        "summary": "シドアルジョの時計工場で働く24歳のマルシナは、1993年5月、最低賃金引き上げを求めるストライキの交渉役だった。5月5日に軍司令部を訪れた後に行方不明となり、拷問の痕のある遺体がンガンジュク近郊で発見された。1994年に工場関係者9人が有罪となったが、最高裁は1995年に全員を無罪とした。殺害は司法上未解決のままである。"
+      },
+      "ru": {
+        "title": "Убийство профсоюзной активистки Марсины",
+        "summary": "24-летняя Марсина, работница часового завода в Сидоарджо, в мае 1993 года вела переговоры от имени бастующих, требовавших повышения минимальной зарплаты. Она исчезла 5 мая после визита в военное командование, а её тело со следами пыток нашли близ Нганджука. В 1994 году девять сотрудников завода осудили, но Верховный суд оправдал их в 1995 году. Убийство остаётся судебно нераскрытым."
+      },
+      "uk": {
+        "title": "Вбивство профспілкової активістки Марсіни",
+        "summary": "24-річна Марсіна, працівниця годинникового заводу в Сідоарджо, у травні 1993 року вела переговори від імені страйкарів, які вимагали підвищення мінімальної зарплати. Вона зникла 5 травня після візиту до військового командування, а її тіло зі слідами тортур знайшли поблизу Нганджука. У 1994 році дев'ятьох працівників заводу засудили, але Верховний суд виправдав їх у 1995 році. Вбивство лишається судово нерозкритим."
+      }
+    },
+    "source": [
+      "Lowy Institute",
+      "https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence"
+    ]
+  },
+  {
+    "id": "id-fuad-syafruddin-udin-1996",
+    "place": "id-fuad-syafruddin-udin-1996-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1996
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo dziennikarza Udina w Yogyakarcie",
+        "summary": "Fuad Muhammad Syafruddin, zwany Udinem, reporter dziennika „Bernas”, pisał o sporach o ziemię i domniemanej korupcji władz regencji Bantul. 13 sierpnia 1996 r. dwóch nieznanych mężczyzn pobiło go metalowym prętem przed domem; zmarł w szpitalu 16 sierpnia, nie odzyskawszy przytomności. Zatrzymanego kierowcę uniewinniono w 1997 r. z braku dowodów, a sprawców i ewentualnych zleceniodawców nigdy nie ustalono sądownie."
+      },
+      "en": {
+        "title": "The killing of journalist Udin in Yogyakarta",
+        "summary": "Fuad Muhammad Syafruddin, known as Udin, a reporter for the daily Bernas, covered land disputes and alleged corruption in Bantul Regency. On 13 August 1996 two unidentified men beat him with a metal rod outside his home; he died in hospital on 16 August without regaining consciousness. A detained driver was acquitted in 1997 for lack of evidence, and the attackers were never judicially identified."
+      },
+      "de": {
+        "title": "Die Ermordung des Journalisten Udin in Yogyakarta",
+        "summary": "Fuad Muhammad Syafruddin, genannt Udin, Reporter der Tageszeitung Bernas, berichtete über Landstreitigkeiten und Korruptionsvorwürfe im Regierungsbezirk Bantul. Am 13. August 1996 schlugen ihn zwei Unbekannte vor seinem Haus mit einer Metallstange nieder; er starb am 16. August im Krankenhaus, ohne das Bewusstsein wiederzuerlangen. Ein festgenommener Fahrer wurde 1997 mangels Beweisen freigesprochen; die Täter wurden gerichtlich nie ermittelt."
+      },
+      "es": {
+        "title": "El asesinato del periodista Udin en Yogyakarta",
+        "summary": "Fuad Muhammad Syafruddin, conocido como Udin, reportero del diario Bernas, cubría disputas de tierras y presunta corrupción en la regencia de Bantul. El 13 de agosto de 1996 dos desconocidos lo golpearon con una barra de metal frente a su casa; murió en el hospital el 16 de agosto sin recobrar el conocimiento. Un conductor detenido fue absuelto en 1997 por falta de pruebas y los agresores nunca fueron identificados judicialmente."
+      },
+      "it": {
+        "title": "L'uccisione del giornalista Udin a Yogyakarta",
+        "summary": "Fuad Muhammad Syafruddin, detto Udin, cronista del quotidiano Bernas, seguiva dispute fondiarie e presunta corruzione nella reggenza di Bantul. Il 13 agosto 1996 due sconosciuti lo picchiarono con una sbarra di metallo davanti a casa; morì in ospedale il 16 agosto senza riprendere conoscenza. Un autista arrestato fu assolto nel 1997 per mancanza di prove e gli aggressori non furono mai identificati giudiziariamente."
+      },
+      "ja": {
+        "title": "ジョグジャカルタの記者ウディン殺害事件",
+        "summary": "日刊紙ベルナスの記者フアド・ムハンマド・シャフルディン（通称ウディン）は、バントゥル県の土地紛争や汚職疑惑を取材していた。1996年8月13日、正体不明の男2人が自宅前で金属棒で彼を殴打し、彼は意識を取り戻さないまま8月16日に病院で死亡した。拘束された運転手は1997年に証拠不十分で無罪となり、襲撃者は司法上特定されていない。"
+      },
+      "ru": {
+        "title": "Убийство журналиста Удина в Джокьякарте",
+        "summary": "Фуад Мухаммад Сяфруддин, известный как Удин, репортёр газеты «Бернас», писал о земельных спорах и предполагаемой коррупции в регентстве Бантул. 13 августа 1996 года двое неизвестных избили его металлическим прутом у дома; он умер в больнице 16 августа, не приходя в сознание. Задержанного водителя оправдали в 1997 году за недостатком доказательств, а нападавших судебно так и не установили."
+      },
+      "uk": {
+        "title": "Вбивство журналіста Удіна в Джок'якарті",
+        "summary": "Фуад Мухаммад Сяфруддін, відомий як Удін, репортер газети «Бернас», писав про земельні спори та ймовірну корупцію в регентстві Бантул. 13 серпня 1996 року двоє невідомих побили його металевим прутом біля дому; він помер у лікарні 16 серпня, не приходячи до тями. Затриманого водія виправдали 1997 року через брак доказів, а нападників судово так і не встановили."
+      }
+    },
+    "source": [
+      "Committee to Protect Journalists",
+      "https://cpj.org/data/people/fuad-muhammad-syafruddin/"
+    ]
+  },
+  {
+    "id": "id-trisakti-shootings-1998",
+    "place": "id-trisakti-shootings-1998-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1998
+    ],
+    "text": {
+      "pl": {
+        "title": "Strzały do studentów uniwersytetu Trisakti",
+        "summary": "12 maja 1998 r. siły bezpieczeństwa otworzyły ogień do nieuzbrojonych studentów protestujących pokojowo przy uniwersytecie Trisakti w Dżakarcie i domagających się ustąpienia prezydenta Suharto. Zginęło czterech studentów, a dziesiątki odniosły rany; sekcje wykazały użycie ostrej amunicji. Dwóch poruczników policji skazano jedynie za przekroczenie rozkazów, na 10 i 4 miesiące. Odpowiedzialności za same zabójstwa nigdy sądownie nie wyjaśniono."
+      },
+      "en": {
+        "title": "The Trisakti University student shootings",
+        "summary": "On 12 May 1998 security forces opened fire on unarmed students protesting peacefully at Trisakti University in Jakarta and demanding President Suharto's resignation. Four students were killed and dozens wounded; autopsies showed live ammunition had been used. Two police lieutenants were convicted only of exceeding orders, receiving 10 and 4 months. Responsibility for the killings themselves was never judicially established."
+      },
+      "de": {
+        "title": "Die Schüsse auf Studenten der Trisakti-Universität",
+        "summary": "Am 12. Mai 1998 eröffneten Sicherheitskräfte das Feuer auf unbewaffnete Studenten, die an der Trisakti-Universität in Jakarta friedlich protestierten und den Rücktritt von Präsident Suharto forderten. Vier Studenten starben, Dutzende wurden verletzt; Obduktionen belegten scharfe Munition. Zwei Polizeileutnants wurden nur wegen Befehlsüberschreitung zu 10 und 4 Monaten verurteilt. Die Verantwortung für die Tötungen selbst wurde gerichtlich nie geklärt."
+      },
+      "es": {
+        "title": "Los disparos contra estudiantes de la Universidad Trisakti",
+        "summary": "El 12 de mayo de 1998 las fuerzas de seguridad dispararon contra estudiantes desarmados que protestaban pacíficamente en la Universidad Trisakti de Yakarta y exigían la dimisión del presidente Suharto. Murieron cuatro estudiantes y decenas resultaron heridos; las autopsias mostraron munición real. Dos tenientes de policía fueron condenados solo por excederse en las órdenes, a 10 y 4 meses. La responsabilidad por las muertes nunca se esclareció judicialmente."
+      },
+      "it": {
+        "title": "Gli spari agli studenti dell'Università Trisakti",
+        "summary": "Il 12 maggio 1998 le forze di sicurezza aprirono il fuoco su studenti disarmati che protestavano pacificamente all'Università Trisakti di Giacarta chiedendo le dimissioni del presidente Suharto. Quattro studenti morirono e decine rimasero feriti; le autopsie mostrarono munizioni vere. Due tenenti di polizia furono condannati solo per aver ecceduto gli ordini, a 10 e 4 mesi. La responsabilità delle uccisioni non fu mai accertata giudiziariamente."
+      },
+      "ja": {
+        "title": "トリサクティ大学学生射殺事件",
+        "summary": "1998年5月12日、ジャカルタのトリサクティ大学でスハルト大統領の辞任を求めて平和的に抗議する非武装の学生に治安部隊が発砲した。学生4人が死亡し数十人が負傷した。解剖では実弾の使用が確認された。警察中尉2人は命令違反のみで10か月と4か月の刑を受けた。殺害自体の責任は司法上明らかにされていない。"
+      },
+      "ru": {
+        "title": "Расстрел студентов университета Трисакти",
+        "summary": "12 мая 1998 года силы безопасности открыли огонь по безоружным студентам, мирно протестовавшим у университета Трисакти в Джакарте и требовавшим отставки президента Сухарто. Четверо студентов погибли, десятки были ранены; вскрытия показали применение боевых патронов. Двух полицейских лейтенантов осудили лишь за превышение приказов — на 10 и 4 месяца. Ответственность за сами убийства судебно так и не установили."
+      },
+      "uk": {
+        "title": "Розстріл студентів університету Трісакті",
+        "summary": "12 травня 1998 року сили безпеки відкрили вогонь по беззбройних студентах, які мирно протестували біля університету Трісакті в Джакарті й вимагали відставки президента Сухарто. Четверо студентів загинули, десятки дістали поранення; розтини показали застосування бойових набоїв. Двох поліцейських лейтенантів засудили лише за перевищення наказів — на 10 і 4 місяці. Відповідальність за самі вбивства судово так і не встановили."
+      }
+    },
+    "source": [
+      "U.S. Department of State",
+      "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
+    ]
+  },
+  {
+    "id": "id-theys-eluay-2001",
+    "place": "id-theys-eluay-2001-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2001
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo papuaskiego lidera Theysa Eluaya",
+        "summary": "Theys Hiyo Eluay, papuaski przywódca tradycyjny i szef Rady Prezydium Papui, opowiadał się pokojowo za niepodległością Papui. W nocy 10 listopada 2001 r., po spotkaniu w siedzibie sił specjalnych Kopassus w Jayapurze, został uprowadzony w drodze do domu; ciało ze śladami duszenia znaleziono następnego dnia, a kierowca zaginął. Siedmiu żołnierzy Kopassus skazano w 2003 r. za znęcanie się skutkujące śmiercią, na 2–3,5 roku; zleceniodawcy nie ustalono."
+      },
+      "en": {
+        "title": "The killing of Papuan leader Theys Eluay",
+        "summary": "Theys Hiyo Eluay, a Papuan traditional leader and head of the Papua Presidium Council, peacefully advocated Papuan independence. On the night of 10 November 2001, after an event at the Kopassus special forces headquarters in Jayapura, he was abducted on his way home; his body, showing signs of strangulation, was found the next day and his driver disappeared. Seven Kopassus soldiers were convicted in 2003 of mistreatment leading to death, receiving 2 to 3.5 years; who ordered the killing was not established."
+      },
+      "de": {
+        "title": "Die Ermordung des Papua-Führers Theys Eluay",
+        "summary": "Theys Hiyo Eluay, traditioneller Führer der Papua und Vorsitzender des Präsidialrats von Papua, trat friedlich für die Unabhängigkeit Papuas ein. In der Nacht zum 10. November 2001 wurde er nach einer Veranstaltung im Hauptquartier der Spezialkräfte Kopassus in Jayapura auf dem Heimweg entführt; seine Leiche mit Würgemalen fand man am nächsten Tag, sein Fahrer verschwand. Sieben Kopassus-Soldaten wurden 2003 wegen Misshandlung mit Todesfolge zu 2 bis 3,5 Jahren verurteilt; der Auftraggeber blieb ungeklärt."
+      },
+      "es": {
+        "title": "El asesinato del líder papú Theys Eluay",
+        "summary": "Theys Hiyo Eluay, líder tradicional papú y presidente del Consejo del Presídium de Papúa, defendía pacíficamente la independencia papú. La noche del 10 de noviembre de 2001, tras un acto en el cuartel de las fuerzas especiales Kopassus en Jayapura, fue secuestrado camino a casa; su cuerpo, con signos de estrangulamiento, apareció al día siguiente y su conductor desapareció. Siete soldados de Kopassus fueron condenados en 2003 por malos tratos con resultado de muerte, a entre 2 y 3,5 años; no se estableció quién ordenó el crimen."
+      },
+      "it": {
+        "title": "L'uccisione del leader papuano Theys Eluay",
+        "summary": "Theys Hiyo Eluay, leader tradizionale papuano e presidente del Consiglio del Presidium di Papua, sosteneva pacificamente l'indipendenza papuana. La notte del 10 novembre 2001, dopo un evento nel quartier generale delle forze speciali Kopassus a Jayapura, fu rapito mentre tornava a casa; il corpo, con segni di strangolamento, fu trovato il giorno dopo e l'autista scomparve. Sette soldati Kopassus furono condannati nel 2003 per maltrattamenti con esito mortale, da 2 a 3,5 anni; il mandante non fu accertato."
+      },
+      "ja": {
+        "title": "パプア指導者テイス・エルアイ殺害事件",
+        "summary": "パプアの伝統的指導者でパプア幹部評議会議長のテイス・ヒヨ・エルアイは、平和的にパプア独立を訴えていた。2001年11月10日夜、ジャヤプラの特殊部隊コパスス司令部での行事の帰途に拉致され、絞殺の痕のある遺体が翌日発見された。運転手も行方不明となった。2003年、コパスス兵士7人が死に至る虐待で2年から3年6月の刑を受けたが、指示者は特定されなかった。"
+      },
+      "ru": {
+        "title": "Убийство папуасского лидера Тейса Элуая",
+        "summary": "Тейс Хийо Элуай, традиционный папуасский лидер и глава Совета президиума Папуа, мирно выступал за независимость Папуа. Ночью 10 ноября 2001 года после мероприятия в штабе спецназа «Копассус» в Джаяпуре его похитили по дороге домой; тело со следами удушения нашли на следующий день, а водитель исчез. В 2003 году семерых солдат «Копассус» осудили за жестокое обращение, повлёкшее смерть, на сроки от 2 до 3,5 года; заказчик не установлен."
+      },
+      "uk": {
+        "title": "Вбивство папуаського лідера Тейса Елуая",
+        "summary": "Тейс Хійо Елуай, традиційний папуаський лідер і голова Ради президії Папуа, мирно виступав за незалежність Папуа. Уночі 10 листопада 2001 року після заходу в штабі спецпідрозділу «Копассус» у Джаяпурі його викрали дорогою додому; тіло зі слідами удушення знайшли наступного дня, а водій зник. У 2003 році сімох солдатів «Копассус» засудили за жорстоке поводження, що спричинило смерть, на строки від 2 до 3,5 року; замовника не встановлено."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2010/02/04/letter-us-department-defense-regarding-us-military-assistance-indonesia"
+    ]
+  },
+  {
+    "id": "id-jakarta-marriott-bombing-2003",
+    "place": "id-jakarta-marriott-bombing-2003-city",
+    "category": "terrorism",
+    "status": "resolved",
+    "years": [
+      2003
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na hotel JW Marriott w Dżakarcie",
+        "summary": "5 sierpnia 2003 r. zamachowiec samobójca Asmar Latin Sani zdetonował samochód-pułapkę przed hotelem JW Marriott w południowej Dżakarcie. Zginęło 12 osób, a około 150 odniosło rany. Atak przypisano organizacji Dżama'a Islamijja. Do września 2004 r. skazano 15 współpracowników, na kary od 3 do 12 lat więzienia za udział w zamachu, posiadanie materiałów wybuchowych lub niepowiadomienie władz."
+      },
+      "en": {
+        "title": "The JW Marriott hotel bombing in Jakarta",
+        "summary": "On 5 August 2003 suicide bomber Asmar Latin Sani detonated a car bomb outside the JW Marriott hotel in South Jakarta. Twelve people were killed and about 150 wounded. The attack was attributed to Jemaah Islamiyah. By September 2004 fifteen accomplices had been convicted, receiving 3 to 12 years for taking part in the attack, possessing explosives or failing to alert the authorities."
+      },
+      "de": {
+        "title": "Der Anschlag auf das Hotel JW Marriott in Jakarta",
+        "summary": "Am 5. August 2003 sprengte sich der Selbstmordattentäter Asmar Latin Sani mit einer Autobombe vor dem Hotel JW Marriott in Süd-Jakarta. Zwölf Menschen starben, etwa 150 wurden verletzt. Der Anschlag wurde der Jemaah Islamiyah zugeschrieben. Bis September 2004 wurden fünfzehn Helfer verurteilt, zu 3 bis 12 Jahren für Beteiligung, Besitz von Sprengstoff oder unterlassene Warnung der Behörden."
+      },
+      "es": {
+        "title": "El atentado contra el hotel JW Marriott de Yakarta",
+        "summary": "El 5 de agosto de 2003 el suicida Asmar Latin Sani detonó un coche bomba frente al hotel JW Marriott, en el sur de Yakarta. Murieron doce personas y unas 150 resultaron heridas. El ataque se atribuyó a Yama'a Islamiyya. Hasta septiembre de 2004 fueron condenados quince cómplices, a entre 3 y 12 años por participar en el atentado, poseer explosivos o no avisar a las autoridades."
+      },
+      "it": {
+        "title": "L'attentato all'hotel JW Marriott di Giacarta",
+        "summary": "Il 5 agosto 2003 l'attentatore suicida Asmar Latin Sani fece esplodere un'autobomba davanti all'hotel JW Marriott, nella Giacarta meridionale. Morirono dodici persone e circa 150 rimasero ferite. L'attacco fu attribuito alla Jemaah Islamiyah. Entro settembre 2004 quindici complici furono condannati, da 3 a 12 anni, per partecipazione all'attentato, detenzione di esplosivi o mancata segnalazione alle autorità."
+      },
+      "ja": {
+        "title": "ジャカルタのJWマリオットホテル爆破事件",
+        "summary": "2003年8月5日、自爆犯アスマル・ラティン・サニが南ジャカルタのJWマリオットホテル前で自動車爆弾を爆発させた。12人が死亡し、約150人が負傷した。攻撃はジェマ・イスラミヤの犯行とされた。2004年9月までに共犯者15人が、攻撃への関与、爆発物所持、当局への不通報などで3年から12年の刑を受けた。"
+      },
+      "ru": {
+        "title": "Взрыв у отеля JW Marriott в Джакарте",
+        "summary": "5 августа 2003 года смертник Асмар Латин Сани взорвал заминированный автомобиль у отеля JW Marriott в Южной Джакарте. Погибли двенадцать человек, около 150 были ранены. Атаку приписали «Джемаа Исламия». К сентябрю 2004 года осудили пятнадцать сообщников на сроки от 3 до 12 лет за участие в теракте, хранение взрывчатки или несообщение властям."
+      },
+      "uk": {
+        "title": "Вибух біля готелю JW Marriott у Джакарті",
+        "summary": "5 серпня 2003 року смертник Асмар Латін Сані підірвав замінований автомобіль біля готелю JW Marriott у Південній Джакарті. Загинули дванадцять людей, близько 150 дістали поранення. Атаку приписали «Джемаа Ісламія». До вересня 2004 року засудили п'ятнадцятьох спільників на строки від 3 до 12 років за участь у теракті, зберігання вибухівки або неповідомлення влади."
+      }
+    },
+    "source": [
+      "The Jakarta Post",
+      "https://jawawa.id/newsitem/jw-marriott-bombing-accomplice-gets-gets-12-years-1447893297"
+    ]
+  }
+]);

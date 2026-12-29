@@ -1,5 +1,5 @@
 {
-  "count": 2209,
+  "count": 2214,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9672,6 +9672,32 @@
       ]
     },
     {
+      "id": "id-fuad-syafruddin-udin-1996",
+      "place": "id-fuad-syafruddin-udin-1996-city",
+      "country": "ID",
+      "years": [
+        1996
+      ],
+      "title": "Zabójstwo dziennikarza Udina w Yogyakarcie",
+      "source": [
+        "Committee to Protect Journalists",
+        "https://cpj.org/data/people/fuad-muhammad-syafruddin/"
+      ]
+    },
+    {
+      "id": "id-jakarta-marriott-bombing-2003",
+      "place": "id-jakarta-marriott-bombing-2003-city",
+      "country": "ID",
+      "years": [
+        2003
+      ],
+      "title": "Zamach na hotel JW Marriott w Dżakarcie",
+      "source": [
+        "The Jakarta Post",
+        "https://jawawa.id/newsitem/jw-marriott-bombing-accomplice-gets-gets-12-years-1447893297"
+      ]
+    },
+    {
       "id": "id-jakarta-mirna-salihin-2016",
       "place": "id-jakarta",
       "country": "ID",
@@ -9682,6 +9708,19 @@
       "source": [
         "ABC News – ustalenia sądu w Dżakarcie",
         "https://www.abc.net.au/news/2016-10-27/cyanide-coffee-murder-jessica-wongso-found-guilty/7971498"
+      ]
+    },
+    {
+      "id": "id-marsinah-1993",
+      "place": "id-marsinah-1993-city",
+      "country": "ID",
+      "years": [
+        1993
+      ],
+      "title": "Zabójstwo działaczki związkowej Marsinah",
+      "source": [
+        "Lowy Institute",
+        "https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence"
       ]
     },
     {
@@ -9708,6 +9747,32 @@
       "source": [
         "ABC News – odnalezienie walizki w Nusa Dua",
         "https://www.abc.net.au/news/2014-08-13/us-tourist-sheila-von-wiese-mack-body-found-in-suitcase-on-bali/5668728"
+      ]
+    },
+    {
+      "id": "id-theys-eluay-2001",
+      "place": "id-theys-eluay-2001-city",
+      "country": "ID",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo papuaskiego lidera Theysa Eluaya",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2010/02/04/letter-us-department-defense-regarding-us-military-assistance-indonesia"
+      ]
+    },
+    {
+      "id": "id-trisakti-shootings-1998",
+      "place": "id-trisakti-shootings-1998-city",
+      "country": "ID",
+      "years": [
+        1998
+      ],
+      "title": "Strzały do studentów uniwersytetu Trisakti",
+      "source": [
+        "U.S. Department of State",
+        "https://1997-2001.state.gov/global/human_rights/1998_hrp_report/indonesi.html"
       ]
     },
     {
