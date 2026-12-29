@@ -27858,3 +27858,301 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "id-munir-said-thalib-2004-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Dżakarta (orientacyjnie)",
+      "en": "Jakarta (approximate)"
+    },
+    "center": [
+      -6.21,
+      106.85
+    ]
+  },
+  "id-bali-bombings-2005-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Jimbaran (orientacyjnie)",
+      "en": "Jimbaran (approximate)"
+    },
+    "center": [
+      -8.78,
+      115.17
+    ]
+  },
+  "id-ryan-jombang-2008-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Jombang (orientacyjnie)",
+      "en": "Jombang (approximate)"
+    },
+    "center": [
+      -7.55,
+      112.23
+    ]
+  },
+  "id-angeline-denpasar-2015-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Denpasar (orientacyjnie)",
+      "en": "Denpasar (approximate)"
+    },
+    "center": [
+      -8.65,
+      115.22
+    ]
+  },
+  "id-salim-kancil-2015-city": {
+    "country": "ID",
+    "name": {
+      "pl": "Lumajang (orientacyjnie)",
+      "en": "Lumajang (approximate)"
+    },
+    "center": [
+      -8.13,
+      113.22
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "id-munir-said-thalib-2004",
+    "place": "id-munir-said-thalib-2004-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2004
+    ],
+    "text": {
+      "pl": {
+        "title": "Otrucie obrońcy praw człowieka Munira",
+        "summary": "Munir Said Thalib, znany obrońca praw człowieka i współzałożyciel organizacji KontraS, zmarł 7 września 2004 r. podczas lotu Garuda Indonesia z Dżakarty do Amsterdamu. Sekcja w Holandii wykazała zatrucie arszenikiem. Pilot Pollycarpus Priyanto, lecący tym samym samolotem jako pasażer, został ostatecznie skazany za zabójstwo, lecz wyszedł warunkowo w 2014 r. Byłego zastępcę szefa wywiadu oskarżonego o zlecenie zbrodni uniewinniono, więc sprawa pozostaje częściowo niewyjaśniona."
+      },
+      "en": {
+        "title": "The poisoning of human rights defender Munir",
+        "summary": "Munir Said Thalib, a prominent human rights defender and co-founder of KontraS, died on 7 September 2004 aboard a Garuda Indonesia flight from Jakarta to Amsterdam. An autopsy in the Netherlands found arsenic poisoning. Pilot Pollycarpus Priyanto, travelling on the same flight as a passenger, was ultimately convicted of the murder but released on parole in 2014. A former intelligence deputy accused of ordering the crime was acquitted, leaving the case partly unresolved."
+      },
+      "de": {
+        "title": "Die Vergiftung des Menschenrechtsverteidigers Munir",
+        "summary": "Munir Said Thalib, bekannter Menschenrechtsverteidiger und Mitgründer von KontraS, starb am 7. September 2004 an Bord eines Flugs der Garuda Indonesia von Jakarta nach Amsterdam. Eine Obduktion in den Niederlanden ergab eine Arsenvergiftung. Der Pilot Pollycarpus Priyanto, Passagier desselben Flugs, wurde letztlich wegen Mordes verurteilt, kam aber 2014 auf Bewährung frei. Ein ehemaliger Geheimdienstvize, der Auftraggeberschaft beschuldigt, wurde freigesprochen; der Fall bleibt teilweise ungeklärt."
+      },
+      "es": {
+        "title": "El envenenamiento del defensor de derechos humanos Munir",
+        "summary": "Munir Said Thalib, destacado defensor de derechos humanos y cofundador de KontraS, murió el 7 de septiembre de 2004 en un vuelo de Garuda Indonesia de Yakarta a Ámsterdam. La autopsia en Países Bajos reveló envenenamiento con arsénico. El piloto Pollycarpus Priyanto, pasajero del mismo vuelo, fue finalmente condenado por el asesinato, pero salió en libertad condicional en 2014. Un ex subjefe de inteligencia acusado de ordenar el crimen fue absuelto, por lo que el caso sigue parcialmente sin resolver."
+      },
+      "it": {
+        "title": "L'avvelenamento del difensore dei diritti umani Munir",
+        "summary": "Munir Said Thalib, noto difensore dei diritti umani e cofondatore di KontraS, morì il 7 settembre 2004 su un volo Garuda Indonesia da Giacarta ad Amsterdam. L'autopsia nei Paesi Bassi rivelò avvelenamento da arsenico. Il pilota Pollycarpus Priyanto, passeggero dello stesso volo, fu infine condannato per omicidio ma uscì in libertà condizionale nel 2014. Un ex vicecapo dell'intelligence accusato di aver ordinato il delitto fu assolto; il caso resta in parte irrisolto."
+      },
+      "ja": {
+        "title": "人権活動家ムニール毒殺事件",
+        "summary": "著名な人権活動家でコントラス共同創設者のムニール・サイド・タリブは、2004年9月7日、ジャカルタからアムステルダムへ向かうガルーダ・インドネシア機内で死亡した。オランダでの解剖でヒ素中毒が判明した。同機に乗客として搭乗していたパイロットのポリカルプス・プリヤントは最終的に殺人罪で有罪となったが、2014年に仮釈放された。犯行を指示したとされた元情報機関副長官は無罪となり、事件は一部未解決のままである。"
+      },
+      "ru": {
+        "title": "Отравление правозащитника Мунира",
+        "summary": "Мунир Саид Талиб, известный правозащитник и сооснователь KontraS, умер 7 сентября 2004 года на борту рейса Garuda Indonesia из Джакарты в Амстердам. Вскрытие в Нидерландах выявило отравление мышьяком. Пилот Полликарпус Приянто, летевший тем же рейсом пассажиром, в итоге был осуждён за убийство, но вышел условно-досрочно в 2014 году. Бывшего заместителя главы разведки, обвинённого в заказе преступления, оправдали, и дело остаётся частично нераскрытым."
+      },
+      "uk": {
+        "title": "Отруєння правозахисника Муніра",
+        "summary": "Мунір Саїд Таліб, відомий правозахисник і співзасновник KontraS, помер 7 вересня 2004 року на борту рейсу Garuda Indonesia з Джакарти до Амстердама. Розтин у Нідерландах виявив отруєння миш'яком. Пілот Поллікарпус Пріянто, який летів тим самим рейсом пасажиром, зрештою був засуджений за вбивство, але вийшов умовно-достроково 2014 року. Колишнього заступника голови розвідки, звинуваченого в замовленні злочину, виправдали, тож справа лишається частково нерозкритою."
+      }
+    },
+    "source": [
+      "Human Rights Watch",
+      "https://www.hrw.org/news/2010/02/11/indonesia-reopen-inquiry-activists-murder"
+    ]
+  },
+  {
+    "id": "id-bali-bombings-2005",
+    "place": "id-bali-bombings-2005-city",
+    "category": "terrorism",
+    "status": "resolved",
+    "years": [
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamachy na Bali w 2005 roku",
+        "summary": "1 października 2005 r. trzech zamachowców samobójczych zaatakowało restauracje w Kucie i Jimbaran na Bali. Zginęło około 20 osób, a ponad 100 odniosło rany; źródła różnią się co do dokładnej liczby ofiar. Ataki powiązano z Dżama'a Islamijją i Noordinem Mohammadem Topem. We wrześniu 2006 r. sąd w Denpasarze skazał czterech współpracowników organizacji na kary od 8 do 18 lat więzienia."
+      },
+      "en": {
+        "title": "The 2005 Bali bombings",
+        "summary": "On 1 October 2005 three suicide bombers attacked restaurants in Kuta and Jimbaran, Bali. About 20 people were killed and more than 100 wounded; sources differ on the exact death toll. The attacks were linked to Jemaah Islamiyah and Noordin Mohammad Top. In September 2006 a Denpasar court sentenced four of the group's accomplices to between 8 and 18 years in prison."
+      },
+      "de": {
+        "title": "Die Bali-Anschläge von 2005",
+        "summary": "Am 1. Oktober 2005 griffen drei Selbstmordattentäter Restaurants in Kuta und Jimbaran auf Bali an. Etwa 20 Menschen starben, über 100 wurden verletzt; die Quellen weichen bei der genauen Opferzahl ab. Die Anschläge wurden mit der Jemaah Islamiyah und Noordin Mohammad Top in Verbindung gebracht. Im September 2006 verurteilte ein Gericht in Denpasar vier Helfer der Gruppe zu 8 bis 18 Jahren Haft."
+      },
+      "es": {
+        "title": "Los atentados de Bali de 2005",
+        "summary": "El 1 de octubre de 2005 tres suicidas atacaron restaurantes en Kuta y Jimbaran, en Bali. Murieron unas 20 personas y más de 100 resultaron heridas; las fuentes difieren en la cifra exacta de muertos. Los ataques se vincularon a Yama'a Islamiyya y a Noordin Mohammad Top. En septiembre de 2006 un tribunal de Denpasar condenó a cuatro cómplices del grupo a entre 8 y 18 años de prisión."
+      },
+      "it": {
+        "title": "Gli attentati di Bali del 2005",
+        "summary": "Il 1° ottobre 2005 tre attentatori suicidi colpirono ristoranti a Kuta e Jimbaran, a Bali. Morirono circa 20 persone e oltre 100 rimasero ferite; le fonti differiscono sul numero esatto delle vittime. Gli attacchi furono collegati alla Jemaah Islamiyah e a Noordin Mohammad Top. Nel settembre 2006 un tribunale di Denpasar condannò quattro complici del gruppo a pene da 8 a 18 anni."
+      },
+      "ja": {
+        "title": "2005年バリ島爆破事件",
+        "summary": "2005年10月1日、3人の自爆犯がバリ島クタとジンバランのレストランを攻撃した。約20人が死亡し100人以上が負傷したが、正確な死者数は資料により異なる。攻撃はジェマ・イスラミヤとヌルディン・モハンマド・トップに関連付けられた。2006年9月、デンパサールの裁判所は同組織の共犯者4人に8年から18年の刑を言い渡した。"
+      },
+      "ru": {
+        "title": "Теракты на Бали в 2005 году",
+        "summary": "1 октября 2005 года трое смертников атаковали рестораны в Куте и Джимбаране на Бали. Погибли около 20 человек, более 100 были ранены; источники расходятся в точном числе жертв. Атаки связали с «Джемаа Исламия» и Нурдином Мохаммадом Топом. В сентябре 2006 года суд в Денпасаре приговорил четырёх сообщников группировки к срокам от 8 до 18 лет."
+      },
+      "uk": {
+        "title": "Теракти на Балі 2005 року",
+        "summary": "1 жовтня 2005 року троє смертників атакували ресторани в Куті та Джимбарані на Балі. Загинули близько 20 людей, понад 100 дістали поранення; джерела розходяться щодо точної кількості жертв. Атаки пов'язали з «Джемаа Ісламія» та Нурдіном Мохаммадом Топом. У вересні 2006 року суд у Денпасарі засудив чотирьох спільників угруповання на строки від 8 до 18 років."
+      }
+    },
+    "source": [
+      "Center for Strategic and International Studies",
+      "https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/tnt_sep_final_06.pdf"
+    ]
+  },
+  {
+    "id": "id-ryan-jombang-2008",
+    "place": "id-ryan-jombang-2008-city",
+    "category": "serial-killer",
+    "status": "resolved",
+    "years": [
+      2006,
+      2007,
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Seryjny zabójca Ryan z Jombang",
+        "summary": "Very Idham Henyansyah, zwany Ryanem, został powiązany z 11 zabójstwami popełnionymi w latach 2006–2008 w Dżakarcie i Jombang. Po śmierci ostatniej ofiary, Heriego Santoso, policja znalazła 10 ciał zakopanych za domem rodzinnym Ryana w Jombang. 6 kwietnia 2009 r. sąd w Depok skazał go na karę śmierci; apelacje i wniosek o przegląd nadzwyczajny odrzucono, a wyroku według źródeł nie wykonano."
+      },
+      "en": {
+        "title": "Serial killer Ryan of Jombang",
+        "summary": "Very Idham Henyansyah, known as Ryan, was linked to 11 murders committed in Jakarta and Jombang between 2006 and 2008. After the death of his last known victim, Heri Santoso, police found 10 bodies buried behind Ryan's family home in Jombang. On 6 April 2009 a Depok court sentenced him to death; appeals and a judicial review were rejected, and sources report the sentence has not been carried out."
+      },
+      "de": {
+        "title": "Serienmörder Ryan aus Jombang",
+        "summary": "Very Idham Henyansyah, genannt Ryan, wurde mit 11 Morden in Jakarta und Jombang zwischen 2006 und 2008 in Verbindung gebracht. Nach dem Tod seines letzten bekannten Opfers Heri Santoso fand die Polizei 10 Leichen hinter Ryans Elternhaus in Jombang. Am 6. April 2009 verurteilte ihn ein Gericht in Depok zum Tode; Berufungen und eine Wiederaufnahme wurden abgelehnt, das Urteil wurde Quellen zufolge nicht vollstreckt."
+      },
+      "es": {
+        "title": "El asesino en serie Ryan de Jombang",
+        "summary": "Very Idham Henyansyah, conocido como Ryan, fue vinculado a 11 asesinatos cometidos en Yakarta y Jombang entre 2006 y 2008. Tras la muerte de su última víctima conocida, Heri Santoso, la policía halló 10 cuerpos enterrados tras la casa familiar de Ryan en Jombang. El 6 de abril de 2009 un tribunal de Depok lo condenó a muerte; las apelaciones y la revisión judicial fueron rechazadas y, según las fuentes, la sentencia no se ha ejecutado."
+      },
+      "it": {
+        "title": "Il serial killer Ryan di Jombang",
+        "summary": "Very Idham Henyansyah, detto Ryan, fu collegato a 11 omicidi commessi a Giacarta e Jombang tra il 2006 e il 2008. Dopo la morte dell'ultima vittima nota, Heri Santoso, la polizia trovò 10 corpi sepolti dietro la casa di famiglia di Ryan a Jombang. Il 6 aprile 2009 un tribunale di Depok lo condannò a morte; appelli e revisione furono respinti e, secondo le fonti, la sentenza non è stata eseguita."
+      },
+      "ja": {
+        "title": "ジョンバンの連続殺人犯ライアン",
+        "summary": "ライアンと呼ばれるヴェリー・イドハム・ヘニャンシャーは、2006年から2008年にジャカルタとジョンバンで起きた11件の殺人と関連付けられた。最後の被害者ヘリ・サントソの死後、警察はジョンバンの実家裏に埋められた10人の遺体を発見した。2009年4月6日、デポックの裁判所は死刑を言い渡した。控訴と再審請求は退けられ、資料によれば刑は執行されていない。"
+      },
+      "ru": {
+        "title": "Серийный убийца Райан из Джомбанга",
+        "summary": "Вери Идхам Хеньяншах, известный как Райан, был связан с 11 убийствами, совершёнными в Джакарте и Джомбанге в 2006–2008 годах. После смерти последней известной жертвы, Хери Сантосо, полиция нашла 10 тел, закопанных за семейным домом Райана в Джомбанге. 6 апреля 2009 года суд в Депоке приговорил его к смерти; апелляции и пересмотр отклонили, а приговор, по данным источников, не исполнен."
+      },
+      "uk": {
+        "title": "Серійний вбивця Раян із Джомбанга",
+        "summary": "Вері Ідхам Хеньяншах, відомий як Раян, був пов'язаний з 11 вбивствами, скоєними в Джакарті та Джомбанзі у 2006–2008 роках. Після смерті останньої відомої жертви, Хері Сантосо, поліція знайшла 10 тіл, закопаних за родинним будинком Раяна в Джомбанзі. 6 квітня 2009 року суд у Депоку засудив його до смерті; апеляції та перегляд відхилили, а вирок, за джерелами, не виконано."
+      }
+    },
+    "source": [
+      "Hukumindo",
+      "https://www.hukumindo.com/2023/06/7-most-sadistic-serial-killer-cases-in_14.html?m=0"
+    ]
+  },
+  {
+    "id": "id-angeline-denpasar-2015",
+    "place": "id-angeline-denpasar-2015-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo ośmioletniej Angeline na Bali",
+        "summary": "Ośmioletnia Angeline mieszkała w Denpasarze z przybraną matką Margriet Christiną Megawe. Zgłoszono jej zaginięcie 16 maja 2015 r., a 10 czerwca ciało dziewczynki znaleziono zakopane na terenie posesji. 29 lutego 2016 r. sąd w Denpasarze skazał Margriet za zabójstwo z premedytacją na dożywocie, a byłego pracownika domowego Agusa Tae Hamdę Maya na 10 lat więzienia. Skazana zmarła w więzieniu w grudniu 2024 r."
+      },
+      "en": {
+        "title": "The murder of eight-year-old Angeline in Bali",
+        "summary": "Angeline, aged eight, lived in Denpasar with her adoptive mother Margriet Christina Megawe. She was reported missing on 16 May 2015, and on 10 June her body was found buried at the property. On 29 February 2016 a Denpasar court sentenced Margriet to life imprisonment for premeditated murder and former domestic worker Agus Tae Hamda May to 10 years. Margriet died in prison in December 2024."
+      },
+      "de": {
+        "title": "Die Ermordung der achtjährigen Angeline auf Bali",
+        "summary": "Die achtjährige Angeline lebte in Denpasar bei ihrer Adoptivmutter Margriet Christina Megawe. Sie wurde am 16. Mai 2015 als vermisst gemeldet; am 10. Juni fand man ihre Leiche auf dem Grundstück vergraben. Am 29. Februar 2016 verurteilte ein Gericht in Denpasar Margriet wegen vorsätzlichen Mordes zu lebenslanger Haft und den früheren Hausangestellten Agus Tae Hamda May zu 10 Jahren. Margriet starb im Dezember 2024 im Gefängnis."
+      },
+      "es": {
+        "title": "El asesinato de Angeline, de ocho años, en Bali",
+        "summary": "Angeline, de ocho años, vivía en Denpasar con su madre adoptiva, Margriet Christina Megawe. Fue reportada desaparecida el 16 de mayo de 2015 y el 10 de junio su cuerpo apareció enterrado en la propiedad. El 29 de febrero de 2016 un tribunal de Denpasar condenó a Margriet a cadena perpetua por asesinato premeditado y al ex empleado doméstico Agus Tae Hamda May a 10 años. Margriet murió en prisión en diciembre de 2024."
+      },
+      "it": {
+        "title": "L'omicidio di Angeline, otto anni, a Bali",
+        "summary": "Angeline, otto anni, viveva a Denpasar con la madre adottiva Margriet Christina Megawe. Fu denunciata la sua scomparsa il 16 maggio 2015 e il 10 giugno il corpo fu trovato sepolto nella proprietà. Il 29 febbraio 2016 un tribunale di Denpasar condannò Margriet all'ergastolo per omicidio premeditato e l'ex domestico Agus Tae Hamda May a 10 anni. Margriet morì in carcere nel dicembre 2024."
+      },
+      "ja": {
+        "title": "バリ島の8歳アンジェリン殺害事件",
+        "summary": "8歳のアンジェリンはデンパサールで養母マルグリート・クリスティーナ・メガウェと暮らしていた。2015年5月16日に行方不明届が出され、6月10日に敷地内に埋められた遺体が発見された。2016年2月29日、デンパサールの裁判所はマルグリートに計画殺人で終身刑、元家事使用人アグス・タエ・ハムダ・マユに懲役10年を言い渡した。マルグリートは2024年12月に刑務所で死亡した。"
+      },
+      "ru": {
+        "title": "Убийство восьмилетней Анжелин на Бали",
+        "summary": "Восьмилетняя Анжелин жила в Денпасаре с приёмной матерью Маргрит Кристиной Мегаве. О её исчезновении сообщили 16 мая 2015 года, а 10 июня тело девочки нашли закопанным на участке. 29 февраля 2016 года суд в Денпасаре приговорил Маргрит к пожизненному заключению за предумышленное убийство, а бывшего домашнего работника Агуса Таэ Хамду Мая — к 10 годам. Маргрит умерла в тюрьме в декабре 2024 года."
+      },
+      "uk": {
+        "title": "Вбивство восьмирічної Анжелін на Балі",
+        "summary": "Восьмирічна Анжелін жила в Денпасарі з прийомною матір'ю Маргріт Крістіною Мегаве. Про її зникнення повідомили 16 травня 2015 року, а 10 червня тіло дівчинки знайшли закопаним на ділянці. 29 лютого 2016 року суд у Денпасарі засудив Маргріт до довічного ув'язнення за умисне вбивство, а колишнього домашнього працівника Агуса Тае Хамду Мая — до 10 років. Маргріт померла у в'язниці в грудні 2024 року."
+      }
+    },
+    "source": [
+      "Indonesian National Police",
+      "https://inp.polri.go.id/artikel/convicted-murderer-of-angeline-passes-away-in-bali"
+    ]
+  },
+  {
+    "id": "id-salim-kancil-2015",
+    "place": "id-salim-kancil-2015-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo aktywisty Salima Kancila",
+        "summary": "Salim Kancil, rolnik i obrońca ziemi, protestował przeciwko nielegalnemu wydobyciu piasku przy plaży Watu Pecak w regencji Lumajang. 26 września 2015 r. grupa napastników zaatakowała jego i towarzysza Tosana we wsi Selok Awar-Awar; Salim zginął, a Tosan ciężko ranny przeżył. 23 czerwca 2016 r. sąd w Surabai skazał naczelnika wsi Hariyona i Mat Dasira na kary po 20 lat więzienia."
+      },
+      "en": {
+        "title": "The murder of activist Salim Kancil",
+        "summary": "Salim Kancil, a farmer and land defender, opposed illegal sand mining near Watu Pecak beach in Lumajang Regency. On 26 September 2015 a group attacked him and fellow activist Tosan in Selok Awar-Awar village; Salim was killed and Tosan survived with serious injuries. On 23 June 2016 a Surabaya court sentenced village head Hariyono and Mat Dasir to 20 years each."
+      },
+      "de": {
+        "title": "Die Ermordung des Aktivisten Salim Kancil",
+        "summary": "Salim Kancil, Bauer und Landverteidiger, protestierte gegen illegalen Sandabbau am Strand von Watu Pecak im Regierungsbezirk Lumajang. Am 26. September 2015 griff eine Gruppe ihn und seinen Mitstreiter Tosan im Dorf Selok Awar-Awar an; Salim starb, Tosan überlebte schwer verletzt. Am 23. Juni 2016 verurteilte ein Gericht in Surabaya Dorfchef Hariyono und Mat Dasir zu je 20 Jahren Haft."
+      },
+      "es": {
+        "title": "El asesinato del activista Salim Kancil",
+        "summary": "Salim Kancil, agricultor y defensor de la tierra, se oponía a la extracción ilegal de arena cerca de la playa de Watu Pecak, en la regencia de Lumajang. El 26 de septiembre de 2015 un grupo lo atacó a él y a su compañero Tosan en la aldea de Selok Awar-Awar; Salim murió y Tosan sobrevivió con heridas graves. El 23 de junio de 2016 un tribunal de Surabaya condenó al jefe aldeano Hariyono y a Mat Dasir a 20 años cada uno."
+      },
+      "it": {
+        "title": "L'uccisione dell'attivista Salim Kancil",
+        "summary": "Salim Kancil, agricoltore e difensore della terra, si opponeva all'estrazione illegale di sabbia vicino alla spiaggia di Watu Pecak, nella reggenza di Lumajang. Il 26 settembre 2015 un gruppo aggredì lui e il compagno Tosan nel villaggio di Selok Awar-Awar; Salim morì e Tosan sopravvisse con gravi ferite. Il 23 giugno 2016 un tribunale di Surabaya condannò il capovillaggio Hariyono e Mat Dasir a 20 anni ciascuno."
+      },
+      "ja": {
+        "title": "活動家サリム・カンチル殺害事件",
+        "summary": "農民で土地防衛活動家のサリム・カンチルは、ルマジャン県ワトゥ・プチャック海岸付近の違法な砂採掘に反対していた。2015年9月26日、スロク・アワルアワル村で集団が彼と仲間のトサンを襲撃し、サリムは死亡、トサンは重傷を負いながら生き延びた。2016年6月23日、スラバヤの裁判所は村長ハリヨノとマト・ダシルに各懲役20年を言い渡した。"
+      },
+      "ru": {
+        "title": "Убийство активиста Салима Канчила",
+        "summary": "Салим Канчил, фермер и защитник земли, выступал против незаконной добычи песка у пляжа Вату-Печак в регентстве Лумаджанг. 26 сентября 2015 года группа напала на него и соратника Тосана в деревне Селок-Авар-Авар; Салим погиб, Тосан выжил с тяжёлыми ранениями. 23 июня 2016 года суд в Сурабае приговорил главу деревни Харийоно и Мат Дасира к 20 годам каждого."
+      },
+      "uk": {
+        "title": "Вбивство активіста Саліма Канчіла",
+        "summary": "Салім Канчіл, фермер і захисник землі, виступав проти незаконного видобутку піску біля пляжу Вату-Печак у регентстві Лумаджанг. 26 вересня 2015 року група напала на нього та соратника Тосана в селі Селок-Авар-Авар; Салім загинув, Тосан вижив із тяжкими пораненнями. 23 червня 2016 року суд у Сурабаї засудив голову села Харійоно та Мат Дасіра до 20 років кожного."
+      }
+    },
+    "source": [
+      "Asian Human Rights Commission",
+      "http://www.humanrights.asia/news/urgent-appeals/AHRC-UAU-013-2016/"
+    ]
+  }
+]);

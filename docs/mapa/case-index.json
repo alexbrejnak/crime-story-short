@@ -1,5 +1,5 @@
 {
-  "count": 2214,
+  "count": 2219,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9659,6 +9659,32 @@
       ]
     },
     {
+      "id": "id-angeline-denpasar-2015",
+      "place": "id-angeline-denpasar-2015-city",
+      "country": "ID",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo ośmioletniej Angeline na Bali",
+      "source": [
+        "Indonesian National Police",
+        "https://inp.polri.go.id/artikel/convicted-murderer-of-angeline-passes-away-in-bali"
+      ]
+    },
+    {
+      "id": "id-bali-bombings-2005",
+      "place": "id-bali-bombings-2005-city",
+      "country": "ID",
+      "years": [
+        2005
+      ],
+      "title": "Zamachy na Bali w 2005 roku",
+      "source": [
+        "Center for Strategic and International Studies",
+        "https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/tnt_sep_final_06.pdf"
+      ]
+    },
+    {
       "id": "id-bali-kuta-sari-club-2002",
       "place": "id-bali-kuta-sari-club-2002-city",
       "country": "ID",
@@ -9737,6 +9763,19 @@
       ]
     },
     {
+      "id": "id-munir-said-thalib-2004",
+      "place": "id-munir-said-thalib-2004-city",
+      "country": "ID",
+      "years": [
+        2004
+      ],
+      "title": "Otrucie obrońcy praw człowieka Munira",
+      "source": [
+        "Human Rights Watch",
+        "https://www.hrw.org/news/2010/02/11/indonesia-reopen-inquiry-activists-murder"
+      ]
+    },
+    {
       "id": "id-nusa-dua-von-wiese-mack-2014",
       "place": "id-nusa-dua",
       "country": "ID",
@@ -9747,6 +9786,34 @@
       "source": [
         "ABC News – odnalezienie walizki w Nusa Dua",
         "https://www.abc.net.au/news/2014-08-13/us-tourist-sheila-von-wiese-mack-body-found-in-suitcase-on-bali/5668728"
+      ]
+    },
+    {
+      "id": "id-ryan-jombang-2008",
+      "place": "id-ryan-jombang-2008-city",
+      "country": "ID",
+      "years": [
+        2006,
+        2007,
+        2008
+      ],
+      "title": "Seryjny zabójca Ryan z Jombang",
+      "source": [
+        "Hukumindo",
+        "https://www.hukumindo.com/2023/06/7-most-sadistic-serial-killer-cases-in_14.html?m=0"
+      ]
+    },
+    {
+      "id": "id-salim-kancil-2015",
+      "place": "id-salim-kancil-2015-city",
+      "country": "ID",
+      "years": [
+        2015
+      ],
+      "title": "Zabójstwo aktywisty Salima Kancila",
+      "source": [
+        "Asian Human Rights Commission",
+        "http://www.humanrights.asia/news/urgent-appeals/AHRC-UAU-013-2016/"
       ]
     },
     {
