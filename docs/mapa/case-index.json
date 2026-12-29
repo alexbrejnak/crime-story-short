@@ -1,5 +1,5 @@
 {
-  "count": 2182,
+  "count": 2187,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -24075,6 +24075,21 @@
       ]
     },
     {
+      "id": "us-cornelius-dupree-jr-1979",
+      "place": "us-cornelius-dupree-jr-1979-city",
+      "country": "US",
+      "years": [
+        1979,
+        1980,
+        2011
+      ],
+      "title": "Cornelius Dupree Jr. — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/cornelius-dupree/"
+      ]
+    },
+    {
       "id": "us-dallas-jfk-1963",
       "place": "us-dallas",
       "country": "US",
@@ -24169,6 +24184,22 @@
       "source": [
         "FBI",
         "https://www.fbi.gov/history/artifacts/earl-pitts-chair"
+      ]
+    },
+    {
+      "id": "us-earl-washington-jr-1982",
+      "place": "us-earl-washington-jr-1982-city",
+      "country": "US",
+      "years": [
+        1982,
+        1984,
+        2000,
+        2007
+      ],
+      "title": "Earl Washington Jr. — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/earl-washington/"
       ]
     },
     {
@@ -24567,6 +24598,21 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/data/people/jeff-german/"
+      ]
+    },
+    {
+      "id": "us-jeffrey-deskovic-1989",
+      "place": "us-jeffrey-deskovic-1989-city",
+      "country": "US",
+      "years": [
+        1989,
+        1990,
+        2006
+      ],
+      "title": "Jeffrey Deskovic — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/jeffrey-deskovic/"
       ]
     },
     {
@@ -25645,6 +25691,20 @@
       ]
     },
     {
+      "id": "us-stephan-cowans-1997",
+      "place": "us-stephan-cowans-1997-city",
+      "country": "US",
+      "years": [
+        1997,
+        2004
+      ],
+      "title": "Stephan Cowans — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/stephan-cowans/"
+      ]
+    },
+    {
       "id": "us-susan-powell-2009",
       "place": "us-susan-powell-2009-city",
       "country": "US",
@@ -25709,6 +25769,20 @@
       "source": [
         "wicourts.gov",
         "https://www.wicourts.gov/ca/opinion/DisplayDocument.pdf?content=pdf&seqNo=399779#page=2"
+      ]
+    },
+    {
+      "id": "us-thomas-haynesworth-1984",
+      "place": "us-thomas-haynesworth-1984-city",
+      "country": "US",
+      "years": [
+        1984,
+        2011
+      ],
+      "title": "Thomas Haynesworth — Niesłuszne skazanie",
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/thomas-haynesworth/"
       ]
     },
     {
