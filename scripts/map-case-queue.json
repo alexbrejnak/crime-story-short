@@ -1,1 +1,749 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Rosedale, Maryland (orientacyjnie)",
+        "en": "Rosedale, Maryland (approximate)"
+      },
+      "center": [
+        39.32,
+        -76.51
+      ]
+    },
+    "case": {
+      "id": "us-kirk-bloodsworth-1984",
+      "place": "us-kirk-bloodsworth-1984-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1984,
+        1993
+      ],
+      "text": {
+        "pl": {
+          "title": "Kirk Bloodsworth — Niesłuszne skazanie",
+          "summary": "Za zabójstwo dziewięcioletniej Dawn Hamilton w 1984 r. Bloodsworth usłyszał początkowo wyrok śmierci. W 1993 r. badania DNA wykazały jego niewinność."
+        },
+        "en": {
+          "title": "Kirk Bloodsworth — Wrongful conviction",
+          "summary": "Bloodsworth was initially sentenced to death for the 1984 murder of nine-year-old Dawn Hamilton. DNA evidence cleared him in 1993."
+        },
+        "de": {
+          "title": "Kirk Bloodsworth — Fehlurteil",
+          "summary": "Für den Mord an der neunjährigen Dawn Hamilton im Jahr 1984 wurde Bloodsworth zunächst zum Tode verurteilt. 1993 bewies eine DNA-Analyse seine Unschuld."
+        },
+        "es": {
+          "title": "Kirk Bloodsworth — Condena injusta",
+          "summary": "Bloodsworth fue condenado inicialmente a muerte por el asesinato de Dawn Hamilton, de nueve años, en 1984. El ADN demostró su inocencia en 1993."
+        },
+        "it": {
+          "title": "Kirk Bloodsworth — Condanna ingiusta",
+          "summary": "Bloodsworth fu inizialmente condannato a morte per l’omicidio di Dawn Hamilton, nove anni, nel 1984. Nel 1993 il DNA dimostrò la sua innocenza."
+        },
+        "ja": {
+          "title": "Kirk Bloodsworth — 冤罪事件",
+          "summary": "1984年に9歳のドーン・ハミルトンが殺害された事件で、ブラッズワースは当初死刑を言い渡された。1993年にDNA鑑定で無実が証明された。"
+        },
+        "ru": {
+          "title": "Kirk Bloodsworth — Ошибочный приговор",
+          "summary": "За убийство девятилетней Дон Гамильтон в 1984 году Бладсворта сначала приговорили к смерти. В 1993 году анализ ДНК доказал его невиновность."
+        },
+        "uk": {
+          "title": "Kirk Bloodsworth — Помилковий вирок",
+          "summary": "За вбивство дев’ятирічної Дон Гамільтон у 1984 році Бладсворта спершу засудили до страти. У 1993 році аналіз ДНК довів його невинуватість."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/kirk-bloodsworth/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/kirk-bloodsworth/"
+      },
+      {
+        "label": "Northwestern University",
+        "url": "https://www.law.northwestern.edu/legalclinic/wrongfulconvictions/exonerations/md/kirk-bloodsworth.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Williamson County, Texas (orientacyjnie)",
+        "en": "Williamson County, Texas (approximate)"
+      },
+      "center": [
+        30.65,
+        -97.6
+      ]
+    },
+    "case": {
+      "id": "us-michael-morton-1986",
+      "place": "us-michael-morton-1986-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1986,
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Michael Morton — Niesłuszne skazanie",
+          "summary": "Morton spędził niemal 25 lat w więzieniu za zabójstwo żony Christine. Na znalezionej w pobliżu domu chuście wykryto DNA innego mężczyzny. W 2011 r. Mortona oczyszczono z zarzutów."
+        },
+        "en": {
+          "title": "Michael Morton — Wrongful conviction",
+          "summary": "Morton spent nearly 25 years in prison for murdering his wife Christine. A bandana found near their home carried another man’s DNA. Morton was exonerated in 2011."
+        },
+        "de": {
+          "title": "Michael Morton — Fehlurteil",
+          "summary": "Morton saß wegen des Mordes an seiner Frau Christine fast 25 Jahre in Haft. Auf einem Tuch nahe ihrem Haus fand man die DNA eines anderen Mannes. 2011 wurde Morton rehabilitiert."
+        },
+        "es": {
+          "title": "Michael Morton — Condena injusta",
+          "summary": "Morton pasó casi 25 años en prisión por el asesinato de su esposa Christine. Un pañuelo hallado cerca de su casa contenía ADN de otro hombre. En 2011 se reconoció su inocencia."
+        },
+        "it": {
+          "title": "Michael Morton — Condanna ingiusta",
+          "summary": "Morton trascorse quasi 25 anni in carcere per l’omicidio della moglie Christine. Su una bandana trovata vicino a casa c’era il DNA di un altro uomo. Nel 2011 fu riconosciuto innocente."
+        },
+        "ja": {
+          "title": "Michael Morton — 冤罪事件",
+          "summary": "妻クリスティーン殺害の罪でモートンは約25年間服役した。自宅近くで見つかったバンダナから別の男性のDNAが検出され、2011年に無実が認められた。"
+        },
+        "ru": {
+          "title": "Michael Morton — Ошибочный приговор",
+          "summary": "Мортон провёл почти 25 лет в тюрьме за убийство жены Кристин. На платке, найденном у дома, обнаружили ДНК другого мужчины. В 2011 году Мортона признали невиновным."
+        },
+        "uk": {
+          "title": "Michael Morton — Помилковий вирок",
+          "summary": "Мортон провів майже 25 років за ґратами за вбивство дружини Крістін. На хустці, знайденій біля будинку, виявили ДНК іншого чоловіка. У 2011 році Мортона визнали невинуватим."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/michael-morton/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/michael-morton/"
+      },
+      {
+        "label": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2011/10/03/morton-exonerated-freed-prison/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Houston, Texas (orientacyjnie)",
+        "en": "Houston, Texas (approximate)"
+      },
+      "center": [
+        29.76,
+        -95.37
+      ]
+    },
+    "case": {
+      "id": "us-josiah-sutton-1998",
+      "place": "us-josiah-sutton-1998-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1998,
+        2003,
+        2004
+      ],
+      "text": {
+        "pl": {
+          "title": "Josiah Sutton — Niesłuszne skazanie",
+          "summary": "Sutton miał 16 lat, gdy zatrzymano go w sprawie gwałtu w Houston. Po ponownym badaniu DNA wyszedł na wolność w 2003 r. Rok później gubernator ułaskawił go ze względu na udowodnioną niewinność."
+        },
+        "en": {
+          "title": "Josiah Sutton — Wrongful conviction",
+          "summary": "Sutton was 16 when arrested in a Houston rape case. New DNA tests led to his release in 2003. The governor pardoned him on grounds of innocence the following year."
+        },
+        "de": {
+          "title": "Josiah Sutton — Fehlurteil",
+          "summary": "Sutton war bei seiner Festnahme wegen einer Vergewaltigung in Houston 16. Neue DNA-Tests führten 2003 zu seiner Freilassung. 2004 begnadigte ihn der Gouverneur wegen erwiesener Unschuld."
+        },
+        "es": {
+          "title": "Josiah Sutton — Condena injusta",
+          "summary": "Sutton tenía 16 años cuando lo detuvieron por una violación en Houston. Nuevas pruebas de ADN permitieron su liberación en 2003. En 2004 el gobernador lo indultó por su inocencia demostrada."
+        },
+        "it": {
+          "title": "Josiah Sutton — Condanna ingiusta",
+          "summary": "Sutton aveva 16 anni quando fu arrestato per uno stupro a Houston. Nuovi esami del DNA portarono alla scarcerazione nel 2003. Nel 2004 il governatore gli concesse la grazia per accertata innocenza."
+        },
+        "ja": {
+          "title": "Josiah Sutton — 冤罪事件",
+          "summary": "サットンはヒューストンの強姦事件で逮捕された時、16歳だった。DNAの再鑑定で2003年に釈放され、翌年には無実を理由に州知事から恩赦を受けた。"
+        },
+        "ru": {
+          "title": "Josiah Sutton — Ошибочный приговор",
+          "summary": "Саттону было 16 лет, когда его задержали по делу об изнасиловании в Хьюстоне. После повторного анализа ДНК он вышел на свободу в 2003 году. В 2004 году губернатор помиловал его ввиду доказанной невиновности."
+        },
+        "uk": {
+          "title": "Josiah Sutton — Помилковий вирок",
+          "summary": "Саттону було 16 років, коли його затримали у справі про зґвалтування в Х’юстоні. Після повторного аналізу ДНК його звільнили у 2003 році. У 2004 році губернатор помилував його з огляду на доведену невинуватість."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/josiah-sutton/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/josiah-sutton/"
+      },
+      {
+        "label": "Houston Chronicle",
+        "url": "https://www.chron.com/news/houston-texas/article/governor-pardons-josiah-sutton-1633572.php"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Noxubee County, Mississippi (orientacyjnie)",
+        "en": "Noxubee County, Mississippi (approximate)"
+      },
+      "center": [
+        33.11,
+        -88.57
+      ]
+    },
+    "case": {
+      "id": "us-kennedy-brewer-1992",
+      "place": "us-kennedy-brewer-1992-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1992,
+        1995,
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Kennedy Brewer — Niesłuszne skazanie",
+          "summary": "W 1995 r. Brewera skazano na śmierć za zabójstwo trzyletniej Christine Jackson. Po badaniach DNA wyrok uchylono, ale prokuratura zamierzała ponowić proces. Zarzuty wycofano w 2008 r."
+        },
+        "en": {
+          "title": "Kennedy Brewer — Wrongful conviction",
+          "summary": "Brewer was sentenced to death in 1995 for the murder of three-year-old Christine Jackson. DNA tests led to the conviction being overturned, but prosecutors planned a retrial. Charges were dropped in 2008."
+        },
+        "de": {
+          "title": "Kennedy Brewer — Fehlurteil",
+          "summary": "1995 wurde Brewer wegen Mordes an der dreijährigen Christine Jackson zum Tode verurteilt. Nach DNA-Tests wurde das Urteil aufgehoben, doch die Staatsanwaltschaft plante einen neuen Prozess. 2008 ließ sie die Anklage fallen."
+        },
+        "es": {
+          "title": "Kennedy Brewer — Condena injusta",
+          "summary": "En 1995 Brewer fue condenado a muerte por el asesinato de Christine Jackson, de tres años. Tras las pruebas de ADN se anuló la condena, pero la fiscalía quería repetir el juicio. En 2008 retiró los cargos."
+        },
+        "it": {
+          "title": "Kennedy Brewer — Condanna ingiusta",
+          "summary": "Nel 1995 Brewer fu condannato a morte per l’omicidio di Christine Jackson, tre anni. Dopo gli esami del DNA la condanna fu annullata, ma l’accusa voleva un nuovo processo. Nel 2008 le accuse furono ritirate."
+        },
+        "ja": {
+          "title": "Kennedy Brewer — 冤罪事件",
+          "summary": "ブルワーは3歳のクリスティーン・ジャクソン殺害事件で1995年に死刑判決を受けた。DNA鑑定後に判決は取り消されたが、検察は再び裁判を行う方針だった。2008年に起訴が取り下げられた。"
+        },
+        "ru": {
+          "title": "Kennedy Brewer — Ошибочный приговор",
+          "summary": "В 1995 году Брюэра приговорили к смерти за убийство трёхлетней Кристин Джексон. После анализа ДНК приговор отменили, но прокуратура планировала новый процесс. Обвинения сняли в 2008 году."
+        },
+        "uk": {
+          "title": "Kennedy Brewer — Помилковий вирок",
+          "summary": "У 1995 році Брюера засудили до страти за вбивство трирічної Крістін Джексон. Після аналізу ДНК вирок скасували, але прокуратура планувала новий суд. Обвинувачення зняли у 2008 році."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/kennedy-brewer/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/kennedy-brewer/"
+      },
+      {
+        "label": "Death Penalty Information Center",
+        "url": "https://deathpenaltyinfo.org/database/people/7055/kennedy-brewer"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Lubbock, Texas (orientacyjnie)",
+        "en": "Lubbock, Texas (approximate)"
+      },
+      "center": [
+        33.58,
+        -101.85
+      ]
+    },
+    "case": {
+      "id": "us-timothy-cole-1985",
+      "place": "us-timothy-cole-1985-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1985,
+        1999,
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Timothy Cole — Niesłuszne skazanie",
+          "summary": "Cole zmarł w więzieniu w 1999 r., odsiadując wyrok za gwałt na studentce w Lubbock. Badania DNA wskazały innego mężczyznę. W 2009 r. sąd pośmiertnie uznał Cole’a za niewinnego."
+        },
+        "en": {
+          "title": "Timothy Cole — Wrongful conviction",
+          "summary": "Cole died in prison in 1999 while serving a sentence for the rape of a student in Lubbock. DNA pointed to another man. In 2009 a judge posthumously cleared Cole."
+        },
+        "de": {
+          "title": "Timothy Cole — Fehlurteil",
+          "summary": "Cole starb 1999 in Haft, verurteilt wegen der Vergewaltigung einer Studentin in Lubbock. DNA-Spuren wiesen auf einen anderen Mann hin. 2009 stellte ein Richter posthum Coles Unschuld fest."
+        },
+        "es": {
+          "title": "Timothy Cole — Condena injusta",
+          "summary": "Cole murió en prisión en 1999 mientras cumplía condena por la violación de una estudiante en Lubbock. El ADN señaló a otro hombre. En 2009 un juez reconoció su inocencia a título póstumo."
+        },
+        "it": {
+          "title": "Timothy Cole — Condanna ingiusta",
+          "summary": "Cole morì in carcere nel 1999 mentre scontava una condanna per lo stupro di una studentessa a Lubbock. Il DNA indicò un altro uomo. Nel 2009 un giudice riconobbe l’innocenza di Cole dopo la sua morte."
+        },
+        "ja": {
+          "title": "Timothy Cole — 冤罪事件",
+          "summary": "ラボックで学生を強姦した罪で服役していたコールは1999年に獄中で死亡した。DNA鑑定で別の男が浮上し、2009年に裁判所が死後に無実を認めた。"
+        },
+        "ru": {
+          "title": "Timothy Cole — Ошибочный приговор",
+          "summary": "Коул умер в тюрьме в 1999 году, отбывая срок за изнасилование студентки в Лаббоке. Анализ ДНК указал на другого мужчину. В 2009 году суд посмертно признал Коула невиновным."
+        },
+        "uk": {
+          "title": "Timothy Cole — Помилковий вирок",
+          "summary": "Коул помер у в’язниці в 1999 році, відбуваючи покарання за зґвалтування студентки в Лаббоку. Аналіз ДНК вказав на іншого чоловіка. У 2009 році суд посмертно визнав Коула невинуватим."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/timothy-cole/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/timothy-cole/"
+      },
+      {
+        "label": "KPBS / NPR",
+        "url": "https://www.kpbs.org/news/national/2009/02/07/judge-posthumously-clears-man-convicted-of-rape"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Dallas, Texas (orientacyjnie)",
+        "en": "Dallas, Texas (approximate)"
+      },
+      "center": [
+        32.78,
+        -96.8
+      ]
+    },
+    "case": {
+      "id": "us-cornelius-dupree-jr-1979",
+      "place": "us-cornelius-dupree-jr-1979-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1979,
+        1980,
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Cornelius Dupree Jr. — Niesłuszne skazanie",
+          "summary": "Za rozbój w Dallas Dupree dostał 75 lat więzienia. Odbył 30 lat kary. Dopiero po zwolnieniu warunkowym poznał wynik badań DNA, które dowiodły jego niewinności. Wyrok uchylono w 2011 r."
+        },
+        "en": {
+          "title": "Cornelius Dupree Jr. — Wrongful conviction",
+          "summary": "Dupree served 30 years of a 75-year sentence for aggravated robbery in Dallas. DNA results proving his innocence came back after his release on parole. His conviction was overturned in 2011."
+        },
+        "de": {
+          "title": "Cornelius Dupree Jr. — Fehlurteil",
+          "summary": "Dupree verbüßte 30 von 75 Jahren Haft wegen schweren Raubes in Dallas. Erst nach der Entlassung auf Bewährung bewies ein DNA-Test seine Unschuld. 2011 wurde das Urteil aufgehoben."
+        },
+        "es": {
+          "title": "Cornelius Dupree Jr. — Condena injusta",
+          "summary": "Dupree cumplió 30 de los 75 años de prisión por un robo con violencia en Dallas. El resultado de ADN que probó su inocencia llegó tras su libertad condicional. En 2011 se anuló la condena."
+        },
+        "it": {
+          "title": "Cornelius Dupree Jr. — Condanna ingiusta",
+          "summary": "Dupree scontò 30 dei 75 anni di carcere per rapina aggravata a Dallas. Il risultato del DNA che provava la sua innocenza arrivò dopo la liberazione condizionale. La condanna fu annullata nel 2011."
+        },
+        "ja": {
+          "title": "Cornelius Dupree Jr. — 冤罪事件",
+          "summary": "ダラスの強盗事件で懲役75年を言い渡されたデュプリーは30年間服役した。無実を示すDNA鑑定の結果が出たのは仮釈放後で、2011年に有罪判決が取り消された。"
+        },
+        "ru": {
+          "title": "Cornelius Dupree Jr. — Ошибочный приговор",
+          "summary": "За разбой в Далласе Дюпри получил 75 лет тюрьмы и отсидел 30. Результаты анализа ДНК доказали его невиновность уже после условно-досрочного освобождения. В 2011 году приговор отменили."
+        },
+        "uk": {
+          "title": "Cornelius Dupree Jr. — Помилковий вирок",
+          "summary": "За розбій у Далласі Дюпрі отримав 75 років ув’язнення і відбув 30. Результати аналізу ДНК довели його невинуватість уже після умовно-дострокового звільнення. У 2011 році вирок скасували."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/cornelius-dupree/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/cornelius-dupree/"
+      },
+      {
+        "label": "WBUR",
+        "url": "https://www.wbur.org/news/2011/01/04/dallas-man-exonerated"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Richmond, Virginia (orientacyjnie)",
+        "en": "Richmond, Virginia (approximate)"
+      },
+      "center": [
+        37.54,
+        -77.44
+      ]
+    },
+    "case": {
+      "id": "us-thomas-haynesworth-1984",
+      "place": "us-thomas-haynesworth-1984-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1984,
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Thomas Haynesworth — Niesłuszne skazanie",
+          "summary": "Haynesworth spędził 27 lat w więzieniu po niesłusznych skazaniach w sprawach gwałtów. W marcu 2011 r. zwolniono go warunkowo. W grudniu sąd apelacyjny Wirginii uznał jego niewinność i uchylił pozostałe wyroki."
+        },
+        "en": {
+          "title": "Thomas Haynesworth — Wrongful conviction",
+          "summary": "Haynesworth spent 27 years in prison after wrongful rape convictions. He was paroled in March 2011. In December the Virginia Court of Appeals declared him innocent and vacated the remaining convictions."
+        },
+        "de": {
+          "title": "Thomas Haynesworth — Fehlurteil",
+          "summary": "Haynesworth saß nach Fehlurteilen wegen Vergewaltigung 27 Jahre in Haft. Im März 2011 kam er auf Bewährung frei. Im Dezember stellte das Berufungsgericht von Virginia seine Unschuld fest und hob die übrigen Urteile auf."
+        },
+        "es": {
+          "title": "Thomas Haynesworth — Condena injusta",
+          "summary": "Haynesworth pasó 27 años en prisión por condenas erróneas por violación. Salió en libertad condicional en marzo de 2011. En diciembre el tribunal de apelaciones de Virginia reconoció su inocencia y anuló las condenas restantes."
+        },
+        "it": {
+          "title": "Thomas Haynesworth — Condanna ingiusta",
+          "summary": "Haynesworth trascorse 27 anni in carcere per condanne ingiuste per stupro. Ottenne la libertà condizionale nel marzo 2011. A dicembre la corte d’appello della Virginia ne riconobbe l’innocenza e annullò le condanne residue."
+        },
+        "ja": {
+          "title": "Thomas Haynesworth — 冤罪事件",
+          "summary": "複数の強姦事件で誤って有罪とされたヘインズワースは27年間服役し、2011年3月に仮釈放された。12月、バージニア州控訴裁判所が無実を認め、残る有罪判決を取り消した。"
+        },
+        "ru": {
+          "title": "Thomas Haynesworth — Ошибочный приговор",
+          "summary": "Хейнсворт провёл 27 лет в тюрьме по ошибочным приговорам за изнасилования. В марте 2011 года его условно-досрочно освободили. В декабре апелляционный суд Виргинии признал его невиновным и отменил оставшиеся приговоры."
+        },
+        "uk": {
+          "title": "Thomas Haynesworth — Помилковий вирок",
+          "summary": "Гейнсворт провів 27 років у в’язниці через помилкові вироки за зґвалтування. У березні 2011 року його умовно-достроково звільнили. У грудні апеляційний суд Вірджинії визнав його невинуватим і скасував решту вироків."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/thomas-haynesworth/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/thomas-haynesworth/"
+      },
+      {
+        "label": "Court of Appeals of Virginia",
+        "url": "https://www.courts.state.va.us/static/opinions/opncavwp/0223112.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Culpeper, Virginia (orientacyjnie)",
+        "en": "Culpeper, Virginia (approximate)"
+      },
+      "center": [
+        38.47,
+        -78
+      ]
+    },
+    "case": {
+      "id": "us-earl-washington-jr-1982",
+      "place": "us-earl-washington-jr-1982-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1982,
+        1984,
+        2000,
+        2007
+      ],
+      "text": {
+        "pl": {
+          "title": "Earl Washington Jr. — Niesłuszne skazanie",
+          "summary": "Washington został skazany na śmierć za zabójstwo Rebeki Williams. Badania DNA podważyły wyrok. W 2000 r. gubernator go ułaskawił, a w 2007 r. kolejny akt łaski wprost potwierdził pomyłkę sądową."
+        },
+        "en": {
+          "title": "Earl Washington Jr. — Wrongful conviction",
+          "summary": "Washington was sentenced to death for Rebecca Williams’s murder. DNA evidence undermined the conviction. The governor pardoned him in 2000. A further pardon in 2007 explicitly acknowledged the wrongful conviction."
+        },
+        "de": {
+          "title": "Earl Washington Jr. — Fehlurteil",
+          "summary": "Washington wurde wegen Mordes an Rebecca Williams zum Tode verurteilt. DNA-Tests erschütterten das Urteil. 2000 begnadigte ihn der Gouverneur. Eine weitere Begnadigung bestätigte 2007 ausdrücklich das Fehlurteil."
+        },
+        "es": {
+          "title": "Earl Washington Jr. — Condena injusta",
+          "summary": "Washington fue condenado a muerte por el asesinato de Rebecca Williams. El ADN puso en duda la condena. El gobernador lo indultó en 2000. Otro indulto en 2007 reconoció expresamente el error judicial."
+        },
+        "it": {
+          "title": "Earl Washington Jr. — Condanna ingiusta",
+          "summary": "Washington fu condannato a morte per l’omicidio di Rebecca Williams. Il DNA mise in dubbio la condanna. Il governatore gli concesse la grazia nel 2000. Una seconda grazia nel 2007 riconobbe espressamente l’errore giudiziario."
+        },
+        "ja": {
+          "title": "Earl Washington Jr. — 冤罪事件",
+          "summary": "レベッカ・ウィリアムズ殺害事件で死刑判決を受けたワシントンに、DNA鑑定で冤罪の可能性が浮上した。2000年に州知事の恩赦を受け、2007年の再度の恩赦では誤判が明確に認められた。"
+        },
+        "ru": {
+          "title": "Earl Washington Jr. — Ошибочный приговор",
+          "summary": "Вашингтона приговорили к смерти за убийство Ребекки Уильямс. Анализ ДНК поставил приговор под сомнение. В 2000 году губернатор помиловал его. В новом акте помилования в 2007 году прямо признали судебную ошибку."
+        },
+        "uk": {
+          "title": "Earl Washington Jr. — Помилковий вирок",
+          "summary": "Вашингтона засудили до страти за вбивство Ребекки Вільямс. Аналіз ДНК поставив вирок під сумнів. У 2000 році губернатор помилував його. У новому акті помилування 2007 року прямо визнали судову помилку."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/earl-washington/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/earl-washington/"
+      },
+      {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/news/dna-saves-va-man-from-execution/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Boston, Massachusetts (orientacyjnie)",
+        "en": "Boston, Massachusetts (approximate)"
+      },
+      "center": [
+        42.31,
+        -71.11
+      ]
+    },
+    "case": {
+      "id": "us-stephan-cowans-1997",
+      "place": "us-stephan-cowans-1997-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1997,
+        2004
+      ],
+      "text": {
+        "pl": {
+          "title": "Stephan Cowans — Niesłuszne skazanie",
+          "summary": "W sprawie postrzelenia bostońskiego policjanta eksperci błędnie przypisali Cowansowi odcisk kciuka z kubka. Badania DNA wykluczyły jego udział. W 2004 r. wycofano zarzuty."
+        },
+        "en": {
+          "title": "Stephan Cowans — Wrongful conviction",
+          "summary": "In the shooting of a Boston police officer, examiners wrongly attributed a thumbprint on a mug to Cowans. DNA excluded him. Charges were dropped in 2004."
+        },
+        "de": {
+          "title": "Stephan Cowans — Fehlurteil",
+          "summary": "Nach Schüssen auf einen Bostoner Polizisten ordneten Experten einen Daumenabdruck auf einem Becher fälschlich Cowans zu. DNA-Tests schlossen ihn aus. 2004 wurde die Anklage fallen gelassen."
+        },
+        "es": {
+          "title": "Stephan Cowans — Condena injusta",
+          "summary": "En el caso de un policía herido de bala en Boston, los peritos atribuyeron por error a Cowans una huella de pulgar en una taza. El ADN lo descartó. En 2004 se retiraron los cargos."
+        },
+        "it": {
+          "title": "Stephan Cowans — Condanna ingiusta",
+          "summary": "Nel caso di un agente ferito da colpi d’arma da fuoco a Boston, i periti attribuirono per errore a Cowans l’impronta di un pollice su una tazza. Il DNA lo escluse. Le accuse caddero nel 2004."
+        },
+        "ja": {
+          "title": "Stephan Cowans — 冤罪事件",
+          "summary": "ボストンの警官銃撃事件で、鑑定人はマグカップに残った親指の指紋を誤ってカウアンズのものとした。DNA鑑定で関与が否定され、2004年に起訴が取り下げられた。"
+        },
+        "ru": {
+          "title": "Stephan Cowans — Ошибочный приговор",
+          "summary": "По делу о ранении полицейского в Бостоне эксперты ошибочно приписали Коуэнсу отпечаток большого пальца на кружке. Анализ ДНК исключил его причастность. В 2004 году обвинения сняли."
+        },
+        "uk": {
+          "title": "Stephan Cowans — Помилковий вирок",
+          "summary": "У справі про поранення поліцейського в Бостоні експерти помилково приписали Ковансу відбиток великого пальця на кухлі. Аналіз ДНК виключив його причетність. У 2004 році обвинувачення зняли."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/stephan-cowans/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/stephan-cowans/"
+      },
+      {
+        "label": "Los Angeles Times",
+        "url": "https://www.latimes.com/archives/la-xpm-2004-jan-24-na-freedom24-story.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-29",
+    "place": {
+      "country": "US",
+      "name": {
+        "pl": "Peekskill, New York (orientacyjnie)",
+        "en": "Peekskill, New York (approximate)"
+      },
+      "center": [
+        41.29,
+        -73.92
+      ]
+    },
+    "case": {
+      "id": "us-jeffrey-deskovic-1989",
+      "place": "us-jeffrey-deskovic-1989-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1989,
+        1990,
+        2006
+      ],
+      "text": {
+        "pl": {
+          "title": "Jeffrey Deskovic — Niesłuszne skazanie",
+          "summary": "Deskovic miał 17 lat, gdy w 1990 r. skazano go za gwałt i zabójstwo Angeli Correi. W 2006 r. badania DNA wskazały innego sprawcę. Postępowanie wobec Deskovica umorzono."
+        },
+        "en": {
+          "title": "Jeffrey Deskovic — Wrongful conviction",
+          "summary": "Deskovic was 17 when convicted in 1990 of the rape and murder of Angela Correa. In 2006 DNA identified another perpetrator. The case against Deskovic was dismissed."
+        },
+        "de": {
+          "title": "Jeffrey Deskovic — Fehlurteil",
+          "summary": "Deskovic war 17, als er 1990 wegen Vergewaltigung und Mordes an Angela Correa verurteilt wurde. 2006 führte eine DNA-Analyse zum tatsächlichen Täter. Das Verfahren gegen Deskovic wurde eingestellt."
+        },
+        "es": {
+          "title": "Jeffrey Deskovic — Condena injusta",
+          "summary": "Deskovic tenía 17 años cuando lo condenaron en 1990 por la violación y el asesinato de Angela Correa. En 2006 el ADN identificó al verdadero autor y se archivó el caso contra Deskovic."
+        },
+        "it": {
+          "title": "Jeffrey Deskovic — Condanna ingiusta",
+          "summary": "Deskovic aveva 17 anni quando nel 1990 fu condannato per lo stupro e l’omicidio di Angela Correa. Nel 2006 il DNA identificò il vero autore e il procedimento contro Deskovic fu archiviato."
+        },
+        "ja": {
+          "title": "Jeffrey Deskovic — 冤罪事件",
+          "summary": "デスコヴィックは1990年にアンジェラ・コレアへの強姦と殺人で有罪判決を受けた時、17歳だった。2006年にDNA鑑定で真犯人が特定され、起訴が取り下げられた。"
+        },
+        "ru": {
+          "title": "Jeffrey Deskovic — Ошибочный приговор",
+          "summary": "В 1990 году 17-летнего Десковича осудили за изнасилование и убийство Анджелы Корреа. В 2006 году анализ ДНК помог установить настоящего преступника. Дело против Десковича прекратили."
+        },
+        "uk": {
+          "title": "Jeffrey Deskovic — Помилковий вирок",
+          "summary": "У 1990 році 17-річного Десковича засудили за зґвалтування та вбивство Анджели Корреа. У 2006 році аналіз ДНК допоміг встановити справжнього злочинця. Справу проти Десковича закрили."
+        }
+      },
+      "source": [
+        "Innocence Project",
+        "https://innocenceproject.org/cases/jeffrey-deskovic/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Innocence Project",
+        "url": "https://innocenceproject.org/cases/jeffrey-deskovic/"
+      },
+      {
+        "label": "CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/wrongfully-convicted-jeffrey-deskovic-sets-out-to-help-others/"
+      }
+    ]
+  }
+]
