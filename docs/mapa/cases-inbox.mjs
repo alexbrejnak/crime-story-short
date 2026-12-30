@@ -28877,3 +28877,299 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "vn-my-lai-1968-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Son My (orientacyjnie)",
+      "en": "Son My (approximate)"
+    },
+    "center": [
+      15.18,
+      108.87
+    ]
+  },
+  "vn-ho-duy-hai-2008-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Thu Thua (orientacyjnie)",
+      "en": "Thu Thua (approximate)"
+    },
+    "center": [
+      10.6,
+      106.42
+    ]
+  },
+  "vn-nguyen-thanh-chan-2003-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Viet Yen (orientacyjnie)",
+      "en": "Viet Yen (approximate)"
+    },
+    "center": [
+      21.28,
+      106.16
+    ]
+  },
+  "vn-dong-tam-2020-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Dong Tam (orientacyjnie)",
+      "en": "Dong Tam (approximate)"
+    },
+    "center": [
+      20.85,
+      105.72
+    ]
+  },
+  "vn-le-van-luyen-2011-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Luc Nam (orientacyjnie)",
+      "en": "Luc Nam (approximate)"
+    },
+    "center": [
+      21.3,
+      106.4
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "vn-my-lai-1968",
+    "place": "vn-my-lai-1968-city",
+    "category": "violence",
+    "status": "resolved",
+    "years": [
+      1968
+    ],
+    "text": {
+      "pl": {
+        "title": "Masakra w My Lai",
+        "summary": "16 marca 1968 r. żołnierze amerykańskiej kompanii Charlie zabili w przysiółku My Lai, w gminie Son My w prowincji Quang Ngai, setki nieuzbrojonych mieszkańców, w tym kobiety, dzieci i starców. Liczba ofiar jest sporna: źródła podają od 347 do 504 osób. Porucznika Williama Calleya skazano w 1971 r. za morderstwo 22 cywilów; był jedynym skazanym spośród 14 oskarżonych."
+      },
+      "en": {
+        "title": "The My Lai massacre",
+        "summary": "On 16 March 1968 soldiers of the US Army's Charlie Company killed hundreds of unarmed villagers, including women, children and elderly men, in the hamlet of My Lai, Son My village, Quang Ngai province. The death toll is disputed, with sources giving 347 to 504. Lieutenant William Calley was convicted in 1971 of murdering 22 civilians, the only conviction among 14 charged."
+      },
+      "de": {
+        "title": "Das Massaker von My Lai",
+        "summary": "Am 16. März 1968 töteten Soldaten der US-Kompanie Charlie im Weiler My Lai, Gemeinde Son My, Provinz Quang Ngai, Hunderte unbewaffneter Dorfbewohner, darunter Frauen, Kinder und alte Männer. Die Opferzahl ist umstritten; Quellen nennen 347 bis 504. Leutnant William Calley wurde 1971 wegen Mordes an 22 Zivilisten verurteilt, als einziger von 14 Angeklagten."
+      },
+      "es": {
+        "title": "La masacre de My Lai",
+        "summary": "El 16 de marzo de 1968 soldados de la Compañía Charlie del ejército estadounidense mataron a cientos de aldeanos desarmados, entre ellos mujeres, niños y ancianos, en la aldea de My Lai, comuna de Son My, provincia de Quang Ngai. La cifra de víctimas es disputada: las fuentes dan entre 347 y 504. El teniente William Calley fue condenado en 1971 por asesinar a 22 civiles, único condenado de 14 acusados."
+      },
+      "it": {
+        "title": "Il massacro di My Lai",
+        "summary": "Il 16 marzo 1968 soldati della Compagnia Charlie dell'esercito statunitense uccisero centinaia di abitanti disarmati, tra cui donne, bambini e anziani, nel villaggio di My Lai, comune di Son My, provincia di Quang Ngai. Il numero delle vittime è controverso: le fonti indicano da 347 a 504. Il tenente William Calley fu condannato nel 1971 per l'omicidio di 22 civili, unico condannato tra 14 imputati."
+      },
+      "ja": {
+        "title": "ミライ村虐殺事件",
+        "summary": "1968年3月16日、米軍チャーリー中隊の兵士がクアンガイ省ソンミ村ミライ集落で、女性や子ども、高齢者を含む数百人の非武装の住民を殺害した。犠牲者数は争いがあり、347人から504人とされる。ウィリアム・カリー中尉は1971年に民間人22人の殺害で有罪となり、起訴された14人の中で唯一の有罪判決だった。"
+      },
+      "ru": {
+        "title": "Резня в Милае",
+        "summary": "16 марта 1968 года солдаты американской роты «Чарли» убили в деревушке Милай, община Сонми, провинция Куангнгай, сотни безоружных жителей, включая женщин, детей и стариков. Число жертв спорно: источники называют от 347 до 504. Лейтенант Уильям Келли был осуждён в 1971 году за убийство 22 мирных жителей — единственный осуждённый из 14 обвиняемых."
+      },
+      "uk": {
+        "title": "Різанина в Мілаї",
+        "summary": "16 березня 1968 року солдати американської роти «Чарлі» вбили в селищі Мілай, громада Сонмі, провінція Куангнгай, сотні беззбройних мешканців, зокрема жінок, дітей і старих. Кількість жертв спірна: джерела називають від 347 до 504. Лейтенанта Вільяма Келлі засудили 1971 року за вбивство 22 цивільних — єдиного засудженого з 14 обвинувачених."
+      }
+    },
+    "source": [
+      "Britannica",
+      "https://www.britannica.com/event/My-Lai-Massacre"
+    ]
+  },
+  {
+    "id": "vn-ho-duy-hai-2008",
+    "place": "vn-ho-duy-hai-2008-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa Ho Duy Haia i poczty Cau Voi",
+        "summary": "W styczniu 2008 r. w urzędzie pocztowym Cau Voi w dystrykcie Thu Thua w prowincji Long An zabito dwie pracownice, Nguyen Thi Thu Van i Nguyen Thi Anh Hong, a z placówki zrabowano pieniądze i kosztowności. Ho Duy Haia skazano w grudniu 2008 r. na karę śmierci. Egzekucję wstrzymano w 2014 r., a w listopadzie 2026 r. karę zamieniono na dożywocie; wyrok skazujący utrzymano mimo wątpliwości dowodowych."
+      },
+      "en": {
+        "title": "The Ho Duy Hai Cau Voi post office case",
+        "summary": "In January 2008 two employees, Nguyen Thi Thu Van and Nguyen Thi Anh Hong, were killed at the Cau Voi post office in Thu Thua district, Long An province, and money and valuables were taken. Ho Duy Hai was sentenced to death in December 2008. His execution was halted in 2014, and in November 2026 the sentence was commuted to life imprisonment; the conviction stands despite evidential doubts."
+      },
+      "de": {
+        "title": "Der Fall Ho Duy Hai und die Poststelle Cau Voi",
+        "summary": "Im Januar 2008 wurden in der Poststelle Cau Voi im Distrikt Thu Thua, Provinz Long An, zwei Angestellte, Nguyen Thi Thu Van und Nguyen Thi Anh Hong, getötet; Geld und Wertsachen wurden geraubt. Ho Duy Hai wurde im Dezember 2008 zum Tode verurteilt. Die Hinrichtung wurde 2014 gestoppt, im November 2026 wurde die Strafe in lebenslange Haft umgewandelt; das Urteil bleibt trotz Beweiszweifeln bestehen."
+      },
+      "es": {
+        "title": "El caso Ho Duy Hai y la oficina de correos de Cau Voi",
+        "summary": "En enero de 2008 dos empleadas, Nguyen Thi Thu Van y Nguyen Thi Anh Hong, fueron asesinadas en la oficina de correos de Cau Voi, distrito de Thu Thua, provincia de Long An, y se robaron dinero y objetos de valor. Ho Duy Hai fue condenado a muerte en diciembre de 2008. Su ejecución se detuvo en 2014 y en noviembre de 2026 la pena se conmutó por cadena perpetua; la condena se mantiene pese a dudas probatorias."
+      },
+      "it": {
+        "title": "Il caso Ho Duy Hai e l'ufficio postale di Cau Voi",
+        "summary": "Nel gennaio 2008 due impiegate, Nguyen Thi Thu Van e Nguyen Thi Anh Hong, furono uccise nell'ufficio postale di Cau Voi, distretto di Thu Thua, provincia di Long An, e furono rubati denaro e oggetti di valore. Ho Duy Hai fu condannato a morte nel dicembre 2008. L'esecuzione fu fermata nel 2014 e nel novembre 2026 la pena fu commutata in ergastolo; la condanna resta nonostante i dubbi sulle prove."
+      },
+      "ja": {
+        "title": "ホー・ズイ・ハイとカウボイ郵便局事件",
+        "summary": "2008年1月、ロンアン省トゥートゥア地区のカウボイ郵便局で職員グエン・ティ・トゥー・バンとグエン・ティ・アイン・ホンが殺害され、金品が奪われた。ホー・ズイ・ハイは2008年12月に死刑判決を受けた。執行は2014年に停止され、2026年11月に終身刑へ減刑されたが、証拠への疑問にもかかわらず有罪判決は維持されている。"
+      },
+      "ru": {
+        "title": "Дело Хо Зуй Хая и почты Каувой",
+        "summary": "В январе 2008 года в почтовом отделении Каувой в уезде Тхытхыа, провинция Лонган, были убиты две сотрудницы, Нгуен Тхи Тху Ван и Нгуен Тхи Ань Хонг, а деньги и ценности похищены. Хо Зуй Хай был приговорён к смерти в декабре 2008 года. Казнь остановили в 2014 году, а в ноябре 2026 года приговор заменили пожизненным заключением; обвинительный вердикт сохранён несмотря на сомнения в доказательствах."
+      },
+      "uk": {
+        "title": "Справа Хо Зуй Хая і пошти Каувой",
+        "summary": "У січні 2008 року в поштовому відділенні Каувой в окрузі Тхитхиа, провінція Лонган, убили двох працівниць, Нгуєн Тхі Тху Ван і Нгуєн Тхі Ань Хонг, а гроші та цінності викрали. Хо Зуй Хая засудили до смерті в грудні 2008 року. Страту зупинили 2014 року, а в листопаді 2026 року вирок замінили довічним ув'язненням; обвинувальний вирок збережено попри сумніви в доказах."
+      }
+    },
+    "source": [
+      "The Vietnamese Magazine",
+      "https://thevietnamese.org/2026/11/viet-nam-commutes-death-sentences-of-ho-duy-hai-and-nguyen-van-chuong-after-nearly-two-decades-of-innocence-claims/"
+    ]
+  },
+  {
+    "id": "vn-nguyen-thanh-chan-2003",
+    "place": "vn-nguyen-thanh-chan-2003-city",
+    "category": "justice",
+    "status": "resolved",
+    "years": [
+      2003
+    ],
+    "text": {
+      "pl": {
+        "title": "Niesłuszne skazanie Nguyen Thanh Chana",
+        "summary": "W sierpniu 2003 r. we wsi Me w dystrykcie Viet Yen w prowincji Bac Giang zamordowano Nguyen Thi Hoan. Sąsiada, rolnika Nguyen Thanh Chana, skazano w 2004 r. na dożywocie; twierdził, że przyznanie się wymuszono biciem i groźbami. Po dziesięciu latach kampanii żony prawdziwy sprawca, Ly Nguyen Chung, przyznał się do zabójstwa. Chana zwolniono w listopadzie 2013 r., uniewinniono i przyznano mu odszkodowanie."
+      },
+      "en": {
+        "title": "The wrongful conviction of Nguyen Thanh Chan",
+        "summary": "In August 2003 Nguyen Thi Hoan was murdered in Me village, Viet Yen district, Bac Giang province. Her neighbour, farmer Nguyen Thanh Chan, was sentenced to life imprisonment in 2004; he said his confession had been coerced by beatings and threats. After a decade-long campaign by his wife, the real perpetrator, Ly Nguyen Chung, confessed. Chan was released in November 2013, cleared and awarded compensation."
+      },
+      "de": {
+        "title": "Die Fehlverurteilung von Nguyen Thanh Chan",
+        "summary": "Im August 2003 wurde Nguyen Thi Hoan im Dorf Me, Distrikt Viet Yen, Provinz Bac Giang, ermordet. Ihr Nachbar, der Bauer Nguyen Thanh Chan, wurde 2004 zu lebenslanger Haft verurteilt; er sagte, sein Geständnis sei durch Schläge und Drohungen erzwungen worden. Nach zehnjähriger Kampagne seiner Frau gestand der wahre Täter Ly Nguyen Chung. Chan kam im November 2013 frei, wurde entlastet und erhielt Entschädigung."
+      },
+      "es": {
+        "title": "La condena injusta de Nguyen Thanh Chan",
+        "summary": "En agosto de 2003 Nguyen Thi Hoan fue asesinada en la aldea de Me, distrito de Viet Yen, provincia de Bac Giang. Su vecino, el agricultor Nguyen Thanh Chan, fue condenado a cadena perpetua en 2004; dijo que su confesión fue obtenida con golpes y amenazas. Tras diez años de campaña de su esposa, el verdadero autor, Ly Nguyen Chung, confesó. Chan fue liberado en noviembre de 2013, exonerado y compensado."
+      },
+      "it": {
+        "title": "La condanna ingiusta di Nguyen Thanh Chan",
+        "summary": "Nell'agosto 2003 Nguyen Thi Hoan fu uccisa nel villaggio di Me, distretto di Viet Yen, provincia di Bac Giang. Il vicino, l'agricoltore Nguyen Thanh Chan, fu condannato all'ergastolo nel 2004; disse che la confessione gli era stata estorta con percosse e minacce. Dopo dieci anni di campagna della moglie, il vero autore, Ly Nguyen Chung, confessò. Chan fu liberato nel novembre 2013, scagionato e risarcito."
+      },
+      "ja": {
+        "title": "グエン・タイン・チャンの冤罪事件",
+        "summary": "2003年8月、バクザン省ベトイエン地区メー村でグエン・ティ・ホアンが殺害された。隣人の農民グエン・タイン・チャンは2004年に終身刑を受けたが、自白は暴行と脅迫で強要されたと主張した。妻の10年にわたる運動の後、真犯人リー・グエン・チュンが自白した。チャンは2013年11月に釈放され、無罪が認められ補償を受けた。"
+      },
+      "ru": {
+        "title": "Неправосудное осуждение Нгуен Тхань Тчана",
+        "summary": "В августе 2003 года в деревне Ме уезда Вьетьен, провинция Бакзянг, была убита Нгуен Тхи Хоан. Её соседа, фермера Нгуен Тхань Тчана, в 2004 году приговорили к пожизненному заключению; он утверждал, что признание выбили побоями и угрозами. После десятилетней кампании его жены настоящий преступник Ли Нгуен Чунг признался. Тчана освободили в ноябре 2013 года, оправдали и выплатили компенсацию."
+      },
+      "uk": {
+        "title": "Неправосудне засудження Нгуєн Тхань Чана",
+        "summary": "У серпні 2003 року в селі Ме округу В'єтьєн, провінція Бакзянг, убили Нгуєн Тхі Хоан. Її сусіда, фермера Нгуєн Тхань Чана, 2004 року засудили до довічного ув'язнення; він стверджував, що зізнання вибили побиттям і погрозами. Після десятирічної кампанії його дружини справжній злочинець Лі Нгуєн Чунг зізнався. Чана звільнили в листопаді 2013 року, виправдали і виплатили компенсацію."
+      }
+    },
+    "source": [
+      "University of Melbourne Law",
+      "https://law.unimelb.edu.au/__data/assets/pdf_file/0011/3794114/Dang-Viet-Dat.pdf"
+    ]
+  },
+  {
+    "id": "vn-dong-tam-2020",
+    "place": "vn-dong-tam-2020-city",
+    "category": "violence",
+    "status": "resolved",
+    "years": [
+      2020
+    ],
+    "text": {
+      "pl": {
+        "title": "Najazd na Dong Tam i spór o ziemię",
+        "summary": "9 stycznia 2020 r. około trzech tysięcy funkcjonariuszy weszło do gminy Dong Tam pod Hanoi w trakcie długiego sporu o ziemię przeznaczoną pod lotnisko wojskowe Mieu Mon. Zginął starszy wsi Le Dinh Kinh oraz trzech policjantów; okoliczności śmierci Kinh są sporne. We wrześniu 2020 r. jego synów Le Dinh Conga i Le Dinh Chuka skazano na karę śmierci, a 27 innych mieszkańców na kary więzienia lub w zawieszeniu."
+      },
+      "en": {
+        "title": "The Dong Tam raid and land dispute",
+        "summary": "On 9 January 2020 around three thousand security officers entered Dong Tam commune near Hanoi during a long-running dispute over land reserved for the Mieu Mon military airport. Village elder Le Dinh Kinh and three police officers died; the circumstances of Kinh's death are contested. In September 2020 his sons Le Dinh Cong and Le Dinh Chuc were sentenced to death, and 27 other villagers received prison or suspended terms."
+      },
+      "de": {
+        "title": "Die Razzia in Dong Tam und der Landstreit",
+        "summary": "Am 9. Januar 2020 drangen rund dreitausend Sicherheitskräfte in die Gemeinde Dong Tam bei Hanoi ein, während eines langen Streits um Land für den Militärflughafen Mieu Mon. Dorfältester Le Dinh Kinh und drei Polizisten starben; die Umstände von Kinhs Tod sind umstritten. Im September 2020 wurden seine Söhne Le Dinh Cong und Le Dinh Chuc zum Tode verurteilt, 27 weitere Dorfbewohner erhielten Haft- oder Bewährungsstrafen."
+      },
+      "es": {
+        "title": "La redada de Dong Tam y la disputa por la tierra",
+        "summary": "El 9 de enero de 2020 unos tres mil agentes entraron en la comuna de Dong Tam, cerca de Hanói, durante una larga disputa por tierras reservadas para el aeropuerto militar de Mieu Mon. Murieron el anciano Le Dinh Kinh y tres policías; las circunstancias de la muerte de Kinh son disputadas. En septiembre de 2020 sus hijos Le Dinh Cong y Le Dinh Chuc fueron condenados a muerte y otros 27 aldeanos a prisión o penas suspendidas."
+      },
+      "it": {
+        "title": "Il raid di Dong Tam e la disputa sulla terra",
+        "summary": "Il 9 gennaio 2020 circa tremila agenti entrarono nel comune di Dong Tam, vicino ad Hanoi, durante una lunga disputa su terreni destinati all'aeroporto militare di Mieu Mon. Morirono l'anziano Le Dinh Kinh e tre poliziotti; le circostanze della morte di Kinh sono controverse. Nel settembre 2020 i figli Le Dinh Cong e Le Dinh Chuc furono condannati a morte e altri 27 abitanti a pene detentive o sospese."
+      },
+      "ja": {
+        "title": "ドンタム村襲撃と土地紛争",
+        "summary": "2020年1月9日、ミエウモン軍用空港用地をめぐる長年の紛争の中、約3000人の治安部隊がハノイ近郊のドンタム村に入った。村の長老レ・ディン・キンと警察官3人が死亡したが、キンの死の状況には争いがある。2020年9月、息子のレ・ディン・コンとレ・ディン・チュックに死刑、他の村民27人に禁錮刑や執行猶予が言い渡された。"
+      },
+      "ru": {
+        "title": "Рейд в Донгтаме и земельный спор",
+        "summary": "9 января 2020 года около трёх тысяч силовиков вошли в общину Донгтам под Ханоем во время долгого спора о земле под военный аэродром Миеумон. Погибли старейшина Ле Динь Кинь и трое полицейских; обстоятельства смерти Киня спорны. В сентябре 2020 года его сыновей Ле Динь Конга и Ле Динь Чука приговорили к смерти, а ещё 27 жителей — к тюремным или условным срокам."
+      },
+      "uk": {
+        "title": "Рейд у Донгтамі та земельна суперечка",
+        "summary": "9 січня 2020 року близько трьох тисяч силовиків увійшли до громади Донгтам під Ханоєм під час довгої суперечки про землю під військовий аеродром Міеумон. Загинули старійшина Ле Дінь Кінь і троє поліцейських; обставини смерті Кіня спірні. У вересні 2020 року його синів Ле Дінь Конга і Ле Дінь Чука засудили до смерті, а ще 27 мешканців — до тюремних або умовних строків."
+      }
+    },
+    "source": [
+      "Radio Free Asia",
+      "https://www.radiofree.org/2020/09/14/two-get-death-as-dong-tam-violent-land-dispute-trial-ends-in-vietnam/?printer_app=1"
+    ]
+  },
+  {
+    "id": "vn-le-van-luyen-2011",
+    "place": "vn-le-van-luyen-2011-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2011
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwa w sklepie jubilerskim Ngoc Bich",
+        "summary": "24 sierpnia 2011 r. siedemnastolatek Le Van Luyen włamał się do sklepu jubilerskiego Ngoc Bich w gminie Phuong Son w dystrykcie Luc Nam w prowincji Bac Giang. Zabił właściciela Trinh Van Ngoca, jego żonę Dinh Thi Chin i ich osiemnastomiesięczną córkę; ośmioletnia córka przeżyła z ciężkimi obrażeniami. Zabrał złoto warte około 1,2 mld dongów. W styczniu 2012 r. skazano go na łączne 18 lat więzienia, maksymalną karę dla niepełnoletniego."
+      },
+      "en": {
+        "title": "The Ngoc Bich jewellery shop murders",
+        "summary": "On 24 August 2011 seventeen-year-old Le Van Luyen broke into the Ngoc Bich jewellery shop in Phuong Son commune, Luc Nam district, Bac Giang province. He killed owner Trinh Van Ngoc, his wife Dinh Thi Chin and their eighteen-month-old daughter; their eight-year-old daughter survived with serious injuries. He took gold worth about VND1.2 billion. In January 2012 he received a combined 18 years, the maximum for a minor."
+      },
+      "de": {
+        "title": "Die Morde im Juweliergeschäft Ngoc Bich",
+        "summary": "Am 24. August 2011 brach der siebzehnjährige Le Van Luyen in das Juweliergeschäft Ngoc Bich in der Gemeinde Phuong Son, Distrikt Luc Nam, Provinz Bac Giang, ein. Er tötete Inhaber Trinh Van Ngoc, dessen Frau Dinh Thi Chin und ihre achtzehn Monate alte Tochter; die achtjährige Tochter überlebte schwer verletzt. Er nahm Gold im Wert von etwa 1,2 Milliarden Dong. Im Januar 2012 erhielt er insgesamt 18 Jahre, das Maximum für Minderjährige."
+      },
+      "es": {
+        "title": "Los asesinatos de la joyería Ngoc Bich",
+        "summary": "El 24 de agosto de 2011 Le Van Luyen, de diecisiete años, entró en la joyería Ngoc Bich de la comuna de Phuong Son, distrito de Luc Nam, provincia de Bac Giang. Mató al propietario Trinh Van Ngoc, a su esposa Dinh Thi Chin y a su hija de dieciocho meses; la hija de ocho años sobrevivió con heridas graves. Se llevó oro por unos 1.200 millones de dong. En enero de 2012 recibió 18 años en total, el máximo para un menor."
+      },
+      "it": {
+        "title": "Gli omicidi nella gioielleria Ngoc Bich",
+        "summary": "Il 24 agosto 2011 Le Van Luyen, diciassette anni, entrò nella gioielleria Ngoc Bich nel comune di Phuong Son, distretto di Luc Nam, provincia di Bac Giang. Uccise il proprietario Trinh Van Ngoc, la moglie Dinh Thi Chin e la figlia di diciotto mesi; la figlia di otto anni sopravvisse con gravi ferite. Prese oro per circa 1,2 miliardi di dong. Nel gennaio 2012 ricevette in totale 18 anni, il massimo per un minorenne."
+      },
+      "ja": {
+        "title": "ゴックビック宝石店殺人事件",
+        "summary": "2011年8月24日、17歳のレ・バン・ルエンがバクザン省ルクナム地区フオンソン村の宝石店ゴックビックに侵入した。店主チン・バン・ゴックと妻ディン・ティ・チン、生後18か月の娘を殺害し、8歳の娘は重傷を負いながら生き延びた。約12億ドン相当の金を持ち去った。2012年1月、未成年者への最高刑である合計懲役18年が言い渡された。"
+      },
+      "ru": {
+        "title": "Убийства в ювелирном магазине Нгокбик",
+        "summary": "24 августа 2011 года семнадцатилетний Ле Ван Луен проник в ювелирный магазин Нгокбик в общине Фыонгшон уезда Лукнам, провинция Бакзянг. Он убил владельца Чинь Ван Нгока, его жену Динь Тхи Чинь и их восемнадцатимесячную дочь; восьмилетняя дочь выжила с тяжёлыми ранениями. Он забрал золото примерно на 1,2 млрд донгов. В январе 2012 года он получил в совокупности 18 лет — максимум для несовершеннолетнего."
+      },
+      "uk": {
+        "title": "Вбивства в ювелірному магазині Нгокбік",
+        "summary": "24 серпня 2011 року сімнадцятирічний Ле Ван Луєн проник до ювелірного магазину Нгокбік у громаді Фионгшон округу Лукнам, провінція Бакзянг. Він убив власника Чінь Ван Нгока, його дружину Дінь Тхі Чінь та їхню вісімнадцятимісячну доньку; восьмирічна донька вижила з тяжкими пораненнями. Він забрав золото приблизно на 1,2 млрд донгів. У січні 2012 року він отримав загалом 18 років — максимум для неповнолітнього."
+      }
+    },
+    "source": [
+      "University of Melbourne Law",
+      "https://law.unimelb.edu.au/__data/assets/pdf_file/0008/3607190/Vu-Thi-Thu-Quyen_Vu-Cong-Giao.pdf"
+    ]
+  }
+]);

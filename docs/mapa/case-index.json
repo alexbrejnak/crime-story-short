@@ -1,5 +1,5 @@
 {
-  "count": 2231,
+  "count": 2236,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -27095,6 +27095,19 @@
       ]
     },
     {
+      "id": "vn-dong-tam-2020",
+      "place": "vn-dong-tam-2020-city",
+      "country": "VN",
+      "years": [
+        2020
+      ],
+      "title": "Najazd na Dong Tam i spór o ziemię",
+      "source": [
+        "Radio Free Asia",
+        "https://www.radiofree.org/2020/09/14/two-get-death-as-dong-tam-violent-land-dispute-trial-ends-in-vietnam/?printer_app=1"
+      ]
+    },
+    {
       "id": "vn-ho-chi-minh-scb-2012",
       "place": "vn-ho-chi-minh",
       "country": "VN",
@@ -27118,6 +27131,32 @@
       ]
     },
     {
+      "id": "vn-ho-duy-hai-2008",
+      "place": "vn-ho-duy-hai-2008-city",
+      "country": "VN",
+      "years": [
+        2008
+      ],
+      "title": "Sprawa Ho Duy Haia i poczty Cau Voi",
+      "source": [
+        "The Vietnamese Magazine",
+        "https://thevietnamese.org/2026/11/viet-nam-commutes-death-sentences-of-ho-duy-hai-and-nguyen-van-chuong-after-nearly-two-decades-of-innocence-claims/"
+      ]
+    },
+    {
+      "id": "vn-le-van-luyen-2011",
+      "place": "vn-le-van-luyen-2011-city",
+      "country": "VN",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwa w sklepie jubilerskim Ngoc Bich",
+      "source": [
+        "University of Melbourne Law",
+        "https://law.unimelb.edu.au/__data/assets/pdf_file/0008/3607190/Vu-Thi-Thu-Quyen_Vu-Cong-Giao.pdf"
+      ]
+    },
+    {
       "id": "vn-michael-sestak-wizy-2013",
       "place": "vn-michael-sestak-wizy-2013-city",
       "country": "VN",
@@ -27129,6 +27168,32 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-dc/pr/former-us-consulate-official-sentenced-64-months-prison-receiving-over-3-million-bribes"
+      ]
+    },
+    {
+      "id": "vn-my-lai-1968",
+      "place": "vn-my-lai-1968-city",
+      "country": "VN",
+      "years": [
+        1968
+      ],
+      "title": "Masakra w My Lai",
+      "source": [
+        "Britannica",
+        "https://www.britannica.com/event/My-Lai-Massacre"
+      ]
+    },
+    {
+      "id": "vn-nguyen-thanh-chan-2003",
+      "place": "vn-nguyen-thanh-chan-2003-city",
+      "country": "VN",
+      "years": [
+        2003
+      ],
+      "title": "Niesłuszne skazanie Nguyen Thanh Chana",
+      "source": [
+        "University of Melbourne Law",
+        "https://law.unimelb.edu.au/__data/assets/pdf_file/0011/3794114/Dang-Viet-Dat.pdf"
       ]
     },
     {
