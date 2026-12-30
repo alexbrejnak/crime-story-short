@@ -1,5 +1,5 @@
 {
-  "count": 2263,
+  "count": 2265,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -10625,6 +10625,24 @@
       ]
     },
     {
+      "id": "in-rg-kar-kolkata-2024",
+      "place": "in-rg-kar-kolkata-2024-city",
+      "country": "IN",
+      "years": [
+        2024
+      ],
+      "title": "Zabójstwo lekarki w szpitalu RG Kar w Kalkucie",
+      "keywords": [
+        "RG Kar",
+        "Kolkata",
+        "Sanjay Roy"
+      ],
+      "source": [
+        "madhyamamonline.com",
+        "https://madhyamamonline.com/amp/india/rg-kar-rape-murder-case-sanjay-roy-sentenced-to-life-imprisonment-1371806"
+      ]
+    },
+    {
       "id": "in-satyam-ramalinga-raju-2009",
       "place": "in-satyam-ramalinga-raju-2009-city",
       "country": "IN",
@@ -10653,6 +10671,23 @@
       "source": [
         "lawbeat.in",
         "https://lawbeat.in/top-stories/sheena-bora-murder-case-supreme-court-directs-trial-conclusion-in-9-months-1573428"
+      ]
+    },
+    {
+      "id": "in-shraddha-walkar-2022",
+      "place": "in-shraddha-walkar-2022-city",
+      "country": "IN",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Shraddhy Walkar",
+      "keywords": [
+        "Shraddha Walkar",
+        "Aaftab Poonawala"
+      ],
+      "source": [
+        "lawbeat.in",
+        "https://lawbeat.in/news-updates/shraddha-walkar-murder-case-friend-questions-delay-in-aaftab-poonawala-trial-after-delhi-court-defers-hearing-1611748?utm_source=web-social-share&utm_partner=lbeat&utm_campaign=share&utm_medium=facebook"
       ]
     },
     {

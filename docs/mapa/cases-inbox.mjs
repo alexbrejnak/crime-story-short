@@ -30836,3 +30836,134 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "in-shraddha-walkar-2022-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Delhi (orientacyjnie)",
+      "en": "Delhi (approximate)"
+    },
+    "center": [
+      28.52,
+      77.19
+    ]
+  },
+  "in-rg-kar-kolkata-2024-city": {
+    "country": "IN",
+    "name": {
+      "pl": "Kalkuta (orientacyjnie)",
+      "en": "Kolkata (approximate)"
+    },
+    "center": [
+      22.57,
+      88.36
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "in-shraddha-walkar-2022",
+    "place": "in-shraddha-walkar-2022-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Shraddhy Walkar",
+        "summary": "Shraddha Walkar, 27-letnia mieszkanka Delhi, zaginęła w maju 2022 r. W listopadzie 2022 r. policja aresztowała jej partnera Aaftaba Poonawalę, oskarżając go o zabójstwo i ukrycie ciała w dzielnicy Mehrauli. W 2023 r. sąd przedstawił mu zarzuty morderstwa i niszczenia dowodów, do których się nie przyznał. W grudniu 2026 r. proces przed sądem w Saket nadal trwał i nie zapadł wyrok."
+      },
+      "en": {
+        "title": "Murder of Shraddha Walkar",
+        "summary": "Shraddha Walkar, a 27-year-old Delhi resident, went missing in May 2022. In November 2022 police arrested her partner Aaftab Poonawala, accusing him of murdering her and disposing of her body in the Mehrauli area. In 2023 a court framed charges of murder and destruction of evidence, to which he pleaded not guilty. In December 2026 the trial at Saket court was still under way with no verdict."
+      },
+      "de": {
+        "title": "Mord an Shraddha Walkar",
+        "summary": "Shraddha Walkar, eine 27-jährige Einwohnerin Delhis, verschwand im Mai 2022. Im November 2022 nahm die Polizei ihren Partner Aaftab Poonawala fest und warf ihm vor, sie ermordet und ihre Leiche im Stadtteil Mehrauli beseitigt zu haben. 2023 erhob ein Gericht Anklage wegen Mordes und Beweisvernichtung, wozu er sich nicht schuldig bekannte. Im Dezember 2026 lief der Prozess am Gericht in Saket noch, ohne Urteil."
+      },
+      "es": {
+        "title": "Asesinato de Shraddha Walkar",
+        "summary": "Shraddha Walkar, residente en Delhi de 27 años, desapareció en mayo de 2022. En noviembre de 2022 la policía detuvo a su pareja Aaftab Poonawala, acusándolo de asesinarla y deshacerse del cuerpo en la zona de Mehrauli. En 2023 un tribunal formuló cargos de asesinato y destrucción de pruebas, de los que se declaró no culpable. En diciembre de 2026 el juicio en el tribunal de Saket seguía en curso, sin veredicto."
+      },
+      "it": {
+        "title": "Omicidio di Shraddha Walkar",
+        "summary": "Shraddha Walkar, residente a Delhi di 27 anni, scomparve nel maggio 2022. Nel novembre 2022 la polizia arrestò il partner Aaftab Poonawala, accusandolo di averla uccisa e di aver occultato il corpo nella zona di Mehrauli. Nel 2023 un tribunale formulò le accuse di omicidio e distruzione di prove, rispetto alle quali si dichiarò non colpevole. Nel dicembre 2026 il processo al tribunale di Saket era ancora in corso, senza verdetto."
+      },
+      "ja": {
+        "title": "シュラッダー・ワルカル殺害事件",
+        "summary": "デリー在住の27歳シュラッダー・ワルカルは2022年5月に失踪した。2022年11月、警察は交際相手アーフターブ・プーナワラを逮捕し、メフラウリ地区で彼女を殺害して遺体を遺棄した疑いで訴追した。2023年に裁判所は殺人と証拠隠滅の罪状を提示し、彼は無罪を主張した。2026年12月時点でサーケット裁判所の裁判は続いており、判決は出ていなかった。"
+      },
+      "ru": {
+        "title": "Убийство Шраддхи Валкар",
+        "summary": "Шраддха Валкар, 27-летняя жительница Дели, пропала в мае 2022 года. В ноябре 2022 года полиция арестовала её партнёра Аафтаба Пунавалу, обвинив его в убийстве и сокрытии тела в районе Мехраули. В 2023 году суд предъявил обвинения в убийстве и уничтожении доказательств, вину он не признал. В декабре 2026 года процесс в суде Сакета ещё продолжался, приговора не было."
+      },
+      "uk": {
+        "title": "Вбивство Шраддхи Валкар",
+        "summary": "Шраддха Валкар, 27-річна мешканка Делі, зникла у травні 2022 року. У листопаді 2022 року поліція заарештувала її партнера Аафтаба Пунавалу, звинувативши його у вбивстві й приховуванні тіла в районі Мехраулі. У 2023 році суд висунув звинувачення у вбивстві й знищенні доказів, провини він не визнав. У грудні 2026 року процес у суді Сакета ще тривав, вироку не було."
+      }
+    },
+    "source": [
+      "lawbeat.in",
+      "https://lawbeat.in/news-updates/shraddha-walkar-murder-case-friend-questions-delay-in-aaftab-poonawala-trial-after-delhi-court-defers-hearing-1611748?utm_source=web-social-share&utm_partner=lbeat&utm_campaign=share&utm_medium=facebook"
+    ],
+    "keywords": [
+      "Shraddha Walkar",
+      "Aaftab Poonawala"
+    ]
+  },
+  {
+    "id": "in-rg-kar-kolkata-2024",
+    "place": "in-rg-kar-kolkata-2024-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo lekarki w szpitalu RG Kar w Kalkucie",
+        "summary": "9 sierpnia 2024 r. w sali seminaryjnej państwowego szpitala RG Kar w Kalkucie znaleziono ciało 31-letniej lekarki stażystki. Zbrodnia wywołała ogólnokrajowe protesty lekarzy i żądania poprawy bezpieczeństwa w szpitalach. Sanjaya Roya, wolontariusza współpracującego z policją w Kalkucie, uznano za winnego gwałtu i morderstwa. 20 stycznia 2025 r. sąd skazał go na dożywocie, odrzucając żądanie kary śmierci."
+      },
+      "en": {
+        "title": "Murder of a doctor at RG Kar hospital in Kolkata",
+        "summary": "On 9 August 2024 the body of a 31-year-old trainee doctor was found in a seminar room at the state-run RG Kar hospital in Kolkata. The crime triggered nationwide protests by doctors and demands for better hospital safety. Sanjay Roy, a civic volunteer attached to Kolkata Police, was convicted of her rape and murder. On 20 January 2025 the court sentenced him to life imprisonment, rejecting demands for the death penalty."
+      },
+      "de": {
+        "title": "Mord an einer Ärztin im RG-Kar-Krankenhaus in Kolkata",
+        "summary": "Am 9. August 2024 wurde in einem Seminarraum des staatlichen RG-Kar-Krankenhauses in Kolkata die Leiche einer 31-jährigen Assistenzärztin gefunden. Das Verbrechen löste landesweite Proteste von Ärzten und Forderungen nach mehr Sicherheit in Krankenhäusern aus. Sanjay Roy, ein freiwilliger Helfer der Polizei von Kolkata, wurde wegen Vergewaltigung und Mordes verurteilt. Am 20. Januar 2025 verhängte das Gericht lebenslange Haft und lehnte die Todesstrafe ab."
+      },
+      "es": {
+        "title": "Asesinato de una médica en el hospital RG Kar de Calcuta",
+        "summary": "El 9 de agosto de 2024 se halló en una sala de seminarios del hospital estatal RG Kar de Calcuta el cuerpo de una médica en formación de 31 años. El crimen desató protestas de médicos en todo el país y exigencias de mayor seguridad hospitalaria. Sanjay Roy, voluntario cívico vinculado a la policía de Calcuta, fue condenado por su violación y asesinato. El 20 de enero de 2025 el tribunal lo sentenció a cadena perpetua, rechazando la pena de muerte."
+      },
+      "it": {
+        "title": "Omicidio di una dottoressa all'ospedale RG Kar di Calcutta",
+        "summary": "Il 9 agosto 2024 in una sala seminari dell'ospedale statale RG Kar di Calcutta fu trovato il corpo di una dottoressa tirocinante di 31 anni. Il delitto scatenò proteste dei medici in tutto il Paese e richieste di maggiore sicurezza negli ospedali. Sanjay Roy, volontario civico legato alla polizia di Calcutta, fu condannato per stupro e omicidio. Il 20 gennaio 2025 il tribunale lo condannò all'ergastolo, respingendo la pena di morte."
+      },
+      "ja": {
+        "title": "コルカタRGカル病院医師殺害事件",
+        "summary": "2024年8月9日、コルカタの国立RGカル病院のセミナー室で31歳の研修医の遺体が見つかった。事件は全国の医師の抗議と病院の安全改善要求を引き起こした。コルカタ警察に付属する市民ボランティアのサンジャイ・ロイは強姦と殺人で有罪となった。2025年1月20日、裁判所は死刑要求を退け、終身刑を言い渡した。"
+      },
+      "ru": {
+        "title": "Убийство врача в больнице RG Kar в Калькутте",
+        "summary": "9 августа 2024 года в семинарской комнате государственной больницы RG Kar в Калькутте нашли тело 31-летней врача-стажёра. Преступление вызвало общенациональные протесты врачей и требования повысить безопасность в больницах. Санджай Рой, гражданский волонтёр при полиции Калькутты, был признан виновным в изнасиловании и убийстве. 20 января 2025 года суд приговорил его к пожизненному заключению, отклонив требование смертной казни."
+      },
+      "uk": {
+        "title": "Вбивство лікарки в лікарні RG Kar у Калькутті",
+        "summary": "9 серпня 2024 року в семінарській кімнаті державної лікарні RG Kar у Калькутті знайшли тіло 31-річної лікарки-стажерки. Злочин спричинив загальнонаціональні протести лікарів і вимоги підвищити безпеку в лікарнях. Санджая Роя, цивільного волонтера при поліції Калькутти, визнали винним у зґвалтуванні й вбивстві. 20 січня 2025 року суд засудив його до довічного ув'язнення, відхиливши вимогу смертної кари."
+      }
+    },
+    "source": [
+      "madhyamamonline.com",
+      "https://madhyamamonline.com/amp/india/rg-kar-rape-murder-case-sanjay-roy-sentenced-to-life-imprisonment-1371806"
+    ],
+    "keywords": [
+      "RG Kar",
+      "Kolkata",
+      "Sanjay Roy"
+    ]
+  }
+]);
