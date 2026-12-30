@@ -1,1 +1,739 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Chatham (orientacyjnie)",
+        "en": "Chatham (approximate)"
+      },
+      "center": [
+        51.38,
+        0.52
+      ]
+    },
+    "case": {
+      "id": "gb-molly-mclaren-2017",
+      "place": "gb-molly-mclaren-2017-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2017,
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Molly McLaren · zabójstwo",
+          "summary": "Molly zginęła na parkingu centrum handlowego po rozstaniu z partnerem. Dożywocie za zabójstwo — Joshua Stimpson."
+        },
+        "en": {
+          "title": "Molly McLaren · murder",
+          "summary": "Molly was killed in a shopping centre car park after ending a relationship. Life imprisonment for murder — Joshua Stimpson."
+        },
+        "de": {
+          "title": "Molly McLaren · Mord",
+          "summary": "Molly wurde nach der Trennung auf dem Parkplatz eines Einkaufszentrums getötet. Lebenslange Haft wegen Mordes — Joshua Stimpson."
+        },
+        "es": {
+          "title": "Molly McLaren · asesinato",
+          "summary": "Molly murió en el aparcamiento de un centro comercial tras romper con su pareja. Cadena perpetua por asesinato — Joshua Stimpson."
+        },
+        "it": {
+          "title": "Molly McLaren · omicidio",
+          "summary": "Molly fu uccisa nel parcheggio di un centro commerciale dopo la separazione. Ergastolo per omicidio — Joshua Stimpson."
+        },
+        "ja": {
+          "title": "Molly McLaren · 殺人事件",
+          "summary": "モリーは交際を解消した後、商業施設の駐車場で殺害された。 殺人罪で終身刑 — Joshua Stimpson。"
+        },
+        "ru": {
+          "title": "Molly McLaren · убийство",
+          "summary": "После расставания с партнёром Молли убили на парковке торгового центра. Пожизненное заключение за убийство — Joshua Stimpson."
+        },
+        "uk": {
+          "title": "Molly McLaren · вбивство",
+          "summary": "Після розриву стосунків Моллі вбили на стоянці торговельного центру. Довічне ув’язнення за вбивство — Joshua Stimpson."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/man-jailed-for-vicious-murder-of-ex-girlfriend-in-shopping-centre-car-park-11238943"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/man-jailed-for-vicious-murder-of-ex-girlfriend-in-shopping-centre-car-park-11238943"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2018/feb/06/joshua-stimpson-life-sentence-molly-mcclaren-murder"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Harold Hill, London (orientacyjnie)",
+        "en": "Harold Hill, London (approximate)"
+      },
+      "center": [
+        51.6,
+        0.22
+      ]
+    },
+    "case": {
+      "id": "gb-jodie-chesney-2019",
+      "place": "gb-jodie-chesney-2019-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Jodie Chesney · zabójstwo",
+          "summary": "17-letnia Jodie była z przyjaciółmi w parku, gdy została ugodzona nożem. Dożywocie za zabójstwo — Svenson Ong-a-Kwie i Arron Isaacs."
+        },
+        "en": {
+          "title": "Jodie Chesney · murder",
+          "summary": "Jodie, 17, was with friends in a park when she was stabbed. Life imprisonment for murder — Svenson Ong-a-Kwie and Arron Isaacs."
+        },
+        "de": {
+          "title": "Jodie Chesney · Mord",
+          "summary": "Die 17-jährige Jodie war mit Freunden im Park, als sie mit einem Messer angegriffen wurde. Lebenslange Haft wegen Mordes — Svenson Ong-a-Kwie und Arron Isaacs."
+        },
+        "es": {
+          "title": "Jodie Chesney · asesinato",
+          "summary": "Jodie, de 17 años, estaba con amigos en un parque cuando fue apuñalada. Cadena perpetua por asesinato — Svenson Ong-a-Kwie y Arron Isaacs."
+        },
+        "it": {
+          "title": "Jodie Chesney · omicidio",
+          "summary": "Jodie, 17 anni, era con amici in un parco quando fu accoltellata. Ergastolo per omicidio — Svenson Ong-a-Kwie e Arron Isaacs."
+        },
+        "ja": {
+          "title": "Jodie Chesney · 殺人事件",
+          "summary": "17歳のジョディは公園で友人と過ごしていた時に刺された。 殺人罪で終身刑 — Svenson Ong-a-Kwie、Arron Isaacs。"
+        },
+        "ru": {
+          "title": "Jodie Chesney · убийство",
+          "summary": "17-летнюю Джоди ударили ножом в парке, где она была с друзьями. Пожизненное заключение за убийство — Svenson Ong-a-Kwie и Arron Isaacs."
+        },
+        "uk": {
+          "title": "Jodie Chesney · вбивство",
+          "summary": "17-річну Джоді вдарили ножем у парку, де вона була з друзями. Довічне ув’язнення за вбивство — Svenson Ong-a-Kwie та Arron Isaacs."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/jodie-chesney-drug-dealer-jailed-for-26-years-for-her-murder-11863923"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/jodie-chesney-drug-dealer-jailed-for-26-years-for-her-murder-11863923"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2019/nov/18/jodie-chesney-two-teenagers-jailed-for-life"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Keighley (orientacyjnie)",
+        "en": "Keighley (approximate)"
+      },
+      "center": [
+        53.87,
+        -1.91
+      ]
+    },
+    "case": {
+      "id": "gb-star-hobson-2020",
+      "place": "gb-star-hobson-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020,
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Star Hobson · zabójstwo",
+          "summary": "Star miała 16 miesięcy. Przed jej śmiercią bliscy wielokrotnie alarmowali służby. Dożywocie za zabójstwo — Savannah Brockhill."
+        },
+        "en": {
+          "title": "Star Hobson · murder",
+          "summary": "Star was 16 months old. Relatives and friends had repeatedly raised safeguarding concerns. Life imprisonment for murder — Savannah Brockhill."
+        },
+        "de": {
+          "title": "Star Hobson · Mord",
+          "summary": "Star war 16 Monate alt. Angehörige und Freunde hatten die Behörden mehrfach gewarnt. Lebenslange Haft wegen Mordes — Savannah Brockhill."
+        },
+        "es": {
+          "title": "Star Hobson · asesinato",
+          "summary": "Star tenía 16 meses. Familiares y amigos habían alertado varias veces a los servicios de protección. Cadena perpetua por asesinato — Savannah Brockhill."
+        },
+        "it": {
+          "title": "Star Hobson · omicidio",
+          "summary": "Star aveva 16 mesi. Parenti e amici avevano più volte allertato i servizi sociali. Ergastolo per omicidio — Savannah Brockhill."
+        },
+        "ja": {
+          "title": "Star Hobson · 殺人事件",
+          "summary": "スターは生後16か月だった。親族や友人は何度も保護機関に通報していた。 殺人罪で終身刑 — Savannah Brockhill。"
+        },
+        "ru": {
+          "title": "Star Hobson · убийство",
+          "summary": "Стар было 16 месяцев. Близкие неоднократно обращались в службы защиты детей. Пожизненное заключение за убийство — Savannah Brockhill."
+        },
+        "uk": {
+          "title": "Star Hobson · вбивство",
+          "summary": "Стар було 16 місяців. Близькі неодноразово зверталися до служб захисту дітей. Довічне ув’язнення за вбивство — Savannah Brockhill."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brockhill-Smith-sentencing-151221.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brockhill-Smith-sentencing-151221.pdf#page=1"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2021/dec/15/star-hobson-savannah-brockhill-jailed-for-at-least-25-years"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Haverfordwest (orientacyjnie)",
+        "en": "Haverfordwest (approximate)"
+      },
+      "center": [
+        51.8,
+        -4.97
+      ]
+    },
+    "case": {
+      "id": "gb-lola-james-2020",
+      "place": "gb-lola-james-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020,
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Lola James · zabójstwo",
+          "summary": "Dwuletnia Lola zmarła wskutek obrażeń odniesionych w domu w Walii. Dożywocie za zabójstwo — Kyle Bevan."
+        },
+        "en": {
+          "title": "Lola James · murder",
+          "summary": "Two-year-old Lola died of injuries sustained at home in Wales. Life imprisonment for murder — Kyle Bevan."
+        },
+        "de": {
+          "title": "Lola James · Mord",
+          "summary": "Die zweijährige Lola starb an Verletzungen, die sie zu Hause in Wales erlitten hatte. Lebenslange Haft wegen Mordes — Kyle Bevan."
+        },
+        "es": {
+          "title": "Lola James · asesinato",
+          "summary": "Lola, de dos años, murió por las lesiones sufridas en su casa en Gales. Cadena perpetua por asesinato — Kyle Bevan."
+        },
+        "it": {
+          "title": "Lola James · omicidio",
+          "summary": "Lola, due anni, morì per le lesioni subite in casa in Galles. Ergastolo per omicidio — Kyle Bevan."
+        },
+        "ja": {
+          "title": "Lola James · 殺人事件",
+          "summary": "2歳のローラはウェールズの自宅で負った傷で死亡した。 殺人罪で終身刑 — Kyle Bevan。"
+        },
+        "ru": {
+          "title": "Lola James · убийство",
+          "summary": "Двухлетняя Лола умерла от травм, полученных дома в Уэльсе. Пожизненное заключение за убийство — Kyle Bevan."
+        },
+        "uk": {
+          "title": "Lola James · вбивство",
+          "summary": "Дворічна Лола померла від травм, яких зазнала вдома в Уельсі. Довічне ув’язнення за вбивство — Kyle Bevan."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/04/R-v-Bevan-and-James-sentencing-260423.pdf#page=12"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2023/04/R-v-Bevan-and-James-sentencing-260423.pdf#page=12"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2023/apr/25/lola-james-murderer-kyle-bevan-jailed"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Bradford (orientacyjnie)",
+        "en": "Bradford (approximate)"
+      },
+      "center": [
+        53.79,
+        -1.75
+      ]
+    },
+    "case": {
+      "id": "gb-kulsuma-akter-2024",
+      "place": "gb-kulsuma-akter-2024-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2024,
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Kulsuma Akter · zabójstwo",
+          "summary": "Kulsuma szła ulicą z synem w wózku, gdy zaatakował ją mąż. Dożywocie za zabójstwo — Habibur Masum."
+        },
+        "en": {
+          "title": "Kulsuma Akter · murder",
+          "summary": "Kulsuma was pushing her son in a pram when her husband attacked her in the street. Life imprisonment for murder — Habibur Masum."
+        },
+        "de": {
+          "title": "Kulsuma Akter · Mord",
+          "summary": "Kulsuma schob ihren Sohn im Kinderwagen, als ihr Mann sie auf der Straße angriff. Lebenslange Haft wegen Mordes — Habibur Masum."
+        },
+        "es": {
+          "title": "Kulsuma Akter · asesinato",
+          "summary": "Kulsuma llevaba a su hijo en el cochecito cuando su marido la atacó en la calle. Cadena perpetua por asesinato — Habibur Masum."
+        },
+        "it": {
+          "title": "Kulsuma Akter · omicidio",
+          "summary": "Kulsuma spingeva il passeggino con il figlio quando il marito la aggredì per strada. Ergastolo per omicidio — Habibur Masum."
+        },
+        "ja": {
+          "title": "Kulsuma Akter · 殺人事件",
+          "summary": "クルスマが息子を乗せたベビーカーを押していると、路上で夫に襲われた。 殺人罪で終身刑 — Habibur Masum。"
+        },
+        "ru": {
+          "title": "Kulsuma Akter · убийство",
+          "summary": "Муж напал на Кулсуму на улице, когда она везла сына в коляске. Пожизненное заключение за убийство — Habibur Masum."
+        },
+        "uk": {
+          "title": "Kulsuma Akter · вбивство",
+          "summary": "Чоловік напав на Кулсуму на вулиці, коли вона везла сина у візку. Довічне ув’язнення за вбивство — Habibur Masum."
+        }
+      },
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/yorkshire-and-humberside/news/husband-jailed-life-murder-his-estranged-wife-front-their-baby"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/yorkshire-and-humberside/news/husband-jailed-life-murder-his-estranged-wife-front-their-baby"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2025/jul/22/man-stabbed-wife-death-bradford-street-jailed"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Isle of Bute (orientacyjnie)",
+        "en": "Isle of Bute (approximate)"
+      },
+      "center": [
+        55.83,
+        -5.06
+      ]
+    },
+    "case": {
+      "id": "gb-alesha-macphail-2018",
+      "place": "gb-alesha-macphail-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018,
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Alesha MacPhail · zabójstwo",
+          "summary": "Sześcioletnią Aleshę uprowadzono z domu dziadków na wyspie Bute. Po apelacji minimalny okres kary skrócono do 24 lat. Dożywocie za zabójstwo — Aaron Campbell."
+        },
+        "en": {
+          "title": "Alesha MacPhail · murder",
+          "summary": "Six-year-old Alesha was abducted from her grandparents’ home on Bute. The minimum term was reduced to 24 years on appeal. Life imprisonment for murder — Aaron Campbell."
+        },
+        "de": {
+          "title": "Alesha MacPhail · Mord",
+          "summary": "Die sechsjährige Alesha wurde auf Bute aus dem Haus ihrer Großeltern entführt. Im Berufungsverfahren sank die Mindesthaftzeit auf 24 Jahre. Lebenslange Haft wegen Mordes — Aaron Campbell."
+        },
+        "es": {
+          "title": "Alesha MacPhail · asesinato",
+          "summary": "Alesha, de seis años, fue secuestrada en casa de sus abuelos en Bute. En apelación la pena mínima se redujo a 24 años. Cadena perpetua por asesinato — Aaron Campbell."
+        },
+        "it": {
+          "title": "Alesha MacPhail · omicidio",
+          "summary": "Alesha, sei anni, fu rapita in casa dei nonni a Bute. In appello la pena minima scese a 24 anni. Ergastolo per omicidio — Aaron Campbell."
+        },
+        "ja": {
+          "title": "Alesha MacPhail · 殺人事件",
+          "summary": "6歳のアリーシャはビュート島の祖父母宅から連れ去られた。控訴審で最低服役期間は24年に短縮された。 殺人罪で終身刑 — Aaron Campbell。"
+        },
+        "ru": {
+          "title": "Alesha MacPhail · убийство",
+          "summary": "Шестилетнюю Алешу похитили из дома бабушки и дедушки на острове Бьют. После апелляции минимальный срок снизили до 24 лет. Пожизненное заключение за убийство — Aaron Campbell."
+        },
+        "uk": {
+          "title": "Alesha MacPhail · вбивство",
+          "summary": "Шестирічну Алешу викрали з дому бабусі й дідуся на острові Б’ют. Після апеляції мінімальний строк зменшили до 24 років. Довічне ув’язнення за вбивство — Aaron Campbell."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/alesha-macphail-six-year-olds-killer-has-27-year-jail-sentence-reduced-11806257"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/alesha-macphail-six-year-olds-killer-has-27-year-jail-sentence-reduced-11806257"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2019/mar/21/aaron-campbell-jailed-for-life-for-of-alesha-macphail-six"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Gloucester (orientacyjnie)",
+        "en": "Gloucester (approximate)"
+      },
+      "center": [
+        51.86,
+        -2.24
+      ]
+    },
+    "case": {
+      "id": "gb-hollie-gazzard-2014",
+      "place": "gb-hollie-gazzard-2014-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2014
+      ],
+      "text": {
+        "pl": {
+          "title": "Hollie Gazzard · zabójstwo",
+          "summary": "Były partner zaatakował Hollie w salonie fryzjerskim, w którym pracowała. Dożywocie za zabójstwo — Asher Maslin."
+        },
+        "en": {
+          "title": "Hollie Gazzard · murder",
+          "summary": "Hollie’s former partner attacked her at the hair salon where she worked. Life imprisonment for murder — Asher Maslin."
+        },
+        "de": {
+          "title": "Hollie Gazzard · Mord",
+          "summary": "Hollies Ex-Partner griff sie im Friseursalon an, in dem sie arbeitete. Lebenslange Haft wegen Mordes — Asher Maslin."
+        },
+        "es": {
+          "title": "Hollie Gazzard · asesinato",
+          "summary": "La expareja de Hollie la atacó en la peluquería donde trabajaba. Cadena perpetua por asesinato — Asher Maslin."
+        },
+        "it": {
+          "title": "Hollie Gazzard · omicidio",
+          "summary": "L’ex compagno di Hollie la aggredì nel salone dove lavorava come parrucchiera. Ergastolo per omicidio — Asher Maslin."
+        },
+        "ja": {
+          "title": "Hollie Gazzard · 殺人事件",
+          "summary": "ホリーは勤務先の美容院で元交際相手に襲われた。 殺人罪で終身刑 — Asher Maslin。"
+        },
+        "ru": {
+          "title": "Hollie Gazzard · убийство",
+          "summary": "Бывший партнёр напал на Холли в парикмахерской, где она работала. Пожизненное заключение за убийство — Asher Maslin."
+        },
+        "uk": {
+          "title": "Hollie Gazzard · вбивство",
+          "summary": "Колишній партнер напав на Голлі в перукарні, де вона працювала. Довічне ув’язнення за вбивство — Asher Maslin."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/hair-salon-killer-jailed-for-at-least-24-years-10396564"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/hair-salon-killer-jailed-for-at-least-24-years-10396564"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2014/jul/16/gloucester-asher-maslin-sentenced-life-murder-ex-girlfriend-gazzard-hairdresser"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Stoke-on-Trent (orientacyjnie)",
+        "en": "Stoke-on-Trent (approximate)"
+      },
+      "center": [
+        53,
+        -2.18
+      ]
+    },
+    "case": {
+      "id": "gb-samantha-eastwood-2018",
+      "place": "gb-samantha-eastwood-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Samantha Eastwood · zabójstwo",
+          "summary": "Gdy położna nie przyszła na nocny dyżur, współpracownicy zgłosili jej zaginięcie. Dożywocie za zabójstwo — Michael Stirling."
+        },
+        "en": {
+          "title": "Samantha Eastwood · murder",
+          "summary": "Colleagues reported the midwife missing when she failed to arrive for a night shift. Life imprisonment for murder — Michael Stirling."
+        },
+        "de": {
+          "title": "Samantha Eastwood · Mord",
+          "summary": "Als die Hebamme nicht zum Nachtdienst kam, meldeten Kollegen sie vermisst. Lebenslange Haft wegen Mordes — Michael Stirling."
+        },
+        "es": {
+          "title": "Samantha Eastwood · asesinato",
+          "summary": "Sus compañeros denunciaron la desaparición de la matrona cuando faltó al turno de noche. Cadena perpetua por asesinato — Michael Stirling."
+        },
+        "it": {
+          "title": "Samantha Eastwood · omicidio",
+          "summary": "I colleghi denunciarono la scomparsa dell’ostetrica quando non si presentò al turno di notte. Ergastolo per omicidio — Michael Stirling."
+        },
+        "ja": {
+          "title": "Samantha Eastwood · 殺人事件",
+          "summary": "助産師のサマンサが夜勤に現れず、同僚が行方不明を届け出た。 殺人罪で終身刑 — Michael Stirling。"
+        },
+        "ru": {
+          "title": "Samantha Eastwood · убийство",
+          "summary": "Коллеги сообщили об исчезновении акушерки, когда она не вышла в ночную смену. Пожизненное заключение за убийство — Michael Stirling."
+        },
+        "uk": {
+          "title": "Samantha Eastwood · вбивство",
+          "summary": "Колеги повідомили про зникнення акушерки, коли вона не вийшла на нічну зміну. Довічне ув’язнення за вбивство — Michael Stirling."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/man-who-murdered-midwife-samantha-eastwood-gets-life-11570814"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/man-who-murdered-midwife-samantha-eastwood-gets-life-11570814"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2018/dec/03/samantha-eastwood-man-jailed-for-minimum-of-16-years"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Bradford (orientacyjnie)",
+        "en": "Bradford (approximate)"
+      },
+      "center": [
+        53.795,
+        -1.754
+      ]
+    },
+    "case": {
+      "id": "gb-sharon-beshenivsky-2005",
+      "place": "gb-sharon-beshenivsky-2005-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2005,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Sharon Beshenivsky · zabójstwo",
+          "summary": "Policjantka zginęła od strzału podczas interwencji w sprawie napadu. W 2024 r. zapadł wyrok wobec organizatora. Dożywocie za zabójstwo — Piran Ditta Khan."
+        },
+        "en": {
+          "title": "Sharon Beshenivsky · murder",
+          "summary": "The officer was shot dead responding to a robbery. The organiser was sentenced in 2024. Life imprisonment for murder — Piran Ditta Khan."
+        },
+        "de": {
+          "title": "Sharon Beshenivsky · Mord",
+          "summary": "Die Polizistin wurde bei einem Einsatz wegen eines Raubüberfalls erschossen. Der Organisator wurde 2024 verurteilt. Lebenslange Haft wegen Mordes — Piran Ditta Khan."
+        },
+        "es": {
+          "title": "Sharon Beshenivsky · asesinato",
+          "summary": "La agente murió de un disparo al acudir a un atraco. El organizador fue condenado en 2024. Cadena perpetua por asesinato — Piran Ditta Khan."
+        },
+        "it": {
+          "title": "Sharon Beshenivsky · omicidio",
+          "summary": "L’agente fu uccisa a colpi d’arma da fuoco intervenendo per una rapina. Nel 2024 fu condannato l’organizzatore. Ergastolo per omicidio — Piran Ditta Khan."
+        },
+        "ja": {
+          "title": "Sharon Beshenivsky · 殺人事件",
+          "summary": "強盗事件の現場に駆けつけた警察官が射殺された。2024年に強盗の首謀者に判決が下った。 殺人罪で終身刑 — Piran Ditta Khan。"
+        },
+        "ru": {
+          "title": "Sharon Beshenivsky · убийство",
+          "summary": "Сотрудницу полиции застрелили при выезде на ограбление. В 2024 году суд вынес приговор организатору. Пожизненное заключение за убийство — Piran Ditta Khan."
+        },
+        "uk": {
+          "title": "Sharon Beshenivsky · вбивство",
+          "summary": "Поліціянтку застрелили під час виїзду на пограбування. У 2024 році суд виніс вирок організатору. Довічне ув’язнення за вбивство — Piran Ditta Khan."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2024/05/R-v-Khan-Sentencing-Remarks.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2024/05/R-v-Khan-Sentencing-Remarks.pdf#page=1"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/article/2024/may/10/gang-ringleader-jailed-for-life-for-2005-of-pc-sharon-beshenivsky"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Edinburgh (orientacyjnie)",
+        "en": "Edinburgh (approximate)"
+      },
+      "center": [
+        55.95,
+        -3.18
+      ]
+    },
+    "case": {
+      "id": "gb-fawziyah-javed-2021",
+      "place": "gb-fawziyah-javed-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Fawziyah Javed · zabójstwo",
+          "summary": "Mąż zepchnął Fawziyah ze wzgórza Arthur’s Seat. W 2023 r. ława przysięgłych uznała go za winnego. Dożywocie za zabójstwo — Kashif Anwar."
+        },
+        "en": {
+          "title": "Fawziyah Javed · murder",
+          "summary": "Fawziyah’s husband pushed her from Arthur’s Seat. A jury convicted him in 2023. Life imprisonment for murder — Kashif Anwar."
+        },
+        "de": {
+          "title": "Fawziyah Javed · Mord",
+          "summary": "Fawziyahs Mann stieß sie am Arthur’s Seat in die Tiefe. 2023 sprachen ihn Geschworene schuldig. Lebenslange Haft wegen Mordes — Kashif Anwar."
+        },
+        "es": {
+          "title": "Fawziyah Javed · asesinato",
+          "summary": "Su marido empujó a Fawziyah al vacío en Arthur’s Seat. Un jurado lo declaró culpable en 2023. Cadena perpetua por asesinato — Kashif Anwar."
+        },
+        "it": {
+          "title": "Fawziyah Javed · omicidio",
+          "summary": "Il marito spinse Fawziyah nel vuoto ad Arthur’s Seat. Nel 2023 la giuria lo dichiarò colpevole. Ergastolo per omicidio — Kashif Anwar."
+        },
+        "ja": {
+          "title": "Fawziyah Javed · 殺人事件",
+          "summary": "夫はアーサーズ・シートからファウジヤを突き落とした。2023年に陪審は夫を有罪とした。 殺人罪で終身刑 — Kashif Anwar。"
+        },
+        "ru": {
+          "title": "Fawziyah Javed · убийство",
+          "summary": "Муж столкнул Фавзию с холма Артурс-Сит. В 2023 году присяжные признали его виновным. Пожизненное заключение за убийство — Kashif Anwar."
+        },
+        "uk": {
+          "title": "Fawziyah Javed · вбивство",
+          "summary": "Чоловік зіштовхнув Фавзію з пагорба Артурс-Сіт. У 2023 році присяжні визнали його винним. Довічне ув’язнення за вбивство — Kashif Anwar."
+        }
+      },
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2023/april/man-29-found-guilty-of-murdering-wife-in-edinburgh/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Police Scotland",
+        "url": "https://www.scotland.police.uk/what-s-happening/news/2023/april/man-29-found-guilty-of-murdering-wife-in-edinburgh/"
+      },
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/man-who-pushed-pregnant-wife-off-arthurs-seat-in-edinburgh-jailed-for-life-12851311"
+      }
+    ]
+  }
+]
