@@ -1,5 +1,5 @@
 {
-  "count": 2236,
+  "count": 2241,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -27095,6 +27095,45 @@
       ]
     },
     {
+      "id": "vn-cao-thi-my-duyen-2019",
+      "place": "vn-cao-thi-my-duyen-2019-city",
+      "country": "VN",
+      "years": [
+        2019
+      ],
+      "title": "Zabójstwo studentki Cao Thi My Duyen",
+      "source": [
+        "Vietnam Insider",
+        "https://vietnaminsiders.com/six-sentenced-to-death-for-murder-of-young-woman/"
+      ]
+    },
+    {
+      "id": "vn-cat-tuong-2013",
+      "place": "vn-cat-tuong-2013-city",
+      "country": "VN",
+      "years": [
+        2013
+      ],
+      "title": "Śmierć pacjentki salonu Cat Tuong",
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/vietnam-jails-plastic-surgeon-for-19-years-for-dumping-patients-body-into-river-31916.html"
+      ]
+    },
+    {
+      "id": "vn-dak-lak-2023",
+      "place": "vn-dak-lak-2023-city",
+      "country": "VN",
+      "years": [
+        2023
+      ],
+      "title": "Ataki na urzędy w Dak Lak",
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/ten-sentenced-to-life-imprisonment-in-trial-of-dak-lak-terrorist-attack-108501.html"
+      ]
+    },
+    {
       "id": "vn-dong-tam-2020",
       "place": "vn-dong-tam-2020-city",
       "country": "VN",
@@ -27184,6 +27223,19 @@
       ]
     },
     {
+      "id": "vn-nguyen-hai-duong-2015",
+      "place": "vn-nguyen-hai-duong-2015-city",
+      "country": "VN",
+      "years": [
+        2015
+      ],
+      "title": "Masakra rodziny w Binh Phuoc",
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/two-sentenced-to-death-over-family-killing-of-six-in-southern-vietnam-39130.html&fs=1&tf=1"
+      ]
+    },
+    {
       "id": "vn-nguyen-thanh-chan-2003",
       "place": "vn-nguyen-thanh-chan-2003-city",
       "country": "VN",
@@ -27194,6 +27246,19 @@
       "source": [
         "University of Melbourne Law",
         "https://law.unimelb.edu.au/__data/assets/pdf_file/0011/3794114/Dang-Viet-Dat.pdf"
+      ]
+    },
+    {
+      "id": "vn-yen-bai-2016",
+      "place": "vn-yen-bai-2016-city",
+      "country": "VN",
+      "years": [
+        2016
+      ],
+      "title": "Strzelanina w urzędzie prowincji Yen Bai",
+      "source": [
+        "Saigoneer",
+        "https://saigoneer.com/vietnam-news/7782-yen-bai-official-shoots"
       ]
     },
     {
