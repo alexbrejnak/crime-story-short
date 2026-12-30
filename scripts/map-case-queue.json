@@ -1,1 +1,882 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Son My (orientacyjnie)",
+        "en": "Son My (approximate)"
+      },
+      "center": [
+        15.18,
+        108.87
+      ]
+    },
+    "case": {
+      "id": "vn-my-lai-1968",
+      "place": "vn-my-lai-1968-city",
+      "category": "violence",
+      "status": "resolved",
+      "years": [
+        1968
+      ],
+      "text": {
+        "pl": {
+          "title": "Masakra w My Lai",
+          "summary": "16 marca 1968 r. żołnierze amerykańskiej kompanii Charlie zabili w przysiółku My Lai, w gminie Son My w prowincji Quang Ngai, setki nieuzbrojonych mieszkańców, w tym kobiety, dzieci i starców. Liczba ofiar jest sporna: źródła podają od 347 do 504 osób. Porucznika Williama Calleya skazano w 1971 r. za morderstwo 22 cywilów; był jedynym skazanym spośród 14 oskarżonych."
+        },
+        "en": {
+          "title": "The My Lai massacre",
+          "summary": "On 16 March 1968 soldiers of the US Army's Charlie Company killed hundreds of unarmed villagers, including women, children and elderly men, in the hamlet of My Lai, Son My village, Quang Ngai province. The death toll is disputed, with sources giving 347 to 504. Lieutenant William Calley was convicted in 1971 of murdering 22 civilians, the only conviction among 14 charged."
+        },
+        "de": {
+          "title": "Das Massaker von My Lai",
+          "summary": "Am 16. März 1968 töteten Soldaten der US-Kompanie Charlie im Weiler My Lai, Gemeinde Son My, Provinz Quang Ngai, Hunderte unbewaffneter Dorfbewohner, darunter Frauen, Kinder und alte Männer. Die Opferzahl ist umstritten; Quellen nennen 347 bis 504. Leutnant William Calley wurde 1971 wegen Mordes an 22 Zivilisten verurteilt, als einziger von 14 Angeklagten."
+        },
+        "es": {
+          "title": "La masacre de My Lai",
+          "summary": "El 16 de marzo de 1968 soldados de la Compañía Charlie del ejército estadounidense mataron a cientos de aldeanos desarmados, entre ellos mujeres, niños y ancianos, en la aldea de My Lai, comuna de Son My, provincia de Quang Ngai. La cifra de víctimas es disputada: las fuentes dan entre 347 y 504. El teniente William Calley fue condenado en 1971 por asesinar a 22 civiles, único condenado de 14 acusados."
+        },
+        "it": {
+          "title": "Il massacro di My Lai",
+          "summary": "Il 16 marzo 1968 soldati della Compagnia Charlie dell'esercito statunitense uccisero centinaia di abitanti disarmati, tra cui donne, bambini e anziani, nel villaggio di My Lai, comune di Son My, provincia di Quang Ngai. Il numero delle vittime è controverso: le fonti indicano da 347 a 504. Il tenente William Calley fu condannato nel 1971 per l'omicidio di 22 civili, unico condannato tra 14 imputati."
+        },
+        "ja": {
+          "title": "ミライ村虐殺事件",
+          "summary": "1968年3月16日、米軍チャーリー中隊の兵士がクアンガイ省ソンミ村ミライ集落で、女性や子ども、高齢者を含む数百人の非武装の住民を殺害した。犠牲者数は争いがあり、347人から504人とされる。ウィリアム・カリー中尉は1971年に民間人22人の殺害で有罪となり、起訴された14人の中で唯一の有罪判決だった。"
+        },
+        "ru": {
+          "title": "Резня в Милае",
+          "summary": "16 марта 1968 года солдаты американской роты «Чарли» убили в деревушке Милай, община Сонми, провинция Куангнгай, сотни безоружных жителей, включая женщин, детей и стариков. Число жертв спорно: источники называют от 347 до 504. Лейтенант Уильям Келли был осуждён в 1971 году за убийство 22 мирных жителей — единственный осуждённый из 14 обвиняемых."
+        },
+        "uk": {
+          "title": "Різанина в Мілаї",
+          "summary": "16 березня 1968 року солдати американської роти «Чарлі» вбили в селищі Мілай, громада Сонмі, провінція Куангнгай, сотні беззбройних мешканців, зокрема жінок, дітей і старих. Кількість жертв спірна: джерела називають від 347 до 504. Лейтенанта Вільяма Келлі засудили 1971 року за вбивство 22 цивільних — єдиного засудженого з 14 обвинувачених."
+        }
+      },
+      "source": [
+        "Britannica",
+        "https://www.britannica.com/event/My-Lai-Massacre"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Britannica",
+        "url": "https://www.britannica.com/event/My-Lai-Massacre"
+      },
+      {
+        "label": "HISTORY",
+        "url": "https://WWW.HISTORY.COM/this-day-in-history/calley-found-guilty-of-my-lai-murders"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Thu Thua (orientacyjnie)",
+        "en": "Thu Thua (approximate)"
+      },
+      "center": [
+        10.6,
+        106.42
+      ]
+    },
+    "case": {
+      "id": "vn-ho-duy-hai-2008",
+      "place": "vn-ho-duy-hai-2008-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa Ho Duy Haia i poczty Cau Voi",
+          "summary": "W styczniu 2008 r. w urzędzie pocztowym Cau Voi w dystrykcie Thu Thua w prowincji Long An zabito dwie pracownice, Nguyen Thi Thu Van i Nguyen Thi Anh Hong, a z placówki zrabowano pieniądze i kosztowności. Ho Duy Haia skazano w grudniu 2008 r. na karę śmierci. Egzekucję wstrzymano w 2014 r., a w listopadzie 2026 r. karę zamieniono na dożywocie; wyrok skazujący utrzymano mimo wątpliwości dowodowych."
+        },
+        "en": {
+          "title": "The Ho Duy Hai Cau Voi post office case",
+          "summary": "In January 2008 two employees, Nguyen Thi Thu Van and Nguyen Thi Anh Hong, were killed at the Cau Voi post office in Thu Thua district, Long An province, and money and valuables were taken. Ho Duy Hai was sentenced to death in December 2008. His execution was halted in 2014, and in November 2026 the sentence was commuted to life imprisonment; the conviction stands despite evidential doubts."
+        },
+        "de": {
+          "title": "Der Fall Ho Duy Hai und die Poststelle Cau Voi",
+          "summary": "Im Januar 2008 wurden in der Poststelle Cau Voi im Distrikt Thu Thua, Provinz Long An, zwei Angestellte, Nguyen Thi Thu Van und Nguyen Thi Anh Hong, getötet; Geld und Wertsachen wurden geraubt. Ho Duy Hai wurde im Dezember 2008 zum Tode verurteilt. Die Hinrichtung wurde 2014 gestoppt, im November 2026 wurde die Strafe in lebenslange Haft umgewandelt; das Urteil bleibt trotz Beweiszweifeln bestehen."
+        },
+        "es": {
+          "title": "El caso Ho Duy Hai y la oficina de correos de Cau Voi",
+          "summary": "En enero de 2008 dos empleadas, Nguyen Thi Thu Van y Nguyen Thi Anh Hong, fueron asesinadas en la oficina de correos de Cau Voi, distrito de Thu Thua, provincia de Long An, y se robaron dinero y objetos de valor. Ho Duy Hai fue condenado a muerte en diciembre de 2008. Su ejecución se detuvo en 2014 y en noviembre de 2026 la pena se conmutó por cadena perpetua; la condena se mantiene pese a dudas probatorias."
+        },
+        "it": {
+          "title": "Il caso Ho Duy Hai e l'ufficio postale di Cau Voi",
+          "summary": "Nel gennaio 2008 due impiegate, Nguyen Thi Thu Van e Nguyen Thi Anh Hong, furono uccise nell'ufficio postale di Cau Voi, distretto di Thu Thua, provincia di Long An, e furono rubati denaro e oggetti di valore. Ho Duy Hai fu condannato a morte nel dicembre 2008. L'esecuzione fu fermata nel 2014 e nel novembre 2026 la pena fu commutata in ergastolo; la condanna resta nonostante i dubbi sulle prove."
+        },
+        "ja": {
+          "title": "ホー・ズイ・ハイとカウボイ郵便局事件",
+          "summary": "2008年1月、ロンアン省トゥートゥア地区のカウボイ郵便局で職員グエン・ティ・トゥー・バンとグエン・ティ・アイン・ホンが殺害され、金品が奪われた。ホー・ズイ・ハイは2008年12月に死刑判決を受けた。執行は2014年に停止され、2026年11月に終身刑へ減刑されたが、証拠への疑問にもかかわらず有罪判決は維持されている。"
+        },
+        "ru": {
+          "title": "Дело Хо Зуй Хая и почты Каувой",
+          "summary": "В январе 2008 года в почтовом отделении Каувой в уезде Тхытхыа, провинция Лонган, были убиты две сотрудницы, Нгуен Тхи Тху Ван и Нгуен Тхи Ань Хонг, а деньги и ценности похищены. Хо Зуй Хай был приговорён к смерти в декабре 2008 года. Казнь остановили в 2014 году, а в ноябре 2026 года приговор заменили пожизненным заключением; обвинительный вердикт сохранён несмотря на сомнения в доказательствах."
+        },
+        "uk": {
+          "title": "Справа Хо Зуй Хая і пошти Каувой",
+          "summary": "У січні 2008 року в поштовому відділенні Каувой в окрузі Тхитхиа, провінція Лонган, убили двох працівниць, Нгуєн Тхі Тху Ван і Нгуєн Тхі Ань Хонг, а гроші та цінності викрали. Хо Зуй Хая засудили до смерті в грудні 2008 року. Страту зупинили 2014 року, а в листопаді 2026 року вирок замінили довічним ув'язненням; обвинувальний вирок збережено попри сумніви в доказах."
+        }
+      },
+      "source": [
+        "The Vietnamese Magazine",
+        "https://thevietnamese.org/2026/11/viet-nam-commutes-death-sentences-of-ho-duy-hai-and-nguyen-van-chuong-after-nearly-two-decades-of-innocence-claims/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Vietnamese Magazine",
+        "url": "https://thevietnamese.org/2026/11/viet-nam-commutes-death-sentences-of-ho-duy-hai-and-nguyen-van-chuong-after-nearly-two-decades-of-innocence-claims/"
+      },
+      {
+        "label": "Amnesty International",
+        "url": "https://www.amnesty.org/zh-hans/wp-content/uploads/2021/05/ASA4180042018ENGLISH.pdf"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Viet Yen (orientacyjnie)",
+        "en": "Viet Yen (approximate)"
+      },
+      "center": [
+        21.28,
+        106.16
+      ]
+    },
+    "case": {
+      "id": "vn-nguyen-thanh-chan-2003",
+      "place": "vn-nguyen-thanh-chan-2003-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        2003
+      ],
+      "text": {
+        "pl": {
+          "title": "Niesłuszne skazanie Nguyen Thanh Chana",
+          "summary": "W sierpniu 2003 r. we wsi Me w dystrykcie Viet Yen w prowincji Bac Giang zamordowano Nguyen Thi Hoan. Sąsiada, rolnika Nguyen Thanh Chana, skazano w 2004 r. na dożywocie; twierdził, że przyznanie się wymuszono biciem i groźbami. Po dziesięciu latach kampanii żony prawdziwy sprawca, Ly Nguyen Chung, przyznał się do zabójstwa. Chana zwolniono w listopadzie 2013 r., uniewinniono i przyznano mu odszkodowanie."
+        },
+        "en": {
+          "title": "The wrongful conviction of Nguyen Thanh Chan",
+          "summary": "In August 2003 Nguyen Thi Hoan was murdered in Me village, Viet Yen district, Bac Giang province. Her neighbour, farmer Nguyen Thanh Chan, was sentenced to life imprisonment in 2004; he said his confession had been coerced by beatings and threats. After a decade-long campaign by his wife, the real perpetrator, Ly Nguyen Chung, confessed. Chan was released in November 2013, cleared and awarded compensation."
+        },
+        "de": {
+          "title": "Die Fehlverurteilung von Nguyen Thanh Chan",
+          "summary": "Im August 2003 wurde Nguyen Thi Hoan im Dorf Me, Distrikt Viet Yen, Provinz Bac Giang, ermordet. Ihr Nachbar, der Bauer Nguyen Thanh Chan, wurde 2004 zu lebenslanger Haft verurteilt; er sagte, sein Geständnis sei durch Schläge und Drohungen erzwungen worden. Nach zehnjähriger Kampagne seiner Frau gestand der wahre Täter Ly Nguyen Chung. Chan kam im November 2013 frei, wurde entlastet und erhielt Entschädigung."
+        },
+        "es": {
+          "title": "La condena injusta de Nguyen Thanh Chan",
+          "summary": "En agosto de 2003 Nguyen Thi Hoan fue asesinada en la aldea de Me, distrito de Viet Yen, provincia de Bac Giang. Su vecino, el agricultor Nguyen Thanh Chan, fue condenado a cadena perpetua en 2004; dijo que su confesión fue obtenida con golpes y amenazas. Tras diez años de campaña de su esposa, el verdadero autor, Ly Nguyen Chung, confesó. Chan fue liberado en noviembre de 2013, exonerado y compensado."
+        },
+        "it": {
+          "title": "La condanna ingiusta di Nguyen Thanh Chan",
+          "summary": "Nell'agosto 2003 Nguyen Thi Hoan fu uccisa nel villaggio di Me, distretto di Viet Yen, provincia di Bac Giang. Il vicino, l'agricoltore Nguyen Thanh Chan, fu condannato all'ergastolo nel 2004; disse che la confessione gli era stata estorta con percosse e minacce. Dopo dieci anni di campagna della moglie, il vero autore, Ly Nguyen Chung, confessò. Chan fu liberato nel novembre 2013, scagionato e risarcito."
+        },
+        "ja": {
+          "title": "グエン・タイン・チャンの冤罪事件",
+          "summary": "2003年8月、バクザン省ベトイエン地区メー村でグエン・ティ・ホアンが殺害された。隣人の農民グエン・タイン・チャンは2004年に終身刑を受けたが、自白は暴行と脅迫で強要されたと主張した。妻の10年にわたる運動の後、真犯人リー・グエン・チュンが自白した。チャンは2013年11月に釈放され、無罪が認められ補償を受けた。"
+        },
+        "ru": {
+          "title": "Неправосудное осуждение Нгуен Тхань Тчана",
+          "summary": "В августе 2003 года в деревне Ме уезда Вьетьен, провинция Бакзянг, была убита Нгуен Тхи Хоан. Её соседа, фермера Нгуен Тхань Тчана, в 2004 году приговорили к пожизненному заключению; он утверждал, что признание выбили побоями и угрозами. После десятилетней кампании его жены настоящий преступник Ли Нгуен Чунг признался. Тчана освободили в ноябре 2013 года, оправдали и выплатили компенсацию."
+        },
+        "uk": {
+          "title": "Неправосудне засудження Нгуєн Тхань Чана",
+          "summary": "У серпні 2003 року в селі Ме округу В'єтьєн, провінція Бакзянг, убили Нгуєн Тхі Хоан. Її сусіда, фермера Нгуєн Тхань Чана, 2004 року засудили до довічного ув'язнення; він стверджував, що зізнання вибили побиттям і погрозами. Після десятирічної кампанії його дружини справжній злочинець Лі Нгуєн Чунг зізнався. Чана звільнили в листопаді 2013 року, виправдали і виплатили компенсацію."
+        }
+      },
+      "source": [
+        "University of Melbourne Law",
+        "https://law.unimelb.edu.au/__data/assets/pdf_file/0011/3794114/Dang-Viet-Dat.pdf"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "University of Melbourne Law",
+        "url": "https://law.unimelb.edu.au/__data/assets/pdf_file/0011/3794114/Dang-Viet-Dat.pdf"
+      },
+      {
+        "label": "Forum-Asia",
+        "url": "https://hrasean.forum-asia.org/news/vietnam-supreme-court-to-compensate-330000-for-wrongfully-imprisoned-man/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Dong Tam (orientacyjnie)",
+        "en": "Dong Tam (approximate)"
+      },
+      "center": [
+        20.85,
+        105.72
+      ]
+    },
+    "case": {
+      "id": "vn-dong-tam-2020",
+      "place": "vn-dong-tam-2020-city",
+      "category": "violence",
+      "status": "resolved",
+      "years": [
+        2020
+      ],
+      "text": {
+        "pl": {
+          "title": "Najazd na Dong Tam i spór o ziemię",
+          "summary": "9 stycznia 2020 r. około trzech tysięcy funkcjonariuszy weszło do gminy Dong Tam pod Hanoi w trakcie długiego sporu o ziemię przeznaczoną pod lotnisko wojskowe Mieu Mon. Zginął starszy wsi Le Dinh Kinh oraz trzech policjantów; okoliczności śmierci Kinh są sporne. We wrześniu 2020 r. jego synów Le Dinh Conga i Le Dinh Chuka skazano na karę śmierci, a 27 innych mieszkańców na kary więzienia lub w zawieszeniu."
+        },
+        "en": {
+          "title": "The Dong Tam raid and land dispute",
+          "summary": "On 9 January 2020 around three thousand security officers entered Dong Tam commune near Hanoi during a long-running dispute over land reserved for the Mieu Mon military airport. Village elder Le Dinh Kinh and three police officers died; the circumstances of Kinh's death are contested. In September 2020 his sons Le Dinh Cong and Le Dinh Chuc were sentenced to death, and 27 other villagers received prison or suspended terms."
+        },
+        "de": {
+          "title": "Die Razzia in Dong Tam und der Landstreit",
+          "summary": "Am 9. Januar 2020 drangen rund dreitausend Sicherheitskräfte in die Gemeinde Dong Tam bei Hanoi ein, während eines langen Streits um Land für den Militärflughafen Mieu Mon. Dorfältester Le Dinh Kinh und drei Polizisten starben; die Umstände von Kinhs Tod sind umstritten. Im September 2020 wurden seine Söhne Le Dinh Cong und Le Dinh Chuc zum Tode verurteilt, 27 weitere Dorfbewohner erhielten Haft- oder Bewährungsstrafen."
+        },
+        "es": {
+          "title": "La redada de Dong Tam y la disputa por la tierra",
+          "summary": "El 9 de enero de 2020 unos tres mil agentes entraron en la comuna de Dong Tam, cerca de Hanói, durante una larga disputa por tierras reservadas para el aeropuerto militar de Mieu Mon. Murieron el anciano Le Dinh Kinh y tres policías; las circunstancias de la muerte de Kinh son disputadas. En septiembre de 2020 sus hijos Le Dinh Cong y Le Dinh Chuc fueron condenados a muerte y otros 27 aldeanos a prisión o penas suspendidas."
+        },
+        "it": {
+          "title": "Il raid di Dong Tam e la disputa sulla terra",
+          "summary": "Il 9 gennaio 2020 circa tremila agenti entrarono nel comune di Dong Tam, vicino ad Hanoi, durante una lunga disputa su terreni destinati all'aeroporto militare di Mieu Mon. Morirono l'anziano Le Dinh Kinh e tre poliziotti; le circostanze della morte di Kinh sono controverse. Nel settembre 2020 i figli Le Dinh Cong e Le Dinh Chuc furono condannati a morte e altri 27 abitanti a pene detentive o sospese."
+        },
+        "ja": {
+          "title": "ドンタム村襲撃と土地紛争",
+          "summary": "2020年1月9日、ミエウモン軍用空港用地をめぐる長年の紛争の中、約3000人の治安部隊がハノイ近郊のドンタム村に入った。村の長老レ・ディン・キンと警察官3人が死亡したが、キンの死の状況には争いがある。2020年9月、息子のレ・ディン・コンとレ・ディン・チュックに死刑、他の村民27人に禁錮刑や執行猶予が言い渡された。"
+        },
+        "ru": {
+          "title": "Рейд в Донгтаме и земельный спор",
+          "summary": "9 января 2020 года около трёх тысяч силовиков вошли в общину Донгтам под Ханоем во время долгого спора о земле под военный аэродром Миеумон. Погибли старейшина Ле Динь Кинь и трое полицейских; обстоятельства смерти Киня спорны. В сентябре 2020 года его сыновей Ле Динь Конга и Ле Динь Чука приговорили к смерти, а ещё 27 жителей — к тюремным или условным срокам."
+        },
+        "uk": {
+          "title": "Рейд у Донгтамі та земельна суперечка",
+          "summary": "9 січня 2020 року близько трьох тисяч силовиків увійшли до громади Донгтам під Ханоєм під час довгої суперечки про землю під військовий аеродром Міеумон. Загинули старійшина Ле Дінь Кінь і троє поліцейських; обставини смерті Кіня спірні. У вересні 2020 року його синів Ле Дінь Конга і Ле Дінь Чука засудили до смерті, а ще 27 мешканців — до тюремних або умовних строків."
+        }
+      },
+      "source": [
+        "Radio Free Asia",
+        "https://www.radiofree.org/2020/09/14/two-get-death-as-dong-tam-violent-land-dispute-trial-ends-in-vietnam/?printer_app=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Radio Free Asia",
+        "url": "https://www.radiofree.org/2020/09/14/two-get-death-as-dong-tam-violent-land-dispute-trial-ends-in-vietnam/?printer_app=1"
+      },
+      {
+        "label": "Safeguard Defenders",
+        "url": "https://www.safeguarddefenders.com/en/blog/new-report-vietnams-deadly-dong-tam-incident"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Luc Nam (orientacyjnie)",
+        "en": "Luc Nam (approximate)"
+      },
+      "center": [
+        21.3,
+        106.4
+      ]
+    },
+    "case": {
+      "id": "vn-le-van-luyen-2011",
+      "place": "vn-le-van-luyen-2011-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwa w sklepie jubilerskim Ngoc Bich",
+          "summary": "24 sierpnia 2011 r. siedemnastolatek Le Van Luyen włamał się do sklepu jubilerskiego Ngoc Bich w gminie Phuong Son w dystrykcie Luc Nam w prowincji Bac Giang. Zabił właściciela Trinh Van Ngoca, jego żonę Dinh Thi Chin i ich osiemnastomiesięczną córkę; ośmioletnia córka przeżyła z ciężkimi obrażeniami. Zabrał złoto warte około 1,2 mld dongów. W styczniu 2012 r. skazano go na łączne 18 lat więzienia, maksymalną karę dla niepełnoletniego."
+        },
+        "en": {
+          "title": "The Ngoc Bich jewellery shop murders",
+          "summary": "On 24 August 2011 seventeen-year-old Le Van Luyen broke into the Ngoc Bich jewellery shop in Phuong Son commune, Luc Nam district, Bac Giang province. He killed owner Trinh Van Ngoc, his wife Dinh Thi Chin and their eighteen-month-old daughter; their eight-year-old daughter survived with serious injuries. He took gold worth about VND1.2 billion. In January 2012 he received a combined 18 years, the maximum for a minor."
+        },
+        "de": {
+          "title": "Die Morde im Juweliergeschäft Ngoc Bich",
+          "summary": "Am 24. August 2011 brach der siebzehnjährige Le Van Luyen in das Juweliergeschäft Ngoc Bich in der Gemeinde Phuong Son, Distrikt Luc Nam, Provinz Bac Giang, ein. Er tötete Inhaber Trinh Van Ngoc, dessen Frau Dinh Thi Chin und ihre achtzehn Monate alte Tochter; die achtjährige Tochter überlebte schwer verletzt. Er nahm Gold im Wert von etwa 1,2 Milliarden Dong. Im Januar 2012 erhielt er insgesamt 18 Jahre, das Maximum für Minderjährige."
+        },
+        "es": {
+          "title": "Los asesinatos de la joyería Ngoc Bich",
+          "summary": "El 24 de agosto de 2011 Le Van Luyen, de diecisiete años, entró en la joyería Ngoc Bich de la comuna de Phuong Son, distrito de Luc Nam, provincia de Bac Giang. Mató al propietario Trinh Van Ngoc, a su esposa Dinh Thi Chin y a su hija de dieciocho meses; la hija de ocho años sobrevivió con heridas graves. Se llevó oro por unos 1.200 millones de dong. En enero de 2012 recibió 18 años en total, el máximo para un menor."
+        },
+        "it": {
+          "title": "Gli omicidi nella gioielleria Ngoc Bich",
+          "summary": "Il 24 agosto 2011 Le Van Luyen, diciassette anni, entrò nella gioielleria Ngoc Bich nel comune di Phuong Son, distretto di Luc Nam, provincia di Bac Giang. Uccise il proprietario Trinh Van Ngoc, la moglie Dinh Thi Chin e la figlia di diciotto mesi; la figlia di otto anni sopravvisse con gravi ferite. Prese oro per circa 1,2 miliardi di dong. Nel gennaio 2012 ricevette in totale 18 anni, il massimo per un minorenne."
+        },
+        "ja": {
+          "title": "ゴックビック宝石店殺人事件",
+          "summary": "2011年8月24日、17歳のレ・バン・ルエンがバクザン省ルクナム地区フオンソン村の宝石店ゴックビックに侵入した。店主チン・バン・ゴックと妻ディン・ティ・チン、生後18か月の娘を殺害し、8歳の娘は重傷を負いながら生き延びた。約12億ドン相当の金を持ち去った。2012年1月、未成年者への最高刑である合計懲役18年が言い渡された。"
+        },
+        "ru": {
+          "title": "Убийства в ювелирном магазине Нгокбик",
+          "summary": "24 августа 2011 года семнадцатилетний Ле Ван Луен проник в ювелирный магазин Нгокбик в общине Фыонгшон уезда Лукнам, провинция Бакзянг. Он убил владельца Чинь Ван Нгока, его жену Динь Тхи Чинь и их восемнадцатимесячную дочь; восьмилетняя дочь выжила с тяжёлыми ранениями. Он забрал золото примерно на 1,2 млрд донгов. В январе 2012 года он получил в совокупности 18 лет — максимум для несовершеннолетнего."
+        },
+        "uk": {
+          "title": "Вбивства в ювелірному магазині Нгокбік",
+          "summary": "24 серпня 2011 року сімнадцятирічний Ле Ван Луєн проник до ювелірного магазину Нгокбік у громаді Фионгшон округу Лукнам, провінція Бакзянг. Він убив власника Чінь Ван Нгока, його дружину Дінь Тхі Чінь та їхню вісімнадцятимісячну доньку; восьмирічна донька вижила з тяжкими пораненнями. Він забрав золото приблизно на 1,2 млрд донгів. У січні 2012 року він отримав загалом 18 років — максимум для неповнолітнього."
+        }
+      },
+      "source": [
+        "University of Melbourne Law",
+        "https://law.unimelb.edu.au/__data/assets/pdf_file/0008/3607190/Vu-Thi-Thu-Quyen_Vu-Cong-Giao.pdf"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "University of Melbourne Law",
+        "url": "https://law.unimelb.edu.au/__data/assets/pdf_file/0008/3607190/Vu-Thi-Thu-Quyen_Vu-Cong-Giao.pdf"
+      },
+      {
+        "label": "Thanh Nien News",
+        "url": "https://www.mail-archive.com/deathpenalty@lists.washlaw.edu/msg09719.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Hanoi (orientacyjnie)",
+        "en": "Hanoi (approximate)"
+      },
+      "center": [
+        21.03,
+        105.85
+      ]
+    },
+    "case": {
+      "id": "vn-cat-tuong-2013",
+      "place": "vn-cat-tuong-2013-city",
+      "category": "violence",
+      "status": "resolved",
+      "years": [
+        2013
+      ],
+      "text": {
+        "pl": {
+          "title": "Śmierć pacjentki salonu Cat Tuong",
+          "summary": "19 października 2013 r. Le Thi Thanh Huyen zmarła po zabiegu kosmetycznym w salonie Cat Tuong w Hanoi, którego właściciel Nguyen Manh Tuong nie miał pozwolenia na operacje plastyczne. Wraz z ochroniarzem Dao Quang Khanhem wywiózł ciało i wrzucił je do Rzeki Czerwonej; szczątki odnaleziono w lipcu 2014 r. i zidentyfikowano badaniem DNA. W grudniu 2014 r. Tuonga skazano na 19 lat więzienia, a Khanha na 33 miesiące."
+        },
+        "en": {
+          "title": "The death of a Cat Tuong salon patient",
+          "summary": "On 19 October 2013 Le Thi Thanh Huyen died after cosmetic surgery at the Cat Tuong salon in Hanoi, whose owner Nguyen Manh Tuong had no permit for cosmetic operations. With security guard Dao Quang Khanh he carried her body away and threw it into the Red River; her remains were found in July 2014 and identified by DNA. In December 2014 Tuong was sentenced to 19 years and Khanh to 33 months."
+        },
+        "de": {
+          "title": "Der Tod einer Patientin des Salons Cat Tuong",
+          "summary": "Am 19. Oktober 2013 starb Le Thi Thanh Huyen nach einer kosmetischen Operation im Salon Cat Tuong in Hanoi, dessen Inhaber Nguyen Manh Tuong keine Genehmigung für Schönheitsoperationen hatte. Mit Wachmann Dao Quang Khanh brachte er ihre Leiche fort und warf sie in den Roten Fluss; die Überreste wurden im Juli 2014 gefunden und per DNA identifiziert. Im Dezember 2014 erhielt Tuong 19 Jahre Haft, Khanh 33 Monate."
+        },
+        "es": {
+          "title": "La muerte de una paciente del salón Cat Tuong",
+          "summary": "El 19 de octubre de 2013 Le Thi Thanh Huyen murió tras una operación estética en el salón Cat Tuong de Hanói, cuyo propietario Nguyen Manh Tuong no tenía permiso para cirugía cosmética. Con el guardia Dao Quang Khanh se llevó el cuerpo y lo arrojó al río Rojo; los restos aparecieron en julio de 2014 y fueron identificados por ADN. En diciembre de 2014 Tuong fue condenado a 19 años y Khanh a 33 meses."
+        },
+        "it": {
+          "title": "La morte di una paziente del salone Cat Tuong",
+          "summary": "Il 19 ottobre 2013 Le Thi Thanh Huyen morì dopo un intervento estetico nel salone Cat Tuong di Hanoi, il cui proprietario Nguyen Manh Tuong non aveva il permesso per la chirurgia cosmetica. Con la guardia Dao Quang Khanh portò via il corpo e lo gettò nel Fiume Rosso; i resti furono trovati nel luglio 2014 e identificati con il DNA. Nel dicembre 2014 Tuong fu condannato a 19 anni e Khanh a 33 mesi."
+        },
+        "ja": {
+          "title": "カットゥオン美容院の患者死亡事件",
+          "summary": "2013年10月19日、ハノイの美容院カットゥオンで美容手術を受けたレ・ティ・タイン・フエンが死亡した。経営者グエン・マイン・トゥオンには美容手術の許可がなかった。警備員ダオ・クアン・カインとともに遺体を運び出し紅河に投げ捨てた。遺体は2014年7月に発見されDNAで確認された。2014年12月、トゥオンに懲役19年、カインに33か月が言い渡された。"
+        },
+        "ru": {
+          "title": "Смерть пациентки салона Каттыонг",
+          "summary": "19 октября 2013 года Ле Тхи Тхань Хуен умерла после косметической операции в салоне Каттыонг в Ханое, владелец которого Нгуен Мань Тыонг не имел разрешения на пластические операции. С охранником Дао Куанг Кханем он вывез тело и бросил его в Красную реку; останки нашли в июле 2014 года и опознали по ДНК. В декабре 2014 года Тыонга приговорили к 19 годам, а Кханя — к 33 месяцам."
+        },
+        "uk": {
+          "title": "Смерть пацієнтки салону Каттионг",
+          "summary": "19 жовтня 2013 року Ле Тхі Тхань Хуєн померла після косметичної операції в салоні Каттионг у Ханої, власник якого Нгуєн Мань Тионг не мав дозволу на пластичні операції. З охоронцем Дао Куанг Кханем він вивіз тіло і кинув його в Червону річку; рештки знайшли в липні 2014 року й упізнали за ДНК. У грудні 2014 року Тионга засудили до 19 років, а Ханя — до 33 місяців."
+        }
+      },
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/vietnam-jails-plastic-surgeon-for-19-years-for-dumping-patients-body-into-river-31916.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Investment Review",
+        "url": "https://vir.com.vn/vietnam-jails-plastic-surgeon-for-19-years-for-dumping-patients-body-into-river-31916.html"
+      },
+      {
+        "label": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2014-12-vietnamese-surgeon-dumping-patient-body.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Chon Thanh (orientacyjnie)",
+        "en": "Chon Thanh (approximate)"
+      },
+      "center": [
+        11.42,
+        106.63
+      ]
+    },
+    "case": {
+      "id": "vn-nguyen-hai-duong-2015",
+      "place": "vn-nguyen-hai-duong-2015-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Masakra rodziny w Binh Phuoc",
+          "summary": "W nocy z 6 na 7 lipca 2015 r. Nguyen Hai Duong, przy pomocy Vu Van Tiena, zabił w domu przedsiębiorcy Le Van My w dystrykcie Chon Thanh w prowincji Binh Phuoc sześć osób, w tym byłą partnerkę Le Thi Anh Linh i dwoje nastolatków. Motywem była zemsta po sprzeciwie rodziny wobec związku. W grudniu 2015 r. Duonga i Tiena skazano na karę śmierci, a Tran Dinh Thoai otrzymał 16 lat więzienia."
+        },
+        "en": {
+          "title": "The Binh Phuoc family massacre",
+          "summary": "On the night of 6–7 July 2015 Nguyen Hai Duong, helped by Vu Van Tien, killed six people at businessman Le Van My's home in Chon Thanh district, Binh Phuoc province, including his former partner Le Thi Anh Linh and two teenagers. The motive was revenge after the family opposed the relationship. In December 2015 Duong and Tien were sentenced to death and Tran Dinh Thoai received 16 years."
+        },
+        "de": {
+          "title": "Das Familienmassaker von Binh Phuoc",
+          "summary": "In der Nacht vom 6. auf den 7. Juli 2015 tötete Nguyen Hai Duong mit Hilfe von Vu Van Tien im Haus des Unternehmers Le Van My im Distrikt Chon Thanh, Provinz Binh Phuoc, sechs Menschen, darunter seine frühere Partnerin Le Thi Anh Linh und zwei Jugendliche. Motiv war Rache, nachdem die Familie die Beziehung abgelehnt hatte. Im Dezember 2015 wurden Duong und Tien zum Tode verurteilt, Tran Dinh Thoai erhielt 16 Jahre Haft."
+        },
+        "es": {
+          "title": "La masacre familiar de Binh Phuoc",
+          "summary": "La noche del 6 al 7 de julio de 2015 Nguyen Hai Duong, ayudado por Vu Van Tien, mató a seis personas en la casa del empresario Le Van My en el distrito de Chon Thanh, provincia de Binh Phuoc, entre ellas su expareja Le Thi Anh Linh y dos adolescentes. El motivo fue la venganza tras la oposición familiar a la relación. En diciembre de 2015 Duong y Tien fueron condenados a muerte y Tran Dinh Thoai a 16 años."
+        },
+        "it": {
+          "title": "La strage familiare di Binh Phuoc",
+          "summary": "Nella notte tra il 6 e il 7 luglio 2015 Nguyen Hai Duong, aiutato da Vu Van Tien, uccise sei persone nella casa dell'imprenditore Le Van My nel distretto di Chon Thanh, provincia di Binh Phuoc, tra cui l'ex compagna Le Thi Anh Linh e due adolescenti. Il movente fu la vendetta dopo l'opposizione della famiglia alla relazione. Nel dicembre 2015 Duong e Tien furono condannati a morte e Tran Dinh Thoai a 16 anni."
+        },
+        "ja": {
+          "title": "ビンフオック一家殺害事件",
+          "summary": "2015年7月6日から7日の夜、グエン・ハイ・ズオンはブー・バン・ティエンの助けを得て、ビンフオック省チョンタイン地区の実業家レ・バン・ミーの自宅で、元交際相手レ・ティ・アイン・リンと十代の2人を含む6人を殺害した。動機は交際に反対した家族への復讐だった。2015年12月、ズオンとティエンに死刑、チャン・ディン・トアイに懲役16年が言い渡された。"
+        },
+        "ru": {
+          "title": "Резня семьи в Биньфыоке",
+          "summary": "Ночью с 6 на 7 июля 2015 года Нгуен Хай Зыонг при помощи Ву Ван Тиена убил в доме предпринимателя Ле Ван Ми в уезде Тёнтхань, провинция Биньфыок, шесть человек, включая бывшую партнёршу Ле Тхи Ань Линь и двух подростков. Мотивом была месть после того, как семья воспротивилась отношениям. В декабре 2015 года Зыонга и Тиена приговорили к смерти, а Чан Динь Тхоай получил 16 лет."
+        },
+        "uk": {
+          "title": "Різанина родини в Біньфиоку",
+          "summary": "Уночі з 6 на 7 липня 2015 року Нгуєн Хай Зионг за допомоги Ву Ван Тієна вбив у домі підприємця Ле Ван Мі в окрузі Тьонтхань, провінція Біньфиок, шістьох людей, зокрема колишню партнерку Ле Тхі Ань Лінь і двох підлітків. Мотивом була помста після спротиву родини стосункам. У грудні 2015 року Зионга і Тієна засудили до смерті, а Чан Дінь Тхоай отримав 16 років."
+        }
+      },
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/two-sentenced-to-death-over-family-killing-of-six-in-southern-vietnam-39130.html&fs=1&tf=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Investment Review",
+        "url": "https://vir.com.vn/two-sentenced-to-death-over-family-killing-of-six-in-southern-vietnam-39130.html&fs=1&tf=1"
+      },
+      {
+        "label": "Thanh Nien News",
+        "url": "https://www.mail-archive.com/deathpenalty@lists.washlaw.edu/msg15537.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Dien Bien Phu (orientacyjnie)",
+        "en": "Dien Bien Phu (approximate)"
+      },
+      "center": [
+        21.39,
+        103.02
+      ]
+    },
+    "case": {
+      "id": "vn-cao-thi-my-duyen-2019",
+      "place": "vn-cao-thi-my-duyen-2019-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo studentki Cao Thi My Duyen",
+          "summary": "4 lutego 2019 r. dwudziestodwuletnia studentka Cao Thi My Duyen, pomagająca matce na targu w Dien Bien Phu, została zwabiona pod pretekstem dostawy kurczaków, porwana i przetrzymywana. Przez trzy dni była gwałcona, a 7 lutego zabita. Według aktu oskarżenia porwanie zorganizowano, by szantażować jej matkę. 29 grudnia 2019 r. sąd w Dien Bien skazał sześciu mężczyzn na karę śmierci, a dwóch kolejnych na 10 i 9 lat więzienia."
+        },
+        "en": {
+          "title": "The murder of student Cao Thi My Duyen",
+          "summary": "On 4 February 2019 Cao Thi My Duyen, a 22-year-old student helping her mother at a market in Dien Bien Phu, was lured away on a chicken-delivery pretext, kidnapped and held captive. She was raped over three days and killed on 7 February. Prosecutors said the kidnapping was organised to blackmail her mother. On 29 December 2019 a Dien Bien court sentenced six men to death and two more to 10 and 9 years."
+        },
+        "de": {
+          "title": "Die Ermordung der Studentin Cao Thi My Duyen",
+          "summary": "Am 4. Februar 2019 wurde die 22-jährige Studentin Cao Thi My Duyen, die ihrer Mutter auf einem Markt in Dien Bien Phu half, unter dem Vorwand einer Hühnerlieferung weggelockt, entführt und festgehalten. Sie wurde drei Tage lang vergewaltigt und am 7. Februar getötet. Laut Anklage sollte die Entführung der Erpressung ihrer Mutter dienen. Am 29. Dezember 2019 verurteilte ein Gericht in Dien Bien sechs Männer zum Tode und zwei weitere zu 10 und 9 Jahren Haft."
+        },
+        "es": {
+          "title": "El asesinato de la estudiante Cao Thi My Duyen",
+          "summary": "El 4 de febrero de 2019 Cao Thi My Duyen, estudiante de 22 años que ayudaba a su madre en un mercado de Dien Bien Phu, fue atraída con el pretexto de entregar pollos, secuestrada y retenida. Fue violada durante tres días y asesinada el 7 de febrero. Según la acusación, el secuestro se organizó para chantajear a su madre. El 29 de diciembre de 2019 un tribunal de Dien Bien condenó a seis hombres a muerte y a otros dos a 10 y 9 años."
+        },
+        "it": {
+          "title": "L'omicidio della studentessa Cao Thi My Duyen",
+          "summary": "Il 4 febbraio 2019 Cao Thi My Duyen, studentessa di 22 anni che aiutava la madre in un mercato di Dien Bien Phu, fu attirata con il pretesto di consegnare polli, rapita e tenuta prigioniera. Fu violentata per tre giorni e uccisa il 7 febbraio. Secondo l'accusa il rapimento serviva a ricattare la madre. Il 29 dicembre 2019 un tribunale di Dien Bien condannò sei uomini a morte e altri due a 10 e 9 anni."
+        },
+        "ja": {
+          "title": "学生カオ・ティ・ミー・ズエン殺害事件",
+          "summary": "2019年2月4日、ディエンビエンフーの市場で母親を手伝っていた22歳の学生カオ・ティ・ミー・ズエンは、鶏の配達を口実に誘い出され、誘拐されて監禁された。3日間にわたり暴行を受け、2月7日に殺害された。起訴状によると誘拐は母親を脅迫するためだった。2019年12月29日、ディエンビエンの裁判所は男6人に死刑、2人に懲役10年と9年を言い渡した。"
+        },
+        "ru": {
+          "title": "Убийство студентки Као Тхи Ми Зуен",
+          "summary": "4 февраля 2019 года 22-летнюю студентку Као Тхи Ми Зуен, помогавшую матери на рынке в Дьенбьенфу, выманили под предлогом доставки кур, похитили и удерживали. Её три дня насиловали и убили 7 февраля. По версии обвинения, похищение организовали для шантажа матери. 29 декабря 2019 года суд в Дьенбьене приговорил шестерых мужчин к смерти, а ещё двоих — к 10 и 9 годам."
+        },
+        "uk": {
+          "title": "Вбивство студентки Као Тхі Мі Зуєн",
+          "summary": "4 лютого 2019 року 22-річну студентку Као Тхі Мі Зуєн, яка допомагала матері на ринку в Дьєнб'єнфу, виманили під приводом доставки курей, викрали й утримували. Її три дні ґвалтували і вбили 7 лютого. За версією обвинувачення, викрадення організували для шантажу матері. 29 грудня 2019 року суд у Дьєнб'єні засудив шістьох чоловіків до смерті, а ще двох — до 10 і 9 років."
+        }
+      },
+      "source": [
+        "Vietnam Insider",
+        "https://vietnaminsiders.com/six-sentenced-to-death-for-murder-of-young-woman/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Insider",
+        "url": "https://vietnaminsiders.com/six-sentenced-to-death-for-murder-of-young-woman/"
+      },
+      {
+        "label": "Vietnam Star",
+        "url": "https://vietnamstar.net/five-men-rape-kill-college-student-after-taking-her-hostage-in-vietnam-police/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Cu Kuin (orientacyjnie)",
+        "en": "Cu Kuin (approximate)"
+      },
+      "center": [
+        12.58,
+        108.12
+      ]
+    },
+    "case": {
+      "id": "vn-dak-lak-2023",
+      "place": "vn-dak-lak-2023-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Ataki na urzędy w Dak Lak",
+          "summary": "Rankiem 11 czerwca 2023 r. uzbrojone grupy zaatakowały siedziby władz gmin Ea Tieu i Ea Ktur w dystrykcie Cu Kuin w prowincji Dak Lak, w tym posterunki policji. Zginęło dziewięć osób: czterech policjantów, dwóch urzędników i troje cywilów, a dwie odniosły rany. W styczniu 2024 r. sąd skazał 100 oskarżonych; dziesięciu otrzymało dożywocie za terroryzm, a pozostali kary od dziewięciu miesięcy do 20 lat więzienia."
+        },
+        "en": {
+          "title": "The Dak Lak attacks on commune offices",
+          "summary": "Early on 11 June 2023 armed groups attacked the People's Committee headquarters of Ea Tieu and Ea Ktur communes in Cu Kuin district, Dak Lak province, including commune police offices. Nine people were killed — four police officers, two officials and three civilians — and two were injured. In January 2024 a court sentenced 100 defendants; ten received life imprisonment for terrorism and the rest terms from nine months to 20 years."
+        },
+        "de": {
+          "title": "Die Angriffe auf Gemeindeämter in Dak Lak",
+          "summary": "Am frühen 11. Juni 2023 griffen bewaffnete Gruppen die Sitze der Volkskomitees der Gemeinden Ea Tieu und Ea Ktur im Distrikt Cu Kuin, Provinz Dak Lak, an, darunter Polizeiposten. Neun Menschen starben — vier Polizisten, zwei Beamte und drei Zivilisten — zwei wurden verletzt. Im Januar 2024 verurteilte ein Gericht 100 Angeklagte; zehn erhielten lebenslange Haft wegen Terrorismus, die übrigen neun Monate bis 20 Jahre."
+        },
+        "es": {
+          "title": "Los ataques a oficinas comunales de Dak Lak",
+          "summary": "La madrugada del 11 de junio de 2023 grupos armados atacaron las sedes de los comités populares de las comunas de Ea Tieu y Ea Ktur, distrito de Cu Kuin, provincia de Dak Lak, incluidas oficinas policiales. Murieron nueve personas —cuatro policías, dos funcionarios y tres civiles— y dos resultaron heridas. En enero de 2024 un tribunal condenó a 100 acusados; diez recibieron cadena perpetua por terrorismo y el resto penas de nueve meses a 20 años."
+        },
+        "it": {
+          "title": "Gli attacchi agli uffici comunali di Dak Lak",
+          "summary": "All'alba dell'11 giugno 2023 gruppi armati attaccarono le sedi dei comitati popolari dei comuni di Ea Tieu ed Ea Ktur, distretto di Cu Kuin, provincia di Dak Lak, compresi uffici di polizia. Morirono nove persone — quattro poliziotti, due funzionari e tre civili — e due rimasero ferite. Nel gennaio 2024 un tribunale condannò 100 imputati; dieci ricevettero l'ergastolo per terrorismo e gli altri pene da nove mesi a 20 anni."
+        },
+        "ja": {
+          "title": "ダクラク省の村役場襲撃事件",
+          "summary": "2023年6月11日早朝、武装集団がダクラク省クークイン地区のエатиエウ村とエアクートゥル村の人民委員会庁舎を襲撃し、村の警察署も攻撃された。警察官4人、職員2人、民間人3人の計9人が死亡し、2人が負傷した。2024年1月、裁判所は被告100人に判決を言い渡し、10人がテロ罪で終身刑、その他は9か月から20年の刑を受けた。"
+        },
+        "ru": {
+          "title": "Нападения на общинные управы в Даклаке",
+          "summary": "Ранним утром 11 июня 2023 года вооружённые группы атаковали здания народных комитетов общин Эатьеу и Эактыр в уезде Кукуин, провинция Даклак, включая полицейские участки. Погибли девять человек — четверо полицейских, двое чиновников и трое гражданских, — двое ранены. В январе 2024 года суд осудил 100 обвиняемых; десять получили пожизненное заключение за терроризм, остальные — от девяти месяцев до 20 лет."
+        },
+        "uk": {
+          "title": "Напади на громадські управи в Даклаку",
+          "summary": "Рано-вранці 11 червня 2023 року озброєні групи атакували будівлі народних комітетів громад Еатьєу й Еактир в окрузі Кукуїн, провінція Даклак, зокрема поліцейські дільниці. Загинули дев'ятеро людей — четверо поліцейських, двоє посадовців і троє цивільних, — двоє поранені. У січні 2024 року суд засудив 100 обвинувачених; десятеро дістали довічне ув'язнення за тероризм, решта — від дев'яти місяців до 20 років."
+        }
+      },
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/ten-sentenced-to-life-imprisonment-in-trial-of-dak-lak-terrorist-attack-108501.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Investment Review",
+        "url": "https://vir.com.vn/ten-sentenced-to-life-imprisonment-in-trial-of-dak-lak-terrorist-attack-108501.html"
+      },
+      {
+        "label": "Radio Free Asia",
+        "url": "https://www.radiofree.org/2024/01/22/10-defendants-given-life-sentences-for-dak-lak-attacks/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Yen Bai (orientacyjnie)",
+        "en": "Yen Bai (approximate)"
+      },
+      "center": [
+        21.72,
+        104.87
+      ]
+    },
+    "case": {
+      "id": "vn-yen-bai-2016",
+      "place": "vn-yen-bai-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Strzelanina w urzędzie prowincji Yen Bai",
+          "summary": "Rankiem 18 sierpnia 2016 r. Do Cuong Minh, dyrektor prowincjonalnej straży leśnej, wszedł do biur władz prowincji Yen Bai i zastrzelił sekretarza partii Pham Duy Cuonga oraz przewodniczącego rady ludowej Ngo Ngoc Tuana, po czym postrzelił samego siebie i zmarł w szpitalu. Policja wszczęła sprawę o zabójstwo, lecz sprawca nie żył, więc procesu nie było. Motywu oficjalnie nie ogłoszono."
+        },
+        "en": {
+          "title": "The Yen Bai provincial office shooting",
+          "summary": "On the morning of 18 August 2016 Do Cuong Minh, director of the provincial forest protection department, entered the Yen Bai provincial offices and shot Party secretary Pham Duy Cuong and People's Council chairman Ngo Ngoc Tuan, then shot himself and died in hospital. Police opened a murder case, but the shooter was dead, so there was no trial. No motive was officially announced."
+        },
+        "de": {
+          "title": "Die Schießerei im Provinzamt von Yen Bai",
+          "summary": "Am Morgen des 18. August 2016 betrat Do Cuong Minh, Direktor der Provinzforstbehörde, die Ämter der Provinz Yen Bai und erschoss Parteisekretär Pham Duy Cuong sowie den Vorsitzenden des Volksrates Ngo Ngoc Tuan; dann schoss er auf sich selbst und starb im Krankenhaus. Die Polizei eröffnete ein Mordverfahren, doch der Täter war tot, sodass es keinen Prozess gab. Ein Motiv wurde offiziell nicht genannt."
+        },
+        "es": {
+          "title": "El tiroteo en las oficinas provinciales de Yen Bai",
+          "summary": "La mañana del 18 de agosto de 2016 Do Cuong Minh, director del departamento provincial de protección forestal, entró en las oficinas de la provincia de Yen Bai y disparó al secretario del Partido Pham Duy Cuong y al presidente del Consejo Popular Ngo Ngoc Tuan; luego se disparó y murió en el hospital. La policía abrió una causa por asesinato, pero el autor había muerto y no hubo juicio. No se anunció oficialmente un motivo."
+        },
+        "it": {
+          "title": "La sparatoria negli uffici provinciali di Yen Bai",
+          "summary": "La mattina del 18 agosto 2016 Do Cuong Minh, direttore del dipartimento provinciale di protezione forestale, entrò negli uffici della provincia di Yen Bai e sparò al segretario del Partito Pham Duy Cuong e al presidente del Consiglio popolare Ngo Ngoc Tuan; poi si sparò e morì in ospedale. La polizia aprì un caso di omicidio, ma l'autore era morto e non ci fu processo. Nessun movente fu annunciato ufficialmente."
+        },
+        "ja": {
+          "title": "イエンバイ省庁舎銃撃事件",
+          "summary": "2016年8月18日朝、省森林保護局長のドー・クオン・ミンがイエンバイ省の庁舎に入り、党書記ファム・ズイ・クオンと人民評議会議長ゴー・ゴック・トゥアンを射殺し、自らも撃って病院で死亡した。警察は殺人事件として捜査を開始したが、犯人が死亡していたため裁判はなかった。動機は公式に発表されていない。"
+        },
+        "ru": {
+          "title": "Стрельба в провинциальном управлении Йенбая",
+          "summary": "Утром 18 августа 2016 года До Кыонг Минь, директор провинциального управления лесной охраны, вошёл в здания властей провинции Йенбай и застрелил секретаря партии Фам Зуй Кыонга и председателя народного совета Нго Нгок Туана, затем выстрелил в себя и умер в больнице. Полиция возбудила дело об убийстве, но стрелок был мёртв, поэтому суда не было. Мотив официально не объявляли."
+        },
+        "uk": {
+          "title": "Стрілянина в провінційному управлінні Єнбая",
+          "summary": "Вранці 18 серпня 2016 року До Кионг Мінь, директор провінційного управління лісової охорони, увійшов до будівель влади провінції Єнбай і застрелив секретаря партії Фам Зуй Кионга та голову народної ради Нго Нгок Туана, потім вистрілив у себе й помер у лікарні. Поліція порушила справу про вбивство, але стрілець був мертвий, тож суду не було. Мотив офіційно не оголошували."
+        }
+      },
+      "source": [
+        "Saigoneer",
+        "https://saigoneer.com/vietnam-news/7782-yen-bai-official-shoots"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Saigoneer",
+        "url": "https://saigoneer.com/vietnam-news/7782-yen-bai-official-shoots"
+      },
+      {
+        "label": "Xinhua",
+        "url": "http://en.chinagate.cn/2016-08/18/content_39118962.htm"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Hanoi (orientacyjnie)",
+        "en": "Hanoi (approximate)"
+      },
+      "center": [
+        21.03,
+        105.85
+      ]
+    },
+    "case": {
+      "id": "vn-viet-a-2021",
+      "place": "vn-viet-a-2021-city",
+      "category": "fraud",
+      "status": "resolved",
+      "years": [
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Afera testów Covid firmy Viet A",
+          "summary": "Firma Viet A, we współpracy z urzędnikami, wprowadziła testy na Covid-19 do państwowej służby zdrowia po zawyżonych cenach; skandal wybuchł w grudniu 2021 r. W styczniu 2024 r. sąd w Hanoi skazał 38 osób: założyciel Phan Quoc Viet otrzymał 29 lat więzienia za łapówki i naruszenia przetargowe, były minister zdrowia Nguyen Thanh Long 18 lat za przyjęcie łapówek, a były minister nauki Chu Ngoc Anh 3 lata za niegospodarność."
+        },
+        "en": {
+          "title": "The Viet A Covid test-kit scandal",
+          "summary": "Viet A colluded with officials to sell Covid-19 test kits to the state health system at inflated prices; the scandal broke in December 2021. In January 2024 a Hanoi court sentenced 38 people: founder Phan Quoc Viet received 29 years for bribery and bidding violations, former health minister Nguyen Thanh Long 18 years for taking bribes, and former science minister Chu Ngoc Anh 3 years for mismanagement."
+        },
+        "de": {
+          "title": "Der Viet-A-Skandal um Covid-Tests",
+          "summary": "Viet A verkaufte in Absprache mit Beamten Covid-19-Tests zu überhöhten Preisen an das staatliche Gesundheitswesen; der Skandal brach im Dezember 2021 aus. Im Januar 2024 verurteilte ein Gericht in Hanoi 38 Personen: Gründer Phan Quoc Viet erhielt 29 Jahre wegen Bestechung und Vergabeverstößen, Ex-Gesundheitsminister Nguyen Thanh Long 18 Jahre für Bestechungsannahme und Ex-Wissenschaftsminister Chu Ngoc Anh 3 Jahre wegen Missmanagement."
+        },
+        "es": {
+          "title": "El escándalo de las pruebas Covid de Viet A",
+          "summary": "Viet A, en connivencia con funcionarios, vendió pruebas de Covid-19 al sistema sanitario estatal a precios inflados; el escándalo estalló en diciembre de 2021. En enero de 2024 un tribunal de Hanói condenó a 38 personas: el fundador Phan Quoc Viet recibió 29 años por sobornos y violaciones de licitaciones, el exministro de Salud Nguyen Thanh Long 18 años por aceptar sobornos y el exministro de Ciencia Chu Ngoc Anh 3 años por mala gestión."
+        },
+        "it": {
+          "title": "Lo scandalo dei test Covid di Viet A",
+          "summary": "Viet A, in collusione con funzionari, vendette test per il Covid-19 al sistema sanitario statale a prezzi gonfiati; lo scandalo esplose nel dicembre 2021. Nel gennaio 2024 un tribunale di Hanoi condannò 38 persone: il fondatore Phan Quoc Viet ricevette 29 anni per corruzione e violazioni nelle gare, l'ex ministro della Salute Nguyen Thanh Long 18 anni per aver accettato tangenti e l'ex ministro della Scienza Chu Ngoc Anh 3 anni per cattiva gestione."
+        },
+        "ja": {
+          "title": "ベトア社のコロナ検査キット汚職事件",
+          "summary": "ベトア社は当局者と結託し、新型コロナ検査キットを割高な価格で国の医療制度に販売した。事件は2021年12月に発覚した。2024年1月、ハノイの裁判所は38人に判決を言い渡し、創業者ファン・クオック・ベトに贈賄と入札違反で懲役29年、元保健相グエン・タイン・ロンに収賄で18年、元科学技術相チュー・ゴック・アインに管理不行き届きで3年を科した。"
+        },
+        "ru": {
+          "title": "Скандал с ковид-тестами компании Вьет А",
+          "summary": "Компания Вьет А в сговоре с чиновниками продавала тесты на Covid-19 государственной системе здравоохранения по завышенным ценам; скандал разразился в декабре 2021 года. В январе 2024 года суд в Ханое осудил 38 человек: основатель Фан Куок Вьет получил 29 лет за взятки и нарушения тендеров, бывший министр здравоохранения Нгуен Тхань Лонг — 18 лет за получение взяток, бывший министр науки Чу Нгок Ань — 3 года за бесхозяйственность."
+        },
+        "uk": {
+          "title": "Скандал із ковід-тестами компанії В'єт А",
+          "summary": "Компанія В'єт А у змові з посадовцями продавала тести на Covid-19 державній системі охорони здоров'я за завищеними цінами; скандал спалахнув у грудні 2021 року. У січні 2024 року суд у Ханої засудив 38 осіб: засновник Фан Куок В'єт дістав 29 років за хабарі та порушення тендерів, колишній міністр охорони здоров'я Нгуєн Тхань Лонг — 18 років за одержання хабарів, колишній міністр науки Чу Нгок Ань — 3 роки за безгосподарність."
+        }
+      },
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/viet-a-case-procuracy-proposes-rejecting-appeals-for-former-health-minister-viet-a-ceo-111208.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Investment Review",
+        "url": "https://vir.com.vn/viet-a-case-procuracy-proposes-rejecting-appeals-for-former-health-minister-viet-a-ceo-111208.html"
+      },
+      {
+        "label": "Reuters",
+        "url": "https://www.virginradiodubai.com/trending/international-news/vietnam-jails-2-ex-ministers-over-covid-test-kits-scandal/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "VN",
+      "name": {
+        "pl": "Hanoi (orientacyjnie)",
+        "en": "Hanoi (approximate)"
+      },
+      "center": [
+        21.03,
+        105.85
+      ]
+    },
+    "case": {
+      "id": "vn-oceanbank-2014",
+      "place": "vn-oceanbank-2014-city",
+      "category": "fraud",
+      "status": "resolved",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa OceanBanku i Ha Van Thama",
+          "summary": "W latach 2010–2014 OceanBank, kierowany przez Ha Van Thama, płacił odsetki od depozytów powyżej limitów banku centralnego, powodując straty około 1,6 bln dongów; bank przejęto w 2015 r. We wrześniu 2017 r. sąd w Hanoi skazał 51 osób: Thama na dożywocie, a byłego dyrektora Nguyen Xuan Sona na karę śmierci za sprzeniewierzenie. W maju 2018 r. sąd apelacyjny utrzymał oba wyroki."
+        },
+        "en": {
+          "title": "The OceanBank case and Ha Van Tham",
+          "summary": "Between 2010 and 2014 OceanBank, chaired by Ha Van Tham, paid deposit interest above central-bank ceiling rates, causing losses of about VND1.6 trillion; the bank was taken over in 2015. In September 2017 a Hanoi court sentenced 51 people: Tham received life imprisonment and former general director Nguyen Xuan Son a death sentence for embezzlement. In May 2018 an appeals court upheld both sentences."
+        },
+        "de": {
+          "title": "Der OceanBank-Fall und Ha Van Tham",
+          "summary": "Zwischen 2010 und 2014 zahlte die von Ha Van Tham geleitete OceanBank Einlagenzinsen über den Obergrenzen der Zentralbank und verursachte Verluste von etwa 1,6 Billionen Dong; die Bank wurde 2015 übernommen. Im September 2017 verurteilte ein Gericht in Hanoi 51 Personen: Tham erhielt lebenslange Haft, der frühere Generaldirektor Nguyen Xuan Son die Todesstrafe wegen Veruntreuung. Im Mai 2018 bestätigte ein Berufungsgericht beide Urteile."
+        },
+        "es": {
+          "title": "El caso OceanBank y Ha Van Tham",
+          "summary": "Entre 2010 y 2014 OceanBank, presidido por Ha Van Tham, pagó intereses por depósitos por encima de los límites del banco central, causando pérdidas de unos 1,6 billones de dong; el banco fue intervenido en 2015. En septiembre de 2017 un tribunal de Hanói condenó a 51 personas: Tham recibió cadena perpetua y el exdirector general Nguyen Xuan Son la pena de muerte por malversación. En mayo de 2018 un tribunal de apelación confirmó ambas sentencias."
+        },
+        "it": {
+          "title": "Il caso OceanBank e Ha Van Tham",
+          "summary": "Tra il 2010 e il 2014 OceanBank, presieduta da Ha Van Tham, pagò interessi sui depositi sopra i limiti della banca centrale, causando perdite di circa 1,6 trilioni di dong; la banca fu rilevata nel 2015. Nel settembre 2017 un tribunale di Hanoi condannò 51 persone: Tham ricevette l'ergastolo e l'ex direttore generale Nguyen Xuan Son la pena di morte per appropriazione indebita. Nel maggio 2018 la corte d'appello confermò entrambe le sentenze."
+        },
+        "ja": {
+          "title": "オーシャンバンク事件とハー・バン・タム",
+          "summary": "2010年から2014年にかけて、ハー・バン・タムが率いるオーシャンバンクは中央銀行の上限を超える預金金利を支払い、約1兆6000億ドンの損失を出した。銀行は2015年に接収された。2017年9月、ハノイの裁判所は51人に判決を言い渡し、タムに終身刑、元頭取グエン・スアン・ソンに横領罪で死刑を科した。2018年5月、控訴審は両判決を維持した。"
+        },
+        "ru": {
+          "title": "Дело Оушенбанка и Ха Ван Тхама",
+          "summary": "В 2010–2014 годах Оушенбанк под руководством Ха Ван Тхама платил проценты по депозитам выше пределов центрального банка, причинив убытки около 1,6 трлн донгов; банк взяли под контроль в 2015 году. В сентябре 2017 года суд в Ханое осудил 51 человека: Тхам получил пожизненное заключение, а бывший генеральный директор Нгуен Суан Шон — смертный приговор за растрату. В мае 2018 года апелляционный суд оставил оба приговора в силе."
+        },
+        "uk": {
+          "title": "Справа Оушенбанку і Ха Ван Тхама",
+          "summary": "У 2010–2014 роках Оушенбанк під керівництвом Ха Ван Тхама сплачував відсотки за депозитами понад межі центрального банку, завдавши збитків близько 1,6 трлн донгів; банк узяли під контроль 2015 року. У вересні 2017 року суд у Ханої засудив 51 особу: Тхам дістав довічне ув'язнення, а колишній генеральний директор Нгуєн Суан Шон — смертний вирок за розтрату. У травні 2018 року апеляційний суд залишив обидва вироки в силі."
+        }
+      },
+      "source": [
+        "Vietnam Investment Review",
+        "https://vir.com.vn/oceanbank-trials-end-in-death-sentence-52622.html"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Vietnam Investment Review",
+        "url": "https://vir.com.vn/oceanbank-trials-end-in-death-sentence-52622.html"
+      },
+      {
+        "label": "Reuters",
+        "url": "https://www.domain-b.com/finance/banks-institutions/banks-general/vietnam-sentences-former-banker-petro-boss-to-death-for-graft"
+      }
+    ]
+  }
+]
