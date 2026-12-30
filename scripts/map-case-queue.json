@@ -1,1 +1,931 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Nowe Delhi (orientacyjnie)",
+        "en": "New Delhi (approximate)"
+      },
+      "center": [
+        28.61,
+        77.21
+      ]
+    },
+    "case": {
+      "id": "in-indira-gandhi-1984",
+      "place": "in-indira-gandhi-1984-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1984
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Indiry Gandhi",
+          "summary": "31 października 1984 r. premier Indii Indira Gandhi została zastrzelona w swojej rezydencji w Nowym Delhi przez dwóch własnych ochroniarzy, Beanta Singha i Satwanta Singha, w odwecie za operację Blue Star w Złotej Świątyni w Amritsarze. Beant Singh zginął tego samego dnia, a Satwanta Singha i współspiskowca Kehara Singha skazano na śmierć i stracono 6 stycznia 1989 r."
+        },
+        "en": {
+          "title": "Assassination of Indira Gandhi",
+          "summary": "On 31 October 1984 Indian prime minister Indira Gandhi was shot dead at her New Delhi residence by two of her own bodyguards, Beant Singh and Satwant Singh, in retaliation for Operation Blue Star at the Golden Temple in Amritsar. Beant Singh was killed the same day; Satwant Singh and co-conspirator Kehar Singh were sentenced to death and executed on 6 January 1989."
+        },
+        "de": {
+          "title": "Ermordung Indira Gandhis",
+          "summary": "Am 31. Oktober 1984 wurde Indiens Premierministerin Indira Gandhi in ihrer Residenz in Neu-Delhi von zwei eigenen Leibwächtern, Beant Singh und Satwant Singh, erschossen, als Vergeltung für die Operation Blue Star im Goldenen Tempel von Amritsar. Beant Singh starb noch am selben Tag; Satwant Singh und der Mitverschwörer Kehar Singh wurden zum Tode verurteilt und am 6. Januar 1989 hingerichtet."
+        },
+        "es": {
+          "title": "Asesinato de Indira Gandhi",
+          "summary": "El 31 de octubre de 1984 la primera ministra de la India, Indira Gandhi, fue tiroteada en su residencia de Nueva Delhi por dos de sus propios guardaespaldas, Beant Singh y Satwant Singh, en represalia por la Operación Blue Star en el Templo Dorado de Amritsar. Beant Singh murió ese mismo día; Satwant Singh y el coconspirador Kehar Singh fueron condenados a muerte y ejecutados el 6 de enero de 1989."
+        },
+        "it": {
+          "title": "Assassinio di Indira Gandhi",
+          "summary": "Il 31 ottobre 1984 la premier indiana Indira Gandhi fu uccisa a colpi di arma da fuoco nella sua residenza di Nuova Delhi da due sue guardie del corpo, Beant Singh e Satwant Singh, per rappresaglia dopo l'operazione Blue Star al Tempio d'Oro di Amritsar. Beant Singh morì lo stesso giorno; Satwant Singh e il cospiratore Kehar Singh furono condannati a morte e giustiziati il 6 gennaio 1989."
+        },
+        "ja": {
+          "title": "インディラ・ガンディー暗殺",
+          "summary": "1984年10月31日、インド首相インディラ・ガンディーはニューデリーの公邸で、護衛のビーアント・シンとサトワント・シンに射殺された。アムリトサルの黄金寺院でのブルースター作戦への報復だった。ビーアント・シンは同日に死亡し、サトワント・シンと共謀者ケハル・シンは死刑判決を受け、1989年1月6日に処刑された。"
+        },
+        "ru": {
+          "title": "Убийство Индиры Ганди",
+          "summary": "31 октября 1984 года премьер-министр Индии Индира Ганди была застрелена в своей резиденции в Нью-Дели двумя собственными телохранителями, Беантом Сингхом и Сатвантом Сингхом, в отместку за операцию «Голубая звезда» в Золотом храме в Амритсаре. Беант Сингх погиб в тот же день, а Сатвант Сингх и соучастник Кехар Сингх были приговорены к смерти и казнены 6 января 1989 года."
+        },
+        "uk": {
+          "title": "Вбивство Індіри Ганді",
+          "summary": "31 жовтня 1984 року прем'єр-міністерку Індії Індіру Ганді застрелили в її резиденції в Нью-Делі двоє власних охоронців, Беант Сінгх і Сатвант Сінгх, у помсту за операцію «Блакитна зірка» в Золотому храмі в Амрітсарі. Беант Сінгх загинув того ж дня, а Сатванта Сінгха і співзмовника Кехара Сінгха засудили до смерті й стратили 6 січня 1989 року."
+        }
+      },
+      "source": [
+        "history.com",
+        "https://www.history.com/this-day-in-history/october-31/the-prime-minister-of-india-is-assassinated"
+      ],
+      "keywords": [
+        "Indira Gandhi",
+        "Beant Singh",
+        "Satwant Singh",
+        "Operation Blue Star"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "history.com",
+        "url": "https://www.history.com/this-day-in-history/october-31/the-prime-minister-of-india-is-assassinated"
+      },
+      {
+        "label": "ebsco.com",
+        "url": "https://www.ebsco.com/research-starters/history/indira-gandhi-assassinated/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Sriperumbudur (orientacyjnie)",
+        "en": "Sriperumbudur (approximate)"
+      },
+      "center": [
+        12.97,
+        79.95
+      ]
+    },
+    "case": {
+      "id": "in-rajiv-gandhi-1991",
+      "place": "in-rajiv-gandhi-1991-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        1991
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Rajiva Gandhiego",
+          "summary": "21 maja 1991 r. były premier Indii Rajiv Gandhi zginął w zamachu samobójczym podczas wiecu wyborczego w Sriperumbudur w stanie Tamil Nadu; zamach przypisano tamilskiej organizacji LTTE. Sąd Najwyższy Indii w 1999 r. utrzymał wyroki skazujące siedmiu osób. W 2022 r. sąd nakazał zwolnienie wszystkich siedmiu skazanych po ponad trzech dekadach więzienia; wyroki skazujące pozostały w mocy."
+        },
+        "en": {
+          "title": "Assassination of Rajiv Gandhi",
+          "summary": "On 21 May 1991 former Indian prime minister Rajiv Gandhi was killed in a suicide bombing at an election rally in Sriperumbudur, Tamil Nadu, in an attack attributed to the Tamil LTTE. In 1999 India's Supreme Court upheld the convictions of seven people. In 2022 the court ordered all seven released after more than three decades in prison; their convictions remained in force."
+        },
+        "de": {
+          "title": "Ermordung Rajiv Gandhis",
+          "summary": "Am 21. Mai 1991 wurde der frühere indische Premierminister Rajiv Gandhi bei einer Wahlkundgebung in Sriperumbudur, Tamil Nadu, durch einen Selbstmordanschlag getötet, der der tamilischen LTTE zugeschrieben wurde. 1999 bestätigte Indiens Oberster Gerichtshof die Verurteilungen von sieben Personen. 2022 ordnete das Gericht nach über drei Jahrzehnten Haft die Freilassung aller sieben an; die Schuldsprüche blieben bestehen."
+        },
+        "es": {
+          "title": "Asesinato de Rajiv Gandhi",
+          "summary": "El 21 de mayo de 1991 el ex primer ministro indio Rajiv Gandhi murió en un atentado suicida durante un mitin electoral en Sriperumbudur, Tamil Nadu, atribuido al LTTE tamil. En 1999 el Tribunal Supremo de la India confirmó las condenas de siete personas. En 2022 ordenó liberar a los siete tras más de tres décadas de prisión; las condenas siguieron vigentes."
+        },
+        "it": {
+          "title": "Assassinio di Rajiv Gandhi",
+          "summary": "Il 21 maggio 1991 l'ex premier indiano Rajiv Gandhi fu ucciso in un attentato suicida durante un comizio elettorale a Sriperumbudur, nel Tamil Nadu, attribuito alle LTTE tamil. Nel 1999 la Corte Suprema indiana confermò le condanne di sette persone. Nel 2022 ne ordinò la liberazione dopo oltre tre decenni di carcere; le condanne restarono in vigore."
+        },
+        "ja": {
+          "title": "ラジブ・ガンディー暗殺",
+          "summary": "1991年5月21日、インドの元首相ラジブ・ガンディーはタミル・ナードゥ州スリペルンブドゥールの選挙集会で自爆攻撃により殺害された。攻撃はタミル人のLTTEによるものとされた。1999年にインド最高裁は7人の有罪判決を支持し、2022年には30年以上の服役を経て全員の釈放を命じた。有罪判決自体は維持された。"
+        },
+        "ru": {
+          "title": "Убийство Раджива Ганди",
+          "summary": "21 мая 1991 года бывший премьер-министр Индии Раджив Ганди погиб в результате теракта смертника на предвыборном митинге в Шриперумбудуре, штат Тамилнад; нападение приписали тамильской организации ТОТИ. В 1999 году Верховный суд Индии подтвердил приговоры семи осуждённым. В 2022 году суд распорядился освободить всех семерых после более чем трёх десятилетий тюрьмы; приговоры остались в силе."
+        },
+        "uk": {
+          "title": "Вбивство Раджива Ганді",
+          "summary": "21 травня 1991 року колишній прем'єр-міністр Індії Раджив Ганді загинув унаслідок теракту смертника на передвиборчому мітингу в Шріперумбудурі, штат Тамілнад; напад приписали тамільській організації ЛТТІ. У 1999 році Верховний суд Індії підтвердив вироки семи засудженим. У 2022 році суд наказав звільнити всіх сімох після понад трьох десятиліть ув'язнення; вироки залишилися чинними."
+        }
+      },
+      "source": [
+        "livelaw.in",
+        "https://www.livelaw.in/top-stories/supreme-court-orders-release-of-all-convicts-in-rajiv-gandh-assassination-case-213851"
+      ],
+      "keywords": [
+        "Rajiv Gandhi",
+        "LTTE",
+        "Sriperumbudur"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "livelaw.in",
+        "url": "https://www.livelaw.in/top-stories/supreme-court-orders-release-of-all-convicts-in-rajiv-gandh-assassination-case-213851"
+      },
+      {
+        "label": "barandbench.com",
+        "url": "https://www.barandbench.com/news/rajiv-gandhi-assassination-supreme-court-orders-premature-release-convicts-nalini-p-ravichandran"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Mumbaj (orientacyjnie)",
+        "en": "Mumbai (approximate)"
+      },
+      "center": [
+        19.08,
+        72.88
+      ]
+    },
+    "case": {
+      "id": "in-mumbai-bombings-1993",
+      "place": "in-mumbai-bombings-1993-city",
+      "category": "terrorism",
+      "status": "ongoing",
+      "years": [
+        1993
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamachy bombowe w Bombaju w 1993 r.",
+          "summary": "12 marca 1993 r. seria dwunastu eksplozji w Bombaju, dzisiejszym Mumbaju, zabiła 257 osób i raniła ponad tysiąc. Śledczy powiązali zamachy z gangsterami Dawoodem Ibrahimem i Tigerem Memonem, którzy uciekli z kraju i nie zostali osądzeni. Yakuba Memona, skazanego za współudział w spisku, stracono 30 lipca 2015 r. Była to jedyna egzekucja w tej sprawie."
+        },
+        "en": {
+          "title": "1993 Bombay bombings",
+          "summary": "On 12 March 1993 a series of twelve explosions in Bombay, now Mumbai, killed 257 people and injured more than a thousand. Investigators linked the attacks to gangsters Dawood Ibrahim and Tiger Memon, who fled the country and were never tried. Yakub Memon, convicted of conspiracy in the bombings, was executed on 30 July 2015, the only execution in the case."
+        },
+        "de": {
+          "title": "Bombenanschläge von Bombay 1993",
+          "summary": "Am 12. März 1993 tötete eine Serie von zwölf Explosionen in Bombay, dem heutigen Mumbai, 257 Menschen und verletzte über tausend. Ermittler verbanden die Anschläge mit den Gangstern Dawood Ibrahim und Tiger Memon, die aus dem Land flohen und nie vor Gericht standen. Yakub Memon, wegen Verschwörung verurteilt, wurde am 30. Juli 2015 hingerichtet, die einzige Hinrichtung in dem Fall."
+        },
+        "es": {
+          "title": "Atentados de Bombay de 1993",
+          "summary": "El 12 de marzo de 1993 una serie de doce explosiones en Bombay, hoy Mumbai, mató a 257 personas e hirió a más de mil. Los investigadores vincularon los atentados con los gánsteres Dawood Ibrahim y Tiger Memon, que huyeron del país y nunca fueron juzgados. Yakub Memon, condenado por conspiración, fue ejecutado el 30 de julio de 2015, la única ejecución del caso."
+        },
+        "it": {
+          "title": "Attentati di Bombay del 1993",
+          "summary": "Il 12 marzo 1993 una serie di dodici esplosioni a Bombay, oggi Mumbai, uccise 257 persone e ne ferì oltre mille. Gli investigatori collegarono gli attentati ai gangster Dawood Ibrahim e Tiger Memon, fuggiti dal Paese e mai processati. Yakub Memon, condannato per cospirazione, fu giustiziato il 30 luglio 2015, unica esecuzione del caso."
+        },
+        "ja": {
+          "title": "1993年ボンベイ連続爆破事件",
+          "summary": "1993年3月12日、ボンベイ（現ムンバイ）で12回の爆発が相次ぎ、257人が死亡、1000人以上が負傷した。捜査当局は事件をギャングのダーウード・イブラヒムとタイガー・メモンに結びつけたが、両者は国外へ逃亡し裁判を受けていない。共謀罪で有罪となったヤクーブ・メモンは2015年7月30日に処刑され、この事件で唯一の死刑執行となった。"
+        },
+        "ru": {
+          "title": "Взрывы в Бомбее в 1993 году",
+          "summary": "12 марта 1993 года серия из двенадцати взрывов в Бомбее, нынешнем Мумбаи, убила 257 человек и ранила более тысячи. Следователи связали теракты с гангстерами Даудом Ибрахимом и Тигром Мемоном, которые бежали из страны и не предстали перед судом. Якуб Мемон, осуждённый за заговор, был казнён 30 июля 2015 года — единственная казнь по этому делу."
+        },
+        "uk": {
+          "title": "Вибухи в Бомбеї 1993 року",
+          "summary": "12 березня 1993 року серія з дванадцяти вибухів у Бомбеї, нинішньому Мумбаї, вбила 257 людей і поранила понад тисячу. Слідчі пов'язали теракти з гангстерами Даудом Ібрагімом і Тигром Мемоном, які втекли з країни й не постали перед судом. Якуба Мемона, засудженого за змову, стратили 30 липня 2015 року — єдина страта у цій справі."
+        }
+      },
+      "source": [
+        "corrections1.com",
+        "https://www.corrections1.com/capital-punishment/articles/india-hangs-only-man-sentenced-to-die-for-1993-mumbai-blasts-jAdDMRA2j0saV08L/"
+      ],
+      "keywords": [
+        "Bombay bombings",
+        "Yakub Memon",
+        "Dawood Ibrahim"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "corrections1.com",
+        "url": "https://www.corrections1.com/capital-punishment/articles/india-hangs-only-man-sentenced-to-die-for-1993-mumbai-blasts-jAdDMRA2j0saV08L/"
+      },
+      {
+        "label": "irishtimes.com",
+        "url": "https://irishtimes-irishtimes-live.production.zephrcf.com/news/world/india-hangs-mumbai-blasts-convict-22-years-after-attack-1.2301874"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Nowe Delhi (orientacyjnie)",
+        "en": "New Delhi (approximate)"
+      },
+      "center": [
+        28.62,
+        77.21
+      ]
+    },
+    "case": {
+      "id": "in-parliament-attack-2001",
+      "place": "in-parliament-attack-2001-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2001
+      ],
+      "text": {
+        "pl": {
+          "title": "Atak na parlament Indii w 2001 r.",
+          "summary": "13 grudnia 2001 r. pięciu uzbrojonych napastników wjechało na teren parlamentu Indii w Nowym Delhi i otworzyło ogień. Zginęło dziewięć osób, w tym funkcjonariusze ochrony i ogrodnik, a wszyscy napastnicy zostali zabici. Mohammada Afzala Guru skazano za spisek i wsparcie logistyczne ataku; po odrzuceniu prośby o ułaskawienie stracono go 9 lutego 2013 r. w więzieniu Tihar."
+        },
+        "en": {
+          "title": "2001 attack on India's Parliament",
+          "summary": "On 13 December 2001 five armed attackers entered the Indian Parliament complex in New Delhi and opened fire. Nine people, including security personnel and a gardener, were killed, and all five attackers died. Mohammad Afzal Guru was convicted of conspiracy and logistical support for the attack; after his mercy petition was rejected he was executed at Tihar Jail on 9 February 2013."
+        },
+        "de": {
+          "title": "Angriff auf das indische Parlament 2001",
+          "summary": "Am 13. Dezember 2001 drangen fünf bewaffnete Angreifer in den Parlamentskomplex in Neu-Delhi ein und eröffneten das Feuer. Neun Menschen, darunter Sicherheitspersonal und ein Gärtner, wurden getötet, alle fünf Angreifer starben. Mohammad Afzal Guru wurde wegen Verschwörung und logistischer Unterstützung verurteilt; nach Ablehnung seines Gnadengesuchs wurde er am 9. Februar 2013 im Tihar-Gefängnis hingerichtet."
+        },
+        "es": {
+          "title": "Ataque al Parlamento de la India en 2001",
+          "summary": "El 13 de diciembre de 2001 cinco atacantes armados entraron en el complejo del Parlamento indio en Nueva Delhi y abrieron fuego. Murieron nueve personas, entre ellas agentes de seguridad y un jardinero, y los cinco atacantes. Mohammad Afzal Guru fue condenado por conspiración y apoyo logístico; tras rechazarse su petición de clemencia fue ejecutado en la cárcel de Tihar el 9 de febrero de 2013."
+        },
+        "it": {
+          "title": "Attacco al Parlamento indiano del 2001",
+          "summary": "Il 13 dicembre 2001 cinque attentatori armati entrarono nel complesso del Parlamento indiano a Nuova Delhi e aprirono il fuoco. Morirono nove persone, tra cui agenti di sicurezza e un giardiniere, e tutti e cinque gli attentatori. Mohammad Afzal Guru fu condannato per cospirazione e supporto logistico; respinta la domanda di grazia, fu giustiziato nel carcere di Tihar il 9 febbraio 2013."
+        },
+        "ja": {
+          "title": "2001年インド国会襲撃事件",
+          "summary": "2001年12月13日、武装した5人の襲撃者がニューデリーのインド国会敷地に侵入して発砲した。警備員や庭師を含む9人が死亡し、襲撃者5人全員も死亡した。モハンマド・アフザル・グルは共謀と兵站支援で有罪となり、恩赦請願が却下された後、2013年2月9日にティハール刑務所で処刑された。"
+        },
+        "ru": {
+          "title": "Нападение на парламент Индии в 2001 году",
+          "summary": "13 декабря 2001 года пятеро вооружённых нападавших проникли на территорию парламента Индии в Нью-Дели и открыли огонь. Погибли девять человек, включая сотрудников охраны и садовника, а также все пятеро нападавших. Мохаммад Афзал Гуру был осуждён за заговор и логистическую поддержку; после отклонения прошения о помиловании его казнили в тюрьме Тихар 9 февраля 2013 года."
+        },
+        "uk": {
+          "title": "Напад на парламент Індії 2001 року",
+          "summary": "13 грудня 2001 року п'ятеро озброєних нападників проникли на територію парламенту Індії в Нью-Делі й відкрили вогонь. Загинули дев'ятеро людей, зокрема охоронці й садівник, а також усі п'ятеро нападників. Мохаммада Афзала Гуру засудили за змову й логістичну підтримку; після відхилення прохання про помилування його стратили у в'язниці Тіхар 9 лютого 2013 року."
+        }
+      },
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/fr/wp-content/uploads/2021/06/pre010712013en.pdf"
+      ],
+      "keywords": [
+        "Parliament attack",
+        "Afzal Guru"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnesty.org",
+        "url": "https://www.amnesty.org/fr/wp-content/uploads/2021/06/pre010712013en.pdf"
+      },
+      {
+        "label": "hrw.org",
+        "url": "https://text.hrw.org/news/2013/02/09/india-secret-hanging-major-step-back"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Mumbaj (orientacyjnie)",
+        "en": "Mumbai (approximate)"
+      },
+      "center": [
+        19.07,
+        72.87
+      ]
+    },
+    "case": {
+      "id": "in-mumbai-trains-2006",
+      "place": "in-mumbai-trains-2006-city",
+      "category": "terrorism",
+      "status": "ongoing",
+      "years": [
+        2006
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamachy na pociągi w Mumbaju w 2006 r.",
+          "summary": "11 lipca 2006 r. siedem bomb eksplodowało w wagonach pierwszej klasy podmiejskich pociągów w Mumbaju w godzinach szczytu, zabijając 189 osób i raniąc ponad 800. W 2015 r. sąd specjalny skazał dwunastu mężczyzn, pięciu na śmierć. 21 lipca 2025 r. Sąd Najwyższy w Bombaju uniewinnił wszystkich dwunastu, uznając dowody oskarżenia za niewystarczające; stan odwołał się do Sądu Najwyższego Indii."
+        },
+        "en": {
+          "title": "2006 Mumbai train bombings",
+          "summary": "On 11 July 2006 seven bombs exploded in first-class carriages of Mumbai suburban trains during the evening rush hour, killing 189 people and injuring more than 800. In 2015 a special court convicted twelve men, five of them sentenced to death. On 21 July 2025 the Bombay High Court acquitted all twelve, finding the prosecution evidence insufficient; the state appealed to India's Supreme Court."
+        },
+        "de": {
+          "title": "Anschläge auf Züge in Mumbai 2006",
+          "summary": "Am 11. Juli 2006 explodierten sieben Bomben in Erste-Klasse-Wagen von Vorortzügen in Mumbai zur abendlichen Hauptverkehrszeit; 189 Menschen starben, über 800 wurden verletzt. 2015 verurteilte ein Sondergericht zwölf Männer, fünf zum Tode. Am 21. Juli 2025 sprach der Bombay High Court alle zwölf frei, da die Beweise der Anklage nicht ausreichten; der Bundesstaat legte Berufung beim Obersten Gerichtshof Indiens ein."
+        },
+        "es": {
+          "title": "Atentados en trenes de Mumbai en 2006",
+          "summary": "El 11 de julio de 2006 siete bombas explotaron en vagones de primera clase de trenes suburbanos de Mumbai en hora punta, matando a 189 personas e hiriendo a más de 800. En 2015 un tribunal especial condenó a doce hombres, cinco a muerte. El 21 de julio de 2025 el Tribunal Superior de Bombay absolvió a los doce por pruebas insuficientes; el estado apeló ante el Tribunal Supremo de la India."
+        },
+        "it": {
+          "title": "Attentati ai treni di Mumbai del 2006",
+          "summary": "L'11 luglio 2006 sette bombe esplosero in carrozze di prima classe dei treni suburbani di Mumbai nell'ora di punta serale, uccidendo 189 persone e ferendone oltre 800. Nel 2015 un tribunale speciale condannò dodici uomini, cinque a morte. Il 21 luglio 2025 l'Alta Corte di Bombay li assolse tutti, ritenendo insufficienti le prove dell'accusa; lo stato ricorse alla Corte Suprema indiana."
+        },
+        "ja": {
+          "title": "2006年ムンバイ列車爆破事件",
+          "summary": "2006年7月11日、夕方のラッシュ時にムンバイ近郊列車の一等車両で7つの爆弾が爆発し、189人が死亡、800人以上が負傷した。2015年に特別裁判所は12人に有罪判決を下し、うち5人は死刑だった。2025年7月21日、ボンベイ高等裁判所は検察の証拠が不十分だとして全員を無罪とし、州はインド最高裁に上訴した。"
+        },
+        "ru": {
+          "title": "Взрывы в поездах Мумбаи в 2006 году",
+          "summary": "11 июля 2006 года семь бомб взорвались в вагонах первого класса пригородных поездов Мумбаи в вечерний час пик: 189 человек погибли, более 800 были ранены. В 2015 году специальный суд осудил двенадцать мужчин, пятерых — к смерти. 21 июля 2025 года Высокий суд Бомбея оправдал всех двенадцать, сочтя доказательства обвинения недостаточными; штат подал апелляцию в Верховный суд Индии."
+        },
+        "uk": {
+          "title": "Вибухи в поїздах Мумбаї 2006 року",
+          "summary": "11 липня 2006 року сім бомб вибухнули у вагонах першого класу приміських поїздів Мумбаї у вечірню годину пік: 189 людей загинули, понад 800 були поранені. У 2015 році спеціальний суд засудив дванадцятьох чоловіків, п'ятьох — до смерті. 21 липня 2025 року Високий суд Бомбея виправдав усіх дванадцятьох, визнавши докази обвинувачення недостатніми; штат подав апеляцію до Верховного суду Індії."
+        }
+      },
+      "source": [
+        "lawtrend.in",
+        "https://lawtrend.in/bombay-high-court-acquits-all-accused-in-2006-mumbai-train-blasts-case-citing-lack-of-evidence/"
+      ],
+      "keywords": [
+        "Mumbai train bombings",
+        "7/11"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "lawtrend.in",
+        "url": "https://lawtrend.in/bombay-high-court-acquits-all-accused-in-2006-mumbai-train-blasts-case-citing-lack-of-evidence/"
+      },
+      {
+        "label": "mumbaimirror.co.in",
+        "url": "https://mumbaimirror.co.in/mumbai-train-blasts/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Noida (orientacyjnie)",
+        "en": "Noida (approximate)"
+      },
+      "center": [
+        28.54,
+        77.39
+      ]
+    },
+    "case": {
+      "id": "in-aarushi-hemraj-2008",
+      "place": "in-aarushi-hemraj-2008-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwa Aarushi Talwar i Hemraja",
+          "summary": "W nocy z 15 na 16 maja 2008 r. w mieszkaniu w Noidzie zginęli 14-letnia Aarushi Talwar i pracownik domowy Hemraj. Jej rodziców, dentystów Rajesha i Nupur Talwarów, w 2013 r. skazano na dożywocie. 12 października 2017 r. Sąd Najwyższy w Allahabadzie uniewinnił ich, uznając łańcuch poszlak za niepełny i dopuszczając udział osób z zewnątrz. Sprawcy zabójstw nie zostali ustaleni."
+        },
+        "en": {
+          "title": "Murders of Aarushi Talwar and Hemraj",
+          "summary": "On the night of 15-16 May 2008, 14-year-old Aarushi Talwar and domestic worker Hemraj were killed in a flat in Noida. Her parents, dentists Rajesh and Nupur Talwar, were sentenced to life imprisonment in 2013. On 12 October 2017 the Allahabad High Court acquitted them, finding the chain of circumstantial evidence incomplete and allowing that outsiders may have entered. The killer has not been identified."
+        },
+        "de": {
+          "title": "Morde an Aarushi Talwar und Hemraj",
+          "summary": "In der Nacht vom 15. auf den 16. Mai 2008 wurden die 14-jährige Aarushi Talwar und der Hausangestellte Hemraj in einer Wohnung in Noida getötet. Ihre Eltern, die Zahnärzte Rajesh und Nupur Talwar, wurden 2013 zu lebenslanger Haft verurteilt. Am 12. Oktober 2017 sprach der Allahabad High Court sie frei, weil die Indizienkette unvollständig war und Außenstehende eingedrungen sein könnten. Der Täter wurde nicht ermittelt."
+        },
+        "es": {
+          "title": "Asesinatos de Aarushi Talwar y Hemraj",
+          "summary": "En la noche del 15 al 16 de mayo de 2008 Aarushi Talwar, de 14 años, y el empleado doméstico Hemraj fueron asesinados en un piso de Noida. Sus padres, los dentistas Rajesh y Nupur Talwar, fueron condenados a cadena perpetua en 2013. El 12 de octubre de 2017 el Tribunal Superior de Allahabad los absolvió al considerar incompleta la cadena de indicios y posible la entrada de extraños. El autor no ha sido identificado."
+        },
+        "it": {
+          "title": "Omicidi di Aarushi Talwar e Hemraj",
+          "summary": "Nella notte tra il 15 e il 16 maggio 2008 Aarushi Talwar, 14 anni, e il domestico Hemraj furono uccisi in un appartamento a Noida. I genitori, i dentisti Rajesh e Nupur Talwar, furono condannati all'ergastolo nel 2013. Il 12 ottobre 2017 l'Alta Corte di Allahabad li assolse, ritenendo incompleta la catena indiziaria e possibile l'ingresso di estranei. L'autore non è stato identificato."
+        },
+        "ja": {
+          "title": "アルシ・タルワールとヘムラージ殺害事件",
+          "summary": "2008年5月15日から16日の夜、ノイダのアパートで14歳のアルシ・タルワールと家事使用人ヘムラージが殺害された。歯科医の両親ラジェシュとヌプル・タルワールは2013年に終身刑判決を受けた。2017年10月12日、アラーハーバード高等裁判所は状況証拠の連鎖が不完全で外部者の侵入もあり得るとして両名を無罪とした。犯人は特定されていない。"
+        },
+        "ru": {
+          "title": "Убийства Ааруши Талвар и Хемраджа",
+          "summary": "В ночь с 15 на 16 мая 2008 года в квартире в Ноиде были убиты 14-летняя Ааруши Талвар и домашний работник Хемрадж. Её родителей, стоматологов Раджеша и Нупур Талвар, в 2013 году приговорили к пожизненному заключению. 12 октября 2017 года Высокий суд Аллахабада оправдал их, сочтя цепочку косвенных доказательств неполной и допустив проникновение посторонних. Убийца не установлен."
+        },
+        "uk": {
+          "title": "Вбивства Ааруші Талвар і Хемраджа",
+          "summary": "У ніч з 15 на 16 травня 2008 року в квартирі в Ноїді вбили 14-річну Ааруші Талвар і домашнього працівника Хемраджа. Її батьків, стоматологів Раджеша і Нупур Талвар, у 2013 році засудили до довічного ув'язнення. 12 жовтня 2017 року Високий суд Аллахабада виправдав їх, визнавши ланцюг непрямих доказів неповним і допустивши проникнення сторонніх. Вбивцю не встановлено."
+        }
+      },
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/national/talwars-acquitted-of-daughters-murder/article22183785.ece"
+      ],
+      "keywords": [
+        "Aarushi Talwar",
+        "Hemraj",
+        "Noida"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/national/talwars-acquitted-of-daughters-murder/article22183785.ece"
+      },
+      {
+        "label": "livelaw.in",
+        "url": "https://www.livelaw.in/breaking-aarushi-talwar-hemraj-double-murder-talwars-acquitted-mystery-continues"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Delhi (orientacyjnie)",
+        "en": "Delhi (approximate)"
+      },
+      "center": [
+        28.56,
+        77.17
+      ]
+    },
+    "case": {
+      "id": "in-nirbhaya-2012",
+      "place": "in-nirbhaya-2012-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa Nirbhayi w Delhi",
+          "summary": "16 grudnia 2012 r. 23-letnia studentka fizjoterapii, znana w mediach jako Nirbhaya, została zgwałcona i śmiertelnie pobita w jadącym autobusie w Delhi; zmarła 29 grudnia. Sprawa wywołała masowe protesty i zmiany w indyjskim prawie. Czterech dorosłych sprawców skazano na śmierć w 2013 r. i stracono w więzieniu Tihar 20 marca 2020 r. Nieletni sprawca odbył karę w zakładzie poprawczym."
+        },
+        "en": {
+          "title": "The Nirbhaya case in Delhi",
+          "summary": "On 16 December 2012 a 23-year-old physiotherapy student, known in the media as Nirbhaya, was gang-raped and fatally assaulted on a moving bus in Delhi; she died on 29 December. The case sparked mass protests and changes to Indian law. Four adult attackers were sentenced to death in 2013 and executed at Tihar Jail on 20 March 2020. A juvenile attacker served his sentence in a reform home."
+        },
+        "de": {
+          "title": "Der Fall Nirbhaya in Delhi",
+          "summary": "Am 16. Dezember 2012 wurde eine 23-jährige Physiotherapie-Studentin, in den Medien Nirbhaya genannt, in einem fahrenden Bus in Delhi gruppenvergewaltigt und tödlich verletzt; sie starb am 29. Dezember. Der Fall löste Massenproteste und Änderungen des indischen Rechts aus. Vier erwachsene Täter wurden 2013 zum Tode verurteilt und am 20. März 2020 im Tihar-Gefängnis hingerichtet. Ein jugendlicher Täter verbüßte seine Strafe in einer Besserungsanstalt."
+        },
+        "es": {
+          "title": "El caso Nirbhaya en Delhi",
+          "summary": "El 16 de diciembre de 2012 una estudiante de fisioterapia de 23 años, conocida en los medios como Nirbhaya, fue violada en grupo y agredida mortalmente en un autobús en marcha en Delhi; murió el 29 de diciembre. El caso provocó protestas masivas y cambios en la ley india. Cuatro agresores adultos fueron condenados a muerte en 2013 y ejecutados en la cárcel de Tihar el 20 de marzo de 2020. Un agresor menor cumplió su pena en un reformatorio."
+        },
+        "it": {
+          "title": "Il caso Nirbhaya a Delhi",
+          "summary": "Il 16 dicembre 2012 una studentessa di fisioterapia di 23 anni, nota ai media come Nirbhaya, fu stuprata da un gruppo e aggredita mortalmente su un autobus in movimento a Delhi; morì il 29 dicembre. Il caso scatenò proteste di massa e modifiche alla legge indiana. Quattro aggressori adulti furono condannati a morte nel 2013 e giustiziati nel carcere di Tihar il 20 marzo 2020. Un aggressore minorenne scontò la pena in un riformatorio."
+        },
+        "ja": {
+          "title": "デリーのニルバヤ事件",
+          "summary": "2012年12月16日、メディアでニルバヤと呼ばれた23歳の理学療法学生がデリーの走行中のバスで集団暴行を受け、致命傷を負い12月29日に死亡した。事件は大規模な抗議とインド法改正を引き起こした。成人の加害者4人は2013年に死刑判決を受け、2020年3月20日にティハール刑務所で処刑された。未成年の加害者は更生施設で刑期を終えた。"
+        },
+        "ru": {
+          "title": "Дело Нирбхайи в Дели",
+          "summary": "16 декабря 2012 года 23-летняя студентка-физиотерапевт, известная в СМИ как Нирбхайя, подверглась групповому изнасилованию и смертельному избиению в движущемся автобусе в Дели; она умерла 29 декабря. Дело вызвало массовые протесты и изменения в индийском законодательстве. Четверо взрослых нападавших были приговорены к смерти в 2013 году и казнены в тюрьме Тихар 20 марта 2020 года. Несовершеннолетний нападавший отбыл срок в исправительном учреждении."
+        },
+        "uk": {
+          "title": "Справа Нірбгаї в Делі",
+          "summary": "16 грудня 2012 року 23-річну студентку-фізіотерапевтку, відому в медіа як Нірбгая, зґвалтували групою і смертельно побили в автобусі, що рухався, у Делі; вона померла 29 грудня. Справа спричинила масові протести й зміни в індійському законодавстві. Чотирьох дорослих нападників засудили до смерті у 2013 році й стратили у в'язниці Тіхар 20 березня 2020 року. Неповнолітній нападник відбув строк у виправному закладі."
+        }
+      },
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/all-4-nirbhaya-convicts-hanged/article31114879.ece"
+      ],
+      "keywords": [
+        "Nirbhaya",
+        "Delhi bus"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/all-4-nirbhaya-convicts-hanged/article31114879.ece"
+      },
+      {
+        "label": "mattersindia.com",
+        "url": "https://mattersindia.com/2020/03/four-nirbhaya-convicts-hanged-to-death/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Mumbaj (orientacyjnie)",
+        "en": "Mumbai (approximate)"
+      },
+      "center": [
+        19.06,
+        72.86
+      ]
+    },
+    "case": {
+      "id": "in-sheena-bora-2012",
+      "place": "in-sheena-bora-2012-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa zabójstwa Sheeny Bory",
+          "summary": "Sheena Bora, 24-letnia pracownica firmy medialnej z Mumbaju, zaginęła w kwietniu 2012 r. Sprawa wyszła na jaw w 2015 r., gdy aresztowano jej matkę Indrani Mukerjeę, oskarżoną wraz z byłymi mężami Sanjeevem Khanną i Peterem Mukerjeą o spisek w celu zabójstwa i ukrycia ciała. Oskarżeni nie przyznają się do winy. W grudniu 2026 r. proces przed sądem specjalnym CBI był w końcowej fazie."
+        },
+        "en": {
+          "title": "The Sheena Bora murder case",
+          "summary": "Sheena Bora, a 24-year-old media executive in Mumbai, disappeared in April 2012. The case came to light in 2015 when her mother Indrani Mukerjea was arrested, accused together with former husbands Sanjeev Khanna and Peter Mukerjea of conspiring to murder her and dispose of the body. The accused deny guilt. In December 2026 the trial before a special CBI court was in its final phase."
+        },
+        "de": {
+          "title": "Der Mordfall Sheena Bora",
+          "summary": "Sheena Bora, eine 24-jährige Medienmanagerin aus Mumbai, verschwand im April 2012. Der Fall wurde 2015 bekannt, als ihre Mutter Indrani Mukerjea festgenommen wurde, angeklagt zusammen mit den Ex-Ehemännern Sanjeev Khanna und Peter Mukerjea wegen Verschwörung zum Mord und zur Beseitigung der Leiche. Die Angeklagten bestreiten ihre Schuld. Im Dezember 2026 war der Prozess vor einem Sondergericht des CBI in der Schlussphase."
+        },
+        "es": {
+          "title": "El caso del asesinato de Sheena Bora",
+          "summary": "Sheena Bora, ejecutiva de medios de 24 años en Mumbai, desapareció en abril de 2012. El caso salió a la luz en 2015, cuando fue detenida su madre Indrani Mukerjea, acusada junto con sus exmaridos Sanjeev Khanna y Peter Mukerjea de conspirar para asesinarla y deshacerse del cuerpo. Los acusados niegan su culpabilidad. En diciembre de 2026 el juicio ante un tribunal especial del CBI estaba en su fase final."
+        },
+        "it": {
+          "title": "Il caso dell'omicidio di Sheena Bora",
+          "summary": "Sheena Bora, dirigente dei media di 24 anni a Mumbai, scomparve nell'aprile 2012. Il caso emerse nel 2015, quando fu arrestata sua madre Indrani Mukerjea, accusata insieme agli ex mariti Sanjeev Khanna e Peter Mukerjea di aver cospirato per ucciderla e occultarne il corpo. Gli imputati negano ogni colpa. Nel dicembre 2026 il processo davanti a un tribunale speciale del CBI era nella fase finale."
+        },
+        "ja": {
+          "title": "シーナ・ボラ殺害事件",
+          "summary": "ムンバイの24歳のメディア幹部シーナ・ボラは2012年4月に失踪した。事件が明るみに出たのは2015年、母インドラニ・ムケルジーが逮捕されたときで、元夫サンジーヴ・カンナとピーター・ムケルジーとともに殺害と遺体遺棄の共謀を訴追された。被告らは無罪を主張している。2026年12月、CBI特別裁判所での裁判は最終段階に入っていた。"
+        },
+        "ru": {
+          "title": "Дело об убийстве Шины Боры",
+          "summary": "Шина Бора, 24-летняя медиаменеджер из Мумбаи, исчезла в апреле 2012 года. Дело раскрылось в 2015 году, когда арестовали её мать Индрани Мукерджи, обвинённую вместе с бывшими мужьями Сандживом Кханной и Питером Мукерджи в заговоре с целью убийства и сокрытия тела. Обвиняемые вину отрицают. В декабре 2026 года процесс в специальном суде CBI находился в завершающей фазе."
+        },
+        "uk": {
+          "title": "Справа про вбивство Шіни Бори",
+          "summary": "Шіна Бора, 24-річна медіаменеджерка з Мумбаї, зникла у квітні 2012 року. Справа розкрилася у 2015 році, коли заарештували її матір Індрані Мукерджі, звинувачену разом із колишніми чоловіками Сандживом Кханною і Пітером Мукерджі у змові з метою вбивства й приховування тіла. Обвинувачені провину заперечують. У грудні 2026 року процес у спеціальному суді CBI був у завершальній фазі."
+        }
+      },
+      "source": [
+        "lawbeat.in",
+        "https://lawbeat.in/top-stories/sheena-bora-murder-case-supreme-court-directs-trial-conclusion-in-9-months-1573428"
+      ],
+      "keywords": [
+        "Sheena Bora",
+        "Indrani Mukerjea"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "lawbeat.in",
+        "url": "https://lawbeat.in/top-stories/sheena-bora-murder-case-supreme-court-directs-trial-conclusion-in-9-months-1573428"
+      },
+      {
+        "label": "thesamaja.com",
+        "url": "https://thesamaja.com/en/jobs/didnt-meet-sheena-on-day-she-went-missing-indrani-mukerjea-tells-court"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Delhi (orientacyjnie)",
+        "en": "Delhi (approximate)"
+      },
+      "center": [
+        28.74,
+        77.2
+      ]
+    },
+    "case": {
+      "id": "in-burari-2018",
+      "place": "in-burari-2018-city",
+      "category": "violence",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Śmierć jedenastu osób w Burari",
+          "summary": "1 lipca 2018 r. w domu w dzielnicy Burari w północnym Delhi znaleziono ciała jedenastu członków jednej rodziny, w tym dwojga nastolatków. Dziesięć osób wisiało w dziedzińcu domu, a najstarszą kobietę znaleziono w innym pomieszczeniu. Policja znalazła prowadzone od lat notatniki z opisem rytuału i uznała, że śmierci wiązały się ze wspólnym zaburzeniem psychotycznym w rodzinie. Nikogo nie oskarżono."
+        },
+        "en": {
+          "title": "The Burari deaths",
+          "summary": "On 1 July 2018 the bodies of eleven members of one family, including two teenagers, were found in a house in Burari, north Delhi. Ten people were hanging in the courtyard and the eldest woman was found in another room. Police recovered notebooks kept for years describing a ritual and concluded the deaths were linked to a shared psychotic disorder within the family. No one was charged."
+        },
+        "de": {
+          "title": "Die Todesfälle von Burari",
+          "summary": "Am 1. Juli 2018 wurden in einem Haus in Burari im Norden Delhis die Leichen von elf Mitgliedern einer Familie gefunden, darunter zwei Jugendliche. Zehn Personen hingen im Hof, die älteste Frau lag in einem anderen Raum. Die Polizei fand jahrelang geführte Notizbücher mit der Beschreibung eines Rituals und kam zu dem Schluss, die Todesfälle hingen mit einer gemeinsamen psychotischen Störung in der Familie zusammen. Niemand wurde angeklagt."
+        },
+        "es": {
+          "title": "Las muertes de Burari",
+          "summary": "El 1 de julio de 2018 se hallaron en una casa de Burari, en el norte de Delhi, los cuerpos de once miembros de una familia, entre ellos dos adolescentes. Diez personas colgaban en el patio y la mujer de mayor edad estaba en otra habitación. La policía encontró cuadernos llevados durante años que describían un ritual y concluyó que las muertes se vinculaban a un trastorno psicótico compartido en la familia. Nadie fue acusado."
+        },
+        "it": {
+          "title": "Le morti di Burari",
+          "summary": "Il 1° luglio 2018 in una casa di Burari, a nord di Delhi, furono trovati i corpi di undici membri di una famiglia, tra cui due adolescenti. Dieci persone erano appese nel cortile e la donna più anziana si trovava in un'altra stanza. La polizia rinvenne quaderni tenuti per anni con la descrizione di un rituale e concluse che le morti erano legate a un disturbo psicotico condiviso nella famiglia. Nessuno fu incriminato."
+        },
+        "ja": {
+          "title": "ブラリ一家死亡事件",
+          "summary": "2018年7月1日、デリー北部のブラリの家で、10代の2人を含む一家11人の遺体が見つかった。10人は中庭で吊るされ、最年長の女性は別の部屋にいた。警察は長年続けられた儀式を記したノートを発見し、死亡は家族内の共有精神病性障害と関連すると結論づけた。起訴された者はいなかった。"
+        },
+        "ru": {
+          "title": "Смерть одиннадцати человек в Бурари",
+          "summary": "1 июля 2018 года в доме в районе Бурари на севере Дели нашли тела одиннадцати членов одной семьи, включая двух подростков. Десять человек висели во дворе, а самая пожилая женщина находилась в другой комнате. Полиция обнаружила ведшиеся годами тетради с описанием ритуала и пришла к выводу, что смерти связаны с общим психотическим расстройством в семье. Никому обвинений не предъявили."
+        },
+        "uk": {
+          "title": "Смерть одинадцяти людей у Бурарі",
+          "summary": "1 липня 2018 року в будинку в районі Бурарі на півночі Делі знайшли тіла одинадцяти членів однієї родини, зокрема двох підлітків. Десятеро людей висіли у дворі, а найстарша жінка була в іншій кімнаті. Поліція виявила зошити, які велися роками, з описом ритуалу і дійшла висновку, що смерті пов'язані зі спільним психотичним розладом у родині. Нікому звинувачень не висунули."
+        }
+      },
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/national/delhi-burari-deaths-a-murder-or-suicide-pact/article24310186.ece"
+      ],
+      "keywords": [
+        "Burari deaths"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/national/delhi-burari-deaths-a-murder-or-suicide-pact/article24310186.ece"
+      },
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Burari_deaths"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Mumbaj (orientacyjnie)",
+        "en": "Mumbai (approximate)"
+      },
+      "center": [
+        19.09,
+        72.89
+      ]
+    },
+    "case": {
+      "id": "in-nirav-modi-2018",
+      "place": "in-nirav-modi-2018-city",
+      "category": "fraud",
+      "status": "ongoing",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Afera Punjab National Bank i Nirava Modiego",
+          "summary": "W 2018 r. Punjab National Bank ujawnił oszustwo związane z fałszywymi gwarancjami wystawianymi w oddziale w Mumbaju, powiązane z jubilerem Niravem Modim i jego firmami; straty banku liczono w miliardach dolarów. Modi opuścił Indie i został aresztowany w Londynie w 2019 r. Brytyjskie sądy zatwierdziły ekstradycję, a w marcu 2026 r. londyński Sąd Najwyższy odrzucił wniosek o wznowienie postępowania. Proces w Indiach jeszcze się nie odbył."
+        },
+        "en": {
+          "title": "Punjab National Bank fraud and Nirav Modi",
+          "summary": "In 2018 Punjab National Bank disclosed a fraud involving fraudulent guarantees issued at its Mumbai branch, linked to jeweller Nirav Modi and his companies, with losses counted in billions of dollars. Modi left India and was arrested in London in 2019. British courts approved his extradition, and in March 2026 London's High Court rejected a bid to reopen the case. He has not yet stood trial in India."
+        },
+        "de": {
+          "title": "Betrug bei der Punjab National Bank und Nirav Modi",
+          "summary": "2018 deckte die Punjab National Bank einen Betrug mit gefälschten Garantien ihrer Filiale in Mumbai auf, verbunden mit dem Juwelier Nirav Modi und seinen Firmen; die Verluste wurden in Milliarden Dollar beziffert. Modi verließ Indien und wurde 2019 in London festgenommen. Britische Gerichte genehmigten seine Auslieferung, und im März 2026 lehnte der Londoner High Court eine Wiederaufnahme ab. Ein Prozess in Indien hat noch nicht stattgefunden."
+        },
+        "es": {
+          "title": "Fraude del Punjab National Bank y Nirav Modi",
+          "summary": "En 2018 el Punjab National Bank reveló un fraude con garantías falsas emitidas en su sucursal de Mumbai, vinculado al joyero Nirav Modi y sus empresas, con pérdidas de miles de millones de dólares. Modi salió de la India y fue detenido en Londres en 2019. Los tribunales británicos aprobaron su extradición y en marzo de 2026 el Tribunal Superior de Londres rechazó reabrir el caso. Aún no ha sido juzgado en la India."
+        },
+        "it": {
+          "title": "Frode alla Punjab National Bank e Nirav Modi",
+          "summary": "Nel 2018 la Punjab National Bank rivelò una frode con garanzie false emesse dalla filiale di Mumbai, collegata al gioielliere Nirav Modi e alle sue società, con perdite di miliardi di dollari. Modi lasciò l'India e fu arrestato a Londra nel 2019. I tribunali britannici approvarono l'estradizione e nel marzo 2026 l'Alta Corte di Londra respinse la richiesta di riaprire il caso. Non è ancora stato processato in India."
+        },
+        "ja": {
+          "title": "パンジャーブ・ナショナル・バンク詐欺とニラヴ・モディ",
+          "summary": "2018年、パンジャーブ・ナショナル・バンクはムンバイ支店で発行された不正な保証書による詐欺を公表した。宝石商ニラヴ・モディとその会社が関与し、損失は数十億ドルとされた。モディはインドを出国し2019年にロンドンで逮捕された。英国の裁判所は引き渡しを認め、2026年3月にロンドン高等裁判所は再審理の申立てを退けた。インドでの裁判はまだ行われていない。"
+        },
+        "ru": {
+          "title": "Мошенничество в Punjab National Bank и Нирав Моди",
+          "summary": "В 2018 году Punjab National Bank раскрыл мошенничество с поддельными гарантиями, выданными в его отделении в Мумбаи, связанное с ювелиром Ниравом Моди и его компаниями; убытки исчислялись миллиардами долларов. Моди покинул Индию и был арестован в Лондоне в 2019 году. Британские суды одобрили экстрадицию, а в марте 2026 года Высокий суд Лондона отклонил ходатайство о возобновлении дела. Суда в Индии ещё не было."
+        },
+        "uk": {
+          "title": "Шахрайство в Punjab National Bank і Нірав Моді",
+          "summary": "У 2018 році Punjab National Bank розкрив шахрайство з підробленими гарантіями, виданими у його відділенні в Мумбаї, пов'язане з ювеліром Ніравом Моді та його компаніями; збитки обчислювалися мільярдами доларів. Моді залишив Індію і був заарештований у Лондоні у 2019 році. Британські суди схвалили екстрадицію, а в березні 2026 року Високий суд Лондона відхилив клопотання про відновлення справи. Суду в Індії ще не було."
+        }
+      },
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/fugitive-diamantaire-nirav-modi-loses-bid-to-challenge-uk-extradition-to-india/article70785777.ece"
+      ],
+      "keywords": [
+        "Nirav Modi",
+        "Punjab National Bank"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thehindubusinessline.com",
+        "url": "https://www.thehindubusinessline.com/news/fugitive-diamantaire-nirav-modi-loses-bid-to-challenge-uk-extradition-to-india/article70785777.ece"
+      },
+      {
+        "label": "caselaw.nationalarchives.gov.uk",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/716/data.pdf"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Delhi (orientacyjnie)",
+        "en": "Delhi (approximate)"
+      },
+      "center": [
+        28.52,
+        77.19
+      ]
+    },
+    "case": {
+      "id": "in-shraddha-walkar-2022",
+      "place": "in-shraddha-walkar-2022-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Shraddhy Walkar",
+          "summary": "Shraddha Walkar, 27-letnia mieszkanka Delhi, zaginęła w maju 2022 r. W listopadzie 2022 r. policja aresztowała jej partnera Aaftaba Poonawalę, oskarżając go o zabójstwo i ukrycie ciała w dzielnicy Mehrauli. W 2023 r. sąd przedstawił mu zarzuty morderstwa i niszczenia dowodów, do których się nie przyznał. W grudniu 2026 r. proces przed sądem w Saket nadal trwał i nie zapadł wyrok."
+        },
+        "en": {
+          "title": "Murder of Shraddha Walkar",
+          "summary": "Shraddha Walkar, a 27-year-old Delhi resident, went missing in May 2022. In November 2022 police arrested her partner Aaftab Poonawala, accusing him of murdering her and disposing of her body in the Mehrauli area. In 2023 a court framed charges of murder and destruction of evidence, to which he pleaded not guilty. In December 2026 the trial at Saket court was still under way with no verdict."
+        },
+        "de": {
+          "title": "Mord an Shraddha Walkar",
+          "summary": "Shraddha Walkar, eine 27-jährige Einwohnerin Delhis, verschwand im Mai 2022. Im November 2022 nahm die Polizei ihren Partner Aaftab Poonawala fest und warf ihm vor, sie ermordet und ihre Leiche im Stadtteil Mehrauli beseitigt zu haben. 2023 erhob ein Gericht Anklage wegen Mordes und Beweisvernichtung, wozu er sich nicht schuldig bekannte. Im Dezember 2026 lief der Prozess am Gericht in Saket noch, ohne Urteil."
+        },
+        "es": {
+          "title": "Asesinato de Shraddha Walkar",
+          "summary": "Shraddha Walkar, residente en Delhi de 27 años, desapareció en mayo de 2022. En noviembre de 2022 la policía detuvo a su pareja Aaftab Poonawala, acusándolo de asesinarla y deshacerse del cuerpo en la zona de Mehrauli. En 2023 un tribunal formuló cargos de asesinato y destrucción de pruebas, de los que se declaró no culpable. En diciembre de 2026 el juicio en el tribunal de Saket seguía en curso, sin veredicto."
+        },
+        "it": {
+          "title": "Omicidio di Shraddha Walkar",
+          "summary": "Shraddha Walkar, residente a Delhi di 27 anni, scomparve nel maggio 2022. Nel novembre 2022 la polizia arrestò il partner Aaftab Poonawala, accusandolo di averla uccisa e di aver occultato il corpo nella zona di Mehrauli. Nel 2023 un tribunale formulò le accuse di omicidio e distruzione di prove, rispetto alle quali si dichiarò non colpevole. Nel dicembre 2026 il processo al tribunale di Saket era ancora in corso, senza verdetto."
+        },
+        "ja": {
+          "title": "シュラッダー・ワルカル殺害事件",
+          "summary": "デリー在住の27歳シュラッダー・ワルカルは2022年5月に失踪した。2022年11月、警察は交際相手アーフターブ・プーナワラを逮捕し、メフラウリ地区で彼女を殺害して遺体を遺棄した疑いで訴追した。2023年に裁判所は殺人と証拠隠滅の罪状を提示し、彼は無罪を主張した。2026年12月時点でサーケット裁判所の裁判は続いており、判決は出ていなかった。"
+        },
+        "ru": {
+          "title": "Убийство Шраддхи Валкар",
+          "summary": "Шраддха Валкар, 27-летняя жительница Дели, пропала в мае 2022 года. В ноябре 2022 года полиция арестовала её партнёра Аафтаба Пунавалу, обвинив его в убийстве и сокрытии тела в районе Мехраули. В 2023 году суд предъявил обвинения в убийстве и уничтожении доказательств, вину он не признал. В декабре 2026 года процесс в суде Сакета ещё продолжался, приговора не было."
+        },
+        "uk": {
+          "title": "Вбивство Шраддхи Валкар",
+          "summary": "Шраддха Валкар, 27-річна мешканка Делі, зникла у травні 2022 року. У листопаді 2022 року поліція заарештувала її партнера Аафтаба Пунавалу, звинувативши його у вбивстві й приховуванні тіла в районі Мехраулі. У 2023 році суд висунув звинувачення у вбивстві й знищенні доказів, провини він не визнав. У грудні 2026 року процес у суді Сакета ще тривав, вироку не було."
+        }
+      },
+      "source": [
+        "lawbeat.in",
+        "https://lawbeat.in/news-updates/shraddha-walkar-murder-case-friend-questions-delay-in-aaftab-poonawala-trial-after-delhi-court-defers-hearing-1611748?utm_source=web-social-share&utm_partner=lbeat&utm_campaign=share&utm_medium=facebook"
+      ],
+      "keywords": [
+        "Shraddha Walkar",
+        "Aaftab Poonawala"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "lawbeat.in",
+        "url": "https://lawbeat.in/news-updates/shraddha-walkar-murder-case-friend-questions-delay-in-aaftab-poonawala-trial-after-delhi-court-defers-hearing-1611748?utm_source=web-social-share&utm_partner=lbeat&utm_campaign=share&utm_medium=facebook"
+      },
+      {
+        "label": "hinduvoice.in",
+        "url": "https://hinduvoice.in/shraddha-walkar-murder-case-from-a-2020-police-complaint-to-the-ongoing-trial-in-2026-a-timeline-of-the-case/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-30",
+    "place": {
+      "country": "IN",
+      "name": {
+        "pl": "Kalkuta (orientacyjnie)",
+        "en": "Kolkata (approximate)"
+      },
+      "center": [
+        22.57,
+        88.36
+      ]
+    },
+    "case": {
+      "id": "in-rg-kar-kolkata-2024",
+      "place": "in-rg-kar-kolkata-2024-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo lekarki w szpitalu RG Kar w Kalkucie",
+          "summary": "9 sierpnia 2024 r. w sali seminaryjnej państwowego szpitala RG Kar w Kalkucie znaleziono ciało 31-letniej lekarki stażystki. Zbrodnia wywołała ogólnokrajowe protesty lekarzy i żądania poprawy bezpieczeństwa w szpitalach. Sanjaya Roya, wolontariusza współpracującego z policją w Kalkucie, uznano za winnego gwałtu i morderstwa. 20 stycznia 2025 r. sąd skazał go na dożywocie, odrzucając żądanie kary śmierci."
+        },
+        "en": {
+          "title": "Murder of a doctor at RG Kar hospital in Kolkata",
+          "summary": "On 9 August 2024 the body of a 31-year-old trainee doctor was found in a seminar room at the state-run RG Kar hospital in Kolkata. The crime triggered nationwide protests by doctors and demands for better hospital safety. Sanjay Roy, a civic volunteer attached to Kolkata Police, was convicted of her rape and murder. On 20 January 2025 the court sentenced him to life imprisonment, rejecting demands for the death penalty."
+        },
+        "de": {
+          "title": "Mord an einer Ärztin im RG-Kar-Krankenhaus in Kolkata",
+          "summary": "Am 9. August 2024 wurde in einem Seminarraum des staatlichen RG-Kar-Krankenhauses in Kolkata die Leiche einer 31-jährigen Assistenzärztin gefunden. Das Verbrechen löste landesweite Proteste von Ärzten und Forderungen nach mehr Sicherheit in Krankenhäusern aus. Sanjay Roy, ein freiwilliger Helfer der Polizei von Kolkata, wurde wegen Vergewaltigung und Mordes verurteilt. Am 20. Januar 2025 verhängte das Gericht lebenslange Haft und lehnte die Todesstrafe ab."
+        },
+        "es": {
+          "title": "Asesinato de una médica en el hospital RG Kar de Calcuta",
+          "summary": "El 9 de agosto de 2024 se halló en una sala de seminarios del hospital estatal RG Kar de Calcuta el cuerpo de una médica en formación de 31 años. El crimen desató protestas de médicos en todo el país y exigencias de mayor seguridad hospitalaria. Sanjay Roy, voluntario cívico vinculado a la policía de Calcuta, fue condenado por su violación y asesinato. El 20 de enero de 2025 el tribunal lo sentenció a cadena perpetua, rechazando la pena de muerte."
+        },
+        "it": {
+          "title": "Omicidio di una dottoressa all'ospedale RG Kar di Calcutta",
+          "summary": "Il 9 agosto 2024 in una sala seminari dell'ospedale statale RG Kar di Calcutta fu trovato il corpo di una dottoressa tirocinante di 31 anni. Il delitto scatenò proteste dei medici in tutto il Paese e richieste di maggiore sicurezza negli ospedali. Sanjay Roy, volontario civico legato alla polizia di Calcutta, fu condannato per stupro e omicidio. Il 20 gennaio 2025 il tribunale lo condannò all'ergastolo, respingendo la pena di morte."
+        },
+        "ja": {
+          "title": "コルカタRGカル病院医師殺害事件",
+          "summary": "2024年8月9日、コルカタの国立RGカル病院のセミナー室で31歳の研修医の遺体が見つかった。事件は全国の医師の抗議と病院の安全改善要求を引き起こした。コルカタ警察に付属する市民ボランティアのサンジャイ・ロイは強姦と殺人で有罪となった。2025年1月20日、裁判所は死刑要求を退け、終身刑を言い渡した。"
+        },
+        "ru": {
+          "title": "Убийство врача в больнице RG Kar в Калькутте",
+          "summary": "9 августа 2024 года в семинарской комнате государственной больницы RG Kar в Калькутте нашли тело 31-летней врача-стажёра. Преступление вызвало общенациональные протесты врачей и требования повысить безопасность в больницах. Санджай Рой, гражданский волонтёр при полиции Калькутты, был признан виновным в изнасиловании и убийстве. 20 января 2025 года суд приговорил его к пожизненному заключению, отклонив требование смертной казни."
+        },
+        "uk": {
+          "title": "Вбивство лікарки в лікарні RG Kar у Калькутті",
+          "summary": "9 серпня 2024 року в семінарській кімнаті державної лікарні RG Kar у Калькутті знайшли тіло 31-річної лікарки-стажерки. Злочин спричинив загальнонаціональні протести лікарів і вимоги підвищити безпеку в лікарнях. Санджая Роя, цивільного волонтера при поліції Калькутти, визнали винним у зґвалтуванні й вбивстві. 20 січня 2025 року суд засудив його до довічного ув'язнення, відхиливши вимогу смертної кари."
+        }
+      },
+      "source": [
+        "madhyamamonline.com",
+        "https://madhyamamonline.com/amp/india/rg-kar-rape-murder-case-sanjay-roy-sentenced-to-life-imprisonment-1371806"
+      ],
+      "keywords": [
+        "RG Kar",
+        "Kolkata",
+        "Sanjay Roy"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "madhyamamonline.com",
+        "url": "https://madhyamamonline.com/amp/india/rg-kar-rape-murder-case-sanjay-roy-sentenced-to-life-imprisonment-1371806"
+      },
+      {
+        "label": "tbsnews.net",
+        "url": "https://www.tbsnews.net/world/south-asia/rg-kar-rape-murder-case-sanjay-roy-sentenced-life-imprisonment-till-death-kolkata"
+      }
+    ]
+  }
+]
