@@ -29469,3 +29469,129 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "vn-viet-a-2021-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Hanoi (orientacyjnie)",
+      "en": "Hanoi (approximate)"
+    },
+    "center": [
+      21.03,
+      105.85
+    ]
+  },
+  "vn-oceanbank-2014-city": {
+    "country": "VN",
+    "name": {
+      "pl": "Hanoi (orientacyjnie)",
+      "en": "Hanoi (approximate)"
+    },
+    "center": [
+      21.03,
+      105.85
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "vn-viet-a-2021",
+    "place": "vn-viet-a-2021-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Afera testów Covid firmy Viet A",
+        "summary": "Firma Viet A, we współpracy z urzędnikami, wprowadziła testy na Covid-19 do państwowej służby zdrowia po zawyżonych cenach; skandal wybuchł w grudniu 2021 r. W styczniu 2024 r. sąd w Hanoi skazał 38 osób: założyciel Phan Quoc Viet otrzymał 29 lat więzienia za łapówki i naruszenia przetargowe, były minister zdrowia Nguyen Thanh Long 18 lat za przyjęcie łapówek, a były minister nauki Chu Ngoc Anh 3 lata za niegospodarność."
+      },
+      "en": {
+        "title": "The Viet A Covid test-kit scandal",
+        "summary": "Viet A colluded with officials to sell Covid-19 test kits to the state health system at inflated prices; the scandal broke in December 2021. In January 2024 a Hanoi court sentenced 38 people: founder Phan Quoc Viet received 29 years for bribery and bidding violations, former health minister Nguyen Thanh Long 18 years for taking bribes, and former science minister Chu Ngoc Anh 3 years for mismanagement."
+      },
+      "de": {
+        "title": "Der Viet-A-Skandal um Covid-Tests",
+        "summary": "Viet A verkaufte in Absprache mit Beamten Covid-19-Tests zu überhöhten Preisen an das staatliche Gesundheitswesen; der Skandal brach im Dezember 2021 aus. Im Januar 2024 verurteilte ein Gericht in Hanoi 38 Personen: Gründer Phan Quoc Viet erhielt 29 Jahre wegen Bestechung und Vergabeverstößen, Ex-Gesundheitsminister Nguyen Thanh Long 18 Jahre für Bestechungsannahme und Ex-Wissenschaftsminister Chu Ngoc Anh 3 Jahre wegen Missmanagement."
+      },
+      "es": {
+        "title": "El escándalo de las pruebas Covid de Viet A",
+        "summary": "Viet A, en connivencia con funcionarios, vendió pruebas de Covid-19 al sistema sanitario estatal a precios inflados; el escándalo estalló en diciembre de 2021. En enero de 2024 un tribunal de Hanói condenó a 38 personas: el fundador Phan Quoc Viet recibió 29 años por sobornos y violaciones de licitaciones, el exministro de Salud Nguyen Thanh Long 18 años por aceptar sobornos y el exministro de Ciencia Chu Ngoc Anh 3 años por mala gestión."
+      },
+      "it": {
+        "title": "Lo scandalo dei test Covid di Viet A",
+        "summary": "Viet A, in collusione con funzionari, vendette test per il Covid-19 al sistema sanitario statale a prezzi gonfiati; lo scandalo esplose nel dicembre 2021. Nel gennaio 2024 un tribunale di Hanoi condannò 38 persone: il fondatore Phan Quoc Viet ricevette 29 anni per corruzione e violazioni nelle gare, l'ex ministro della Salute Nguyen Thanh Long 18 anni per aver accettato tangenti e l'ex ministro della Scienza Chu Ngoc Anh 3 anni per cattiva gestione."
+      },
+      "ja": {
+        "title": "ベトア社のコロナ検査キット汚職事件",
+        "summary": "ベトア社は当局者と結託し、新型コロナ検査キットを割高な価格で国の医療制度に販売した。事件は2021年12月に発覚した。2024年1月、ハノイの裁判所は38人に判決を言い渡し、創業者ファン・クオック・ベトに贈賄と入札違反で懲役29年、元保健相グエン・タイン・ロンに収賄で18年、元科学技術相チュー・ゴック・アインに管理不行き届きで3年を科した。"
+      },
+      "ru": {
+        "title": "Скандал с ковид-тестами компании Вьет А",
+        "summary": "Компания Вьет А в сговоре с чиновниками продавала тесты на Covid-19 государственной системе здравоохранения по завышенным ценам; скандал разразился в декабре 2021 года. В январе 2024 года суд в Ханое осудил 38 человек: основатель Фан Куок Вьет получил 29 лет за взятки и нарушения тендеров, бывший министр здравоохранения Нгуен Тхань Лонг — 18 лет за получение взяток, бывший министр науки Чу Нгок Ань — 3 года за бесхозяйственность."
+      },
+      "uk": {
+        "title": "Скандал із ковід-тестами компанії В'єт А",
+        "summary": "Компанія В'єт А у змові з посадовцями продавала тести на Covid-19 державній системі охорони здоров'я за завищеними цінами; скандал спалахнув у грудні 2021 року. У січні 2024 року суд у Ханої засудив 38 осіб: засновник Фан Куок В'єт дістав 29 років за хабарі та порушення тендерів, колишній міністр охорони здоров'я Нгуєн Тхань Лонг — 18 років за одержання хабарів, колишній міністр науки Чу Нгок Ань — 3 роки за безгосподарність."
+      }
+    },
+    "source": [
+      "Vietnam Investment Review",
+      "https://vir.com.vn/viet-a-case-procuracy-proposes-rejecting-appeals-for-former-health-minister-viet-a-ceo-111208.html"
+    ]
+  },
+  {
+    "id": "vn-oceanbank-2014",
+    "place": "vn-oceanbank-2014-city",
+    "category": "fraud",
+    "status": "resolved",
+    "years": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa OceanBanku i Ha Van Thama",
+        "summary": "W latach 2010–2014 OceanBank, kierowany przez Ha Van Thama, płacił odsetki od depozytów powyżej limitów banku centralnego, powodując straty około 1,6 bln dongów; bank przejęto w 2015 r. We wrześniu 2017 r. sąd w Hanoi skazał 51 osób: Thama na dożywocie, a byłego dyrektora Nguyen Xuan Sona na karę śmierci za sprzeniewierzenie. W maju 2018 r. sąd apelacyjny utrzymał oba wyroki."
+      },
+      "en": {
+        "title": "The OceanBank case and Ha Van Tham",
+        "summary": "Between 2010 and 2014 OceanBank, chaired by Ha Van Tham, paid deposit interest above central-bank ceiling rates, causing losses of about VND1.6 trillion; the bank was taken over in 2015. In September 2017 a Hanoi court sentenced 51 people: Tham received life imprisonment and former general director Nguyen Xuan Son a death sentence for embezzlement. In May 2018 an appeals court upheld both sentences."
+      },
+      "de": {
+        "title": "Der OceanBank-Fall und Ha Van Tham",
+        "summary": "Zwischen 2010 und 2014 zahlte die von Ha Van Tham geleitete OceanBank Einlagenzinsen über den Obergrenzen der Zentralbank und verursachte Verluste von etwa 1,6 Billionen Dong; die Bank wurde 2015 übernommen. Im September 2017 verurteilte ein Gericht in Hanoi 51 Personen: Tham erhielt lebenslange Haft, der frühere Generaldirektor Nguyen Xuan Son die Todesstrafe wegen Veruntreuung. Im Mai 2018 bestätigte ein Berufungsgericht beide Urteile."
+      },
+      "es": {
+        "title": "El caso OceanBank y Ha Van Tham",
+        "summary": "Entre 2010 y 2014 OceanBank, presidido por Ha Van Tham, pagó intereses por depósitos por encima de los límites del banco central, causando pérdidas de unos 1,6 billones de dong; el banco fue intervenido en 2015. En septiembre de 2017 un tribunal de Hanói condenó a 51 personas: Tham recibió cadena perpetua y el exdirector general Nguyen Xuan Son la pena de muerte por malversación. En mayo de 2018 un tribunal de apelación confirmó ambas sentencias."
+      },
+      "it": {
+        "title": "Il caso OceanBank e Ha Van Tham",
+        "summary": "Tra il 2010 e il 2014 OceanBank, presieduta da Ha Van Tham, pagò interessi sui depositi sopra i limiti della banca centrale, causando perdite di circa 1,6 trilioni di dong; la banca fu rilevata nel 2015. Nel settembre 2017 un tribunale di Hanoi condannò 51 persone: Tham ricevette l'ergastolo e l'ex direttore generale Nguyen Xuan Son la pena di morte per appropriazione indebita. Nel maggio 2018 la corte d'appello confermò entrambe le sentenze."
+      },
+      "ja": {
+        "title": "オーシャンバンク事件とハー・バン・タム",
+        "summary": "2010年から2014年にかけて、ハー・バン・タムが率いるオーシャンバンクは中央銀行の上限を超える預金金利を支払い、約1兆6000億ドンの損失を出した。銀行は2015年に接収された。2017年9月、ハノイの裁判所は51人に判決を言い渡し、タムに終身刑、元頭取グエン・スアン・ソンに横領罪で死刑を科した。2018年5月、控訴審は両判決を維持した。"
+      },
+      "ru": {
+        "title": "Дело Оушенбанка и Ха Ван Тхама",
+        "summary": "В 2010–2014 годах Оушенбанк под руководством Ха Ван Тхама платил проценты по депозитам выше пределов центрального банка, причинив убытки около 1,6 трлн донгов; банк взяли под контроль в 2015 году. В сентябре 2017 года суд в Ханое осудил 51 человека: Тхам получил пожизненное заключение, а бывший генеральный директор Нгуен Суан Шон — смертный приговор за растрату. В мае 2018 года апелляционный суд оставил оба приговора в силе."
+      },
+      "uk": {
+        "title": "Справа Оушенбанку і Ха Ван Тхама",
+        "summary": "У 2010–2014 роках Оушенбанк під керівництвом Ха Ван Тхама сплачував відсотки за депозитами понад межі центрального банку, завдавши збитків близько 1,6 трлн донгів; банк узяли під контроль 2015 року. У вересні 2017 року суд у Ханої засудив 51 особу: Тхам дістав довічне ув'язнення, а колишній генеральний директор Нгуєн Суан Шон — смертний вирок за розтрату. У травні 2018 року апеляційний суд залишив обидва вироки в силі."
+      }
+    },
+    "source": [
+      "Vietnam Investment Review",
+      "https://vir.com.vn/oceanbank-trials-end-in-death-sentence-52622.html"
+    ]
+  }
+]);
