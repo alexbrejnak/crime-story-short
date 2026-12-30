@@ -1,5 +1,5 @@
 {
-  "count": 2258,
+  "count": 2263,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -10373,6 +10373,24 @@
       ]
     },
     {
+      "id": "in-aarushi-hemraj-2008",
+      "place": "in-aarushi-hemraj-2008-city",
+      "country": "IN",
+      "years": [
+        2008
+      ],
+      "title": "Zabójstwa Aarushi Talwar i Hemraja",
+      "keywords": [
+        "Aarushi Talwar",
+        "Hemraj",
+        "Noida"
+      ],
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/national/talwars-acquitted-of-daughters-murder/article22183785.ece"
+      ]
+    },
+    {
       "id": "in-ahmedabad-hitesh-patel-2013",
       "place": "in-ahmedabad-hitesh-patel-2013-city",
       "country": "IN",
@@ -10386,6 +10404,22 @@
       "source": [
         "Departament Sprawiedliwości USA",
         "https://www.justice.gov/usao-edla/pr/owner-and-operator-india-based-call-centers-sentenced-prison-scamming-us-victims-out"
+      ]
+    },
+    {
+      "id": "in-burari-2018",
+      "place": "in-burari-2018-city",
+      "country": "IN",
+      "years": [
+        2018
+      ],
+      "title": "Śmierć jedenastu osób w Burari",
+      "keywords": [
+        "Burari deaths"
+      ],
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/national/delhi-burari-deaths-a-murder-or-suicide-pact/article24310186.ece"
       ]
     },
     {
@@ -10495,6 +10529,40 @@
       ]
     },
     {
+      "id": "in-nirav-modi-2018",
+      "place": "in-nirav-modi-2018-city",
+      "country": "IN",
+      "years": [
+        2018
+      ],
+      "title": "Afera Punjab National Bank i Nirava Modiego",
+      "keywords": [
+        "Nirav Modi",
+        "Punjab National Bank"
+      ],
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/fugitive-diamantaire-nirav-modi-loses-bid-to-challenge-uk-extradition-to-india/article70785777.ece"
+      ]
+    },
+    {
+      "id": "in-nirbhaya-2012",
+      "place": "in-nirbhaya-2012-city",
+      "country": "IN",
+      "years": [
+        2012
+      ],
+      "title": "Sprawa Nirbhayi w Delhi",
+      "keywords": [
+        "Nirbhaya",
+        "Delhi bus"
+      ],
+      "source": [
+        "thehindubusinessline.com",
+        "https://www.thehindubusinessline.com/news/all-4-nirbhaya-convicts-hanged/article31114879.ece"
+      ]
+    },
+    {
       "id": "in-nitish-katara-vikas-yadav-2002",
       "place": "in-nitish-katara-vikas-yadav-2002-city",
       "country": "IN",
@@ -10568,6 +10636,23 @@
       "source": [
         "The Indian Express",
         "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
+      ]
+    },
+    {
+      "id": "in-sheena-bora-2012",
+      "place": "in-sheena-bora-2012-city",
+      "country": "IN",
+      "years": [
+        2012
+      ],
+      "title": "Sprawa zabójstwa Sheeny Bory",
+      "keywords": [
+        "Sheena Bora",
+        "Indrani Mukerjea"
+      ],
+      "source": [
+        "lawbeat.in",
+        "https://lawbeat.in/top-stories/sheena-bora-murder-case-supreme-court-directs-trial-conclusion-in-9-months-1573428"
       ]
     },
     {
