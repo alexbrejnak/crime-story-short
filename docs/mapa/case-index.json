@@ -1,5 +1,5 @@
 {
-  "count": 2226,
+  "count": 2231,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7092,6 +7092,20 @@
       ]
     },
     {
+      "id": "gb-alesha-macphail-2018",
+      "place": "gb-alesha-macphail-2018-city",
+      "country": "GB",
+      "years": [
+        2018,
+        2019
+      ],
+      "title": "Alesha MacPhail · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/alesha-macphail-six-year-olds-killer-has-27-year-jail-sentence-reduced-11806257"
+      ]
+    },
+    {
       "id": "gb-alice-ruggles-2016",
       "place": "gb-alice-ruggles-2016-city",
       "country": "GB",
@@ -7473,6 +7487,20 @@
       ]
     },
     {
+      "id": "gb-fawziyah-javed-2021",
+      "place": "gb-fawziyah-javed-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2023
+      ],
+      "title": "Fawziyah Javed · zabójstwo",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2023/april/man-29-found-guilty-of-murdering-wife-in-edinburgh/"
+      ]
+    },
+    {
       "id": "gb-finsbury-park-osborne-2017",
       "place": "gb-finsbury-park-osborne-2017-city",
       "country": "GB",
@@ -7590,6 +7618,19 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk-news/2019/mar/09/ian-simms-temporary-release-helen-mccourt"
+      ]
+    },
+    {
+      "id": "gb-hollie-gazzard-2014",
+      "place": "gb-hollie-gazzard-2014-city",
+      "country": "GB",
+      "years": [
+        2014
+      ],
+      "title": "Hollie Gazzard · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/hair-salon-killer-jailed-for-at-least-24-years-10396564"
       ]
     },
     {
@@ -8158,6 +8199,19 @@
       ]
     },
     {
+      "id": "gb-samantha-eastwood-2018",
+      "place": "gb-samantha-eastwood-2018-city",
+      "country": "GB",
+      "years": [
+        2018
+      ],
+      "title": "Samantha Eastwood · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/man-who-murdered-midwife-samantha-eastwood-gets-life-11570814"
+      ]
+    },
+    {
       "id": "gb-sarah-everard-2021",
       "place": "gb-sarah-everard-2021-city",
       "country": "GB",
@@ -8233,6 +8287,20 @@
       "source": [
         "Thames Valley Police",
         "https://www.thamesvalley.police.uk/news/thames-valley/news/2022/may/16-05-2022/statement-from-rape-victim-of-donald-robertson--slough/"
+      ]
+    },
+    {
+      "id": "gb-sharon-beshenivsky-2005",
+      "place": "gb-sharon-beshenivsky-2005-city",
+      "country": "GB",
+      "years": [
+        2005,
+        2024
+      ],
+      "title": "Sharon Beshenivsky · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2024/05/R-v-Khan-Sentencing-Remarks.pdf#page=1"
       ]
     },
     {
