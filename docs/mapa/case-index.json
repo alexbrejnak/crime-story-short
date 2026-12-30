@@ -1,5 +1,5 @@
 {
-  "count": 2248,
+  "count": 2253,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1278,6 +1278,21 @@
       ]
     },
     {
+      "id": "au-jack-beasley-2019",
+      "place": "au-jack-beasley-2019-city",
+      "country": "AU",
+      "years": [
+        2019,
+        2022,
+        2026
+      ],
+      "title": "Jack Beasley · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2026-12-11/parole-for-jack-beasley-murderer-suspended/107488148"
+      ]
+    },
+    {
       "id": "au-janine-balding-1988",
       "place": "au-janine-balding-1988-city",
       "country": "AU",
@@ -1372,6 +1387,21 @@
       ]
     },
     {
+      "id": "au-lynette-daley-2011",
+      "place": "au-lynette-daley-2011-city",
+      "country": "AU",
+      "years": [
+        2011,
+        2017,
+        2021
+      ],
+      "title": "Lynette Daley · okoliczności śmierci",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2017-12-08/lynette-daley-justice-with-attwater-and-maris-sentenced-to-jail/9239312"
+      ]
+    },
+    {
       "id": "au-lynette-simms-dawson-chris-1982",
       "place": "au-lynette-simms-dawson-chris-1982-city",
       "country": "AU",
@@ -1463,6 +1493,20 @@
       "source": [
         "ABC News",
         "https://www.abc.net.au/news/2018-07-31/daniel-james-holdom-pleads-guilty-to-murder/10055906?pfmredir=sm"
+      ]
+    },
+    {
+      "id": "au-prabha-arun-kumar-2015",
+      "place": "au-prabha-arun-kumar-2015-city",
+      "country": "AU",
+      "years": [
+        2015,
+        2024
+      ],
+      "title": "Prabha Arun Kumar · zabójstwo",
+      "source": [
+        "NSW Police Force",
+        "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/murder_of_prabha_arunkumar"
       ]
     },
     {
@@ -1572,6 +1616,20 @@
       ]
     },
     {
+      "id": "au-sophie-collombet-2014",
+      "place": "au-sophie-collombet-2014-city",
+      "country": "AU",
+      "years": [
+        2014,
+        2016
+      ],
+      "title": "Sophie Collombet · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2016-10-26/benjamin-james-milward-sentenced-life-sophie-collombet-murder/7962676"
+      ]
+    },
+    {
       "id": "au-stephanie-scott-2015",
       "place": "au-stephanie-scott-2015-city",
       "country": "AU",
@@ -1595,6 +1653,20 @@
       "source": [
         "ABC – rekonstrukcja porwania i procesu w Sydney",
         "https://www.abc.net.au/lateline/archive/articles/2015/11/02/s4344051.htm"
+      ]
+    },
+    {
+      "id": "au-tara-costigan-2015",
+      "place": "au-tara-costigan-2015-city",
+      "country": "AU",
+      "years": [
+        2015,
+        2017
+      ],
+      "title": "Tara Costigan · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2017-02-24/tara-costigan-killer-marcus-rappel-sentenced-32-years-jail/8299378"
       ]
     },
     {
