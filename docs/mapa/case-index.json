@@ -1,5 +1,5 @@
 {
-  "count": 2243,
+  "count": 2248,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -1030,6 +1030,34 @@
       ]
     },
     {
+      "id": "au-celeste-manno-2020",
+      "place": "au-celeste-manno-2020-city",
+      "country": "AU",
+      "years": [
+        2020,
+        2024
+      ],
+      "title": "Celeste Manno · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2024-02-29/luay-sako-sentenced-celeste-manno-murder/103525974"
+      ]
+    },
+    {
+      "id": "au-charlise-mutten-2022",
+      "place": "au-charlise-mutten-2022-city",
+      "country": "AU",
+      "years": [
+        2022,
+        2024
+      ],
+      "title": "Charlise Mutten · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2024-08-26/charlise-muttens-murderer-justin-stein-sentenced-life-prison/104269340?sf274390353=1"
+      ]
+    },
+    {
       "id": "au-claremont-bradley-edwards-rimmer-glennon-1996",
       "place": "au-claremont-bradley-edwards-rimmer-glennon-1996-city",
       "country": "AU",
@@ -1042,6 +1070,21 @@
       "source": [
         "ABC News Australia",
         "https://www.abc.net.au/news/2020-12-23/claremont-killer-sentenced-for-murders-rape-and-sexual-assault/13007890"
+      ]
+    },
+    {
+      "id": "au-cleo-smith-2021",
+      "place": "au-cleo-smith-2021-city",
+      "country": "AU",
+      "years": [
+        2021,
+        2023,
+        2024
+      ],
+      "title": "Cleo Smith · uprowadzenie",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2023-04-05/terence-kelly-sentenced-abduction-cleo-smith/102180950"
       ]
     },
     {
@@ -1221,6 +1264,20 @@
       ]
     },
     {
+      "id": "au-hannah-mcguire-2024",
+      "place": "au-hannah-mcguire-2024-city",
+      "country": "AU",
+      "years": [
+        2024,
+        2025
+      ],
+      "title": "Hannah McGuire · zabójstwo",
+      "source": [
+        "ABC News Australia",
+        "https://www.abc.net.au/news/2025-11-18/lachlan-young-jailed-for-hannah-mcguire-murder/106021422"
+      ]
+    },
+    {
       "id": "au-janine-balding-1988",
       "place": "au-janine-balding-1988-city",
       "country": "AU",
@@ -1270,6 +1327,20 @@
       "source": [
         "NSW Police",
         "https://www.police.nsw.gov.au/can_you_help_us/rewards/1000000_reward/disappearance_of_juanita_nielsen"
+      ]
+    },
+    {
+      "id": "au-karen-ristevski-2016",
+      "place": "au-karen-ristevski-2016-city",
+      "country": "AU",
+      "years": [
+        2016,
+        2019
+      ],
+      "title": "Karen Ristevski · okoliczności śmierci",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/australia-news/2019/dec/06/borce-ristevskis-jail-term-for-killing-wife-karen-increased-to-13-years-after-appeal"
       ]
     },
     {

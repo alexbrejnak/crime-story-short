@@ -29595,3 +29595,305 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "au-celeste-manno-2020-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Mernda, Victoria (orientacyjnie)",
+      "en": "Mernda, Victoria (approximate)"
+    },
+    "center": [
+      -37.61,
+      145.09
+    ]
+  },
+  "au-hannah-mcguire-2024-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Sebastopol, Ballarat (orientacyjnie)",
+      "en": "Sebastopol, Ballarat (approximate)"
+    },
+    "center": [
+      -37.59,
+      143.84
+    ]
+  },
+  "au-charlise-mutten-2022-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Mount Wilson, NSW (orientacyjnie)",
+      "en": "Mount Wilson, NSW (approximate)"
+    },
+    "center": [
+      -33.51,
+      150.38
+    ]
+  },
+  "au-karen-ristevski-2016-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Avondale Heights, Melbourne (orientacyjnie)",
+      "en": "Avondale Heights, Melbourne (approximate)"
+    },
+    "center": [
+      -37.76,
+      144.86
+    ]
+  },
+  "au-cleo-smith-2021-city": {
+    "country": "AU",
+    "name": {
+      "pl": "Blowholes, Quobba (orientacyjnie)",
+      "en": "Blowholes, Quobba (approximate)"
+    },
+    "center": [
+      -24.48,
+      113.41
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "au-celeste-manno-2020",
+    "place": "au-celeste-manno-2020-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2020,
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Celeste Manno · zabójstwo",
+        "summary": "Luay Sako nękał dawną koleżankę z pracy, a w 2020 r. zabił ją w jej domu w Merndzie. W 2024 r. sąd skazał go na 36 lat więzienia."
+      },
+      "en": {
+        "title": "Celeste Manno · murder",
+        "summary": "Luay Sako stalked his former colleague and murdered her at her Mernda home in 2020. In 2024 he was sentenced to 36 years in prison."
+      },
+      "de": {
+        "title": "Celeste Manno · Tötungsdelikt",
+        "summary": "Luay Sako stellte seiner früheren Kollegin nach und ermordete sie 2020 in ihrem Haus in Mernda. 2024 erhielt er 36 Jahre Haft."
+      },
+      "es": {
+        "title": "Celeste Manno · homicidio",
+        "summary": "Luay Sako acosó a su antigua compañera de trabajo y la asesinó en su casa de Mernda en 2020. En 2024 fue condenado a 36 años de prisión."
+      },
+      "it": {
+        "title": "Celeste Manno · omicidio",
+        "summary": "Luay Sako perseguitò una sua ex collega e nel 2020 la uccise nella sua casa a Mernda. Nel 2024 fu condannato a 36 anni di carcere."
+      },
+      "ja": {
+        "title": "Celeste Manno · 殺人事件",
+        "summary": "ルアイ・サコは元同僚につきまとい、2020年にマーンダの自宅で彼女を殺害した。2024年に拘禁36年の判決を受けた。"
+      },
+      "ru": {
+        "title": "Celeste Manno · убийство",
+        "summary": "Луай Сако преследовал бывшую коллегу и в 2020 году убил её дома в Мернде. В 2024 году суд приговорил его к 36 годам лишения свободы."
+      },
+      "uk": {
+        "title": "Celeste Manno · вбивство",
+        "summary": "Луай Сако переслідував колишню колегу і 2020 року вбив її вдома в Мернді. У 2024 році суд засудив його до 36 років ув’язнення."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2024-02-29/luay-sako-sentenced-celeste-manno-murder/103525974"
+    ]
+  },
+  {
+    "id": "au-hannah-mcguire-2024",
+    "place": "au-hannah-mcguire-2024-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2024,
+      2025
+    ],
+    "text": {
+      "pl": {
+        "title": "Hannah McGuire · zabójstwo",
+        "summary": "W kwietniu 2024 r. Hannah zginęła w domu w Sebastopol. W trakcie procesu jej były partner Lachlan Young przyznał się do zabójstwa. W 2025 r. dostał 28 lat więzienia."
+      },
+      "en": {
+        "title": "Hannah McGuire · murder",
+        "summary": "Hannah died at home in Sebastopol in April 2024. During his trial her former partner Lachlan Young admitted murdering her. He was sentenced to 28 years in 2025."
+      },
+      "de": {
+        "title": "Hannah McGuire · Tötungsdelikt",
+        "summary": "Hannah starb im April 2024 in ihrem Haus in Sebastopol. Ihr Ex-Partner Lachlan Young gestand im Prozess den Mord und erhielt 2025 eine Haftstrafe von 28 Jahren."
+      },
+      "es": {
+        "title": "Hannah McGuire · homicidio",
+        "summary": "Hannah murió en su casa de Sebastopol en abril de 2024. Durante el juicio su expareja Lachlan Young admitió haberla asesinado. En 2025 fue condenado a 28 años de cárcel."
+      },
+      "it": {
+        "title": "Hannah McGuire · omicidio",
+        "summary": "Hannah morì in casa a Sebastopol nell’aprile 2024. Durante il processo l’ex compagno Lachlan Young ammise di averla uccisa. Nel 2025 fu condannato a 28 anni."
+      },
+      "ja": {
+        "title": "Hannah McGuire · 殺人事件",
+        "summary": "ハンナは2024年4月にセバストポルの自宅で死亡した。元交際相手のラクラン・ヤングは公判中に殺害を認め、2025年に拘禁28年の判決を受けた。"
+      },
+      "ru": {
+        "title": "Hannah McGuire · убийство",
+        "summary": "Ханна погибла дома в Себастополе в апреле 2024 года. На суде её бывший партнёр Лаклан Янг признался в убийстве. В 2025 году его приговорили к 28 годам заключения."
+      },
+      "uk": {
+        "title": "Hannah McGuire · вбивство",
+        "summary": "Ганна загинула вдома в Себастополі у квітні 2024 року. На суді її колишній партнер Лаклан Янг зізнався у вбивстві. У 2025 році його засудили до 28 років ув’язнення."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2025-11-18/lachlan-young-jailed-for-hannah-mcguire-murder/106021422"
+    ]
+  },
+  {
+    "id": "au-charlise-mutten-2022",
+    "place": "au-charlise-mutten-2022-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2022,
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Charlise Mutten · zabójstwo",
+        "summary": "W styczniu 2022 r. w Mount Wilson zginęła dziewięcioletnia Charlise. W 2024 r. za jej zabójstwo Justin Stein został skazany na dożywocie bez możliwości zwolnienia warunkowego."
+      },
+      "en": {
+        "title": "Charlise Mutten · murder",
+        "summary": "Nine-year-old Charlise was killed at Mount Wilson in January 2022. In 2024 Justin Stein was sentenced to life without parole for her murder."
+      },
+      "de": {
+        "title": "Charlise Mutten · Tötungsdelikt",
+        "summary": "Die neunjährige Charlise wurde im Januar 2022 in Mount Wilson getötet. Justin Stein wurde 2024 wegen Mordes zu lebenslanger Haft ohne Möglichkeit einer vorzeitigen Entlassung verurteilt."
+      },
+      "es": {
+        "title": "Charlise Mutten · homicidio",
+        "summary": "Charlise, de nueve años, murió en Mount Wilson en enero de 2022. En 2024 Justin Stein fue condenado por su asesinato a cadena perpetua sin libertad condicional."
+      },
+      "it": {
+        "title": "Charlise Mutten · omicidio",
+        "summary": "Charlise, nove anni, fu uccisa a Mount Wilson nel gennaio 2022. Nel 2024 Justin Stein fu condannato per l’omicidio all’ergastolo senza possibilità di liberazione condizionale."
+      },
+      "ja": {
+        "title": "Charlise Mutten · 殺人事件",
+        "summary": "2022年1月、マウント・ウィルソンで9歳のシャーリーズが殺害された。2024年にジャスティン・スタインが殺人罪で仮釈放のない終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Charlise Mutten · убийство",
+        "summary": "Девятилетнюю Шарлиз убили в Маунт-Уилсоне в январе 2022 года. В 2024 году за её убийство Джастина Стайна приговорили к пожизненному заключению без права на досрочное освобождение."
+      },
+      "uk": {
+        "title": "Charlise Mutten · вбивство",
+        "summary": "Дев’ятирічну Шарліз убили в Маунт-Вілсоні в січні 2022 року. У 2024 році за її вбивство Джастіна Стайна засудили до довічного ув’язнення без права на дострокове звільнення."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2024-08-26/charlise-muttens-murderer-justin-stein-sentenced-life-prison/104269340?sf274390353=1"
+    ]
+  },
+  {
+    "id": "au-karen-ristevski-2016",
+    "place": "au-karen-ristevski-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016,
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Karen Ristevski · okoliczności śmierci",
+        "summary": "Karen zginęła w 2016 r. w domu w Melbourne. Jej mąż Borce przyznał się do spowodowania jej śmierci (manslaughter). W 2019 r. sąd apelacyjny podwyższył karę z 9 do 13 lat."
+      },
+      "en": {
+        "title": "Karen Ristevski · death and trial",
+        "summary": "Karen died at home in Melbourne in 2016. Her husband Borce pleaded guilty to manslaughter. In 2019 the appeal court increased his sentence from nine to 13 years."
+      },
+      "de": {
+        "title": "Karen Ristevski · Todesfall",
+        "summary": "Karen starb 2016 zu Hause in Melbourne. Ihr Mann Borce bekannte sich der Tötung (manslaughter) schuldig. 2019 erhöhte das Berufungsgericht die Haftstrafe von neun auf 13 Jahre."
+      },
+      "es": {
+        "title": "Karen Ristevski · muerte y juicio",
+        "summary": "Karen murió en su casa de Melbourne en 2016. Su esposo Borce se declaró culpable de homicidio (manslaughter). En 2019 el tribunal de apelación elevó la pena de 9 a 13 años."
+      },
+      "it": {
+        "title": "Karen Ristevski · morte e processo",
+        "summary": "Karen morì nella sua casa di Melbourne nel 2016. Il marito Borce si dichiarò colpevole di omicidio (manslaughter). Nel 2019 la corte d’appello aumentò la pena da 9 a 13 anni."
+      },
+      "ja": {
+        "title": "Karen Ristevski · 死亡事件",
+        "summary": "カレンは2016年にメルボルンの自宅で死亡した。夫のボルチェは故殺罪を認めた。2019年に控訴裁判所は刑期を9年から13年に延ばした。"
+      },
+      "ru": {
+        "title": "Karen Ristevski · гибель и суд",
+        "summary": "Карен погибла дома в Мельбурне в 2016 году. Её муж Борче признал вину в причинении смерти (manslaughter). В 2019 году апелляционный суд увеличил срок с 9 до 13 лет."
+      },
+      "uk": {
+        "title": "Karen Ristevski · загибель і суд",
+        "summary": "Карен загинула вдома в Мельбурні у 2016 році. Її чоловік Борче визнав провину у спричиненні смерті (manslaughter). У 2019 році апеляційний суд збільшив строк із 9 до 13 років."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/australia-news/2019/dec/06/borce-ristevskis-jail-term-for-killing-wife-karen-increased-to-13-years-after-appeal"
+    ]
+  },
+  {
+    "id": "au-cleo-smith-2021",
+    "place": "au-cleo-smith-2021-city",
+    "category": "kidnapping",
+    "status": "resolved",
+    "years": [
+      2021,
+      2023,
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Cleo Smith · uprowadzenie",
+        "summary": "Czteroletnią Cleo uprowadzono z namiotu w 2021 r. Po 18 dniach policja odnalazła ją żywą w Carnarvon. Terence Kelly został skazany na 13 lat i 6 miesięcy więzienia."
+      },
+      "en": {
+        "title": "Cleo Smith · abduction",
+        "summary": "Four-year-old Cleo was taken from a tent in 2021. Police found her alive in Carnarvon 18 days later. Terence Kelly was sentenced to 13 years and six months in prison."
+      },
+      "de": {
+        "title": "Cleo Smith · Entführung",
+        "summary": "Die vierjährige Cleo wurde 2021 aus einem Zelt entführt. Nach 18 Tagen fand die Polizei sie lebend in Carnarvon. Terence Kelly erhielt 13 Jahre und sechs Monate Haft."
+      },
+      "es": {
+        "title": "Cleo Smith · secuestro",
+        "summary": "Cleo, de cuatro años, fue secuestrada en una tienda de campaña en 2021. La policía la encontró viva en Carnarvon 18 días después. Terence Kelly fue condenado a 13 años y seis meses."
+      },
+      "it": {
+        "title": "Cleo Smith · rapimento",
+        "summary": "Nel 2021 Cleo, quattro anni, fu rapita da una tenda. Dopo 18 giorni la polizia la ritrovò viva a Carnarvon. Terence Kelly fu condannato a 13 anni e sei mesi."
+      },
+      "ja": {
+        "title": "Cleo Smith · 誘拐事件",
+        "summary": "2021年に4歳のクレオがテントから連れ去られた。18日後に警察がカーナーヴォンで無事保護した。テレンス・ケリーは拘禁13年6か月の判決を受けた。"
+      },
+      "ru": {
+        "title": "Cleo Smith · похищение",
+        "summary": "В 2021 году четырёхлетнюю Клео похитили из палатки. Через 18 дней полиция нашла её живой в Карнарвоне. Теренса Келли приговорили к 13 годам и 6 месяцам заключения."
+      },
+      "uk": {
+        "title": "Cleo Smith · викрадення",
+        "summary": "У 2021 році чотирирічну Клео викрали з намету. Через 18 днів поліція знайшла її живою в Карнарвоні. Теренса Келлі засудили до 13 років і 6 місяців ув’язнення."
+      }
+    },
+    "source": [
+      "ABC News Australia",
+      "https://www.abc.net.au/news/2023-04-05/terence-kelly-sentenced-abduction-cleo-smith/102180950"
+    ]
+  }
+]);
