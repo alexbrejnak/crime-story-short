@@ -1,5 +1,5 @@
 {
-  "count": 2253,
+  "count": 2258,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -10428,6 +10428,43 @@
       ]
     },
     {
+      "id": "in-indira-gandhi-1984",
+      "place": "in-indira-gandhi-1984-city",
+      "country": "IN",
+      "years": [
+        1984
+      ],
+      "title": "Zabójstwo Indiry Gandhi",
+      "keywords": [
+        "Indira Gandhi",
+        "Beant Singh",
+        "Satwant Singh",
+        "Operation Blue Star"
+      ],
+      "source": [
+        "history.com",
+        "https://www.history.com/this-day-in-history/october-31/the-prime-minister-of-india-is-assassinated"
+      ]
+    },
+    {
+      "id": "in-mumbai-bombings-1993",
+      "place": "in-mumbai-bombings-1993-city",
+      "country": "IN",
+      "years": [
+        1993
+      ],
+      "title": "Zamachy bombowe w Bombaju w 1993 r.",
+      "keywords": [
+        "Bombay bombings",
+        "Yakub Memon",
+        "Dawood Ibrahim"
+      ],
+      "source": [
+        "corrections1.com",
+        "https://www.corrections1.com/capital-punishment/articles/india-hangs-only-man-sentenced-to-die-for-1993-mumbai-blasts-jAdDMRA2j0saV08L/"
+      ]
+    },
+    {
       "id": "in-mumbai-kasab-2008",
       "place": "in-mumbai-kasab-2008-city",
       "country": "IN",
@@ -10438,6 +10475,23 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/world/2012/nov/21/mumbai-terror-attacks-gunman-hanged"
+      ]
+    },
+    {
+      "id": "in-mumbai-trains-2006",
+      "place": "in-mumbai-trains-2006-city",
+      "country": "IN",
+      "years": [
+        2006
+      ],
+      "title": "Zamachy na pociągi w Mumbaju w 2006 r.",
+      "keywords": [
+        "Mumbai train bombings",
+        "7/11"
+      ],
+      "source": [
+        "lawtrend.in",
+        "https://lawtrend.in/bombay-high-court-acquits-all-accused-in-2006-mumbai-train-blasts-case-citing-lack-of-evidence/"
       ]
     },
     {
@@ -10455,6 +10509,23 @@
       ]
     },
     {
+      "id": "in-parliament-attack-2001",
+      "place": "in-parliament-attack-2001-city",
+      "country": "IN",
+      "years": [
+        2001
+      ],
+      "title": "Atak na parlament Indii w 2001 r.",
+      "keywords": [
+        "Parliament attack",
+        "Afzal Guru"
+      ],
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/fr/wp-content/uploads/2021/06/pre010712013en.pdf"
+      ]
+    },
+    {
       "id": "in-priyadarshini-mattoo-1996",
       "place": "in-priyadarshini-mattoo-1996-city",
       "country": "IN",
@@ -10465,6 +10536,24 @@
       "source": [
         "The Indian Express",
         "https://indianexpress.com/article/india/crime/priyadarshini-mattoo-killer-escapes-death-gets-life/"
+      ]
+    },
+    {
+      "id": "in-rajiv-gandhi-1991",
+      "place": "in-rajiv-gandhi-1991-city",
+      "country": "IN",
+      "years": [
+        1991
+      ],
+      "title": "Zabójstwo Rajiva Gandhiego",
+      "keywords": [
+        "Rajiv Gandhi",
+        "LTTE",
+        "Sriperumbudur"
+      ],
+      "source": [
+        "livelaw.in",
+        "https://www.livelaw.in/top-stories/supreme-court-orders-release-of-all-convicts-in-rajiv-gandh-assassination-case-213851"
       ]
     },
     {
