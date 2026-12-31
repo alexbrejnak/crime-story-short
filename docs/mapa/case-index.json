@@ -1,5 +1,5 @@
 {
-  "count": 2270,
+  "count": 2276,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7441,6 +7441,20 @@
       ]
     },
     {
+      "id": "gb-bobbi-anne-mcleod-2021",
+      "place": "gb-bobbi-anne-mcleod-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Bobbi-Anne McLeod · zabójstwo",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/westcountry/2022-05-19/updates-as-man-sentenced-for-murder-of-plymouth-teen-bobbi-anne"
+      ]
+    },
+    {
       "id": "gb-brianna-ghey-2023",
       "place": "gb-brianna-ghey-2023-city",
       "country": "GB",
@@ -7627,6 +7641,20 @@
       "source": [
         "Sky News",
         "https://news.sky.com/story/ellie-gould-teenager-jailed-for-murdering-17-year-old-girlfriend-11857144"
+      ]
+    },
+    {
+      "id": "gb-elsie-scully-hicks-2016",
+      "place": "gb-elsie-scully-hicks-2016-city",
+      "country": "GB",
+      "years": [
+        2016,
+        2017
+      ],
+      "title": "Elsie Scully-Hicks · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/society/2018/aug/02/professionals-missed-chances-to-protect-toddler-killed-by-father-elsie-scully-hicks?page=with%3Aimg-2"
       ]
     },
     {
@@ -8018,6 +8046,20 @@
       ]
     },
     {
+      "id": "gb-lily-sullivan-2021",
+      "place": "gb-lily-sullivan-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Lily Sullivan · zabójstwo",
+      "source": [
+        "Dyfed-Powys Police",
+        "https://www.dyfed-powys.police.uk/news/dyfed-powys/news/2022/august-2022/lewis-haines-sentenced-for-murder-of-lily-sullivan-in-pembroke/"
+      ]
+    },
+    {
       "id": "gb-linda-lyn-bryant-1998",
       "place": "gb-linda-lyn-bryant-1998-city",
       "country": "GB",
@@ -8096,6 +8138,20 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2023/02/R-v-Al-Jundi-and-El-Abboud-sentencing-remarks.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-lucy-mchugh-2018",
+      "place": "gb-lucy-mchugh-2018-city",
+      "country": "GB",
+      "years": [
+        2018,
+        2019
+      ],
+      "title": "Lucy McHugh · zabójstwo",
+      "source": [
+        "Hampshire & Isle of Wight Constabulary",
+        "https://www.hampshire.police.uk/news/hampshire/news/news/2019/july/lucy-mchugh-murder--stephen-nicholson-found-guilty/"
       ]
     },
     {
@@ -8285,6 +8341,19 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk-news/2016/oct/12/man-killed-teenager-paige-doherty-jailed--at-least-27-years-john-leathem"
+      ]
+    },
+    {
+      "id": "gb-raneem-oudeh-khaola-saleem-2018",
+      "place": "gb-raneem-oudeh-khaola-saleem-2018-city",
+      "country": "GB",
+      "years": [
+        2018
+      ],
+      "title": "Raneem Oudeh & Khaola Saleem · zabójstwo",
+      "source": [
+        "Independent Office for Police Conduct",
+        "https://www.policeconduct.gov.uk/news/iopc-investigation-finds-missed-opportunities-over-prior-police-contact-birmingham-murder"
       ]
     },
     {
@@ -18322,6 +18391,19 @@
       "source": [
         "Prokuratura Okręgowa w Ostrowie Wielkopolskim",
         "https://www.gov.pl/web/po-ostrow-wielkopolski/14-lat-wiezienia-za-usilowanie-zabojstwa-zony-i-podpalenie-posesji"
+      ]
+    },
+    {
+      "id": "pl-sosnowiec-zabojstwo-diakona-2023",
+      "place": "pl-sosnowiec",
+      "country": "PL",
+      "years": [
+        2023
+      ],
+      "title": "Zabójstwo diakona Mateusza B. w Sosnowcu",
+      "source": [
+        "Prokuratura Okręgowa w Sosnowcu – materiały ze śledztwa",
+        "https://www.gov.pl/web/po-sosnowiec/zatrzymania-i-areszt-w-sledztwie-dotyczacym-przestepstw-seksualnych-w-diecezji-sosnowieckiej"
       ]
     },
     {
