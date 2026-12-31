@@ -1,5 +1,5 @@
 {
-  "count": 2265,
+  "count": 2270,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7332,6 +7332,21 @@
       ]
     },
     {
+      "id": "gb-arthur-labinjo-hughes-2020",
+      "place": "gb-arthur-labinjo-hughes-2020-city",
+      "country": "GB",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "title": "Arthur Labinjo-Hughes · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/Monaghan-Hughes-Tustin-Stewart-Couzens-Judgment.pdf#page=3"
+      ]
+    },
+    {
       "id": "gb-ashley-dale-2022",
       "place": "gb-ashley-dale-2022-city",
       "country": "GB",
@@ -7343,6 +7358,19 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2023/11/Sentence-note-FINAL.pdf#page=5"
+      ]
+    },
+    {
+      "id": "gb-ashley-wadsworth-2022",
+      "place": "gb-ashley-wadsworth-2022-city",
+      "country": "GB",
+      "years": [
+        2022
+      ],
+      "title": "Ashley Wadsworth · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/man-jailed-for-murdering-canadian-girlfriend-he-met-on-dating-app-12717522"
       ]
     },
     {
@@ -8029,6 +8057,20 @@
       ]
     },
     {
+      "id": "gb-logan-mwangi-2021",
+      "place": "gb-logan-mwangi-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Logan Mwangi · zabójstwo",
+      "source": [
+        "South Wales Police",
+        "https://www.south-wales.police.uk/news/south-wales/news/2022/meh-jun/logan-mwangi-three-sentenced-for-murder/"
+      ]
+    },
+    {
       "id": "gb-lola-james-2020",
       "place": "gb-lola-james-2020-city",
       "country": "GB",
@@ -8355,6 +8397,20 @@
       ]
     },
     {
+      "id": "gb-sara-sharif-2023",
+      "place": "gb-sara-sharif-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Sara Sharif · zabójstwo",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/south-east/news/father-and-stepmother-sara-sharif-sentenced-life-her-murder"
+      ]
+    },
+    {
       "id": "gb-sarah-everard-2021",
       "place": "gb-sarah-everard-2021-city",
       "country": "GB",
@@ -8417,6 +8473,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2009/sep/04/shakilus-townsend-honeytrap-murder-sentence"
+      ]
+    },
+    {
+      "id": "gb-shana-grice-2016",
+      "place": "gb-shana-grice-2016-city",
+      "country": "GB",
+      "years": [
+        2016,
+        2017
+      ],
+      "title": "Shana Grice · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2017/03/r-v-lane-sentencing-remarks.pdf#page=1"
       ]
     },
     {
