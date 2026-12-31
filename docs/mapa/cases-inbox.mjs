@@ -31568,3 +31568,303 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-olly-stephens-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Emmer Green, Reading (orientacyjnie)",
+      "en": "Emmer Green, Reading (approximate)"
+    },
+    "center": [
+      51.49,
+      -0.97
+    ]
+  },
+  "gb-ava-white-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Liverpool (orientacyjnie)",
+      "en": "Liverpool (approximate)"
+    },
+    "center": [
+      53.41,
+      -2.98
+    ]
+  },
+  "gb-shawn-seesahai-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Wolverhampton (orientacyjnie)",
+      "en": "Wolverhampton (approximate)"
+    },
+    "center": [
+      52.58,
+      -2.13
+    ]
+  },
+  "gb-ronan-kanda-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Lanesfield, Wolverhampton (orientacyjnie)",
+      "en": "Lanesfield, Wolverhampton (approximate)"
+    },
+    "center": [
+      52.56,
+      -2.11
+    ]
+  },
+  "gb-harry-pitman-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Primrose Hill, London (orientacyjnie)",
+      "en": "Primrose Hill, London (approximate)"
+    },
+    "center": [
+      51.54,
+      -0.16
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-olly-stephens-2021",
+    "place": "gb-olly-stephens-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Olly Stephens · zabójstwo",
+        "summary": "W styczniu 2021 r. 13-letni Olly został zwabiony do parku w Emmer Green. Dwóch chłopców skazano za jego zabójstwo."
+      },
+      "en": {
+        "title": "Olly Stephens · murder",
+        "summary": "In January 2021, 13-year-old Olly was lured to a park in Emmer Green. Two boys were convicted of his murder."
+      },
+      "de": {
+        "title": "Olly Stephens · Mord",
+        "summary": "Im Januar 2021 wurde der 13-jährige Olly in einen Park in Emmer Green gelockt. Zwei Jungen wurden wegen Mordes verurteilt."
+      },
+      "es": {
+        "title": "Olly Stephens · asesinato",
+        "summary": "En enero de 2021, Olly, de 13 años, fue atraído con engaños a un parque de Emmer Green. Dos chicos fueron condenados por su asesinato."
+      },
+      "it": {
+        "title": "Olly Stephens · omicidio",
+        "summary": "Nel gennaio 2021 Olly, 13 anni, fu attirato con un inganno in un parco di Emmer Green. Due ragazzi furono condannati per il suo omicidio."
+      },
+      "ja": {
+        "title": "Olly Stephens · 殺人事件",
+        "summary": "2021年1月、13歳のオリーはエマー・グリーンの公園に誘い出された。少年2人が殺人罪で有罪となった。"
+      },
+      "ru": {
+        "title": "Olly Stephens · убийство",
+        "summary": "В январе 2021 года 13-летнего Олли заманили в парк в Эммер-Грин. Двоих подростков осудили за его убийство."
+      },
+      "uk": {
+        "title": "Olly Stephens · вбивство",
+        "summary": "У січні 2021 року 13-річного Оллі заманили до парку в Еммер-Грін. Двох підлітків засудили за його вбивство."
+      }
+    },
+    "source": [
+      "Thames Valley Police",
+      "https://www.thamesvalley.police.uk/news/thames-valley/news/2021/july/26-07-2021/tribute-to-olly-stephens--reading/"
+    ]
+  },
+  {
+    "id": "gb-ava-white-2021",
+    "place": "gb-ava-white-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021,
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Ava White · zabójstwo",
+        "summary": "W Liverpoolu po sporze o nagranie 12-letnia Ava zginęła od ciosu nożem. W 2022 r. nastolatka skazano za jej zabójstwo."
+      },
+      "en": {
+        "title": "Ava White · murder",
+        "summary": "Ava, 12, was fatally stabbed in Liverpool after a dispute over a video. A teenager was convicted of her murder in 2022."
+      },
+      "de": {
+        "title": "Ava White · Mord",
+        "summary": "Die zwölfjährige Ava wurde in Liverpool nach einem Streit um ein Video erstochen. 2022 wurde ein Jugendlicher wegen Mordes verurteilt."
+      },
+      "es": {
+        "title": "Ava White · asesinato",
+        "summary": "Ava, de 12 años, murió apuñalada en Liverpool tras una discusión por un vídeo. En 2022 un adolescente fue condenado por su asesinato."
+      },
+      "it": {
+        "title": "Ava White · omicidio",
+        "summary": "Ava, 12 anni, fu accoltellata a morte a Liverpool dopo una lite per un video. Nel 2022 un adolescente fu condannato per il suo omicidio."
+      },
+      "ja": {
+        "title": "Ava White · 殺人事件",
+        "summary": "リバプールで動画を巡る口論の後、12歳のエイバが刺殺された。2022年に少年が殺人罪で有罪となった。"
+      },
+      "ru": {
+        "title": "Ava White · убийство",
+        "summary": "В Ливерпуле после спора из-за видео 12-летнюю Аву смертельно ранили ножом. В 2022 году подростка осудили за её убийство."
+      },
+      "uk": {
+        "title": "Ava White · вбивство",
+        "summary": "У Ліверпулі після суперечки через відео 12-річну Аву смертельно поранили ножем. У 2022 році підлітка засудили за її вбивство."
+      }
+    },
+    "source": [
+      "Sky News",
+      "https://news.sky.com/story/teenager-who-murdered-12-year-old-ava-white-named-for-first-time-13386042"
+    ]
+  },
+  {
+    "id": "gb-shawn-seesahai-2023",
+    "place": "gb-shawn-seesahai-2023-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2023,
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Shawn Seesahai · zabójstwo",
+        "summary": "W 2023 r. Shawn zginął w parku w Wolverhampton po ataku maczetą. Rok później za zabójstwo skazano dwóch trzynastolatków."
+      },
+      "en": {
+        "title": "Shawn Seesahai · murder",
+        "summary": "Shawn was killed with a machete in a Wolverhampton park in 2023. Two 13-year-olds were sentenced for murder the following year."
+      },
+      "de": {
+        "title": "Shawn Seesahai · Mord",
+        "summary": "Shawn wurde 2023 in einem Park in Wolverhampton mit einer Machete getötet. Im Folgejahr wurden zwei 13-Jährige wegen Mordes verurteilt."
+      },
+      "es": {
+        "title": "Shawn Seesahai · asesinato",
+        "summary": "En 2023 Shawn murió en un ataque con machete en un parque de Wolverhampton. Al año siguiente dos chicos de 13 años fueron condenados por asesinato."
+      },
+      "it": {
+        "title": "Shawn Seesahai · omicidio",
+        "summary": "Nel 2023 Shawn fu ucciso con un machete in un parco di Wolverhampton. L’anno dopo due tredicenni furono condannati per omicidio."
+      },
+      "ja": {
+        "title": "Shawn Seesahai · 殺人事件",
+        "summary": "2023年、ウルヴァーハンプトンの公園でショーンがマチェーテで殺害された。翌年、13歳の少年2人が殺人罪で有罪となった。"
+      },
+      "ru": {
+        "title": "Shawn Seesahai · убийство",
+        "summary": "В 2023 году в парке Вулверхэмптона Шона убили мачете. Год спустя за убийство осудили двух 13-летних подростков."
+      },
+      "uk": {
+        "title": "Shawn Seesahai · вбивство",
+        "summary": "У 2023 році в парку Вулвергемптона Шона вбили мачете. Наступного року за вбивство засудили двох 13-річних підлітків."
+      }
+    },
+    "source": [
+      "Crown Prosecution Service",
+      "https://www.cps.gov.uk/index.php/cy/node/25046"
+    ]
+  },
+  {
+    "id": "gb-ronan-kanda-2022",
+    "place": "gb-ronan-kanda-2022-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2022,
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Ronan Kanda · zabójstwo",
+        "summary": "W Lanesfield napastnicy pomylili 16-letniego Ronana z inną osobą i zaatakowali go nożem. W 2023 r. obu skazano za zabójstwo."
+      },
+      "en": {
+        "title": "Ronan Kanda · murder",
+        "summary": "In Lanesfield two attackers mistook Ronan, 16, for someone else and stabbed him. Both were convicted of murder in 2023."
+      },
+      "de": {
+        "title": "Ronan Kanda · Mord",
+        "summary": "In Lanesfield verwechselten zwei Angreifer den 16-jährigen Ronan mit jemand anderem und erstachen ihn. Beide wurden 2023 wegen Mordes verurteilt."
+      },
+      "es": {
+        "title": "Ronan Kanda · asesinato",
+        "summary": "En Lanesfield dos atacantes confundieron a Ronan, de 16 años, con otra persona y lo apuñalaron. Ambos fueron condenados por asesinato en 2023."
+      },
+      "it": {
+        "title": "Ronan Kanda · omicidio",
+        "summary": "A Lanesfield due aggressori scambiarono Ronan, 16 anni, per un’altra persona e lo accoltellarono. Entrambi furono condannati per omicidio nel 2023."
+      },
+      "ja": {
+        "title": "Ronan Kanda · 殺人事件",
+        "summary": "レーンズフィールドで16歳のローナンは別人と間違われ、刺殺された。2023年に襲撃した2人が殺人罪で有罪となった。"
+      },
+      "ru": {
+        "title": "Ronan Kanda · убийство",
+        "summary": "В Лейнсфилде двое нападавших приняли 16-летнего Ронана за другого и ударили его ножом. В 2023 году обоих осудили за убийство."
+      },
+      "uk": {
+        "title": "Ronan Kanda · вбивство",
+        "summary": "У Лейнсфілді двоє нападників сплутали 16-річного Ронана з іншою людиною й ударили його ножем. У 2023 році обох засудили за вбивство."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Veadhesa-and-Shergill-sentencing-.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-harry-pitman-2023",
+    "place": "gb-harry-pitman-2023-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2023,
+      2025
+    ],
+    "text": {
+      "pl": {
+        "title": "Harry Pitman · zabójstwo",
+        "summary": "31 grudnia 2023 r. na Primrose Hill ludzie czekali na fajerwerki, gdy zginął tam 16-letni Harry. W 2025 r. po ponownym procesie zapadł wyrok skazujący za zabójstwo."
+      },
+      "en": {
+        "title": "Harry Pitman · murder",
+        "summary": "Harry, 16, was fatally stabbed on Primrose Hill as crowds awaited fireworks on 31 December 2023. A retrial ended in a murder conviction in 2025."
+      },
+      "de": {
+        "title": "Harry Pitman · Mord",
+        "summary": "Am 31. Dezember 2023 wurde der 16-jährige Harry auf dem Primrose Hill erstochen, während die Menge aufs Feuerwerk wartete. 2025 endete der zweite Prozess mit einem Schuldspruch wegen Mordes."
+      },
+      "es": {
+        "title": "Harry Pitman · asesinato",
+        "summary": "El 31 de diciembre de 2023 Harry, de 16 años, murió apuñalado en Primrose Hill mientras la multitud esperaba los fuegos artificiales. El segundo juicio terminó en 2025 con una condena por asesinato."
+      },
+      "it": {
+        "title": "Harry Pitman · omicidio",
+        "summary": "Il 31 dicembre 2023 Harry, 16 anni, fu accoltellato a morte a Primrose Hill mentre la folla aspettava i fuochi d’artificio. Il secondo processo si concluse nel 2025 con una condanna per omicidio."
+      },
+      "ja": {
+        "title": "Harry Pitman · 殺人事件",
+        "summary": "2023年12月31日、花火を待つ人々が集まるプリムローズ・ヒルで16歳のハリーが刺殺された。2025年、二度目の裁判で殺人罪の有罪評決が出た。"
+      },
+      "ru": {
+        "title": "Harry Pitman · убийство",
+        "summary": "31 декабря 2023 года на Примроуз-Хилл, где люди ждали фейерверка, смертельно ранили ножом 16-летнего Гарри. В 2025 году повторный процесс завершился обвинительным вердиктом по делу об убийстве."
+      },
+      "uk": {
+        "title": "Harry Pitman · вбивство",
+        "summary": "31 грудня 2023 року на Примроуз-Гілл, де люди чекали на феєрверк, смертельно поранили ножем 16-річного Гаррі. У 2025 році повторний суд завершився обвинувальним вердиктом у справі про вбивство."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2025/11/The-King-v-Areece-Lloyd-Hall.pdf#page=1"
+    ]
+  }
+]);

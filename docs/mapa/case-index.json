@@ -1,5 +1,5 @@
 {
-  "count": 2276,
+  "count": 2281,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7374,6 +7374,20 @@
       ]
     },
     {
+      "id": "gb-ava-white-2021",
+      "place": "gb-ava-white-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Ava White · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/teenager-who-murdered-12-year-old-ava-white-named-for-first-time-13386042"
+      ]
+    },
+    {
       "id": "gb-banaz-mahmod-2006",
       "place": "gb-banaz-mahmod-2006-city",
       "country": "GB",
@@ -7763,6 +7777,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2002/jan/16/ukcrime"
+      ]
+    },
+    {
+      "id": "gb-harry-pitman-2023",
+      "place": "gb-harry-pitman-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2025
+      ],
+      "title": "Harry Pitman · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2025/11/The-King-v-Areece-Lloyd-Hall.pdf#page=1"
       ]
     },
     {
@@ -8331,6 +8359,19 @@
       ]
     },
     {
+      "id": "gb-olly-stephens-2021",
+      "place": "gb-olly-stephens-2021-city",
+      "country": "GB",
+      "years": [
+        2021
+      ],
+      "title": "Olly Stephens · zabójstwo",
+      "source": [
+        "Thames Valley Police",
+        "https://www.thamesvalley.police.uk/news/thames-valley/news/2021/july/26-07-2021/tribute-to-olly-stephens--reading/"
+      ]
+    },
+    {
       "id": "gb-paige-doherty-2016",
       "place": "gb-paige-doherty-2016-city",
       "country": "GB",
@@ -8421,6 +8462,20 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2023/09/James-Watson-v-R-2023-EWCA-Crim-1016.pdf#page=3"
+      ]
+    },
+    {
+      "id": "gb-ronan-kanda-2022",
+      "place": "gb-ronan-kanda-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Ronan Kanda · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Veadhesa-and-Shergill-sentencing-.pdf#page=1"
       ]
     },
     {
@@ -8583,6 +8638,20 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2024/05/R-v-Khan-Sentencing-Remarks.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-shawn-seesahai-2023",
+      "place": "gb-shawn-seesahai-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Shawn Seesahai · zabójstwo",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/index.php/cy/node/25046"
       ]
     },
     {
