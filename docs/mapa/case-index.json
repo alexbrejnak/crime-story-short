@@ -1,5 +1,5 @@
 {
-  "count": 2298,
+  "count": 2303,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -13892,6 +13892,60 @@
       ]
     },
     {
+      "id": "ke-jm-kariuki-1975",
+      "place": "ke-jm-kariuki-1975-city",
+      "country": "KE",
+      "years": [
+        1975
+      ],
+      "title": "Zabójstwo J. M. Kariukiego",
+      "keywords": [
+        "JM Kariuki",
+        "Ngong",
+        "Kenyatta"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Josiah_Mwangi_Kariuki"
+      ]
+    },
+    {
+      "id": "ke-julie-ward-1988",
+      "place": "ke-julie-ward-1988-city",
+      "country": "KE",
+      "years": [
+        1988
+      ],
+      "title": "Zabójstwo Julie Ward",
+      "keywords": [
+        "Julie Ward",
+        "Maasai Mara",
+        "Makallah"
+      ],
+      "source": [
+        "4ni.co.uk",
+        "https://www.4ni.co.uk/uk-national-news/28670/coroner-rules-julie-ward-s-killing-unlawful"
+      ]
+    },
+    {
+      "id": "ke-nairobi-embassy-bombing-1998",
+      "place": "ke-nairobi-embassy-bombing-1998-city",
+      "country": "KE",
+      "years": [
+        1998
+      ],
+      "title": "Zamach na ambasadę USA w Nairobi",
+      "keywords": [
+        "Nairobi embassy",
+        "al-Qaeda",
+        "1998"
+      ],
+      "source": [
+        "rewardsforjustice.net",
+        "https://rewardsforjustice.net/rewards/bombing-of-u-s-embassies-kenya-and-tanzania-august-7-1998/"
+      ]
+    },
+    {
       "id": "ke-nairobi-gibson-1995",
       "place": "ke-nairobi",
       "country": "KE",
@@ -13916,6 +13970,42 @@
       "source": [
         "Citizen Digital – ustalenia sądu w sprawie śmierci Moniki Kimani",
         "https://citizen.digital/article/monica-kimani-murder-case-joseph-jowie-irungu-found-guilty-as-maribe-acquitted-n336405"
+      ]
+    },
+    {
+      "id": "ke-robert-ouko-1990",
+      "place": "ke-robert-ouko-1990-city",
+      "country": "KE",
+      "years": [
+        1990
+      ],
+      "title": "Zabójstwo Roberta Ouko",
+      "keywords": [
+        "Robert Ouko",
+        "Koru",
+        "Anguka"
+      ],
+      "source": [
+        "thestandard.ke",
+        "https://thestandard.ke/business/national/article/2001511669/why-speculation-on-ouko-death-persists"
+      ]
+    },
+    {
+      "id": "ke-tom-mboya-1969",
+      "place": "ke-tom-mboya-1969-city",
+      "country": "KE",
+      "years": [
+        1969
+      ],
+      "title": "Zamach na Toma Mboyę",
+      "keywords": [
+        "Tom Mboya",
+        "Njoroge",
+        "Nairobi"
+      ],
+      "source": [
+        "sahistory.org.za",
+        "https://sahistory.org.za/dated-event/kenyan-politician-tom-mboya-dies"
       ]
     },
     {
