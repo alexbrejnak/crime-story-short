@@ -33260,3 +33260,324 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "ke-westgate-attack-2013-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Nairobi (orientacyjnie)",
+      "en": "Nairobi (approximate)"
+    },
+    "center": [
+      -1.26,
+      36.8
+    ]
+  },
+  "ke-garissa-university-attack-2015-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Garissa (orientacyjnie)",
+      "en": "Garissa (approximate)"
+    },
+    "center": [
+      -0.45,
+      39.65
+    ]
+  },
+  "ke-dusitd2-attack-2019-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Nairobi (orientacyjnie)",
+      "en": "Nairobi (approximate)"
+    },
+    "center": [
+      -1.27,
+      36.81
+    ]
+  },
+  "ke-willie-kimani-2016-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Mlolongo (orientacyjnie)",
+      "en": "Mlolongo (approximate)"
+    },
+    "center": [
+      -1.39,
+      36.93
+    ]
+  },
+  "ke-sharon-otieno-2018-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Oyugis (orientacyjnie)",
+      "en": "Oyugis (approximate)"
+    },
+    "center": [
+      -0.51,
+      34.74
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ke-westgate-attack-2013",
+    "place": "ke-westgate-attack-2013-city",
+    "category": "terrorism",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak na centrum Westgate w Nairobi",
+        "summary": "21 września 2013 r. czterech bojowników Al-Shabaab zaatakowało centrum handlowe Westgate w dzielnicy Westlands w Nairobi, biorąc zakładników. Oblężenie trwało do 24 września i zakończyło się śmiercią co najmniej 67 osób oraz wszystkich napastników. W 2020 r. sąd skazał dwóch pomocników, Husseina Hassana Mustafę i Mohammeda Ahmeda Abdiego, za spisek terrorystyczny; wyroki utrzymano w apelacji w 2024 r."
+      },
+      "en": {
+        "title": "Westgate mall attack in Nairobi",
+        "summary": "On 21 September 2013 four al-Shabaab gunmen attacked the Westgate shopping mall in Nairobi's Westlands district and took hostages. The siege lasted until 24 September and left at least 67 people dead, as well as all the attackers. In 2020 a court convicted two accomplices, Hussein Hassan Mustafa and Mohammed Ahmed Abdi, of terrorist conspiracy; the convictions were upheld on appeal in 2024."
+      },
+      "de": {
+        "title": "Anschlag auf das Westgate-Einkaufszentrum in Nairobi",
+        "summary": "Am 21. September 2013 griffen vier Al-Shabaab-Kämpfer das Einkaufszentrum Westgate im Nairobier Stadtteil Westlands an und nahmen Geiseln. Die Belagerung dauerte bis zum 24. September und forderte mindestens 67 Tote sowie alle Angreifer. 2020 verurteilte ein Gericht zwei Helfer, Hussein Hassan Mustafa und Mohammed Ahmed Abdi, wegen terroristischer Verschwörung; die Urteile wurden 2024 in der Berufung bestätigt."
+      },
+      "es": {
+        "title": "Ataque al centro comercial Westgate de Nairobi",
+        "summary": "El 21 de septiembre de 2013 cuatro combatientes de Al Shabaab atacaron el centro comercial Westgate, en el barrio de Westlands de Nairobi, y tomaron rehenes. El asedio duró hasta el 24 de septiembre y dejó al menos 67 muertos, además de todos los atacantes. En 2020 un tribunal condenó a dos cómplices, Hussein Hassan Mustafa y Mohammed Ahmed Abdi, por conspiración terrorista; las condenas se confirmaron en apelación en 2024."
+      },
+      "it": {
+        "title": "Attacco al centro commerciale Westgate di Nairobi",
+        "summary": "Il 21 settembre 2013 quattro combattenti di al-Shabaab attaccarono il centro commerciale Westgate nel quartiere Westlands di Nairobi prendendo ostaggi. L'assedio durò fino al 24 settembre e causò almeno 67 morti, oltre a tutti gli attentatori. Nel 2020 un tribunale condannò due complici, Hussein Hassan Mustafa e Mohammed Ahmed Abdi, per cospirazione terroristica; le condanne furono confermate in appello nel 2024."
+      },
+      "ja": {
+        "title": "ナイロビ・ウェストゲート襲撃事件",
+        "summary": "2013年9月21日、アル・シャバブの武装集団4人がナイロビのウェストランズ地区にあるウェストゲート・ショッピングモールを襲撃し、人質を取った。立てこもりは9月24日まで続き、少なくとも67人が死亡し、襲撃者全員も死亡した。2020年、裁判所は共犯者フセイン・ハッサン・ムスタファとモハメド・アーメド・アブディにテロ共謀罪で有罪判決を下し、2024年の控訴審でも維持された。"
+      },
+      "ru": {
+        "title": "Нападение на торговый центр Westgate в Найроби",
+        "summary": "21 сентября 2013 года четверо боевиков «Аш-Шабаб» напали на торговый центр Westgate в районе Уэстлендс в Найроби и захватили заложников. Осада длилась до 24 сентября и унесла жизни не менее 67 человек, а также всех нападавших. В 2020 году суд признал двух пособников, Хусейна Хассана Мустафу и Мохаммеда Ахмеда Абди, виновными в террористическом заговоре; в 2024 году приговоры оставили в силе в апелляции."
+      },
+      "uk": {
+        "title": "Напад на торговий центр Westgate у Найробі",
+        "summary": "21 вересня 2013 року четверо бойовиків «Аш-Шабаб» напали на торговий центр Westgate у районі Вестлендс у Найробі й захопили заручників. Облога тривала до 24 вересня й забрала життя щонайменше 67 людей, а також усіх нападників. У 2020 році суд визнав двох пособників, Хусейна Хассана Мустафу й Мохаммеда Ахмеда Абді, винними в терористичній змові; у 2024 році вироки залишили чинними в апеляції."
+      }
+    },
+    "source": [
+      "eastleighvoice.co.ke",
+      "https://eastleighvoice.co.ke/justice-grace-nzioka/54472"
+    ],
+    "keywords": [
+      "Westgate",
+      "al-Shabaab",
+      "Nairobi"
+    ]
+  },
+  {
+    "id": "ke-garissa-university-attack-2015",
+    "place": "ke-garissa-university-attack-2015-city",
+    "category": "terrorism",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak na uniwersytet w Garissie",
+        "summary": "2 kwietnia 2015 r. o świcie czterech bojowników Al-Shabaab wtargnęło na kampus Garissa University College w północno-wschodniej Kenii. Napastnicy oddzielali niemuzułmanów i zabili 148 osób, głównie studentów; co najmniej 79 osób zostało rannych, a zamachowcy zginęli tego samego dnia. W 2019 r. skazano trzech pomocników, w tym Rashida Charlesa Mberesero na dożywocie; główne wyroki utrzymano w apelacji w 2023 r."
+      },
+      "en": {
+        "title": "Garissa University attack",
+        "summary": "At dawn on 2 April 2015 four al-Shabaab gunmen stormed the Garissa University College campus in north-eastern Kenya. The attackers separated non-Muslims and killed 148 people, mostly students; at least 79 were wounded and the gunmen died the same day. In 2019 three accomplices were convicted, including Rashid Charles Mberesero, who received life imprisonment; the main convictions were upheld on appeal in 2023."
+      },
+      "de": {
+        "title": "Anschlag auf die Universität Garissa",
+        "summary": "Im Morgengrauen des 2. April 2015 stürmten vier Al-Shabaab-Kämpfer den Campus des Garissa University College im Nordosten Kenias. Die Angreifer trennten Nichtmuslime ab und töteten 148 Menschen, meist Studenten; mindestens 79 wurden verletzt, die Schützen starben am selben Tag. 2019 wurden drei Helfer verurteilt, darunter Rashid Charles Mberesero zu lebenslanger Haft; die Haupturteile wurden 2023 in der Berufung bestätigt."
+      },
+      "es": {
+        "title": "Ataque a la universidad de Garissa",
+        "summary": "Al amanecer del 2 de abril de 2015 cuatro combatientes de Al Shabaab asaltaron el campus del Garissa University College, en el noreste de Kenia. Los atacantes separaron a los no musulmanes y mataron a 148 personas, en su mayoría estudiantes; al menos 79 resultaron heridos y los tiradores murieron ese mismo día. En 2019 fueron condenados tres cómplices, entre ellos Rashid Charles Mberesero a cadena perpetua; las principales condenas se confirmaron en apelación en 2023."
+      },
+      "it": {
+        "title": "Attacco all'università di Garissa",
+        "summary": "All'alba del 2 aprile 2015 quattro combattenti di al-Shabaab irruppero nel campus del Garissa University College, nel nord-est del Kenya. Gli attentatori separarono i non musulmani e uccisero 148 persone, soprattutto studenti; almeno 79 furono feriti e gli sparatori morirono lo stesso giorno. Nel 2019 tre complici furono condannati, tra cui Rashid Charles Mberesero all'ergastolo; le condanne principali furono confermate in appello nel 2023."
+      },
+      "ja": {
+        "title": "ガリッサ大学襲撃事件",
+        "summary": "2015年4月2日未明、アル・シャバブの武装集団4人がケニア北東部のガリッサ・ユニバーシティ・カレッジのキャンパスに突入した。襲撃者は非イスラム教徒を分け、学生を中心に148人を殺害した。少なくとも79人が負傷し、実行犯は同日死亡した。2019年、終身刑を受けたラシッド・チャールズ・ムベレセロを含む共犯者3人が有罪となり、2023年の控訴審でも主な有罪判決が維持された。"
+      },
+      "ru": {
+        "title": "Нападение на университет в Гариссе",
+        "summary": "На рассвете 2 апреля 2015 года четверо боевиков «Аш-Шабаб» ворвались в кампус Garissa University College на северо-востоке Кении. Нападавшие отделяли немусульман и убили 148 человек, в основном студентов; не менее 79 были ранены, а стрелки погибли в тот же день. В 2019 году осудили трёх пособников, включая Рашида Чарльза Мбересеро, получившего пожизненный срок; в 2023 году основные приговоры оставили в силе в апелляции."
+      },
+      "uk": {
+        "title": "Напад на університет у Гаріссі",
+        "summary": "На світанку 2 квітня 2015 року четверо бойовиків «Аш-Шабаб» увірвалися до кампусу Garissa University College на північному сході Кенії. Нападники відокремлювали немусульман і вбили 148 людей, переважно студентів; щонайменше 79 було поранено, а стрільці загинули того самого дня. У 2019 році засудили трьох пособників, зокрема Рашида Чарльза Мбересеро до довічного ув'язнення; у 2023 році основні вироки залишили чинними в апеляції."
+      }
+    },
+    "source": [
+      "hrw.org",
+      "https://www.hrw.org/news/2015/04/03/kenya-least-147-dead-heinous-garissa-attack"
+    ],
+    "keywords": [
+      "Garissa",
+      "al-Shabaab",
+      "university"
+    ]
+  },
+  {
+    "id": "ke-dusitd2-attack-2019",
+    "place": "ke-dusitd2-attack-2019-city",
+    "category": "terrorism",
+    "status": "ongoing",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak na kompleks DusitD2 w Nairobi",
+        "summary": "15 stycznia 2019 r. pięciu bojowników Al-Shabaab zaatakowało kompleks hotelowo-biurowy DusitD2 przy 14 Riverside Drive w Nairobi. Według oficjalnego bilansu zginęło 21 osób, a kilkadziesiąt zostało rannych; wszyscy napastnicy zginęli. W maju 2025 r. sąd skazał dwóch pomocników, Mohameda Abdiego Alego i Husseina Mohameda Abdillego Alego, na 30 lat więzienia za spisek i ułatwianie ataku. Apelacje pozostawały w toku pod koniec 2026 r."
+      },
+      "en": {
+        "title": "DusitD2 complex attack in Nairobi",
+        "summary": "On 15 January 2019 five al-Shabaab gunmen attacked the DusitD2 hotel and office complex at 14 Riverside Drive in Nairobi. The official toll was 21 people killed and dozens wounded; all the attackers died. In May 2025 a court sentenced two accomplices, Mohamed Abdi Ali and Hussein Mohamed Abdille Ali, to 30 years in prison for conspiracy and facilitating the attack. Appeals were still pending in late 2026."
+      },
+      "de": {
+        "title": "Anschlag auf den DusitD2-Komplex in Nairobi",
+        "summary": "Am 15. Januar 2019 griffen fünf Al-Shabaab-Kämpfer den Hotel- und Bürokomplex DusitD2 in der 14 Riverside Drive in Nairobi an. Nach offizieller Bilanz starben 21 Menschen, Dutzende wurden verletzt; alle Angreifer kamen ums Leben. Im Mai 2025 verurteilte ein Gericht zwei Helfer, Mohamed Abdi Ali und Hussein Mohamed Abdille Ali, wegen Verschwörung und Beihilfe zu je 30 Jahren Haft. Berufungen waren Ende 2026 noch anhängig."
+      },
+      "es": {
+        "title": "Ataque al complejo DusitD2 de Nairobi",
+        "summary": "El 15 de enero de 2019 cinco combatientes de Al Shabaab atacaron el complejo hotelero y de oficinas DusitD2, en 14 Riverside Drive, Nairobi. El balance oficial fue de 21 muertos y decenas de heridos; todos los atacantes murieron. En mayo de 2025 un tribunal condenó a dos cómplices, Mohamed Abdi Ali y Hussein Mohamed Abdille Ali, a 30 años de prisión por conspiración y facilitación del ataque. Las apelaciones seguían pendientes a finales de 2026."
+      },
+      "it": {
+        "title": "Attacco al complesso DusitD2 di Nairobi",
+        "summary": "Il 15 gennaio 2019 cinque combattenti di al-Shabaab attaccarono il complesso alberghiero e di uffici DusitD2 al 14 Riverside Drive di Nairobi. Il bilancio ufficiale fu di 21 morti e decine di feriti; tutti gli attentatori morirono. Nel maggio 2025 un tribunale condannò due complici, Mohamed Abdi Ali e Hussein Mohamed Abdille Ali, a 30 anni di carcere per cospirazione e favoreggiamento dell'attacco. Gli appelli erano ancora pendenti a fine 2026."
+      },
+      "ja": {
+        "title": "ナイロビ・ドゥシットD2襲撃事件",
+        "summary": "2019年1月15日、アル・シャバブの武装集団5人がナイロビの14リバーサイド・ドライブにあるホテル・オフィス複合施設ドゥシットD2を襲撃した。公式発表では21人が死亡し数十人が負傷、襲撃者全員が死亡した。2025年5月、裁判所は共犯者モハメド・アブディ・アリとフセイン・モハメド・アブディレ・アリに共謀と襲撃幇助で懲役30年を言い渡した。2026年末時点で控訴が続いていた。"
+      },
+      "ru": {
+        "title": "Нападение на комплекс DusitD2 в Найроби",
+        "summary": "15 января 2019 года пятеро боевиков «Аш-Шабаб» напали на гостинично-офисный комплекс DusitD2 на 14 Риверсайд-драйв в Найроби. По официальному балансу погибли 21 человек, десятки были ранены; все нападавшие погибли. В мае 2025 года суд приговорил двух пособников, Мохамеда Абди Али и Хусейна Мохамеда Абдилле Али, к 30 годам тюрьмы за заговор и содействие нападению. Апелляции в конце 2026 года ещё рассматривались."
+      },
+      "uk": {
+        "title": "Напад на комплекс DusitD2 у Найробі",
+        "summary": "15 січня 2019 року п'ятеро бойовиків «Аш-Шабаб» напали на готельно-офісний комплекс DusitD2 на 14 Ріверсайд-драйв у Найробі. За офіційним балансом загинула 21 людина, десятки було поранено; усі нападники загинули. У травні 2025 року суд засудив двох пособників, Мохамеда Абді Алі й Хусейна Мохамеда Абділле Алі, до 30 років в'язниці за змову й сприяння нападу. Апеляції наприкінці 2026 року ще розглядалися."
+      }
+    },
+    "source": [
+      "capitalfm.africa",
+      "https://capitalfm.africa/2-suspects-convicted-over-2019-dusit-d2-terror-attack-jailed-for-30-years/"
+    ],
+    "keywords": [
+      "DusitD2",
+      "al-Shabaab",
+      "Riverside"
+    ]
+  },
+  {
+    "id": "ke-willie-kimani-2016",
+    "place": "ke-willie-kimani-2016-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo prawnika Williego Kimaniego",
+        "summary": "23 czerwca 2016 r. prawnik praw człowieka Willie Kimani, jego klient Josephat Mwenda i taksówkarz Joseph Muiruri zostali porwani po wyjściu z sądu w Mavoko. Ich ciała wyłowiono z rzeki Athi na przełomie czerwca i lipca. W 2022 r. Sąd Najwyższy w Nairobi uznał winnych trzech policjantów i policyjnego informatora; w 2023 r. wymierzono kary od 20 lat do kary śmierci, a czwartego policjanta uniewinniono."
+      },
+      "en": {
+        "title": "Murder of lawyer Willie Kimani",
+        "summary": "On 23 June 2016 human rights lawyer Willie Kimani, his client Josephat Mwenda and taxi driver Joseph Muiruri were abducted after leaving Mavoko Law Courts. Their bodies were recovered from the Athi River around the turn of July. In 2022 the High Court in Nairobi convicted three police officers and a police informer; sentences in 2023 ranged from 20 years to death, while a fourth officer was acquitted."
+      },
+      "de": {
+        "title": "Ermordung des Anwalts Willie Kimani",
+        "summary": "Am 23. Juni 2016 wurden der Menschenrechtsanwalt Willie Kimani, sein Mandant Josephat Mwenda und der Taxifahrer Joseph Muiruri nach dem Verlassen des Gerichts in Mavoko entführt. Ihre Leichen wurden um die Monatswende Juni/Juli aus dem Fluss Athi geborgen. 2022 sprach der High Court in Nairobi drei Polizisten und einen Polizeiinformanten schuldig; die Strafen 2023 reichten von 20 Jahren bis zur Todesstrafe, ein vierter Polizist wurde freigesprochen."
+      },
+      "es": {
+        "title": "Asesinato del abogado Willie Kimani",
+        "summary": "El 23 de junio de 2016 el abogado de derechos humanos Willie Kimani, su cliente Josephat Mwenda y el taxista Joseph Muiruri fueron secuestrados al salir del tribunal de Mavoko. Sus cuerpos fueron recuperados del río Athi entre finales de junio y principios de julio. En 2022 el Tribunal Superior de Nairobi condenó a tres policías y a un informante policial; las penas de 2023 fueron de 20 años a la pena de muerte, y un cuarto policía fue absuelto."
+      },
+      "it": {
+        "title": "Omicidio dell'avvocato Willie Kimani",
+        "summary": "Il 23 giugno 2016 l'avvocato per i diritti umani Willie Kimani, il suo cliente Josephat Mwenda e il tassista Joseph Muiruri furono rapiti dopo essere usciti dal tribunale di Mavoko. I loro corpi furono recuperati dal fiume Athi tra fine giugno e inizio luglio. Nel 2022 l'Alta Corte di Nairobi condannò tre poliziotti e un informatore della polizia; le pene del 2023 andarono da 20 anni alla pena di morte, mentre un quarto agente fu assolto."
+      },
+      "ja": {
+        "title": "弁護士ウィリー・キマニ殺害事件",
+        "summary": "2016年6月23日、人権弁護士ウィリー・キマニと依頼人ジョセファト・ムウェンダ、タクシー運転手ジョセフ・ムイルリはマヴォコ裁判所を出た後に拉致された。遺体は6月末から7月初めにアティ川から引き揚げられた。2022年、ナイロビ高等裁判所は警察官3人と警察の情報提供者に有罪判決を下し、2023年の刑は懲役20年から死刑までで、4人目の警察官は無罪となった。"
+      },
+      "ru": {
+        "title": "Убийство адвоката Уилли Кимани",
+        "summary": "23 июня 2016 года адвокат по правам человека Уилли Кимани, его клиент Джосефат Мвенда и таксист Джозеф Муирури были похищены после выхода из суда в Мавоко. Их тела извлекли из реки Ати на рубеже июня и июля. В 2022 году Высокий суд в Найроби признал виновными трёх полицейских и полицейского информатора; приговоры 2023 года составили от 20 лет до смертной казни, а четвёртого полицейского оправдали."
+      },
+      "uk": {
+        "title": "Вбивство адвоката Віллі Кімані",
+        "summary": "23 червня 2016 року адвоката з прав людини Віллі Кімані, його клієнта Джосефата Мвенду й таксиста Джозефа Муїрурі викрали після виходу із суду в Мавоко. Їхні тіла дістали з річки Аті на межі червня й липня. У 2022 році Високий суд у Найробі визнав винними трьох поліцейських і поліцейського інформатора; вироки 2023 року становили від 20 років до смертної кари, а четвертого поліцейського виправдали."
+      }
+    },
+    "source": [
+      "judiciary.go.ke",
+      "https://judiciary.go.ke/download/criminal-case-no-57-of-2016-high-court-at-nairobi-republic-vs-fredrick-ole-leliman-others/?wpdmdl=26694"
+    ],
+    "keywords": [
+      "Willie Kimani",
+      "Mwenda",
+      "Muiruri"
+    ]
+  },
+  {
+    "id": "ke-sharon-otieno-2018",
+    "place": "ke-sharon-otieno-2018-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2018
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Sharon Otieno",
+        "summary": "26-letnia studentka Sharon Otieno, w siódmym miesiącu ciąży, została porwana 3 września 2018 r. w Rongo; jej ciało znaleziono następnego dnia przy lesie Kodera koło Oyugis. Badania DNA wskazały gubernatora Migori Okotha Obado jako ojca dziecka. W lipcu 2026 r. sąd uznał Obado, jego asystenta Michaela Oyamo i urzędnika Caspala Obiero winnymi morderstwa, a w listopadzie 2026 r. wymierzył im 25, 25 i 18 lat więzienia; zapowiedziano apelację."
+      },
+      "en": {
+        "title": "Murder of Sharon Otieno",
+        "summary": "Sharon Otieno, a 26-year-old student who was seven months pregnant, was abducted on 3 September 2018 in Rongo; her body was found the next day near Kodera Forest by Oyugis. DNA tests identified Migori governor Okoth Obado as the child's father. In July 2026 a court convicted Obado, his aide Michael Oyamo and county clerk Caspal Obiero of murder, sentencing them in November 2026 to 25, 25 and 18 years; an appeal was announced."
+      },
+      "de": {
+        "title": "Ermordung Sharon Otienos",
+        "summary": "Die 26-jährige Studentin Sharon Otieno, im siebten Monat schwanger, wurde am 3. September 2018 in Rongo entführt; ihre Leiche fand man am Folgetag nahe dem Kodera-Wald bei Oyugis. DNA-Tests wiesen den Gouverneur von Migori, Okoth Obado, als Vater des Kindes aus. Im Juli 2026 verurteilte ein Gericht Obado, seinen Assistenten Michael Oyamo und den Beamten Caspal Obiero wegen Mordes und verhängte im November 2026 Strafen von 25, 25 und 18 Jahren; Berufung wurde angekündigt."
+      },
+      "es": {
+        "title": "Asesinato de Sharon Otieno",
+        "summary": "Sharon Otieno, estudiante de 26 años embarazada de siete meses, fue secuestrada el 3 de septiembre de 2018 en Rongo; su cuerpo apareció al día siguiente junto al bosque Kodera, cerca de Oyugis. El ADN identificó al gobernador de Migori, Okoth Obado, como padre del niño. En julio de 2026 un tribunal condenó por asesinato a Obado, su asistente Michael Oyamo y el funcionario Caspal Obiero, imponiéndoles en noviembre de 2026 penas de 25, 25 y 18 años; se anunció apelación."
+      },
+      "it": {
+        "title": "Omicidio di Sharon Otieno",
+        "summary": "Sharon Otieno, studentessa di 26 anni incinta di sette mesi, fu rapita il 3 settembre 2018 a Rongo; il corpo fu trovato il giorno dopo vicino alla foresta Kodera, presso Oyugis. Il DNA identificò il governatore di Migori, Okoth Obado, come padre del bambino. Nel luglio 2026 un tribunale condannò per omicidio Obado, il suo assistente Michael Oyamo e il funzionario Caspal Obiero, infliggendo nel novembre 2026 pene di 25, 25 e 18 anni; fu annunciato appello."
+      },
+      "ja": {
+        "title": "シャロン・オティエノ殺害事件",
+        "summary": "妊娠7か月の26歳の学生シャロン・オティエノは2018年9月3日にロンゴで拉致され、翌日オユギス近くのコデラの森そばで遺体が発見された。DNA鑑定でミゴリ県知事オコス・オバドが子どもの父親と判明した。2026年7月、裁判所はオバドと側近マイケル・オヤモ、職員カスパル・オビエロに殺人罪で有罪判決を下し、同年11月にそれぞれ懲役25年、25年、18年を言い渡した。控訴が表明された。"
+      },
+      "ru": {
+        "title": "Убийство Шарон Отиено",
+        "summary": "26-летнюю студентку Шарон Отиено, находившуюся на седьмом месяце беременности, похитили 3 сентября 2018 года в Ронго; её тело нашли на следующий день у леса Кодера возле Оюгиса. Анализ ДНК указал на губернатора Мигори Окота Обадо как отца ребёнка. В июле 2026 года суд признал Обадо, его помощника Майкла Оямо и чиновника Каспала Обиеро виновными в убийстве, а в ноябре 2026 года назначил им 25, 25 и 18 лет тюрьмы; была заявлена апелляция."
+      },
+      "uk": {
+        "title": "Вбивство Шарон Отієно",
+        "summary": "26-річну студентку Шарон Отієно, яка була на сьомому місяці вагітності, викрали 3 вересня 2018 року в Ронго; її тіло знайшли наступного дня біля лісу Кодера поблизу Оюгіса. Аналіз ДНК вказав на губернатора Мігорі Окота Обадо як батька дитини. У липні 2026 року суд визнав Обадо, його помічника Майкла Оямо й чиновника Каспала Обієро винними у вбивстві, а в листопаді 2026 року призначив їм 25, 25 і 18 років в'язниці; було заявлено апеляцію."
+      }
+    },
+    "source": [
+      "theinformer.co.ke",
+      "https://theinformer.co.ke/migori-ex-governor-obado-jailed-25-years-over-sharon-otienos-murder/"
+    ],
+    "keywords": [
+      "Sharon Otieno",
+      "Okoth Obado",
+      "Oyugis"
+    ]
+  }
+]);
