@@ -1,1 +1,741 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Solihull (orientacyjnie)",
+        "en": "Solihull (approximate)"
+      },
+      "center": [
+        52.41,
+        -1.78
+      ]
+    },
+    "case": {
+      "id": "gb-arthur-labinjo-hughes-2020",
+      "place": "gb-arthur-labinjo-hughes-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Arthur Labinjo-Hughes · zabójstwo",
+          "summary": "Arthur zmarł w 2020 r. w wyniku obrażeń odniesionych w Solihull. Za zabójstwo skazano partnerkę jego ojca. Ojca uznano za winnego spowodowania śmierci (manslaughter). Dożywocie za zabójstwo — Emma Tustin (2021)."
+        },
+        "en": {
+          "title": "Arthur Labinjo-Hughes · murder",
+          "summary": "Arthur died in 2020 from injuries sustained in Solihull. His father’s partner was convicted of murder and his father of manslaughter. Life sentence for murder — Emma Tustin (2021)."
+        },
+        "de": {
+          "title": "Arthur Labinjo-Hughes · Mord",
+          "summary": "Arthur starb 2020 an Verletzungen, die er in Solihull erlitten hatte. Die Partnerin seines Vaters wurde wegen Mordes verurteilt, sein Vater wegen Totschlags. Lebenslange Haft wegen Mordes — Emma Tustin (2021)."
+        },
+        "es": {
+          "title": "Arthur Labinjo-Hughes · asesinato",
+          "summary": "Arthur murió en 2020 por las lesiones sufridas en Solihull. La pareja de su padre fue condenada por asesinato y su padre por homicidio. Cadena perpetua por asesinato — Emma Tustin (2021)."
+        },
+        "it": {
+          "title": "Arthur Labinjo-Hughes · omicidio",
+          "summary": "Arthur morì nel 2020 per le lesioni subite a Solihull. La compagna del padre fu condannata per omicidio volontario e il padre per manslaughter. Ergastolo per omicidio — Emma Tustin (2021)."
+        },
+        "ja": {
+          "title": "Arthur Labinjo-Hughes · 殺人事件",
+          "summary": "アーサーはソリフルで負った傷で2020年に死亡した。父親の交際相手は殺人罪、父親は故殺罪で有罪となった。 殺人罪で終身刑 — Emma Tustin (2021)。"
+        },
+        "ru": {
+          "title": "Arthur Labinjo-Hughes · убийство",
+          "summary": "Артур умер в 2020 году от травм, полученных в Солихалле. Партнёршу отца признали виновной в убийстве, отца — в причинении смерти (manslaughter). Пожизненное заключение за убийство — Emma Tustin (2021)."
+        },
+        "uk": {
+          "title": "Arthur Labinjo-Hughes · вбивство",
+          "summary": "Артур помер 2020 року від травм, отриманих у Солігаллі. Партнерку батька визнали винною у вбивстві, батька — у спричиненні смерті (manslaughter). Довічне ув’язнення за вбивство — Emma Tustin (2021)."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/Monaghan-Hughes-Tustin-Stewart-Couzens-Judgment.pdf#page=3"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/Monaghan-Hughes-Tustin-Stewart-Couzens-Judgment.pdf#page=3"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/central/2022-07-29/arthur-labinjo-hughes-killer-dad-thomas-hughes-has-sentence-increased"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Brighton (orientacyjnie)",
+        "en": "Brighton (approximate)"
+      },
+      "center": [
+        50.83,
+        -0.16
+      ]
+    },
+    "case": {
+      "id": "gb-shana-grice-2016",
+      "place": "gb-shana-grice-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016,
+        2017
+      ],
+      "text": {
+        "pl": {
+          "title": "Shana Grice · zabójstwo",
+          "summary": "W sierpniu 2016 r. w Brighton zginęła 19-letnia Shana. Przed śmiercią była nękana przez byłego partnera. Dożywocie za zabójstwo — Michael Lane (2017)."
+        },
+        "en": {
+          "title": "Shana Grice · murder",
+          "summary": "Shana, 19, was killed in Brighton in August 2016 after being stalked by her former partner. Life sentence for murder — Michael Lane (2017)."
+        },
+        "de": {
+          "title": "Shana Grice · Mord",
+          "summary": "Die 19-jährige Shana wurde im August 2016 in Brighton getötet. Ihr Ex-Partner hatte ihr nachgestellt. Lebenslange Haft wegen Mordes — Michael Lane (2017)."
+        },
+        "es": {
+          "title": "Shana Grice · asesinato",
+          "summary": "Shana, de 19 años, fue asesinada en Brighton en agosto de 2016 tras sufrir el acoso de su expareja. Cadena perpetua por asesinato — Michael Lane (2017)."
+        },
+        "it": {
+          "title": "Shana Grice · omicidio",
+          "summary": "Shana, 19 anni, fu uccisa a Brighton nell’agosto 2016 dopo essere stata perseguitata dall’ex compagno. Ergastolo per omicidio — Michael Lane (2017)."
+        },
+        "ja": {
+          "title": "Shana Grice · 殺人事件",
+          "summary": "2016年8月、元交際相手につきまとわれていた19歳のシャナがブライトンで殺害された。 殺人罪で終身刑 — Michael Lane (2017)。"
+        },
+        "ru": {
+          "title": "Shana Grice · убийство",
+          "summary": "В августе 2016 года в Брайтоне убили 19-летнюю Шану. До этого её преследовал бывший партнёр. Пожизненное заключение за убийство — Michael Lane (2017)."
+        },
+        "uk": {
+          "title": "Shana Grice · вбивство",
+          "summary": "У серпні 2016 року в Брайтоні вбили 19-річну Шану. До цього її переслідував колишній партнер. Довічне ув’язнення за вбивство — Michael Lane (2017)."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2017/03/r-v-lane-sentencing-remarks.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2017/03/r-v-lane-sentencing-remarks.pdf#page=1"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/meridian/update/2017-03-23/life-sentence-given-for-the-murder-of-shana-grice/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Sarn, Bridgend (orientacyjnie)",
+        "en": "Sarn, Bridgend (approximate)"
+      },
+      "center": [
+        51.54,
+        -3.58
+      ]
+    },
+    "case": {
+      "id": "gb-logan-mwangi-2021",
+      "place": "gb-logan-mwangi-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Logan Mwangi · zabójstwo",
+          "summary": "31 lipca 2021 r. w rzece Ogmore znaleziono ciało pięcioletniego Logana. W 2022 r. za zabójstwo i próbę zatarcia śladów skazano trzy osoby, w tym jego matkę."
+        },
+        "en": {
+          "title": "Logan Mwangi · murder",
+          "summary": "Logan, five, was found dead in the River Ogmore on 31 July 2021. Three people, including his mother, were convicted of murder and perverting the course of justice in 2022."
+        },
+        "de": {
+          "title": "Logan Mwangi · Mord",
+          "summary": "Am 31. Juli 2021 wurde der fünfjährige Logan tot im Ogmore gefunden. 2022 wurden drei Personen, darunter seine Mutter, wegen Mordes und Behinderung der Justiz verurteilt."
+        },
+        "es": {
+          "title": "Logan Mwangi · asesinato",
+          "summary": "El 31 de julio de 2021 hallaron el cuerpo de Logan, de cinco años, en el río Ogmore. En 2022 tres personas, entre ellas su madre, fueron condenadas por asesinato y obstrucción a la justicia."
+        },
+        "it": {
+          "title": "Logan Mwangi · omicidio",
+          "summary": "Il 31 luglio 2021 il corpo di Logan, cinque anni, fu trovato nel fiume Ogmore. Nel 2022 tre persone, tra cui la madre, furono condannate per omicidio e intralcio alla giustizia."
+        },
+        "ja": {
+          "title": "Logan Mwangi · 殺人事件",
+          "summary": "2021年7月31日、オグモア川で5歳のローガンの遺体が見つかった。翌年、母親を含む3人が殺人と司法妨害で有罪となった。"
+        },
+        "ru": {
+          "title": "Logan Mwangi · убийство",
+          "summary": "31 июля 2021 года в реке Огмор нашли тело пятилетнего Логана. В 2022 году троих, включая его мать, осудили за убийство и воспрепятствование правосудию."
+        },
+        "uk": {
+          "title": "Logan Mwangi · вбивство",
+          "summary": "31 липня 2021 року в річці Огмор знайшли тіло п’ятирічного Логана. У 2022 році трьох осіб, зокрема його матір, засудили за вбивство та перешкоджання правосуддю."
+        }
+      },
+      "source": [
+        "South Wales Police",
+        "https://www.south-wales.police.uk/news/south-wales/news/2022/meh-jun/logan-mwangi-three-sentenced-for-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "South Wales Police",
+        "url": "https://www.south-wales.police.uk/news/south-wales/news/2022/meh-jun/logan-mwangi-three-sentenced-for-murder/"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/Cole-Williamson-Mulligan-sentencing-remarks-300622.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Woking (orientacyjnie)",
+        "en": "Woking (approximate)"
+      },
+      "center": [
+        51.32,
+        -0.56
+      ]
+    },
+    "case": {
+      "id": "gb-sara-sharif-2023",
+      "place": "gb-sara-sharif-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Sara Sharif · zabójstwo",
+          "summary": "Dziesięcioletnia Sara zmarła 8 sierpnia 2023 r. w domu w Woking. W 2024 r. sąd skazał jej ojca i macochę na dożywocie za zabójstwo."
+        },
+        "en": {
+          "title": "Sara Sharif · murder",
+          "summary": "Sara, ten, died at home in Woking on 8 August 2023. In 2024 her father and stepmother received life sentences for her murder."
+        },
+        "de": {
+          "title": "Sara Sharif · Mord",
+          "summary": "Die zehnjährige Sara starb am 8. August 2023 zu Hause in Woking. 2024 wurden ihr Vater und ihre Stiefmutter wegen Mordes zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Sara Sharif · asesinato",
+          "summary": "Sara, de diez años, murió en casa en Woking el 8 de agosto de 2023. En 2024 su padre y su madrastra fueron condenados a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Sara Sharif · omicidio",
+          "summary": "Sara, dieci anni, morì in casa a Woking l’8 agosto 2023. Nel 2024 il padre e la matrigna furono condannati all’ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "Sara Sharif · 殺人事件",
+          "summary": "2023年8月8日、10歳のサラがウォキングの自宅で死亡した。2024年に父親と継母が殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Sara Sharif · убийство",
+          "summary": "Десятилетняя Сара умерла дома в Уокинге 8 августа 2023 года. В 2024 году её отца и мачеху приговорили к пожизненному заключению за убийство."
+        },
+        "uk": {
+          "title": "Sara Sharif · вбивство",
+          "summary": "Десятирічна Сара померла вдома у Вокінгу 8 серпня 2023 року. У 2024 році її батька й мачуху засудили до довічного ув’язнення за вбивство."
+        }
+      },
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/south-east/news/father-and-stepmother-sara-sharif-sentenced-life-her-murder"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/south-east/news/father-and-stepmother-sara-sharif-sentenced-life-her-murder"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2024/12/The-King-v-Sharif-Batool-and-Malik.pdf#page=25"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Chelmsford (orientacyjnie)",
+        "en": "Chelmsford (approximate)"
+      },
+      "center": [
+        51.74,
+        0.47
+      ]
+    },
+    "case": {
+      "id": "gb-ashley-wadsworth-2022",
+      "place": "gb-ashley-wadsworth-2022-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Ashley Wadsworth · zabójstwo",
+          "summary": "Dziewiętnastoletnia Kanadyjka przyjechała do Anglii do partnera poznanego przez aplikację randkową. W lutym 2022 r. zginęła w ich mieszkaniu w Chelmsford. Dożywocie za zabójstwo — Jack Sepple (2022)."
+        },
+        "en": {
+          "title": "Ashley Wadsworth · murder",
+          "summary": "The 19-year-old Canadian travelled to England to see a partner she met on a dating app. She was killed in their Chelmsford flat in February 2022. Life sentence for murder — Jack Sepple (2022)."
+        },
+        "de": {
+          "title": "Ashley Wadsworth · Mord",
+          "summary": "Die 19-jährige Kanadierin reiste zu ihrem über eine Dating-App kennengelernten Partner nach England. Im Februar 2022 wurde sie in ihrer gemeinsamen Wohnung in Chelmsford getötet. Lebenslange Haft wegen Mordes — Jack Sepple (2022)."
+        },
+        "es": {
+          "title": "Ashley Wadsworth · asesinato",
+          "summary": "La canadiense de 19 años viajó a Inglaterra para ver a su pareja, a quien conoció en una aplicación de citas. Murió en febrero de 2022 en el piso que compartían en Chelmsford. Cadena perpetua por asesinato — Jack Sepple (2022)."
+        },
+        "it": {
+          "title": "Ashley Wadsworth · omicidio",
+          "summary": "La canadese di 19 anni raggiunse in Inghilterra il compagno conosciuto su un’app di incontri. Fu uccisa nel febbraio 2022 nell’appartamento che condividevano a Chelmsford. Ergastolo per omicidio — Jack Sepple (2022)."
+        },
+        "ja": {
+          "title": "Ashley Wadsworth · 殺人事件",
+          "summary": "19歳のカナダ人女性はアプリで知り合った恋人に会うため英国に渡った。2022年2月、チェルムズフォードで同居していた部屋で殺害された。 殺人罪で終身刑 — Jack Sepple (2022)。"
+        },
+        "ru": {
+          "title": "Ashley Wadsworth · убийство",
+          "summary": "19-летняя канадка приехала в Англию к партнёру, с которым познакомилась в приложении для знакомств. В феврале 2022 года её убили в их квартире в Челмсфорде. Пожизненное заключение за убийство — Jack Sepple (2022)."
+        },
+        "uk": {
+          "title": "Ashley Wadsworth · вбивство",
+          "summary": "19-річна канадка приїхала до Англії до партнера, з яким познайомилася в застосунку для знайомств. У лютому 2022 року її вбили в їхній квартирі в Челмсфорді. Довічне ув’язнення за вбивство — Jack Sepple (2022)."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/man-jailed-for-murdering-canadian-girlfriend-he-met-on-dating-app-12717522"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/man-jailed-for-murdering-canadian-girlfriend-he-met-on-dating-app-12717522"
+      },
+      {
+        "label": "Essex Police, Fire and Crime Commissioner",
+        "url": "https://www.essex.pfcc.police.uk/news/get-the-help-you-need-to-break-the-cycle-of-domestic-abuse"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Southampton (orientacyjnie)",
+        "en": "Southampton (approximate)"
+      },
+      "center": [
+        50.93,
+        -1.42
+      ]
+    },
+    "case": {
+      "id": "gb-lucy-mchugh-2018",
+      "place": "gb-lucy-mchugh-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018,
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Lucy McHugh · zabójstwo",
+          "summary": "26 lipca 2018 r. spacerowicz znalazł ciało trzynastoletniej Lucy w lesie przy ośrodku sportowym w Southampton. Dożywocie za zabójstwo — Stephen Nicholson (2019)."
+        },
+        "en": {
+          "title": "Lucy McHugh · murder",
+          "summary": "On 26 July 2018 a dog walker found 13-year-old Lucy’s body in woodland at Southampton Sports Centre. Life sentence for murder — Stephen Nicholson (2019)."
+        },
+        "de": {
+          "title": "Lucy McHugh · Mord",
+          "summary": "Am 26. Juli 2018 fand ein Spaziergänger die Leiche der 13-jährigen Lucy im Wald am Sportzentrum in Southampton. Lebenslange Haft wegen Mordes — Stephen Nicholson (2019)."
+        },
+        "es": {
+          "title": "Lucy McHugh · asesinato",
+          "summary": "El 26 de julio de 2018 un hombre que paseaba a su perro encontró el cuerpo de Lucy, de 13 años, junto al centro deportivo de Southampton. Cadena perpetua por asesinato — Stephen Nicholson (2019)."
+        },
+        "it": {
+          "title": "Lucy McHugh · omicidio",
+          "summary": "Il 26 luglio 2018 un uomo a passeggio con il cane trovò il corpo di Lucy, 13 anni, nel bosco presso il centro sportivo di Southampton. Ergastolo per omicidio — Stephen Nicholson (2019)."
+        },
+        "ja": {
+          "title": "Lucy McHugh · 殺人事件",
+          "summary": "2018年7月26日、サウサンプトンのスポーツセンター近くの林で犬の散歩中の男性が13歳のルーシーの遺体を発見した。 殺人罪で終身刑 — Stephen Nicholson (2019)。"
+        },
+        "ru": {
+          "title": "Lucy McHugh · убийство",
+          "summary": "26 июля 2018 года мужчина, выгуливавший собаку, нашёл тело 13-летней Люси в лесу у спортивного центра Саутгемптона. Пожизненное заключение за убийство — Stephen Nicholson (2019)."
+        },
+        "uk": {
+          "title": "Lucy McHugh · вбивство",
+          "summary": "26 липня 2018 року чоловік, який вигулював собаку, знайшов тіло 13-річної Люсі в лісі біля спортивного центру Саутгемптона. Довічне ув’язнення за вбивство — Stephen Nicholson (2019)."
+        }
+      },
+      "source": [
+        "Hampshire & Isle of Wight Constabulary",
+        "https://www.hampshire.police.uk/news/hampshire/news/news/2019/july/lucy-mchugh-murder--stephen-nicholson-found-guilty/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Hampshire & Isle of Wight Constabulary",
+        "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2019/july/lucy-mchugh-murder--stephen-nicholson-found-guilty/"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2019/07/R-v-Nicholson-sentencing-remarks.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Solihull (orientacyjnie)",
+        "en": "Solihull (approximate)"
+      },
+      "center": [
+        52.42,
+        -1.78
+      ]
+    },
+    "case": {
+      "id": "gb-raneem-oudeh-khaola-saleem-2018",
+      "place": "gb-raneem-oudeh-khaola-saleem-2018-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Raneem Oudeh & Khaola Saleem · zabójstwo",
+          "summary": "27 sierpnia 2018 r. w Solihull zginęły matka i córka. Janbaz Tarin przyznał się do obu zabójstw. Dożywocie za zabójstwo — Janbaz Tarin (2018)."
+        },
+        "en": {
+          "title": "Raneem Oudeh & Khaola Saleem · murder",
+          "summary": "A mother and daughter were killed in Solihull on 27 August 2018. Janbaz Tarin admitted both murders. Life sentence for murder — Janbaz Tarin (2018)."
+        },
+        "de": {
+          "title": "Raneem Oudeh & Khaola Saleem · Mord",
+          "summary": "Am 27. August 2018 wurden in Solihull Mutter und Tochter getötet. Janbaz Tarin gestand beide Morde. Lebenslange Haft wegen Mordes — Janbaz Tarin (2018)."
+        },
+        "es": {
+          "title": "Raneem Oudeh & Khaola Saleem · asesinato",
+          "summary": "Madre e hija fueron asesinadas en Solihull el 27 de agosto de 2018. Janbaz Tarin admitió ambos asesinatos. Cadena perpetua por asesinato — Janbaz Tarin (2018)."
+        },
+        "it": {
+          "title": "Raneem Oudeh & Khaola Saleem · omicidio",
+          "summary": "Madre e figlia furono uccise a Solihull il 27 agosto 2018. Janbaz Tarin confessò entrambi gli omicidi. Ergastolo per omicidio — Janbaz Tarin (2018)."
+        },
+        "ja": {
+          "title": "Raneem Oudeh & Khaola Saleem · 殺人事件",
+          "summary": "2018年8月27日にソリフルで母娘が殺害された。ジャンバズ・タリンは2人の殺害を認めた。 殺人罪で終身刑 — Janbaz Tarin (2018)。"
+        },
+        "ru": {
+          "title": "Raneem Oudeh & Khaola Saleem · убийство",
+          "summary": "27 августа 2018 года в Солихалле погибли мать и дочь. Джанбаз Тарин признался в обоих убийствах. Пожизненное заключение за убийство — Janbaz Tarin (2018)."
+        },
+        "uk": {
+          "title": "Raneem Oudeh & Khaola Saleem · вбивство",
+          "summary": "27 серпня 2018 року в Солігаллі загинули мати й донька. Джанбаз Тарін зізнався в обох убивствах. Довічне ув’язнення за вбивство — Janbaz Tarin (2018)."
+        }
+      },
+      "source": [
+        "Independent Office for Police Conduct",
+        "https://www.policeconduct.gov.uk/news/iopc-investigation-finds-missed-opportunities-over-prior-police-contact-birmingham-murder"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Independent Office for Police Conduct",
+        "url": "https://www.policeconduct.gov.uk/news/iopc-investigation-finds-missed-opportunities-over-prior-police-contact-birmingham-murder"
+      },
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/janbaz-tarin-jailed-for-life-for-murdering-ex-wife-and-her-mother-after-secret-life-exposed-11583857"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Pembroke (orientacyjnie)",
+        "en": "Pembroke (approximate)"
+      },
+      "center": [
+        51.68,
+        -4.91
+      ]
+    },
+    "case": {
+      "id": "gb-lily-sullivan-2021",
+      "place": "gb-lily-sullivan-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Lily Sullivan · zabójstwo",
+          "summary": "Nad ranem 17 grudnia 2021 r. z Mill Pond w Pembroke wyciągnięto 18-letnią Lily. Mimo pomocy ratowników zmarła. Dożywocie za zabójstwo — Lewis Haines (2022)."
+        },
+        "en": {
+          "title": "Lily Sullivan · murder",
+          "summary": "Lily, 18, was pulled from the Mill Pond in Pembroke early on 17 December 2021. She died despite efforts to save her. Life sentence for murder — Lewis Haines (2022)."
+        },
+        "de": {
+          "title": "Lily Sullivan · Mord",
+          "summary": "Am frühen Morgen des 17. Dezember 2021 wurde die 18-jährige Lily aus dem Mill Pond in Pembroke gezogen. Sie starb trotz der Rettungsversuche. Lebenslange Haft wegen Mordes — Lewis Haines (2022)."
+        },
+        "es": {
+          "title": "Lily Sullivan · asesinato",
+          "summary": "En la madrugada del 17 de diciembre de 2021 sacaron a Lily, de 18 años, del Mill Pond de Pembroke. Murió pese a los esfuerzos por salvarla. Cadena perpetua por asesinato — Lewis Haines (2022)."
+        },
+        "it": {
+          "title": "Lily Sullivan · omicidio",
+          "summary": "All’alba del 17 dicembre 2021 Lily, 18 anni, fu recuperata dal Mill Pond di Pembroke. Morì nonostante i soccorsi. Ergastolo per omicidio — Lewis Haines (2022)."
+        },
+        "ja": {
+          "title": "Lily Sullivan · 殺人事件",
+          "summary": "2021年12月17日早朝、ペンブルックのミルポンドから18歳のリリーが救出されたが、救命措置のかいなく死亡した。 殺人罪で終身刑 — Lewis Haines (2022)。"
+        },
+        "ru": {
+          "title": "Lily Sullivan · убийство",
+          "summary": "Рано утром 17 декабря 2021 года 18-летнюю Лили вытащили из пруда Милл-Понд в Пембруке. Спасти её не удалось. Пожизненное заключение за убийство — Lewis Haines (2022)."
+        },
+        "uk": {
+          "title": "Lily Sullivan · вбивство",
+          "summary": "Уранці 17 грудня 2021 року 18-річну Лілі витягли зі ставка Мілл-Понд у Пембруку. Врятувати її не вдалося. Довічне ув’язнення за вбивство — Lewis Haines (2022)."
+        }
+      },
+      "source": [
+        "Dyfed-Powys Police",
+        "https://www.dyfed-powys.police.uk/news/dyfed-powys/news/2022/august-2022/lewis-haines-sentenced-for-murder-of-lily-sullivan-in-pembroke/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Dyfed-Powys Police",
+        "url": "https://www.dyfed-powys.police.uk/news/dyfed-powys/news/2022/august-2022/lewis-haines-sentenced-for-murder-of-lily-sullivan-in-pembroke/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/wales/2022-08-26/man-jailed-for-murdering-teen-after-she-refused-to-have-sex-with-him"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Plymouth (orientacyjnie)",
+        "en": "Plymouth (approximate)"
+      },
+      "center": [
+        50.39,
+        -4.13
+      ]
+    },
+    "case": {
+      "id": "gb-bobbi-anne-mcleod-2021",
+      "place": "gb-bobbi-anne-mcleod-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Bobbi-Anne McLeod · zabójstwo",
+          "summary": "W listopadzie 2021 r. osiemnastolatka zaginęła w drodze na spotkanie z przyjaciółmi. Ostatni raz widziano ją na przystanku w Plymouth. Dożywocie za zabójstwo — Cody Ackland (2022)."
+        },
+        "en": {
+          "title": "Bobbi-Anne McLeod · murder",
+          "summary": "In November 2021 the 18-year-old went missing on her way to meet friends. She was last seen at a bus stop in Plymouth. Life sentence for murder — Cody Ackland (2022)."
+        },
+        "de": {
+          "title": "Bobbi-Anne McLeod · Mord",
+          "summary": "Die 18-Jährige verschwand im November 2021 auf dem Weg zu Freunden. Zuletzt wurde sie an einer Bushaltestelle in Plymouth gesehen. Lebenslange Haft wegen Mordes — Cody Ackland (2022)."
+        },
+        "es": {
+          "title": "Bobbi-Anne McLeod · asesinato",
+          "summary": "La joven de 18 años desapareció en noviembre de 2021 cuando iba a ver a sus amigos. La vieron por última vez en una parada de autobús en Plymouth. Cadena perpetua por asesinato — Cody Ackland (2022)."
+        },
+        "it": {
+          "title": "Bobbi-Anne McLeod · omicidio",
+          "summary": "La diciottenne scomparve nel novembre 2021 mentre andava a incontrare amici. Fu vista l’ultima volta a una fermata dell’autobus a Plymouth. Ergastolo per omicidio — Cody Ackland (2022)."
+        },
+        "ja": {
+          "title": "Bobbi-Anne McLeod · 殺人事件",
+          "summary": "2021年11月、友人に会いに向かった18歳の女性が行方不明になった。最後に目撃されたのはプリマスのバス停だった。 殺人罪で終身刑 — Cody Ackland (2022)。"
+        },
+        "ru": {
+          "title": "Bobbi-Anne McLeod · убийство",
+          "summary": "В ноябре 2021 года 18-летняя девушка пропала по дороге на встречу с друзьями. Последний раз её видели на остановке в Плимуте. Пожизненное заключение за убийство — Cody Ackland (2022)."
+        },
+        "uk": {
+          "title": "Bobbi-Anne McLeod · вбивство",
+          "summary": "У листопаді 2021 року 18-річна дівчина зникла дорогою на зустріч із друзями. Востаннє її бачили на зупинці в Плімуті. Довічне ув’язнення за вбивство — Cody Ackland (2022)."
+        }
+      },
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/westcountry/2022-05-19/updates-as-man-sentenced-for-murder-of-plymouth-teen-bobbi-anne"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/westcountry/2022-05-19/updates-as-man-sentenced-for-murder-of-plymouth-teen-bobbi-anne"
+      },
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/bobbi-anne-mcleod-musician-cody-ackland-admits-murdering-18-year-old-student-12582721"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Llandaff, Cardiff (orientacyjnie)",
+        "en": "Llandaff, Cardiff (approximate)"
+      },
+      "center": [
+        51.5,
+        -3.22
+      ]
+    },
+    "case": {
+      "id": "gb-elsie-scully-hicks-2016",
+      "place": "gb-elsie-scully-hicks-2016-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2016,
+        2017
+      ],
+      "text": {
+        "pl": {
+          "title": "Elsie Scully-Hicks · zabójstwo",
+          "summary": "Półtoraroczna Elsie zmarła w maju 2016 r. wskutek obrażeń odniesionych w domu w Cardiff. Ława przysięgłych uznała jej adopcyjnego ojca za winnego zabójstwa. Dożywocie za zabójstwo — Matthew Scully-Hicks (2017)."
+        },
+        "en": {
+          "title": "Elsie Scully-Hicks · murder",
+          "summary": "Elsie, 18 months old, died in May 2016 from injuries sustained at home in Cardiff. A jury convicted her adoptive father of murder. Life sentence for murder — Matthew Scully-Hicks (2017)."
+        },
+        "de": {
+          "title": "Elsie Scully-Hicks · Mord",
+          "summary": "Die 18 Monate alte Elsie starb im Mai 2016 an Verletzungen, die sie zu Hause in Cardiff erlitten hatte. Geschworene sprachen ihren Adoptivvater des Mordes schuldig. Lebenslange Haft wegen Mordes — Matthew Scully-Hicks (2017)."
+        },
+        "es": {
+          "title": "Elsie Scully-Hicks · asesinato",
+          "summary": "Elsie, de 18 meses, murió en mayo de 2016 por lesiones sufridas en su casa de Cardiff. Un jurado declaró culpable de asesinato a su padre adoptivo. Cadena perpetua por asesinato — Matthew Scully-Hicks (2017)."
+        },
+        "it": {
+          "title": "Elsie Scully-Hicks · omicidio",
+          "summary": "Elsie, 18 mesi, morì nel maggio 2016 per le lesioni subite in casa a Cardiff. La giuria riconobbe il padre adottivo colpevole di omicidio. Ergastolo per omicidio — Matthew Scully-Hicks (2017)."
+        },
+        "ja": {
+          "title": "Elsie Scully-Hicks · 殺人事件",
+          "summary": "生後18か月のエルシーはカーディフの自宅で負った傷で2016年5月に死亡した。陪審は養父を殺人罪で有罪とした。 殺人罪で終身刑 — Matthew Scully-Hicks (2017)。"
+        },
+        "ru": {
+          "title": "Elsie Scully-Hicks · убийство",
+          "summary": "Полуторагодовалая Элси умерла в мае 2016 года от травм, полученных дома в Кардиффе. Присяжные признали её приёмного отца виновным в убийстве. Пожизненное заключение за убийство — Matthew Scully-Hicks (2017)."
+        },
+        "uk": {
+          "title": "Elsie Scully-Hicks · вбивство",
+          "summary": "Півторарічна Елсі померла у травні 2016 року від травм, отриманих удома в Кардіффі. Присяжні визнали її прийомного батька винним у вбивстві. Довічне ув’язнення за вбивство — Matthew Scully-Hicks (2017)."
+        }
+      },
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/society/2018/aug/02/professionals-missed-chances-to-protect-toddler-killed-by-father-elsie-scully-hicks?page=with%3Aimg-2"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/society/2018/aug/02/professionals-missed-chances-to-protect-toddler-killed-by-father-elsie-scully-hicks?page=with%3Aimg-2"
+      },
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/matthew-scully-hicks-jailed-for-18-years-for-murder-of-adopted-daughter-elsie-11117468"
+      }
+    ]
+  }
+]
