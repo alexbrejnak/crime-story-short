@@ -1,1 +1,934 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Rawalpindi (orientacyjnie)",
+        "en": "Rawalpindi (approximate)"
+      },
+      "center": [
+        33.6,
+        73.04
+      ]
+    },
+    "case": {
+      "id": "pk-liaquat-ali-khan-1951",
+      "place": "pk-liaquat-ali-khan-1951-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        1951
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Liaquata Alego Khana",
+          "summary": "16 października 1951 r. pierwszy premier Pakistanu Liaquat Ali Khan został zastrzelony podczas wiecu w Company Bagh w Rawalpindi, dziś Liaquat Bagh. Napastnika, Afgańczyka Saida Akbara, policja zastrzeliła na miejscu. Komisja śledcza i Scotland Yard nie ustaliły motywu ani spisku, więc sprawa pozostaje jednym z najsłynniejszych nierozwiązanych zabójstw politycznych w historii Pakistanu."
+        },
+        "en": {
+          "title": "Assassination of Liaquat Ali Khan",
+          "summary": "On 16 October 1951 Pakistan's first prime minister, Liaquat Ali Khan, was shot dead while addressing a rally at Company Bagh in Rawalpindi, now Liaquat Bagh. Police shot the gunman, Afghan national Said Akbar, at the scene. An inquiry commission and Scotland Yard established neither a motive nor a conspiracy, so the killing remains one of Pakistan's most famous unresolved political murders."
+        },
+        "de": {
+          "title": "Ermordung Liaquat Ali Khans",
+          "summary": "Am 16. Oktober 1951 wurde Pakistans erster Premierminister Liaquat Ali Khan bei einer Kundgebung im Company Bagh in Rawalpindi, heute Liaquat Bagh, erschossen. Die Polizei erschoss den Schützen, den Afghanen Said Akbar, am Tatort. Eine Untersuchungskommission und Scotland Yard klärten weder Motiv noch Verschwörung, sodass der Mord einer der bekanntesten ungelösten politischen Morde Pakistans bleibt."
+        },
+        "es": {
+          "title": "Asesinato de Liaquat Ali Khan",
+          "summary": "El 16 de octubre de 1951 el primer primer ministro de Pakistán, Liaquat Ali Khan, fue tiroteado durante un mitin en Company Bagh, Rawalpindi, hoy Liaquat Bagh. La policía mató en el lugar al tirador, el afgano Said Akbar. Una comisión de investigación y Scotland Yard no establecieron ni el motivo ni una conspiración, por lo que sigue siendo uno de los asesinatos políticos sin resolver más famosos de Pakistán."
+        },
+        "it": {
+          "title": "Assassinio di Liaquat Ali Khan",
+          "summary": "Il 16 ottobre 1951 il primo premier del Pakistan, Liaquat Ali Khan, fu ucciso a colpi di arma da fuoco durante un comizio a Company Bagh, Rawalpindi, oggi Liaquat Bagh. La polizia uccise sul posto lo sparatore, l'afghano Said Akbar. Una commissione d'inchiesta e Scotland Yard non stabilirono né il movente né una cospirazione, così resta uno dei più famosi omicidi politici irrisolti del Pakistan."
+        },
+        "ja": {
+          "title": "リアカート・アリー・ハーン暗殺",
+          "summary": "1951年10月16日、パキスタン初代首相リアカート・アリー・ハーンはラーワルピンディーのカンパニー・バーグ（現リアカート・バーグ）での集会中に射殺された。警察はアフガン人の犯人サイード・アクバルをその場で射殺した。調査委員会もスコットランドヤードも動機や陰謀を解明できず、事件はパキスタンで最も有名な未解決の政治的殺人の一つとなっている。"
+        },
+        "ru": {
+          "title": "Убийство Лиаката Али Хана",
+          "summary": "16 октября 1951 года первый премьер-министр Пакистана Лиакат Али Хан был застрелен во время митинга в Компани-Баг в Равалпинди, ныне Лиакат-Баг. Полиция застрелила на месте стрелка, афганца Саида Акбара. Следственная комиссия и Скотленд-Ярд не установили ни мотива, ни заговора, поэтому убийство остаётся одним из самых известных нераскрытых политических убийств Пакистана."
+        },
+        "uk": {
+          "title": "Вбивство Ліаката Алі Хана",
+          "summary": "16 жовтня 1951 року першого прем'єр-міністра Пакистану Ліаката Алі Хана застрелили під час мітингу в Компані-Баг у Равалпінді, нині Ліакат-Баг. Поліція застрелила на місці стрільця, афганця Саїда Акбара. Слідча комісія і Скотленд-Ярд не встановили ані мотиву, ані змови, тож убивство лишається одним із найвідоміших нерозкритих політичних убивств Пакистану."
+        }
+      },
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan"
+      ],
+      "keywords": [
+        "Liaquat Ali Khan",
+        "Said Akbar",
+        "Rawalpindi"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan"
+      },
+      {
+        "label": "dailylife.pk",
+        "url": "https://dailylife.pk/history/events/assassination-of-liaquat-ali-khan/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Rawalpindi (orientacyjnie)",
+        "en": "Rawalpindi (approximate)"
+      },
+      "center": [
+        33.61,
+        73.05
+      ]
+    },
+    "case": {
+      "id": "pk-zulfikar-ali-bhutto-1979",
+      "place": "pk-zulfikar-ali-bhutto-1979-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1979
+      ],
+      "text": {
+        "pl": {
+          "title": "Proces i egzekucja Zulfikara Alego Bhutto",
+          "summary": "Były premier Pakistanu Zulfikar Ali Bhutto, obalony w zamachu stanu w 1977 r., został skazany na śmierć za spisek w celu zabójstwa przeciwnika politycznego, w którego wyniku w 1974 r. zginął Nawab Muhammad Ahmad Khan Kasuri. Sąd Najwyższy utrzymał wyrok stosunkiem głosów 4 do 3, a Bhutto powieszono w więzieniu w Rawalpindi 4 kwietnia 1979 r. W 2024 r. Sąd Najwyższy uznał, że proces nie spełniał wymogów rzetelnego procesu."
+        },
+        "en": {
+          "title": "Trial and execution of Zulfikar Ali Bhutto",
+          "summary": "Former Pakistani prime minister Zulfikar Ali Bhutto, overthrown in a 1977 coup, was sentenced to death for conspiring to murder a political opponent, an attack in which Nawab Muhammad Ahmad Khan Kasuri was killed in 1974. The Supreme Court upheld the sentence by four votes to three, and Bhutto was hanged at Rawalpindi jail on 4 April 1979. In 2024 the Supreme Court found the trial had not met fair-trial requirements."
+        },
+        "de": {
+          "title": "Prozess und Hinrichtung Zulfikar Ali Bhuttos",
+          "summary": "Der frühere pakistanische Premierminister Zulfikar Ali Bhutto, 1977 durch einen Putsch gestürzt, wurde wegen Verschwörung zum Mord an einem politischen Gegner zum Tode verurteilt; bei dem Anschlag starb 1974 Nawab Muhammad Ahmad Khan Kasuri. Der Oberste Gerichtshof bestätigte das Urteil mit vier zu drei Stimmen, und Bhutto wurde am 4. April 1979 im Gefängnis von Rawalpindi gehängt. 2024 stellte der Oberste Gerichtshof fest, dass der Prozess kein faires Verfahren war."
+        },
+        "es": {
+          "title": "Juicio y ejecución de Zulfikar Ali Bhutto",
+          "summary": "El ex primer ministro pakistaní Zulfikar Ali Bhutto, derrocado en un golpe en 1977, fue condenado a muerte por conspirar para asesinar a un oponente político, atentado en el que murió en 1974 Nawab Muhammad Ahmad Khan Kasuri. El Tribunal Supremo confirmó la sentencia por cuatro votos a tres y Bhutto fue ahorcado en la cárcel de Rawalpindi el 4 de abril de 1979. En 2024 el Tribunal Supremo concluyó que el juicio no cumplió las garantías de un proceso justo."
+        },
+        "it": {
+          "title": "Processo ed esecuzione di Zulfikar Ali Bhutto",
+          "summary": "L'ex premier pakistano Zulfikar Ali Bhutto, rovesciato da un golpe nel 1977, fu condannato a morte per cospirazione finalizzata all'omicidio di un avversario politico, attentato in cui nel 1974 morì Nawab Muhammad Ahmad Khan Kasuri. La Corte Suprema confermò la sentenza con quattro voti a tre e Bhutto fu impiccato nel carcere di Rawalpindi il 4 aprile 1979. Nel 2024 la Corte Suprema stabilì che il processo non aveva rispettato le garanzie di un equo processo."
+        },
+        "ja": {
+          "title": "ズルフィカール・アリー・ブットーの裁判と処刑",
+          "summary": "1977年のクーデターで失脚したパキスタンの元首相ズルフィカール・アリー・ブットーは、政敵暗殺の共謀で死刑判決を受けた。1974年の襲撃ではナワーブ・ムハンマド・アフマド・ハーン・カスーリが死亡した。最高裁は4対3で判決を支持し、ブットーは1979年4月4日にラーワルピンディー刑務所で絞首刑に処された。2024年、最高裁は裁判が公正な裁判の要件を満たしていなかったと認めた。"
+        },
+        "ru": {
+          "title": "Суд и казнь Зульфикара Али Бхутто",
+          "summary": "Бывший премьер-министр Пакистана Зульфикар Али Бхутто, свергнутый в результате переворота 1977 года, был приговорён к смерти за заговор с целью убийства политического оппонента; в том нападении в 1974 году погиб Наваб Мухаммад Ахмад Хан Касури. Верховный суд подтвердил приговор четырьмя голосами против трёх, и Бхутто повесили в тюрьме Равалпинди 4 апреля 1979 года. В 2024 году Верховный суд признал, что процесс не отвечал требованиям справедливого суда."
+        },
+        "uk": {
+          "title": "Суд і страта Зульфікара Алі Бхутто",
+          "summary": "Колишнього прем'єр-міністра Пакистану Зульфікара Алі Бхутто, поваленого внаслідок перевороту 1977 року, засудили до смерті за змову з метою вбивства політичного опонента; у тому нападі 1974 року загинув Наваб Мухаммад Ахмад Хан Касурі. Верховний суд підтвердив вирок чотирма голосами проти трьох, і Бхутто повісили у в'язниці Равалпінді 4 квітня 1979 року. У 2024 році Верховний суд визнав, що процес не відповідав вимогам справедливого суду."
+        }
+      },
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Trial_of_Zulfikar_Ali_Bhutto"
+      ],
+      "keywords": [
+        "Zulfikar Ali Bhutto",
+        "Kasuri"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Trial_of_Zulfikar_Ali_Bhutto"
+      },
+      {
+        "label": "indialawjournal.org",
+        "url": "https://www.indialawjournal.org/archives/volume2/issue_3/zulfikar_ali_bhutto_trial.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Karaczi (orientacyjnie)",
+        "en": "Karachi (approximate)"
+      },
+      "center": [
+        24.86,
+        67.0
+      ]
+    },
+    "case": {
+      "id": "pk-karsaz-bombing-2007",
+      "place": "pk-karsaz-bombing-2007-city",
+      "category": "terrorism",
+      "status": "unresolved",
+      "years": [
+        2007
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach w Karsaz w Karaczi",
+          "summary": "18 października 2007 r. dwie eksplozje przy konwoju byłej premier Benazir Bhutto wracającej do Karaczi po ośmiu latach wygnania zabiły ponad 130 osób i raniły setki; sama Bhutto nie odniosła obrażeń. Bilans ofiar różni się między źródłami i sięga około 180 zabitych. Dwa miesiące później Bhutto zginęła w zamachu w Rawalpindi. Za zamach w Karsaz nikt nie został skazany."
+        },
+        "en": {
+          "title": "Karsaz bombing in Karachi",
+          "summary": "On 18 October 2007 two explosions beside the motorcade of former prime minister Benazir Bhutto, returning to Karachi after eight years in exile, killed more than 130 people and injured hundreds; Bhutto herself was unhurt. Death tolls differ between sources and reach about 180. Two months later Bhutto was assassinated in Rawalpindi. No one has been convicted for the Karsaz bombing."
+        },
+        "de": {
+          "title": "Anschlag von Karsaz in Karatschi",
+          "summary": "Am 18. Oktober 2007 töteten zwei Explosionen neben dem Konvoi der früheren Premierministerin Benazir Bhutto, die nach acht Jahren Exil nach Karatschi zurückkehrte, über 130 Menschen und verletzten Hunderte; Bhutto selbst blieb unverletzt. Die Opferzahlen unterscheiden sich je nach Quelle und reichen bis etwa 180 Tote. Zwei Monate später wurde Bhutto in Rawalpindi ermordet. Für den Anschlag von Karsaz wurde niemand verurteilt."
+        },
+        "es": {
+          "title": "Atentado de Karsaz en Karachi",
+          "summary": "El 18 de octubre de 2007 dos explosiones junto a la caravana de la ex primera ministra Benazir Bhutto, que regresaba a Karachi tras ocho años de exilio, mataron a más de 130 personas e hirieron a cientos; Bhutto salió ilesa. Las cifras de muertos varían según la fuente y llegan a unos 180. Dos meses después Bhutto fue asesinada en Rawalpindi. Nadie ha sido condenado por el atentado de Karsaz."
+        },
+        "it": {
+          "title": "Attentato di Karsaz a Karachi",
+          "summary": "Il 18 ottobre 2007 due esplosioni accanto al corteo dell'ex premier Benazir Bhutto, tornata a Karachi dopo otto anni di esilio, uccisero oltre 130 persone e ne ferirono centinaia; Bhutto restò illesa. I bilanci delle vittime variano secondo le fonti e arrivano a circa 180 morti. Due mesi dopo Bhutto fu assassinata a Rawalpindi. Nessuno è stato condannato per l'attentato di Karsaz."
+        },
+        "ja": {
+          "title": "カラチのカルサーズ爆破事件",
+          "summary": "2007年10月18日、8年の亡命を経てカラチに戻ったベーナズィール・ブットー元首相の車列のそばで2回の爆発があり、130人以上が死亡、数百人が負傷した。ブットー本人は無事だった。死者数は資料により異なり約180人に達する。2か月後、ブットーはラーワルピンディーで暗殺された。カルサーズ事件で有罪判決を受けた者はいない。"
+        },
+        "ru": {
+          "title": "Взрыв в Карсазе в Карачи",
+          "summary": "18 октября 2007 года два взрыва рядом с кортежем бывшего премьер-министра Беназир Бхутто, вернувшейся в Карачи после восьми лет изгнания, убили более 130 человек и ранили сотни; сама Бхутто не пострадала. Число погибших различается по источникам и достигает около 180. Два месяца спустя Бхутто убили в Равалпинди. За взрыв в Карсазе никто не был осуждён."
+        },
+        "uk": {
+          "title": "Вибух у Карсазі в Карачі",
+          "summary": "18 жовтня 2007 року два вибухи біля кортежу колишньої прем'єр-міністерки Беназір Бхутто, яка повернулася до Карачі після восьми років вигнання, вбили понад 130 людей і поранили сотні; сама Бхутто не постраждала. Кількість загиблих різниться за джерелами і сягає близько 180. Два місяці потому Бхутто вбили в Равалпінді. За вибух у Карсазі нікого не засудили."
+        }
+      },
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/2007_Karsaz_bombing"
+      ],
+      "keywords": [
+        "Karsaz",
+        "Benazir Bhutto",
+        "Karachi"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2007_Karsaz_bombing"
+      },
+      {
+        "label": "wncw.org",
+        "url": "https://www.wncw.org/2007-10-19/bhuttos-return-to-pakistan-marred-by-bombing"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Islamabad (orientacyjnie)",
+        "en": "Islamabad (approximate)"
+      },
+      "center": [
+        33.73,
+        73.09
+      ]
+    },
+    "case": {
+      "id": "pk-marriott-islamabad-2008",
+      "place": "pk-marriott-islamabad-2008-city",
+      "category": "terrorism",
+      "status": "unresolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na hotel Marriott w Islamabadzie",
+          "summary": "Wieczorem 20 września 2008 r. ciężarówka wyładowana materiałami wybuchowymi eksplodowała przed hotelem Marriott w Islamabadzie, zabijając co najmniej 54 osoby i raniąc 266. Wśród ofiar byli ambasador Czech Ivo Žďárek oraz pracownicy hotelu i goście. W 2010 r. czterech oskarżonych uniewinniono z braku dowodów, więc sprawcy zamachu nie zostali prawomocnie ustaleni."
+        },
+        "en": {
+          "title": "Marriott Hotel bombing in Islamabad",
+          "summary": "On the evening of 20 September 2008 a truck packed with explosives detonated outside the Marriott Hotel in Islamabad, killing at least 54 people and injuring 266. The victims included Czech ambassador Ivo Žďárek as well as hotel staff and guests. In 2010 four accused men were acquitted for lack of evidence, so those responsible have not been conclusively established in court."
+        },
+        "de": {
+          "title": "Anschlag auf das Marriott-Hotel in Islamabad",
+          "summary": "Am Abend des 20. September 2008 explodierte ein mit Sprengstoff beladener Lastwagen vor dem Marriott-Hotel in Islamabad und tötete mindestens 54 Menschen; 266 wurden verletzt. Unter den Opfern waren der tschechische Botschafter Ivo Žďárek sowie Hotelpersonal und Gäste. 2010 wurden vier Angeklagte aus Mangel an Beweisen freigesprochen, sodass die Verantwortlichen gerichtlich nicht abschließend festgestellt wurden."
+        },
+        "es": {
+          "title": "Atentado contra el hotel Marriott de Islamabad",
+          "summary": "La noche del 20 de septiembre de 2008 un camión cargado de explosivos detonó frente al hotel Marriott de Islamabad, matando al menos a 54 personas e hiriendo a 266. Entre las víctimas estaba el embajador checo Ivo Žďárek, además de empleados y huéspedes. En 2010 cuatro acusados fueron absueltos por falta de pruebas, por lo que los responsables no han quedado establecidos judicialmente."
+        },
+        "it": {
+          "title": "Attentato all'hotel Marriott di Islamabad",
+          "summary": "La sera del 20 settembre 2008 un camion carico di esplosivo esplose davanti all'hotel Marriott di Islamabad, uccidendo almeno 54 persone e ferendone 266. Tra le vittime vi furono l'ambasciatore ceco Ivo Žďárek, dipendenti e ospiti dell'hotel. Nel 2010 quattro imputati furono assolti per mancanza di prove, così i responsabili non sono stati accertati definitivamente in tribunale."
+        },
+        "ja": {
+          "title": "イスラマバードのマリオットホテル爆破事件",
+          "summary": "2008年9月20日夜、爆発物を積んだトラックがイスラマバードのマリオットホテル前で爆発し、少なくとも54人が死亡、266人が負傷した。犠牲者にはチェコ大使イヴォ・ジダーレクやホテル従業員、宿泊客が含まれた。2010年、被告4人は証拠不足で無罪となり、責任者は裁判で確定していない。"
+        },
+        "ru": {
+          "title": "Взрыв у отеля Marriott в Исламабаде",
+          "summary": "Вечером 20 сентября 2008 года грузовик со взрывчаткой взорвался у отеля Marriott в Исламабаде, убив не менее 54 человек и ранив 266. Среди жертв были посол Чехии Иво Ждярек, сотрудники и гости отеля. В 2010 году четверых обвиняемых оправдали за отсутствием доказательств, поэтому ответственные лица судом окончательно не установлены."
+        },
+        "uk": {
+          "title": "Вибух біля готелю Marriott в Ісламабаді",
+          "summary": "Увечері 20 вересня 2008 року вантажівка з вибухівкою вибухнула біля готелю Marriott в Ісламабаді, вбивши щонайменше 54 людей і поранивши 266. Серед жертв були посол Чехії Іво Ждярек, працівники та гості готелю. У 2010 році чотирьох обвинувачених виправдали через брак доказів, тож відповідальних осіб суд остаточно не встановив."
+        }
+      },
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Islamabad_Marriott_Hotel_bombing"
+      ],
+      "keywords": [
+        "Marriott Islamabad",
+        "Ivo Zdarek"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/Islamabad_Marriott_Hotel_bombing"
+      },
+      {
+        "label": "rusi.org",
+        "url": "https://www.rusi.org/explore-our-research/publications/commentary/strategic-dilemmas-amidst-bloodshed-pakistans-marriott-attack"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Lahaur (orientacyjnie)",
+        "en": "Lahore (approximate)"
+      },
+      "center": [
+        31.55,
+        74.34
+      ]
+    },
+    "case": {
+      "id": "pk-lahore-cricket-attack-2009",
+      "place": "pk-lahore-cricket-attack-2009-city",
+      "category": "terrorism",
+      "status": "unresolved",
+      "years": [
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Atak na drużynę krykieta Sri Lanki w Lahaurze",
+          "summary": "3 marca 2009 r. uzbrojeni napastnicy ostrzelali w Lahaurze autobus reprezentacji Sri Lanki w krykiecie jadący na stadion Gaddafi. Zginęło sześciu policjantów i dwóch cywilów, a kilku zawodników zostało rannych; żaden krykiecista nie zginął. Atak przypisywano organizacji Lashkar-e-Jhangvi. W 2017 r. sąd antyterrorystyczny uniewinnił dwóch oskarżonych o dostarczanie broni i szkolenie napastników, a sprawców nie skazano."
+        },
+        "en": {
+          "title": "Attack on Sri Lanka cricket team in Lahore",
+          "summary": "On 3 March 2009 gunmen fired on the bus carrying Sri Lanka's national cricket team to Gaddafi Stadium in Lahore. Six police officers and two civilians were killed and several players wounded; no cricketer died. The attack was attributed to Lashkar-e-Jhangvi. In 2017 an anti-terrorism court acquitted two men accused of supplying arms and training, and the gunmen have not been convicted."
+        },
+        "de": {
+          "title": "Angriff auf die Cricket-Nationalmannschaft Sri Lankas in Lahore",
+          "summary": "Am 3. März 2009 beschossen Bewaffnete in Lahore den Bus der sri-lankischen Cricket-Nationalmannschaft auf dem Weg zum Gaddafi-Stadion. Sechs Polizisten und zwei Zivilisten starben, mehrere Spieler wurden verletzt; kein Cricketspieler kam ums Leben. Der Angriff wurde Lashkar-e-Jhangvi zugeschrieben. 2017 sprach ein Anti-Terror-Gericht zwei wegen Waffenlieferung und Ausbildung Angeklagte frei; die Schützen wurden nicht verurteilt."
+        },
+        "es": {
+          "title": "Ataque al equipo de críquet de Sri Lanka en Lahore",
+          "summary": "El 3 de marzo de 2009 hombres armados dispararon en Lahore contra el autobús de la selección de críquet de Sri Lanka que se dirigía al estadio Gaddafi. Murieron seis policías y dos civiles y varios jugadores resultaron heridos; ningún jugador falleció. El ataque se atribuyó a Lashkar-e-Jhangvi. En 2017 un tribunal antiterrorista absolvió a dos acusados de suministrar armas y entrenamiento, y los tiradores no han sido condenados."
+        },
+        "it": {
+          "title": "Attacco alla squadra di cricket dello Sri Lanka a Lahore",
+          "summary": "Il 3 marzo 2009 uomini armati spararono a Lahore contro il pullman della nazionale di cricket dello Sri Lanka diretto allo stadio Gaddafi. Morirono sei poliziotti e due civili e diversi giocatori furono feriti; nessun giocatore morì. L'attacco fu attribuito a Lashkar-e-Jhangvi. Nel 2017 un tribunale antiterrorismo assolse due accusati di aver fornito armi e addestramento e gli sparatori non sono stati condannati."
+        },
+        "ja": {
+          "title": "ラホールでのスリランカ・クリケット代表襲撃",
+          "summary": "2009年3月3日、ラホールでガダフィ・スタジアムへ向かうスリランカ・クリケット代表のバスが武装集団に銃撃された。警察官6人と民間人2人が死亡し、選手数人が負傷したが、選手の死者はなかった。攻撃はラシュカレ・ジャングヴィのものとされた。2017年、反テロ裁判所は武器供給と訓練の容疑者2人を無罪とし、実行犯は有罪判決を受けていない。"
+        },
+        "ru": {
+          "title": "Нападение на сборную Шри-Ланки по крикету в Лахоре",
+          "summary": "3 марта 2009 года вооружённые люди обстреляли в Лахоре автобус сборной Шри-Ланки по крикету, ехавшей на стадион «Гаддафи». Погибли шесть полицейских и двое гражданских, несколько игроков были ранены; ни один игрок не погиб. Нападение приписали группировке «Лашкар-и-Джангви». В 2017 году антитеррористический суд оправдал двоих обвиняемых в поставке оружия и обучении, а стрелки не были осуждены."
+        },
+        "uk": {
+          "title": "Напад на збірну Шрі-Ланки з крикету в Лахорі",
+          "summary": "3 березня 2009 року озброєні люди обстріляли в Лахорі автобус збірної Шрі-Ланки з крикету, яка їхала на стадіон «Каддафі». Загинули шестеро поліцейських і двоє цивільних, кількох гравців поранено; жоден гравець не загинув. Напад приписали угрупованню «Лашкар-е-Джангві». У 2017 році антитерористичний суд виправдав двох обвинувачених у постачанні зброї й навчанні, а стрільців не засудили."
+        }
+      },
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/2009_attack_on_the_Sri_Lanka_national_cricket_team"
+      ],
+      "keywords": [
+        "Sri Lanka cricket",
+        "Lahore",
+        "Lashkar-e-Jhangvi"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/2009_attack_on_the_Sri_Lanka_national_cricket_team"
+      },
+      {
+        "label": "leappakistan.com",
+        "url": "https://leappakistan.com/court-acquits-two-sri-lanka-team-attack-case/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Islamabad (orientacyjnie)",
+        "en": "Islamabad (approximate)"
+      },
+      "center": [
+        33.71,
+        73.06
+      ]
+    },
+    "case": {
+      "id": "pk-salman-taseer-2011",
+      "place": "pk-salman-taseer-2011-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Salmana Taseera",
+          "summary": "4 stycznia 2011 r. gubernator Pendżabu Salman Taseer został zastrzelony na targu Kohsar w Islamabadzie przez własnego ochroniarza Mumtaza Qadriego. Qadri przyznał, że zabił go za krytykę pakistańskiego prawa o bluźnierstwie i obronę Asii Bibi. Sąd antyterrorystyczny skazał Qadriego na śmierć, Sąd Najwyższy odrzucił odwołanie, a egzekucję wykonano w więzieniu Adiala 29 lutego 2016 r."
+        },
+        "en": {
+          "title": "Assassination of Salman Taseer",
+          "summary": "On 4 January 2011 Punjab governor Salman Taseer was shot dead at Kohsar Market in Islamabad by his own bodyguard, Mumtaz Qadri. Qadri admitted killing him over his criticism of Pakistan's blasphemy law and defence of Asia Bibi. An anti-terrorism court sentenced Qadri to death, the Supreme Court rejected his appeal, and he was hanged at Adiala Jail on 29 February 2016."
+        },
+        "de": {
+          "title": "Ermordung Salman Taseers",
+          "summary": "Am 4. Januar 2011 wurde der Gouverneur des Punjab, Salman Taseer, auf dem Kohsar-Markt in Islamabad von seinem eigenen Leibwächter Mumtaz Qadri erschossen. Qadri gestand, ihn wegen seiner Kritik am pakistanischen Blasphemiegesetz und seiner Verteidigung von Asia Bibi getötet zu haben. Ein Anti-Terror-Gericht verurteilte Qadri zum Tode, der Oberste Gerichtshof wies seine Berufung zurück, und er wurde am 29. Februar 2016 im Adiala-Gefängnis gehängt."
+        },
+        "es": {
+          "title": "Asesinato de Salman Taseer",
+          "summary": "El 4 de enero de 2011 el gobernador del Punyab, Salman Taseer, fue tiroteado en el mercado Kohsar de Islamabad por su propio guardaespaldas, Mumtaz Qadri. Qadri admitió haberlo matado por criticar la ley de blasfemia de Pakistán y defender a Asia Bibi. Un tribunal antiterrorista lo condenó a muerte, el Tribunal Supremo rechazó su apelación y fue ahorcado en la cárcel de Adiala el 29 de febrero de 2016."
+        },
+        "it": {
+          "title": "Assassinio di Salman Taseer",
+          "summary": "Il 4 gennaio 2011 il governatore del Punjab Salman Taseer fu ucciso a colpi di arma da fuoco al mercato Kohsar di Islamabad dalla sua guardia del corpo, Mumtaz Qadri. Qadri ammise di averlo ucciso per le critiche alla legge pakistana sulla blasfemia e la difesa di Asia Bibi. Un tribunale antiterrorismo lo condannò a morte, la Corte Suprema respinse l'appello e fu impiccato nel carcere di Adiala il 29 febbraio 2016."
+        },
+        "ja": {
+          "title": "サルマン・タスィール暗殺",
+          "summary": "2011年1月4日、パンジャーブ州知事サルマン・タスィールはイスラマバードのコーサル市場で護衛のムムターズ・カドリーに射殺された。カドリーは、パキスタンの冒涜法への批判とアーシア・ビービー擁護が理由だと認めた。反テロ裁判所は死刑判決を下し、最高裁は上訴を退け、カドリーは2016年2月29日にアディヤラ刑務所で絞首刑に処された。"
+        },
+        "ru": {
+          "title": "Убийство Салмана Тасира",
+          "summary": "4 января 2011 года губернатор Пенджаба Салман Тасир был застрелен на рынке Кохсар в Исламабаде собственным телохранителем Мумтазом Кадри. Кадри признал, что убил его за критику пакистанского закона о богохульстве и защиту Асии Биби. Антитеррористический суд приговорил Кадри к смерти, Верховный суд отклонил апелляцию, и его повесили в тюрьме Адиала 29 февраля 2016 года."
+        },
+        "uk": {
+          "title": "Вбивство Салмана Тасіра",
+          "summary": "4 січня 2011 року губернатора Пенджабу Салмана Тасіра застрелив на ринку Кохсар в Ісламабаді його власний охоронець Мумтаз Кадрі. Кадрі визнав, що вбив його за критику пакистанського закону про богохульство й захист Асії Бібі. Антитерористичний суд засудив Кадрі до смерті, Верховний суд відхилив апеляцію, і його повісили у в'язниці Адіала 29 лютого 2016 року."
+        }
+      },
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/en/latest/press-release/2016/02/pakistan-execution-no-way-to-deliver-justice-for-salman-taseer-murder/"
+      ],
+      "keywords": [
+        "Salman Taseer",
+        "Mumtaz Qadri",
+        "Asia Bibi"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/press-release/2016/02/pakistan-execution-no-way-to-deliver-justice-for-salman-taseer-murder/"
+      },
+      {
+        "label": "religionnews.com",
+        "url": "https://religionnews.com/2016/02/29/pakistan-hangs-man-who-killed-governor-to-defend-blasphemy-law-mumtaz-qadri-salman-taseer/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Mingora (orientacyjnie)",
+        "en": "Mingora (approximate)"
+      },
+      "center": [
+        34.77,
+        72.36
+      ]
+    },
+    "case": {
+      "id": "pk-malala-yousafzai-2012",
+      "place": "pk-malala-yousafzai-2012-city",
+      "category": "terrorism",
+      "status": "ongoing",
+      "years": [
+        2012
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Malalę Yousafzai",
+          "summary": "9 października 2012 r. 15-letnia Malala Yousafzai, działaczka na rzecz edukacji dziewcząt, została postrzelona w głowę w autobusie szkolnym w Mingorze w dolinie Swat przez napastnika pakistańskich talibów. Przeżyła po leczeniu w Pakistanie i Wielkiej Brytanii, a w 2014 r. otrzymała Pokojową Nagrodę Nobla. Sąd antyterrorystyczny skazał dwóch mężczyzn na dożywocie; domniemany strzelec Ataullah Khan uciekł do Afganistanu."
+        },
+        "en": {
+          "title": "Attack on Malala Yousafzai",
+          "summary": "On 9 October 2012, 15-year-old Malala Yousafzai, a campaigner for girls' education, was shot in the head on a school bus in Mingora in the Swat Valley by a Pakistani Taliban gunman. She survived after treatment in Pakistan and Britain and received the Nobel Peace Prize in 2014. An anti-terrorism court sentenced two men to life imprisonment; the alleged gunman, Ataullah Khan, fled to Afghanistan."
+        },
+        "de": {
+          "title": "Anschlag auf Malala Yousafzai",
+          "summary": "Am 9. Oktober 2012 wurde die 15-jährige Malala Yousafzai, Aktivistin für Mädchenbildung, in einem Schulbus in Mingora im Swat-Tal von einem Schützen der pakistanischen Taliban in den Kopf geschossen. Sie überlebte nach Behandlung in Pakistan und Großbritannien und erhielt 2014 den Friedensnobelpreis. Ein Anti-Terror-Gericht verurteilte zwei Männer zu lebenslanger Haft; der mutmaßliche Schütze Ataullah Khan floh nach Afghanistan."
+        },
+        "es": {
+          "title": "Atentado contra Malala Yousafzai",
+          "summary": "El 9 de octubre de 2012 Malala Yousafzai, activista de 15 años por la educación de las niñas, recibió un disparo en la cabeza en un autobús escolar en Mingora, en el valle de Swat, por un pistolero de los talibanes pakistaníes. Sobrevivió tras tratarse en Pakistán y Reino Unido y recibió el Nobel de la Paz en 2014. Un tribunal antiterrorista condenó a dos hombres a cadena perpetua; el presunto tirador, Ataullah Khan, huyó a Afganistán."
+        },
+        "it": {
+          "title": "Attentato a Malala Yousafzai",
+          "summary": "Il 9 ottobre 2012 Malala Yousafzai, attivista quindicenne per l'istruzione delle ragazze, fu colpita alla testa su uno scuolabus a Mingora, nella valle di Swat, da un uomo armato dei talebani pakistani. Sopravvisse dopo cure in Pakistan e Gran Bretagna e nel 2014 ricevette il Nobel per la pace. Un tribunale antiterrorismo condannò due uomini all'ergastolo; il presunto sparatore, Ataullah Khan, fuggì in Afghanistan."
+        },
+        "ja": {
+          "title": "マララ・ユスフザイ襲撃事件",
+          "summary": "2012年10月9日、女子教育活動家の15歳マララ・ユスフザイはスワート渓谷ミンゴラのスクールバスでパキスタンのタリバンの銃撃犯に頭部を撃たれた。パキスタンと英国での治療を経て一命を取り留め、2014年にノーベル平和賞を受けた。反テロ裁判所は2人に終身刑を言い渡し、実行犯とされるアタウッラー・ハーンはアフガニスタンへ逃亡した。"
+        },
+        "ru": {
+          "title": "Покушение на Малалу Юсуфзай",
+          "summary": "9 октября 2012 года 15-летняя Малала Юсуфзай, активистка за образование девочек, получила пулевое ранение в голову в школьном автобусе в Мингоре в долине Сват от стрелка пакистанских талибов. Она выжила после лечения в Пакистане и Великобритании и в 2014 году получила Нобелевскую премию мира. Антитеррористический суд приговорил двоих мужчин к пожизненному заключению; предполагаемый стрелок Атаулла Хан бежал в Афганистан."
+        },
+        "uk": {
+          "title": "Замах на Малалу Юсуфзай",
+          "summary": "9 жовтня 2012 року 15-річна Малала Юсуфзай, активістка за освіту дівчат, дістала поранення в голову в шкільному автобусі в Мінгорі в долині Сват від стрільця пакистанських талібів. Вона вижила після лікування в Пакистані та Великій Британії й у 2014 році отримала Нобелівську премію миру. Антитерористичний суд засудив двох чоловіків до довічного ув'язнення; імовірний стрілець Атаулла Хан утік до Афганістану."
+        }
+      },
+      "source": [
+        "ecoi.net",
+        "https://www.ecoi.net/en/document/1242512.html"
+      ],
+      "keywords": [
+        "Malala Yousafzai",
+        "Mingora",
+        "Swat"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ecoi.net",
+        "url": "https://www.ecoi.net/en/document/1242512.html"
+      },
+      {
+        "label": "wamc.org",
+        "url": "https://www.wamc.org/2015-06-05/pakistan-officials-most-arrested-in-malala-yousafzai-attack-secretly-acquitted?_amp=true"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Peszawar (orientacyjnie)",
+        "en": "Peshawar (approximate)"
+      },
+      "center": [
+        34.01,
+        71.54
+      ]
+    },
+    "case": {
+      "id": "pk-peshawar-school-2014",
+      "place": "pk-peshawar-school-2014-city",
+      "category": "terrorism",
+      "status": "resolved",
+      "years": [
+        2014
+      ],
+      "text": {
+        "pl": {
+          "title": "Masakra w szkole w Peszawarze",
+          "summary": "16 grudnia 2014 r. bojownicy pakistańskich talibów zaatakowali Army Public School w Peszawarze, zabijając około 150 osób, w tym co najmniej 134 uczniów, i raniąc ponad sto osób. Wszyscy napastnicy zginęli podczas akcji ratunkowej. Atak, odwet za operację wojskową w Waziristanie Północnym, doprowadził do zniesienia moratorium na karę śmierci w sprawach terrorystycznych. Czterech wspólników powieszono w 2015 r."
+        },
+        "en": {
+          "title": "Peshawar school massacre",
+          "summary": "On 16 December 2014 Pakistani Taliban fighters attacked the Army Public School in Peshawar, killing about 150 people, including at least 134 students, and injuring more than a hundred. All the attackers died during the rescue operation. The attack, revenge for a military offensive in North Waziristan, led to the lifting of the death-penalty moratorium in terrorism cases. Four accomplices were hanged in 2015."
+        },
+        "de": {
+          "title": "Massaker an der Schule in Peschawar",
+          "summary": "Am 16. Dezember 2014 griffen Kämpfer der pakistanischen Taliban die Army Public School in Peschawar an und töteten etwa 150 Menschen, darunter mindestens 134 Schüler; über hundert wurden verletzt. Alle Angreifer starben bei der Rettungsaktion. Der Angriff als Rache für eine Militäroffensive in Nord-Waziristan führte zur Aufhebung des Hinrichtungsmoratoriums in Terrorfällen. Vier Komplizen wurden 2015 gehängt."
+        },
+        "es": {
+          "title": "Masacre en la escuela de Peshawar",
+          "summary": "El 16 de diciembre de 2014 combatientes de los talibanes pakistaníes atacaron la Army Public School de Peshawar, matando a unas 150 personas, entre ellas al menos 134 estudiantes, e hiriendo a más de cien. Todos los atacantes murieron durante el rescate. El ataque, venganza por una ofensiva militar en Waziristán del Norte, llevó a levantar la moratoria de la pena de muerte en casos de terrorismo. Cuatro cómplices fueron ahorcados en 2015."
+        },
+        "it": {
+          "title": "Massacro nella scuola di Peshawar",
+          "summary": "Il 16 dicembre 2014 combattenti dei talebani pakistani attaccarono la Army Public School di Peshawar, uccidendo circa 150 persone, tra cui almeno 134 studenti, e ferendone oltre cento. Tutti gli attentatori morirono durante l'operazione di soccorso. L'attacco, vendetta per un'offensiva militare nel Waziristan del Nord, portò alla revoca della moratoria sulla pena di morte nei casi di terrorismo. Quattro complici furono impiccati nel 2015."
+        },
+        "ja": {
+          "title": "ペシャーワル学校襲撃事件",
+          "summary": "2014年12月16日、パキスタンのタリバン戦闘員がペシャーワルのアーミー・パブリック・スクールを襲撃し、生徒少なくとも134人を含む約150人を殺害、100人以上を負傷させた。襲撃者は全員救出作戦で死亡した。北ワズィーリスターンでの軍事作戦への報復とされる攻撃を受け、テロ事件での死刑執行停止が解除された。共犯者4人は2015年に絞首刑に処された。"
+        },
+        "ru": {
+          "title": "Массовое убийство в школе в Пешаваре",
+          "summary": "16 декабря 2014 года боевики пакистанских талибов напали на Army Public School в Пешаваре, убив около 150 человек, включая не менее 134 учащихся, и ранив более ста. Все нападавшие погибли во время спасательной операции. Нападение, месть за военное наступление в Северном Вазиристане, привело к отмене моратория на смертную казнь по террористическим делам. Четверых сообщников повесили в 2015 году."
+        },
+        "uk": {
+          "title": "Масове вбивство в школі в Пешаварі",
+          "summary": "16 грудня 2014 року бойовики пакистанських талібів напали на Army Public School у Пешаварі, вбивши близько 150 людей, зокрема щонайменше 134 учнів, і поранивши понад сто. Усі нападники загинули під час рятувальної операції. Напад, помста за військовий наступ у Північному Вазіристані, призвів до скасування мораторію на смертну кару в терористичних справах. Чотирьох спільників повісили у 2015 році."
+        }
+      },
+      "source": [
+        "britannica.com",
+        "https://www.britannica.com/event/Peshawar-school-massacre"
+      ],
+      "keywords": [
+        "Peshawar",
+        "Army Public School",
+        "TTP"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "britannica.com",
+        "url": "https://www.britannica.com/event/Peshawar-school-massacre"
+      },
+      {
+        "label": "europarl.europa.eu",
+        "url": "https://www.europarl.europa.eu/doceo/document/B-8-2015-0057_EN.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Multan (orientacyjnie)",
+        "en": "Multan (approximate)"
+      },
+      "center": [
+        30.16,
+        71.52
+      ]
+    },
+    "case": {
+      "id": "pk-qandeel-baloch-2016",
+      "place": "pk-qandeel-baloch-2016-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Qandeel Baloch",
+          "summary": "Qandeel Baloch, 26-letnia gwiazda mediów społecznościowych, została uduszona w domu rodziców w Multanie w lipcu 2016 r. Jej brat Muhammad Waseem przyznał się przed kamerami, że zabił ją z powodu jej aktywności w sieci, a w 2019 r. skazano go na dożywocie. 14 lutego 2022 r. Sąd Najwyższy w Lahaurze uniewinnił go po przebaczeniu rodziny i odrzuceniu przyznania się; państwo odwołało się do Sądu Najwyższego Pakistanu."
+        },
+        "en": {
+          "title": "Murder of Qandeel Baloch",
+          "summary": "Qandeel Baloch, a 26-year-old social media star, was strangled at her parents' home in Multan in July 2016. Her brother Muhammad Waseem admitted on camera that he had killed her over her online activity, and in 2019 he was sentenced to life imprisonment. On 14 February 2022 the Lahore High Court acquitted him after the family forgave him and his confession was set aside; the state appealed to Pakistan's Supreme Court."
+        },
+        "de": {
+          "title": "Mord an Qandeel Baloch",
+          "summary": "Qandeel Baloch, ein 26-jähriger Social-Media-Star, wurde im Juli 2016 im Haus ihrer Eltern in Multan erdrosselt. Ihr Bruder Muhammad Waseem gestand vor Kameras, sie wegen ihrer Online-Aktivitäten getötet zu haben, und wurde 2019 zu lebenslanger Haft verurteilt. Am 14. Februar 2022 sprach der Lahore High Court ihn frei, nachdem die Familie ihm vergeben und sein Geständnis verworfen worden war; der Staat legte Berufung beim Obersten Gerichtshof Pakistans ein."
+        },
+        "es": {
+          "title": "Asesinato de Qandeel Baloch",
+          "summary": "Qandeel Baloch, estrella de redes sociales de 26 años, fue estrangulada en casa de sus padres en Multán en julio de 2016. Su hermano Muhammad Waseem admitió ante las cámaras haberla matado por su actividad en línea y en 2019 fue condenado a cadena perpetua. El 14 de febrero de 2022 el Tribunal Superior de Lahore lo absolvió tras el perdón familiar y la anulación de su confesión; el estado apeló ante el Tribunal Supremo de Pakistán."
+        },
+        "it": {
+          "title": "Omicidio di Qandeel Baloch",
+          "summary": "Qandeel Baloch, star dei social media di 26 anni, fu strangolata a casa dei genitori a Multan nel luglio 2016. Il fratello Muhammad Waseem ammise davanti alle telecamere di averla uccisa per la sua attività online e nel 2019 fu condannato all'ergastolo. Il 14 febbraio 2022 l'Alta Corte di Lahore lo assolse dopo il perdono della famiglia e l'annullamento della confessione; lo stato ricorse alla Corte Suprema del Pakistan."
+        },
+        "ja": {
+          "title": "カンディール・バローチ殺害事件",
+          "summary": "26歳のSNSスター、カンディール・バローチは2016年7月にムルタンの実家で絞殺された。兄ムハンマド・ワスィームはカメラの前でオンライン活動を理由に殺したと認め、2019年に終身刑判決を受けた。2022年2月14日、ラホール高等裁判所は家族の赦しと自白の排除を受けて無罪とし、国はパキスタン最高裁に上訴した。"
+        },
+        "ru": {
+          "title": "Убийство Кандиль Балоч",
+          "summary": "Кандиль Балоч, 26-летняя звезда соцсетей, была задушена в доме родителей в Мултане в июле 2016 года. Её брат Мухаммад Васим признал перед камерами, что убил её из-за её активности в сети, и в 2019 году был приговорён к пожизненному заключению. 14 февраля 2022 года Высокий суд Лахора оправдал его после прощения семьи и признания его признания недопустимым; государство обжаловало решение в Верховном суде Пакистана."
+        },
+        "uk": {
+          "title": "Вбивство Кандиль Балоч",
+          "summary": "Кандиль Балоч, 26-річну зірку соцмереж, задушили в домі батьків у Мултані в липні 2016 року. Її брат Мухаммад Васім визнав перед камерами, що вбив її через активність у мережі, і у 2019 році його засудили до довічного ув'язнення. 14 лютого 2022 року Високий суд Лахора виправдав його після прощення родини й визнання зізнання недопустимим; держава оскаржила рішення у Верховному суді Пакистану."
+        }
+      },
+      "source": [
+        "tbsnews.net",
+        "https://www.tbsnews.net/world/south-asia/pakistan-appeals-court-frees-brother-convicted-honour-killing-social-media-star?amp"
+      ],
+      "keywords": [
+        "Qandeel Baloch",
+        "Muhammad Waseem",
+        "Multan"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "tbsnews.net",
+        "url": "https://www.tbsnews.net/world/south-asia/pakistan-appeals-court-frees-brother-convicted-honour-killing-social-media-star?amp"
+      },
+      {
+        "label": "theislamicmonthly.com",
+        "url": "https://www.theislamicmonthly.com/qandeel-baloch-angelina-jolie-and-the-cattiness-of-muslim-women-2/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Mardan (orientacyjnie)",
+        "en": "Mardan (approximate)"
+      },
+      "center": [
+        34.2,
+        72.05
+      ]
+    },
+    "case": {
+      "id": "pk-mashal-khan-2017",
+      "place": "pk-mashal-khan-2017-city",
+      "category": "homicide",
+      "status": "ongoing",
+      "years": [
+        2017
+      ],
+      "text": {
+        "pl": {
+          "title": "Lincz Mashala Khana",
+          "summary": "13 kwietnia 2017 r. student dziennikarstwa Mashal Khan został pobity i zastrzelony przez tłum kolegów na Uniwersytecie Abdula Wali Khana w Mardanie po oskarżeniach o bluźnierstwo w sieci. Zespół śledczy ustalił, że zarzuty bluźnierstwa nie miały podstaw. W 2018 r. sąd antyterrorystyczny skazał 31 mężczyzn, w tym strzelca na śmierć; karę śmierci zamieniono w 2020 r. na dożywocie, a odwołania do Sądu Najwyższego pozostawały w toku."
+        },
+        "en": {
+          "title": "Lynching of Mashal Khan",
+          "summary": "On 13 April 2017 journalism student Mashal Khan was beaten and shot by a mob of fellow students at Abdul Wali Khan University in Mardan after allegations of blasphemy online. A joint investigation team found the blasphemy claims unfounded. In 2018 an anti-terrorism court convicted 31 men, the shooter receiving a death sentence; it was commuted to life imprisonment in 2020, with Supreme Court appeals still pending."
+        },
+        "de": {
+          "title": "Lynchmord an Mashal Khan",
+          "summary": "Am 13. April 2017 wurde der Journalistikstudent Mashal Khan an der Abdul-Wali-Khan-Universität in Mardan von einem Mob aus Kommilitonen nach Blasphemievorwürfen im Netz geschlagen und erschossen. Ein gemeinsames Ermittlungsteam befand die Vorwürfe für unbegründet. 2018 verurteilte ein Anti-Terror-Gericht 31 Männer, den Schützen zum Tode; die Strafe wurde 2020 in lebenslange Haft umgewandelt, Berufungen beim Obersten Gerichtshof blieben anhängig."
+        },
+        "es": {
+          "title": "Linchamiento de Mashal Khan",
+          "summary": "El 13 de abril de 2017 el estudiante de periodismo Mashal Khan fue golpeado y tiroteado por una turba de compañeros en la Universidad Abdul Wali Khan de Mardan tras acusaciones de blasfemia en línea. Un equipo conjunto de investigación consideró infundadas las acusaciones. En 2018 un tribunal antiterrorista condenó a 31 hombres, al tirador a muerte; la pena se conmutó por cadena perpetua en 2020 y las apelaciones ante el Tribunal Supremo seguían pendientes."
+        },
+        "it": {
+          "title": "Linciaggio di Mashal Khan",
+          "summary": "Il 13 aprile 2017 lo studente di giornalismo Mashal Khan fu picchiato e ucciso a colpi di arma da fuoco da una folla di compagni all'Università Abdul Wali Khan di Mardan dopo accuse di blasfemia online. Una squadra investigativa congiunta ritenne le accuse infondate. Nel 2018 un tribunale antiterrorismo condannò 31 uomini, lo sparatore a morte; la pena fu commutata in ergastolo nel 2020, con ricorsi alla Corte Suprema ancora pendenti."
+        },
+        "ja": {
+          "title": "マシャル・ハーン私刑事件",
+          "summary": "2017年4月13日、ジャーナリズム専攻の学生マシャル・ハーンは、オンラインでの冒涜疑惑の後、マルダーンのアブドゥル・ワリー・ハーン大学で同級生の群衆に殴打され射殺された。合同捜査チームは冒涜の主張に根拠がないと判断した。2018年、反テロ裁判所は31人に有罪判決を下し、銃撃犯は死刑となったが2020年に終身刑へ減刑され、最高裁への上訴が係属中だった。"
+        },
+        "ru": {
+          "title": "Линчевание Машала Хана",
+          "summary": "13 апреля 2017 года студент-журналист Машал Хан был избит и застрелен толпой сокурсников в Университете Абдула Вали Хана в Мардане после обвинений в богохульстве в сети. Совместная следственная группа признала обвинения необоснованными. В 2018 году антитеррористический суд осудил 31 мужчину, стрелка — к смерти; в 2020 году приговор заменили пожизненным заключением, апелляции в Верховном суде оставались на рассмотрении."
+        },
+        "uk": {
+          "title": "Лінчування Машала Хана",
+          "summary": "13 квітня 2017 року студента-журналіста Машала Хана побив і застрелив натовп однокурсників в Університеті Абдула Валі Хана в Мардані після звинувачень у богохульстві в мережі. Спільна слідча група визнала звинувачення безпідставними. У 2018 році антитерористичний суд засудив 31 чоловіка, стрільця — до смерті; у 2020 році вирок замінили довічним ув'язненням, апеляції у Верховному суді лишалися на розгляді."
+        }
+      },
+      "source": [
+        "en.m.wikipedia.org",
+        "https://en.m.wikipedia.org/wiki/Lynching_of_Mashal_Khan"
+      ],
+      "keywords": [
+        "Mashal Khan",
+        "Mardan"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "en.m.wikipedia.org",
+        "url": "https://en.m.wikipedia.org/wiki/Lynching_of_Mashal_Khan"
+      },
+      {
+        "label": "crimebyregion.com",
+        "url": "https://www.crimebyregion.com/cases/mashal-khan-lynching.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Kasur (orientacyjnie)",
+        "en": "Kasur (approximate)"
+      },
+      "center": [
+        31.12,
+        74.45
+      ]
+    },
+    "case": {
+      "id": "pk-zainab-ansari-2018",
+      "place": "pk-zainab-ansari-2018-city",
+      "category": "serial-killer",
+      "status": "resolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Zainab Ansari",
+          "summary": "Siedmioletnia Zainab Ansari zaginęła w Kasurze 4 stycznia 2018 r. w drodze na lekcję Koranu; pięć dni później znaleziono jej ciało. Badanie DNA wskazało sąsiada Imrana Alego, powiązanego także z wcześniejszymi zabójstwami dziewczynek w okolicy. Sąd antyterrorystyczny skazał go na śmierć za porwanie, gwałt i zabójstwo Zainab, a egzekucję wykonano w więzieniu Kot Lakhpat w Lahaurze 17 października 2018 r."
+        },
+        "en": {
+          "title": "Murder of Zainab Ansari",
+          "summary": "Seven-year-old Zainab Ansari disappeared in Kasur on 4 January 2018 on her way to a Quran lesson; her body was found five days later. DNA evidence identified neighbour Imran Ali, also linked to earlier murders of girls in the area. An anti-terrorism court sentenced him to death for Zainab's kidnapping, rape and murder, and he was hanged at Kot Lakhpat Jail in Lahore on 17 October 2018."
+        },
+        "de": {
+          "title": "Mord an Zainab Ansari",
+          "summary": "Die siebenjährige Zainab Ansari verschwand am 4. Januar 2018 in Kasur auf dem Weg zum Koranunterricht; fünf Tage später wurde ihre Leiche gefunden. DNA-Beweise identifizierten den Nachbarn Imran Ali, der auch mit früheren Morden an Mädchen in der Gegend verbunden war. Ein Anti-Terror-Gericht verurteilte ihn wegen Entführung, Vergewaltigung und Mord an Zainab zum Tode; er wurde am 17. Oktober 2018 im Kot-Lakhpat-Gefängnis in Lahore gehängt."
+        },
+        "es": {
+          "title": "Asesinato de Zainab Ansari",
+          "summary": "Zainab Ansari, de siete años, desapareció en Kasur el 4 de enero de 2018 camino a una clase del Corán; su cuerpo apareció cinco días después. El ADN identificó al vecino Imran Ali, vinculado también a asesinatos anteriores de niñas en la zona. Un tribunal antiterrorista lo condenó a muerte por el secuestro, la violación y el asesinato de Zainab, y fue ahorcado en la cárcel de Kot Lakhpat, Lahore, el 17 de octubre de 2018."
+        },
+        "it": {
+          "title": "Omicidio di Zainab Ansari",
+          "summary": "Zainab Ansari, sette anni, scomparve a Kasur il 4 gennaio 2018 mentre andava a una lezione del Corano; il corpo fu trovato cinque giorni dopo. Le prove del DNA identificarono il vicino Imran Ali, collegato anche a precedenti omicidi di bambine nella zona. Un tribunale antiterrorismo lo condannò a morte per rapimento, stupro e omicidio di Zainab; fu impiccato nel carcere di Kot Lakhpat a Lahore il 17 ottobre 2018."
+        },
+        "ja": {
+          "title": "ザイナブ・アンサリ殺害事件",
+          "summary": "7歳のザイナブ・アンサリは2018年1月4日、カスールでコーランの授業へ向かう途中に失踪し、5日後に遺体が発見された。DNA鑑定で近所のイムラン・アリーが特定され、地域で起きた少女殺害事件にも結びつけられた。反テロ裁判所はザイナブの誘拐・暴行・殺害で死刑判決を下し、アリーは2018年10月17日にラホールのコト・ラクパト刑務所で絞首刑に処された。"
+        },
+        "ru": {
+          "title": "Убийство Зайнаб Ансари",
+          "summary": "Семилетняя Зайнаб Ансари пропала в Касуре 4 января 2018 года по пути на урок Корана; её тело нашли пять дней спустя. Анализ ДНК указал на соседа Имрана Али, связанного также с прежними убийствами девочек в округе. Антитеррористический суд приговорил его к смерти за похищение, изнасилование и убийство Зайнаб, и его повесили в тюрьме Кот-Лакхпат в Лахоре 17 октября 2018 года."
+        },
+        "uk": {
+          "title": "Вбивство Зайнаб Ансарі",
+          "summary": "Семирічна Зайнаб Ансарі зникла в Касурі 4 січня 2018 року дорогою на урок Корану; її тіло знайшли за п'ять днів. Аналіз ДНК вказав на сусіда Імрана Алі, пов'язаного також із попередніми вбивствами дівчаток в окрузі. Антитерористичний суд засудив його до смерті за викрадення, зґвалтування і вбивство Зайнаб, і його повісили у в'язниці Кот-Лакхпат у Лахорі 17 жовтня 2018 року."
+        }
+      },
+      "source": [
+        "cpr.org",
+        "https://www.cpr.org/2018/10/17/pakistan-executes-serial-killer-who-raped-and-murdered-7-year-old-zainab-ansari/"
+      ],
+      "keywords": [
+        "Zainab Ansari",
+        "Imran Ali",
+        "Kasur"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "cpr.org",
+        "url": "https://www.cpr.org/2018/10/17/pakistan-executes-serial-killer-who-raped-and-murdered-7-year-old-zainab-ansari/"
+      },
+      {
+        "label": "pjn.org.pk",
+        "url": "https://pjn.org.pk/blog/post/325"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "PK",
+      "name": {
+        "pl": "Islamabad (orientacyjnie)",
+        "en": "Islamabad (approximate)"
+      },
+      "center": [
+        33.72,
+        73.08
+      ]
+    },
+    "case": {
+      "id": "pk-noor-mukadam-2021",
+      "place": "pk-noor-mukadam-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Noor Mukadam",
+          "summary": "27-letnia Noor Mukadam, córka byłego dyplomaty, została znaleziona martwa 20 lipca 2021 r. w domu Zahira Jaffera w Islamabadzie. Sąd w 2022 r. skazał Jaffera na śmierć za zabójstwo, a Sąd Najwyższy w Islamabadzie utrzymał wyrok w 2023 r. 20 maja 2025 r. Sąd Najwyższy Pakistanu oddalił odwołanie i utrzymał karę śmierci za zabójstwo, zamieniając karę za gwałt na dożywocie; skazanemu pozostała prośba o ułaskawienie prezydenckie."
+        },
+        "en": {
+          "title": "Murder of Noor Mukadam",
+          "summary": "Noor Mukadam, 27, the daughter of a former diplomat, was found dead on 20 July 2021 at Zahir Jaffer's home in Islamabad. A trial court sentenced Jaffer to death for murder in 2022, and the Islamabad High Court upheld the sentence in 2023. On 20 May 2025 Pakistan's Supreme Court dismissed his appeal and upheld the death sentence for murder, converting the rape sentence to life imprisonment; a presidential pardon remained possible."
+        },
+        "de": {
+          "title": "Mord an Noor Mukadam",
+          "summary": "Noor Mukadam, 27, Tochter eines früheren Diplomaten, wurde am 20. Juli 2021 tot im Haus von Zahir Jaffer in Islamabad gefunden. Ein Gericht verurteilte Jaffer 2022 wegen Mordes zum Tode, der Islamabad High Court bestätigte das Urteil 2023. Am 20. Mai 2025 wies Pakistans Oberster Gerichtshof seine Berufung zurück und bestätigte die Todesstrafe wegen Mordes, wandelte die Strafe wegen Vergewaltigung aber in lebenslange Haft um; eine Begnadigung durch den Präsidenten blieb möglich."
+        },
+        "es": {
+          "title": "Asesinato de Noor Mukadam",
+          "summary": "Noor Mukadam, de 27 años e hija de un exdiplomático, fue hallada muerta el 20 de julio de 2021 en la casa de Zahir Jaffer en Islamabad. Un tribunal condenó a Jaffer a muerte por asesinato en 2022 y el Tribunal Superior de Islamabad confirmó la sentencia en 2023. El 20 de mayo de 2025 el Tribunal Supremo de Pakistán desestimó su apelación y mantuvo la pena de muerte por asesinato, convirtiendo la de violación en cadena perpetua; quedaba el indulto presidencial."
+        },
+        "it": {
+          "title": "Omicidio di Noor Mukadam",
+          "summary": "Noor Mukadam, 27 anni, figlia di un ex diplomatico, fu trovata morta il 20 luglio 2021 a casa di Zahir Jaffer a Islamabad. Un tribunale condannò Jaffer a morte per omicidio nel 2022 e l'Alta Corte di Islamabad confermò la sentenza nel 2023. Il 20 maggio 2025 la Corte Suprema del Pakistan respinse il ricorso e confermò la pena di morte per omicidio, convertendo quella per stupro in ergastolo; restava possibile la grazia presidenziale."
+        },
+        "ja": {
+          "title": "ヌール・ムカダム殺害事件",
+          "summary": "元外交官の娘である27歳のヌール・ムカダムは2021年7月20日、イスラマバードのザーヒル・ジャッファーの自宅で遺体で発見された。裁判所は2022年にジャッファーへ殺人で死刑判決を下し、イスラマバード高等裁判所は2023年に支持した。2025年5月20日、パキスタン最高裁は上訴を退けて殺人の死刑を維持し、暴行の刑は終身刑へ変更した。大統領恩赦の可能性が残された。"
+        },
+        "ru": {
+          "title": "Убийство Нур Мукадам",
+          "summary": "27-летняя Нур Мукадам, дочь бывшего дипломата, была найдена мёртвой 20 июля 2021 года в доме Захира Джаффера в Исламабаде. Суд в 2022 году приговорил Джаффера к смерти за убийство, а Высокий суд Исламабада подтвердил приговор в 2023 году. 20 мая 2025 года Верховный суд Пакистана отклонил апелляцию и сохранил смертный приговор за убийство, заменив наказание за изнасилование пожизненным заключением; оставалось президентское помилование."
+        },
+        "uk": {
+          "title": "Вбивство Нур Мукадам",
+          "summary": "27-річну Нур Мукадам, доньку колишнього дипломата, знайшли мертвою 20 липня 2021 року в домі Захіра Джаффера в Ісламабаді. Суд у 2022 році засудив Джаффера до смерті за вбивство, а Високий суд Ісламабада підтвердив вирок у 2023 році. 20 травня 2025 року Верховний суд Пакистану відхилив апеляцію і зберіг смертний вирок за вбивство, замінивши покарання за зґвалтування довічним ув'язненням; лишалося президентське помилування."
+        }
+      },
+      "source": [
+        "thestandard.com.pk",
+        "https://thestandard.com.pk/supreme-court-upholds-zahir-jaffers-death-sentence-in-noor-mukadam-case/"
+      ],
+      "keywords": [
+        "Noor Mukadam",
+        "Zahir Jaffer"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thestandard.com.pk",
+        "url": "https://thestandard.com.pk/supreme-court-upholds-zahir-jaffers-death-sentence-in-noor-mukadam-case/"
+      },
+      {
+        "label": "thenews.pk",
+        "url": "https://www.thenews.pk/latest/1313439-zahir-jaffers-death-penalty-stands-in-noor-mukadam-case"
+      }
+    ]
+  }
+]
