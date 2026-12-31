@@ -1,5 +1,5 @@
 {
-  "count": 2296,
+  "count": 2298,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -18427,6 +18427,23 @@
       ]
     },
     {
+      "id": "pk-noor-mukadam-2021",
+      "place": "pk-noor-mukadam-2021-city",
+      "country": "PK",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo Noor Mukadam",
+      "keywords": [
+        "Noor Mukadam",
+        "Zahir Jaffer"
+      ],
+      "source": [
+        "thestandard.com.pk",
+        "https://thestandard.com.pk/supreme-court-upholds-zahir-jaffers-death-sentence-in-noor-mukadam-case/"
+      ]
+    },
+    {
       "id": "pk-peshawar-school-2014",
       "place": "pk-peshawar-school-2014-city",
       "country": "PK",
@@ -18504,6 +18521,24 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
+      ]
+    },
+    {
+      "id": "pk-zainab-ansari-2018",
+      "place": "pk-zainab-ansari-2018-city",
+      "country": "PK",
+      "years": [
+        2018
+      ],
+      "title": "Zabójstwo Zainab Ansari",
+      "keywords": [
+        "Zainab Ansari",
+        "Imran Ali",
+        "Kasur"
+      ],
+      "source": [
+        "cpr.org",
+        "https://www.cpr.org/2018/10/17/pakistan-executes-serial-killer-who-raped-and-murdered-7-year-old-zainab-ansari/"
       ]
     },
     {
