@@ -68,6 +68,36 @@ export const cssPlaces = {
 
 export const cssCases = [
   {
+    "id": "pl-sosnowiec-zabojstwo-diakona-2023",
+    "place": "pl-sosnowiec",
+    "years": [
+      2023
+    ],
+    "category": "homicide",
+    "status": "resolved",
+    "episode": {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=PofURJr0L9A"
+    },
+    "text": {
+      "pl": {
+        "title": "Zabójstwo diakona Mateusza B. w Sosnowcu",
+        "summary": "7 marca 2023 r. w Sosnowcu zginął diakon Mateusz B. Według ustaleń prokuratury ksiądz Robert Sz. z tej samej parafii strzelał do niego, a następnie zaatakował go nożem. Tego samego dnia duchowny odebrał sobie życie. Materiały zebrane w tej sprawie dały początek odrębnemu śledztwu w sprawie przestępstw seksualnych w diecezji."
+      }
+    },
+    "source": [
+      "Prokuratura Okręgowa w Sosnowcu – materiały ze śledztwa",
+      "https://www.gov.pl/web/po-sosnowiec/zatrzymania-i-areszt-w-sledztwie-dotyczacym-przestepstw-seksualnych-w-diecezji-sosnowieckiej"
+    ],
+    "statusNote": {
+      "pl": "W marcu 2024 r. prokuratura poinformowała o umorzeniu śledztwa dotyczącego zabójstwa diakona. Status odnosi się do tego zabójstwa."
+    },
+    "statusSource": [
+      "Gazeta.pl – ustalenia prokuratury i umorzenie śledztwa",
+      "https://wiadomosci.gazeta.pl/wiadomosci/7,114883,30821018,tragedia-w-sosnowcu-ksiadz-zabil-diakona-z-zazdrosci-jest.html"
+    ]
+  },
+  {
     "id": "pl-aneta-dymiszkiewicz-1995",
     "place": "pl-pogorzel-otwocki",
     "years": [
