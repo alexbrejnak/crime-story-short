@@ -32169,3 +32169,322 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "pk-liaquat-ali-khan-1951-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Rawalpindi (orientacyjnie)",
+      "en": "Rawalpindi (approximate)"
+    },
+    "center": [
+      33.6,
+      73.04
+    ]
+  },
+  "pk-zulfikar-ali-bhutto-1979-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Rawalpindi (orientacyjnie)",
+      "en": "Rawalpindi (approximate)"
+    },
+    "center": [
+      33.61,
+      73.05
+    ]
+  },
+  "pk-karsaz-bombing-2007-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Karaczi (orientacyjnie)",
+      "en": "Karachi (approximate)"
+    },
+    "center": [
+      24.86,
+      67
+    ]
+  },
+  "pk-marriott-islamabad-2008-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Islamabad (orientacyjnie)",
+      "en": "Islamabad (approximate)"
+    },
+    "center": [
+      33.73,
+      73.09
+    ]
+  },
+  "pk-lahore-cricket-attack-2009-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Lahaur (orientacyjnie)",
+      "en": "Lahore (approximate)"
+    },
+    "center": [
+      31.55,
+      74.34
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pk-liaquat-ali-khan-1951",
+    "place": "pk-liaquat-ali-khan-1951-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      1951
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Liaquata Alego Khana",
+        "summary": "16 października 1951 r. pierwszy premier Pakistanu Liaquat Ali Khan został zastrzelony podczas wiecu w Company Bagh w Rawalpindi, dziś Liaquat Bagh. Napastnika, Afgańczyka Saida Akbara, policja zastrzeliła na miejscu. Komisja śledcza i Scotland Yard nie ustaliły motywu ani spisku, więc sprawa pozostaje jednym z najsłynniejszych nierozwiązanych zabójstw politycznych w historii Pakistanu."
+      },
+      "en": {
+        "title": "Assassination of Liaquat Ali Khan",
+        "summary": "On 16 October 1951 Pakistan's first prime minister, Liaquat Ali Khan, was shot dead while addressing a rally at Company Bagh in Rawalpindi, now Liaquat Bagh. Police shot the gunman, Afghan national Said Akbar, at the scene. An inquiry commission and Scotland Yard established neither a motive nor a conspiracy, so the killing remains one of Pakistan's most famous unresolved political murders."
+      },
+      "de": {
+        "title": "Ermordung Liaquat Ali Khans",
+        "summary": "Am 16. Oktober 1951 wurde Pakistans erster Premierminister Liaquat Ali Khan bei einer Kundgebung im Company Bagh in Rawalpindi, heute Liaquat Bagh, erschossen. Die Polizei erschoss den Schützen, den Afghanen Said Akbar, am Tatort. Eine Untersuchungskommission und Scotland Yard klärten weder Motiv noch Verschwörung, sodass der Mord einer der bekanntesten ungelösten politischen Morde Pakistans bleibt."
+      },
+      "es": {
+        "title": "Asesinato de Liaquat Ali Khan",
+        "summary": "El 16 de octubre de 1951 el primer primer ministro de Pakistán, Liaquat Ali Khan, fue tiroteado durante un mitin en Company Bagh, Rawalpindi, hoy Liaquat Bagh. La policía mató en el lugar al tirador, el afgano Said Akbar. Una comisión de investigación y Scotland Yard no establecieron ni el motivo ni una conspiración, por lo que sigue siendo uno de los asesinatos políticos sin resolver más famosos de Pakistán."
+      },
+      "it": {
+        "title": "Assassinio di Liaquat Ali Khan",
+        "summary": "Il 16 ottobre 1951 il primo premier del Pakistan, Liaquat Ali Khan, fu ucciso a colpi di arma da fuoco durante un comizio a Company Bagh, Rawalpindi, oggi Liaquat Bagh. La polizia uccise sul posto lo sparatore, l'afghano Said Akbar. Una commissione d'inchiesta e Scotland Yard non stabilirono né il movente né una cospirazione, così resta uno dei più famosi omicidi politici irrisolti del Pakistan."
+      },
+      "ja": {
+        "title": "リアカート・アリー・ハーン暗殺",
+        "summary": "1951年10月16日、パキスタン初代首相リアカート・アリー・ハーンはラーワルピンディーのカンパニー・バーグ（現リアカート・バーグ）での集会中に射殺された。警察はアフガン人の犯人サイード・アクバルをその場で射殺した。調査委員会もスコットランドヤードも動機や陰謀を解明できず、事件はパキスタンで最も有名な未解決の政治的殺人の一つとなっている。"
+      },
+      "ru": {
+        "title": "Убийство Лиаката Али Хана",
+        "summary": "16 октября 1951 года первый премьер-министр Пакистана Лиакат Али Хан был застрелен во время митинга в Компани-Баг в Равалпинди, ныне Лиакат-Баг. Полиция застрелила на месте стрелка, афганца Саида Акбара. Следственная комиссия и Скотленд-Ярд не установили ни мотива, ни заговора, поэтому убийство остаётся одним из самых известных нераскрытых политических убийств Пакистана."
+      },
+      "uk": {
+        "title": "Вбивство Ліаката Алі Хана",
+        "summary": "16 жовтня 1951 року першого прем'єр-міністра Пакистану Ліаката Алі Хана застрелили під час мітингу в Компані-Баг у Равалпінді, нині Ліакат-Баг. Поліція застрелила на місці стрільця, афганця Саїда Акбара. Слідча комісія і Скотленд-Ярд не встановили ані мотиву, ані змови, тож убивство лишається одним із найвідоміших нерозкритих політичних убивств Пакистану."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan"
+    ],
+    "keywords": [
+      "Liaquat Ali Khan",
+      "Said Akbar",
+      "Rawalpindi"
+    ]
+  },
+  {
+    "id": "pk-zulfikar-ali-bhutto-1979",
+    "place": "pk-zulfikar-ali-bhutto-1979-city",
+    "category": "justice",
+    "status": "resolved",
+    "years": [
+      1979
+    ],
+    "text": {
+      "pl": {
+        "title": "Proces i egzekucja Zulfikara Alego Bhutto",
+        "summary": "Były premier Pakistanu Zulfikar Ali Bhutto, obalony w zamachu stanu w 1977 r., został skazany na śmierć za spisek w celu zabójstwa przeciwnika politycznego, w którego wyniku w 1974 r. zginął Nawab Muhammad Ahmad Khan Kasuri. Sąd Najwyższy utrzymał wyrok stosunkiem głosów 4 do 3, a Bhutto powieszono w więzieniu w Rawalpindi 4 kwietnia 1979 r. W 2024 r. Sąd Najwyższy uznał, że proces nie spełniał wymogów rzetelnego procesu."
+      },
+      "en": {
+        "title": "Trial and execution of Zulfikar Ali Bhutto",
+        "summary": "Former Pakistani prime minister Zulfikar Ali Bhutto, overthrown in a 1977 coup, was sentenced to death for conspiring to murder a political opponent, an attack in which Nawab Muhammad Ahmad Khan Kasuri was killed in 1974. The Supreme Court upheld the sentence by four votes to three, and Bhutto was hanged at Rawalpindi jail on 4 April 1979. In 2024 the Supreme Court found the trial had not met fair-trial requirements."
+      },
+      "de": {
+        "title": "Prozess und Hinrichtung Zulfikar Ali Bhuttos",
+        "summary": "Der frühere pakistanische Premierminister Zulfikar Ali Bhutto, 1977 durch einen Putsch gestürzt, wurde wegen Verschwörung zum Mord an einem politischen Gegner zum Tode verurteilt; bei dem Anschlag starb 1974 Nawab Muhammad Ahmad Khan Kasuri. Der Oberste Gerichtshof bestätigte das Urteil mit vier zu drei Stimmen, und Bhutto wurde am 4. April 1979 im Gefängnis von Rawalpindi gehängt. 2024 stellte der Oberste Gerichtshof fest, dass der Prozess kein faires Verfahren war."
+      },
+      "es": {
+        "title": "Juicio y ejecución de Zulfikar Ali Bhutto",
+        "summary": "El ex primer ministro pakistaní Zulfikar Ali Bhutto, derrocado en un golpe en 1977, fue condenado a muerte por conspirar para asesinar a un oponente político, atentado en el que murió en 1974 Nawab Muhammad Ahmad Khan Kasuri. El Tribunal Supremo confirmó la sentencia por cuatro votos a tres y Bhutto fue ahorcado en la cárcel de Rawalpindi el 4 de abril de 1979. En 2024 el Tribunal Supremo concluyó que el juicio no cumplió las garantías de un proceso justo."
+      },
+      "it": {
+        "title": "Processo ed esecuzione di Zulfikar Ali Bhutto",
+        "summary": "L'ex premier pakistano Zulfikar Ali Bhutto, rovesciato da un golpe nel 1977, fu condannato a morte per cospirazione finalizzata all'omicidio di un avversario politico, attentato in cui nel 1974 morì Nawab Muhammad Ahmad Khan Kasuri. La Corte Suprema confermò la sentenza con quattro voti a tre e Bhutto fu impiccato nel carcere di Rawalpindi il 4 aprile 1979. Nel 2024 la Corte Suprema stabilì che il processo non aveva rispettato le garanzie di un equo processo."
+      },
+      "ja": {
+        "title": "ズルフィカール・アリー・ブットーの裁判と処刑",
+        "summary": "1977年のクーデターで失脚したパキスタンの元首相ズルフィカール・アリー・ブットーは、政敵暗殺の共謀で死刑判決を受けた。1974年の襲撃ではナワーブ・ムハンマド・アフマド・ハーン・カスーリが死亡した。最高裁は4対3で判決を支持し、ブットーは1979年4月4日にラーワルピンディー刑務所で絞首刑に処された。2024年、最高裁は裁判が公正な裁判の要件を満たしていなかったと認めた。"
+      },
+      "ru": {
+        "title": "Суд и казнь Зульфикара Али Бхутто",
+        "summary": "Бывший премьер-министр Пакистана Зульфикар Али Бхутто, свергнутый в результате переворота 1977 года, был приговорён к смерти за заговор с целью убийства политического оппонента; в том нападении в 1974 году погиб Наваб Мухаммад Ахмад Хан Касури. Верховный суд подтвердил приговор четырьмя голосами против трёх, и Бхутто повесили в тюрьме Равалпинди 4 апреля 1979 года. В 2024 году Верховный суд признал, что процесс не отвечал требованиям справедливого суда."
+      },
+      "uk": {
+        "title": "Суд і страта Зульфікара Алі Бхутто",
+        "summary": "Колишнього прем'єр-міністра Пакистану Зульфікара Алі Бхутто, поваленого внаслідок перевороту 1977 року, засудили до смерті за змову з метою вбивства політичного опонента; у тому нападі 1974 року загинув Наваб Мухаммад Ахмад Хан Касурі. Верховний суд підтвердив вирок чотирма голосами проти трьох, і Бхутто повісили у в'язниці Равалпінді 4 квітня 1979 року. У 2024 році Верховний суд визнав, що процес не відповідав вимогам справедливого суду."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Trial_of_Zulfikar_Ali_Bhutto"
+    ],
+    "keywords": [
+      "Zulfikar Ali Bhutto",
+      "Kasuri"
+    ]
+  },
+  {
+    "id": "pk-karsaz-bombing-2007",
+    "place": "pk-karsaz-bombing-2007-city",
+    "category": "terrorism",
+    "status": "unresolved",
+    "years": [
+      2007
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach w Karsaz w Karaczi",
+        "summary": "18 października 2007 r. dwie eksplozje przy konwoju byłej premier Benazir Bhutto wracającej do Karaczi po ośmiu latach wygnania zabiły ponad 130 osób i raniły setki; sama Bhutto nie odniosła obrażeń. Bilans ofiar różni się między źródłami i sięga około 180 zabitych. Dwa miesiące później Bhutto zginęła w zamachu w Rawalpindi. Za zamach w Karsaz nikt nie został skazany."
+      },
+      "en": {
+        "title": "Karsaz bombing in Karachi",
+        "summary": "On 18 October 2007 two explosions beside the motorcade of former prime minister Benazir Bhutto, returning to Karachi after eight years in exile, killed more than 130 people and injured hundreds; Bhutto herself was unhurt. Death tolls differ between sources and reach about 180. Two months later Bhutto was assassinated in Rawalpindi. No one has been convicted for the Karsaz bombing."
+      },
+      "de": {
+        "title": "Anschlag von Karsaz in Karatschi",
+        "summary": "Am 18. Oktober 2007 töteten zwei Explosionen neben dem Konvoi der früheren Premierministerin Benazir Bhutto, die nach acht Jahren Exil nach Karatschi zurückkehrte, über 130 Menschen und verletzten Hunderte; Bhutto selbst blieb unverletzt. Die Opferzahlen unterscheiden sich je nach Quelle und reichen bis etwa 180 Tote. Zwei Monate später wurde Bhutto in Rawalpindi ermordet. Für den Anschlag von Karsaz wurde niemand verurteilt."
+      },
+      "es": {
+        "title": "Atentado de Karsaz en Karachi",
+        "summary": "El 18 de octubre de 2007 dos explosiones junto a la caravana de la ex primera ministra Benazir Bhutto, que regresaba a Karachi tras ocho años de exilio, mataron a más de 130 personas e hirieron a cientos; Bhutto salió ilesa. Las cifras de muertos varían según la fuente y llegan a unos 180. Dos meses después Bhutto fue asesinada en Rawalpindi. Nadie ha sido condenado por el atentado de Karsaz."
+      },
+      "it": {
+        "title": "Attentato di Karsaz a Karachi",
+        "summary": "Il 18 ottobre 2007 due esplosioni accanto al corteo dell'ex premier Benazir Bhutto, tornata a Karachi dopo otto anni di esilio, uccisero oltre 130 persone e ne ferirono centinaia; Bhutto restò illesa. I bilanci delle vittime variano secondo le fonti e arrivano a circa 180 morti. Due mesi dopo Bhutto fu assassinata a Rawalpindi. Nessuno è stato condannato per l'attentato di Karsaz."
+      },
+      "ja": {
+        "title": "カラチのカルサーズ爆破事件",
+        "summary": "2007年10月18日、8年の亡命を経てカラチに戻ったベーナズィール・ブットー元首相の車列のそばで2回の爆発があり、130人以上が死亡、数百人が負傷した。ブットー本人は無事だった。死者数は資料により異なり約180人に達する。2か月後、ブットーはラーワルピンディーで暗殺された。カルサーズ事件で有罪判決を受けた者はいない。"
+      },
+      "ru": {
+        "title": "Взрыв в Карсазе в Карачи",
+        "summary": "18 октября 2007 года два взрыва рядом с кортежем бывшего премьер-министра Беназир Бхутто, вернувшейся в Карачи после восьми лет изгнания, убили более 130 человек и ранили сотни; сама Бхутто не пострадала. Число погибших различается по источникам и достигает около 180. Два месяца спустя Бхутто убили в Равалпинди. За взрыв в Карсазе никто не был осуждён."
+      },
+      "uk": {
+        "title": "Вибух у Карсазі в Карачі",
+        "summary": "18 жовтня 2007 року два вибухи біля кортежу колишньої прем'єр-міністерки Беназір Бхутто, яка повернулася до Карачі після восьми років вигнання, вбили понад 130 людей і поранили сотні; сама Бхутто не постраждала. Кількість загиблих різниться за джерелами і сягає близько 180. Два місяці потому Бхутто вбили в Равалпінді. За вибух у Карсазі нікого не засудили."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/2007_Karsaz_bombing"
+    ],
+    "keywords": [
+      "Karsaz",
+      "Benazir Bhutto",
+      "Karachi"
+    ]
+  },
+  {
+    "id": "pk-marriott-islamabad-2008",
+    "place": "pk-marriott-islamabad-2008-city",
+    "category": "terrorism",
+    "status": "unresolved",
+    "years": [
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na hotel Marriott w Islamabadzie",
+        "summary": "Wieczorem 20 września 2008 r. ciężarówka wyładowana materiałami wybuchowymi eksplodowała przed hotelem Marriott w Islamabadzie, zabijając co najmniej 54 osoby i raniąc 266. Wśród ofiar byli ambasador Czech Ivo Žďárek oraz pracownicy hotelu i goście. W 2010 r. czterech oskarżonych uniewinniono z braku dowodów, więc sprawcy zamachu nie zostali prawomocnie ustaleni."
+      },
+      "en": {
+        "title": "Marriott Hotel bombing in Islamabad",
+        "summary": "On the evening of 20 September 2008 a truck packed with explosives detonated outside the Marriott Hotel in Islamabad, killing at least 54 people and injuring 266. The victims included Czech ambassador Ivo Žďárek as well as hotel staff and guests. In 2010 four accused men were acquitted for lack of evidence, so those responsible have not been conclusively established in court."
+      },
+      "de": {
+        "title": "Anschlag auf das Marriott-Hotel in Islamabad",
+        "summary": "Am Abend des 20. September 2008 explodierte ein mit Sprengstoff beladener Lastwagen vor dem Marriott-Hotel in Islamabad und tötete mindestens 54 Menschen; 266 wurden verletzt. Unter den Opfern waren der tschechische Botschafter Ivo Žďárek sowie Hotelpersonal und Gäste. 2010 wurden vier Angeklagte aus Mangel an Beweisen freigesprochen, sodass die Verantwortlichen gerichtlich nicht abschließend festgestellt wurden."
+      },
+      "es": {
+        "title": "Atentado contra el hotel Marriott de Islamabad",
+        "summary": "La noche del 20 de septiembre de 2008 un camión cargado de explosivos detonó frente al hotel Marriott de Islamabad, matando al menos a 54 personas e hiriendo a 266. Entre las víctimas estaba el embajador checo Ivo Žďárek, además de empleados y huéspedes. En 2010 cuatro acusados fueron absueltos por falta de pruebas, por lo que los responsables no han quedado establecidos judicialmente."
+      },
+      "it": {
+        "title": "Attentato all'hotel Marriott di Islamabad",
+        "summary": "La sera del 20 settembre 2008 un camion carico di esplosivo esplose davanti all'hotel Marriott di Islamabad, uccidendo almeno 54 persone e ferendone 266. Tra le vittime vi furono l'ambasciatore ceco Ivo Žďárek, dipendenti e ospiti dell'hotel. Nel 2010 quattro imputati furono assolti per mancanza di prove, così i responsabili non sono stati accertati definitivamente in tribunale."
+      },
+      "ja": {
+        "title": "イスラマバードのマリオットホテル爆破事件",
+        "summary": "2008年9月20日夜、爆発物を積んだトラックがイスラマバードのマリオットホテル前で爆発し、少なくとも54人が死亡、266人が負傷した。犠牲者にはチェコ大使イヴォ・ジダーレクやホテル従業員、宿泊客が含まれた。2010年、被告4人は証拠不足で無罪となり、責任者は裁判で確定していない。"
+      },
+      "ru": {
+        "title": "Взрыв у отеля Marriott в Исламабаде",
+        "summary": "Вечером 20 сентября 2008 года грузовик со взрывчаткой взорвался у отеля Marriott в Исламабаде, убив не менее 54 человек и ранив 266. Среди жертв были посол Чехии Иво Ждярек, сотрудники и гости отеля. В 2010 году четверых обвиняемых оправдали за отсутствием доказательств, поэтому ответственные лица судом окончательно не установлены."
+      },
+      "uk": {
+        "title": "Вибух біля готелю Marriott в Ісламабаді",
+        "summary": "Увечері 20 вересня 2008 року вантажівка з вибухівкою вибухнула біля готелю Marriott в Ісламабаді, вбивши щонайменше 54 людей і поранивши 266. Серед жертв були посол Чехії Іво Ждярек, працівники та гості готелю. У 2010 році чотирьох обвинувачених виправдали через брак доказів, тож відповідальних осіб суд остаточно не встановив."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/Islamabad_Marriott_Hotel_bombing"
+    ],
+    "keywords": [
+      "Marriott Islamabad",
+      "Ivo Zdarek"
+    ]
+  },
+  {
+    "id": "pk-lahore-cricket-attack-2009",
+    "place": "pk-lahore-cricket-attack-2009-city",
+    "category": "terrorism",
+    "status": "unresolved",
+    "years": [
+      2009
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak na drużynę krykieta Sri Lanki w Lahaurze",
+        "summary": "3 marca 2009 r. uzbrojeni napastnicy ostrzelali w Lahaurze autobus reprezentacji Sri Lanki w krykiecie jadący na stadion Gaddafi. Zginęło sześciu policjantów i dwóch cywilów, a kilku zawodników zostało rannych; żaden krykiecista nie zginął. Atak przypisywano organizacji Lashkar-e-Jhangvi. W 2017 r. sąd antyterrorystyczny uniewinnił dwóch oskarżonych o dostarczanie broni i szkolenie napastników, a sprawców nie skazano."
+      },
+      "en": {
+        "title": "Attack on Sri Lanka cricket team in Lahore",
+        "summary": "On 3 March 2009 gunmen fired on the bus carrying Sri Lanka's national cricket team to Gaddafi Stadium in Lahore. Six police officers and two civilians were killed and several players wounded; no cricketer died. The attack was attributed to Lashkar-e-Jhangvi. In 2017 an anti-terrorism court acquitted two men accused of supplying arms and training, and the gunmen have not been convicted."
+      },
+      "de": {
+        "title": "Angriff auf die Cricket-Nationalmannschaft Sri Lankas in Lahore",
+        "summary": "Am 3. März 2009 beschossen Bewaffnete in Lahore den Bus der sri-lankischen Cricket-Nationalmannschaft auf dem Weg zum Gaddafi-Stadion. Sechs Polizisten und zwei Zivilisten starben, mehrere Spieler wurden verletzt; kein Cricketspieler kam ums Leben. Der Angriff wurde Lashkar-e-Jhangvi zugeschrieben. 2017 sprach ein Anti-Terror-Gericht zwei wegen Waffenlieferung und Ausbildung Angeklagte frei; die Schützen wurden nicht verurteilt."
+      },
+      "es": {
+        "title": "Ataque al equipo de críquet de Sri Lanka en Lahore",
+        "summary": "El 3 de marzo de 2009 hombres armados dispararon en Lahore contra el autobús de la selección de críquet de Sri Lanka que se dirigía al estadio Gaddafi. Murieron seis policías y dos civiles y varios jugadores resultaron heridos; ningún jugador falleció. El ataque se atribuyó a Lashkar-e-Jhangvi. En 2017 un tribunal antiterrorista absolvió a dos acusados de suministrar armas y entrenamiento, y los tiradores no han sido condenados."
+      },
+      "it": {
+        "title": "Attacco alla squadra di cricket dello Sri Lanka a Lahore",
+        "summary": "Il 3 marzo 2009 uomini armati spararono a Lahore contro il pullman della nazionale di cricket dello Sri Lanka diretto allo stadio Gaddafi. Morirono sei poliziotti e due civili e diversi giocatori furono feriti; nessun giocatore morì. L'attacco fu attribuito a Lashkar-e-Jhangvi. Nel 2017 un tribunale antiterrorismo assolse due accusati di aver fornito armi e addestramento e gli sparatori non sono stati condannati."
+      },
+      "ja": {
+        "title": "ラホールでのスリランカ・クリケット代表襲撃",
+        "summary": "2009年3月3日、ラホールでガダフィ・スタジアムへ向かうスリランカ・クリケット代表のバスが武装集団に銃撃された。警察官6人と民間人2人が死亡し、選手数人が負傷したが、選手の死者はなかった。攻撃はラシュカレ・ジャングヴィのものとされた。2017年、反テロ裁判所は武器供給と訓練の容疑者2人を無罪とし、実行犯は有罪判決を受けていない。"
+      },
+      "ru": {
+        "title": "Нападение на сборную Шри-Ланки по крикету в Лахоре",
+        "summary": "3 марта 2009 года вооружённые люди обстреляли в Лахоре автобус сборной Шри-Ланки по крикету, ехавшей на стадион «Гаддафи». Погибли шесть полицейских и двое гражданских, несколько игроков были ранены; ни один игрок не погиб. Нападение приписали группировке «Лашкар-и-Джангви». В 2017 году антитеррористический суд оправдал двоих обвиняемых в поставке оружия и обучении, а стрелки не были осуждены."
+      },
+      "uk": {
+        "title": "Напад на збірну Шрі-Ланки з крикету в Лахорі",
+        "summary": "3 березня 2009 року озброєні люди обстріляли в Лахорі автобус збірної Шрі-Ланки з крикету, яка їхала на стадіон «Каддафі». Загинули шестеро поліцейських і двоє цивільних, кількох гравців поранено; жоден гравець не загинув. Напад приписали угрупованню «Лашкар-е-Джангві». У 2017 році антитерористичний суд виправдав двох обвинувачених у постачанні зброї й навчанні, а стрільців не засудили."
+      }
+    },
+    "source": [
+      "en.wikipedia.org",
+      "https://en.wikipedia.org/wiki/2009_attack_on_the_Sri_Lanka_national_cricket_team"
+    ],
+    "keywords": [
+      "Sri Lanka cricket",
+      "Lahore",
+      "Lashkar-e-Jhangvi"
+    ]
+  }
+]);

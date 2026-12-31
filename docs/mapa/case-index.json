@@ -1,5 +1,5 @@
 {
-  "count": 2286,
+  "count": 2291,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -18321,6 +18321,77 @@
       ]
     },
     {
+      "id": "pk-karsaz-bombing-2007",
+      "place": "pk-karsaz-bombing-2007-city",
+      "country": "PK",
+      "years": [
+        2007
+      ],
+      "title": "Zamach w Karsaz w Karaczi",
+      "keywords": [
+        "Karsaz",
+        "Benazir Bhutto",
+        "Karachi"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/2007_Karsaz_bombing"
+      ]
+    },
+    {
+      "id": "pk-lahore-cricket-attack-2009",
+      "place": "pk-lahore-cricket-attack-2009-city",
+      "country": "PK",
+      "years": [
+        2009
+      ],
+      "title": "Atak na drużynę krykieta Sri Lanki w Lahaurze",
+      "keywords": [
+        "Sri Lanka cricket",
+        "Lahore",
+        "Lashkar-e-Jhangvi"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/2009_attack_on_the_Sri_Lanka_national_cricket_team"
+      ]
+    },
+    {
+      "id": "pk-liaquat-ali-khan-1951",
+      "place": "pk-liaquat-ali-khan-1951-city",
+      "country": "PK",
+      "years": [
+        1951
+      ],
+      "title": "Zabójstwo Liaquata Alego Khana",
+      "keywords": [
+        "Liaquat Ali Khan",
+        "Said Akbar",
+        "Rawalpindi"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Assassination_of_Liaquat_Ali_Khan"
+      ]
+    },
+    {
+      "id": "pk-marriott-islamabad-2008",
+      "place": "pk-marriott-islamabad-2008-city",
+      "country": "PK",
+      "years": [
+        2008
+      ],
+      "title": "Zamach na hotel Marriott w Islamabadzie",
+      "keywords": [
+        "Marriott Islamabad",
+        "Ivo Zdarek"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Islamabad_Marriott_Hotel_bombing"
+      ]
+    },
+    {
       "id": "pk-saleem-shahzad-2011",
       "place": "pk-saleem-shahzad-2011-city",
       "country": "PK",
@@ -18344,6 +18415,23 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/2014/03/in-pakistan-six-convicted-in-wali-khan-babar-murde/"
+      ]
+    },
+    {
+      "id": "pk-zulfikar-ali-bhutto-1979",
+      "place": "pk-zulfikar-ali-bhutto-1979-city",
+      "country": "PK",
+      "years": [
+        1979
+      ],
+      "title": "Proces i egzekucja Zulfikara Alego Bhutto",
+      "keywords": [
+        "Zulfikar Ali Bhutto",
+        "Kasuri"
+      ],
+      "source": [
+        "en.wikipedia.org",
+        "https://en.wikipedia.org/wiki/Trial_of_Zulfikar_Ali_Bhutto"
       ]
     },
     {
