@@ -1,5 +1,5 @@
 {
-  "count": 2281,
+  "count": 2286,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7249,6 +7249,20 @@
       ]
     },
     {
+      "id": "gb-alfie-lewis-2023",
+      "place": "gb-alfie-lewis-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Alfie Lewis · zabójstwo",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/calendar/2024-06-21/boy-15-detained-for-life-for-murder-of-alfie-lewis-outside-school"
+      ]
+    },
+    {
       "id": "gb-alice-ruggles-2016",
       "place": "gb-alice-ruggles-2016-city",
       "country": "GB",
@@ -7495,6 +7509,20 @@
       ]
     },
     {
+      "id": "gb-charlie-cosser-2023",
+      "place": "gb-charlie-cosser-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Charlie Cosser · zabójstwo",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/meridian/2024-06-19/teenage-murderer-of-17-year-old-stabbed-at-party-named-for-first-time"
+      ]
+    },
+    {
       "id": "gb-claudia-lawrence-york-2009",
       "place": "gb-claudia-lawrence-york-2009-city",
       "country": "GB",
@@ -7642,6 +7670,20 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Chapman-Waring-Sentencing-remarks-070723.pdf#page=3"
+      ]
+    },
+    {
+      "id": "gb-ellie-butler-2013",
+      "place": "gb-ellie-butler-2013-city",
+      "country": "GB",
+      "years": [
+        2013,
+        2016
+      ],
+      "title": "Ellie Butler · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2016/jun/21/ben-butler-found-guilty-of-murdering-six-year-old-daughter-ellie"
       ]
     },
     {
@@ -7861,6 +7903,20 @@
       ]
     },
     {
+      "id": "gb-holly-newton-2023",
+      "place": "gb-holly-newton-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Holly Newton · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2024/11/R-v-Macphail-sentencing-remarks_.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-holly-wells-jessica-chapman-2002",
       "place": "gb-holly-wells-jessica-chapman-2002-city",
       "country": "GB",
@@ -7951,6 +8007,20 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk/2008/aug/01/jilldando.ukcrime1"
+      ]
+    },
+    {
+      "id": "gb-jimmy-mizen-2008",
+      "place": "gb-jimmy-mizen-2008-city",
+      "country": "GB",
+      "years": [
+        2008,
+        2009
+      ],
+      "title": "Jimmy Mizen · zabójstwo",
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/rapper-recalled-to-prison-after-boasting-about-schoolboy-murder-loses-bid-for-release-but-move-to-open-jail-approved-13491115"
       ]
     },
     {
