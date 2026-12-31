@@ -1,1 +1,741 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Emmer Green, Reading (orientacyjnie)",
+        "en": "Emmer Green, Reading (approximate)"
+      },
+      "center": [
+        51.49,
+        -0.97
+      ]
+    },
+    "case": {
+      "id": "gb-olly-stephens-2021",
+      "place": "gb-olly-stephens-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Olly Stephens · zabójstwo",
+          "summary": "W styczniu 2021 r. 13-letni Olly został zwabiony do parku w Emmer Green. Dwóch chłopców skazano za jego zabójstwo."
+        },
+        "en": {
+          "title": "Olly Stephens · murder",
+          "summary": "In January 2021, 13-year-old Olly was lured to a park in Emmer Green. Two boys were convicted of his murder."
+        },
+        "de": {
+          "title": "Olly Stephens · Mord",
+          "summary": "Im Januar 2021 wurde der 13-jährige Olly in einen Park in Emmer Green gelockt. Zwei Jungen wurden wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Olly Stephens · asesinato",
+          "summary": "En enero de 2021, Olly, de 13 años, fue atraído con engaños a un parque de Emmer Green. Dos chicos fueron condenados por su asesinato."
+        },
+        "it": {
+          "title": "Olly Stephens · omicidio",
+          "summary": "Nel gennaio 2021 Olly, 13 anni, fu attirato con un inganno in un parco di Emmer Green. Due ragazzi furono condannati per il suo omicidio."
+        },
+        "ja": {
+          "title": "Olly Stephens · 殺人事件",
+          "summary": "2021年1月、13歳のオリーはエマー・グリーンの公園に誘い出された。少年2人が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Olly Stephens · убийство",
+          "summary": "В январе 2021 года 13-летнего Олли заманили в парк в Эммер-Грин. Двоих подростков осудили за его убийство."
+        },
+        "uk": {
+          "title": "Olly Stephens · вбивство",
+          "summary": "У січні 2021 року 13-річного Оллі заманили до парку в Еммер-Грін. Двох підлітків засудили за його вбивство."
+        }
+      },
+      "source": [
+        "Thames Valley Police",
+        "https://www.thamesvalley.police.uk/news/thames-valley/news/2021/july/26-07-2021/tribute-to-olly-stephens--reading/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Thames Valley Police",
+        "url": "https://www.thamesvalley.police.uk/news/thames-valley/news/2021/july/26-07-2021/tribute-to-olly-stephens--reading/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/meridian/2022-01-03/teen-stabbing-victim-remembered-on-first-anniversary-of-his-death"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Liverpool (orientacyjnie)",
+        "en": "Liverpool (approximate)"
+      },
+      "center": [
+        53.41,
+        -2.98
+      ]
+    },
+    "case": {
+      "id": "gb-ava-white-2021",
+      "place": "gb-ava-white-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Ava White · zabójstwo",
+          "summary": "W Liverpoolu po sporze o nagranie 12-letnia Ava zginęła od ciosu nożem. W 2022 r. nastolatka skazano za jej zabójstwo."
+        },
+        "en": {
+          "title": "Ava White · murder",
+          "summary": "Ava, 12, was fatally stabbed in Liverpool after a dispute over a video. A teenager was convicted of her murder in 2022."
+        },
+        "de": {
+          "title": "Ava White · Mord",
+          "summary": "Die zwölfjährige Ava wurde in Liverpool nach einem Streit um ein Video erstochen. 2022 wurde ein Jugendlicher wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Ava White · asesinato",
+          "summary": "Ava, de 12 años, murió apuñalada en Liverpool tras una discusión por un vídeo. En 2022 un adolescente fue condenado por su asesinato."
+        },
+        "it": {
+          "title": "Ava White · omicidio",
+          "summary": "Ava, 12 anni, fu accoltellata a morte a Liverpool dopo una lite per un video. Nel 2022 un adolescente fu condannato per il suo omicidio."
+        },
+        "ja": {
+          "title": "Ava White · 殺人事件",
+          "summary": "リバプールで動画を巡る口論の後、12歳のエイバが刺殺された。2022年に少年が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Ava White · убийство",
+          "summary": "В Ливерпуле после спора из-за видео 12-летнюю Аву смертельно ранили ножом. В 2022 году подростка осудили за её убийство."
+        },
+        "uk": {
+          "title": "Ava White · вбивство",
+          "summary": "У Ліверпулі після суперечки через відео 12-річну Аву смертельно поранили ножем. У 2022 році підлітка засудили за її вбивство."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/teenager-who-murdered-12-year-old-ava-white-named-for-first-time-13386042"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/teenager-who-murdered-12-year-old-ava-white-named-for-first-time-13386042"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/granada/2022-07-11/teenager-jailed-for-murder-of-stabbed-schoolgirl-ava-white"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Wolverhampton (orientacyjnie)",
+        "en": "Wolverhampton (approximate)"
+      },
+      "center": [
+        52.58,
+        -2.13
+      ]
+    },
+    "case": {
+      "id": "gb-shawn-seesahai-2023",
+      "place": "gb-shawn-seesahai-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Shawn Seesahai · zabójstwo",
+          "summary": "W 2023 r. Shawn zginął w parku w Wolverhampton po ataku maczetą. Rok później za zabójstwo skazano dwóch trzynastolatków."
+        },
+        "en": {
+          "title": "Shawn Seesahai · murder",
+          "summary": "Shawn was killed with a machete in a Wolverhampton park in 2023. Two 13-year-olds were sentenced for murder the following year."
+        },
+        "de": {
+          "title": "Shawn Seesahai · Mord",
+          "summary": "Shawn wurde 2023 in einem Park in Wolverhampton mit einer Machete getötet. Im Folgejahr wurden zwei 13-Jährige wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Shawn Seesahai · asesinato",
+          "summary": "En 2023 Shawn murió en un ataque con machete en un parque de Wolverhampton. Al año siguiente dos chicos de 13 años fueron condenados por asesinato."
+        },
+        "it": {
+          "title": "Shawn Seesahai · omicidio",
+          "summary": "Nel 2023 Shawn fu ucciso con un machete in un parco di Wolverhampton. L’anno dopo due tredicenni furono condannati per omicidio."
+        },
+        "ja": {
+          "title": "Shawn Seesahai · 殺人事件",
+          "summary": "2023年、ウルヴァーハンプトンの公園でショーンがマチェーテで殺害された。翌年、13歳の少年2人が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Shawn Seesahai · убийство",
+          "summary": "В 2023 году в парке Вулверхэмптона Шона убили мачете. Год спустя за убийство осудили двух 13-летних подростков."
+        },
+        "uk": {
+          "title": "Shawn Seesahai · вбивство",
+          "summary": "У 2023 році в парку Вулвергемптона Шона вбили мачете. Наступного року за вбивство засудили двох 13-річних підлітків."
+        }
+      },
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/index.php/cy/node/25046"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/index.php/cy/node/25046"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2024/09/R-v-BGI-CMB-Sentencing-remarks-24.09.27.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Lanesfield, Wolverhampton (orientacyjnie)",
+        "en": "Lanesfield, Wolverhampton (approximate)"
+      },
+      "center": [
+        52.56,
+        -2.11
+      ]
+    },
+    "case": {
+      "id": "gb-ronan-kanda-2022",
+      "place": "gb-ronan-kanda-2022-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2022,
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Ronan Kanda · zabójstwo",
+          "summary": "W Lanesfield napastnicy pomylili 16-letniego Ronana z inną osobą i zaatakowali go nożem. W 2023 r. obu skazano za zabójstwo."
+        },
+        "en": {
+          "title": "Ronan Kanda · murder",
+          "summary": "In Lanesfield two attackers mistook Ronan, 16, for someone else and stabbed him. Both were convicted of murder in 2023."
+        },
+        "de": {
+          "title": "Ronan Kanda · Mord",
+          "summary": "In Lanesfield verwechselten zwei Angreifer den 16-jährigen Ronan mit jemand anderem und erstachen ihn. Beide wurden 2023 wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Ronan Kanda · asesinato",
+          "summary": "En Lanesfield dos atacantes confundieron a Ronan, de 16 años, con otra persona y lo apuñalaron. Ambos fueron condenados por asesinato en 2023."
+        },
+        "it": {
+          "title": "Ronan Kanda · omicidio",
+          "summary": "A Lanesfield due aggressori scambiarono Ronan, 16 anni, per un’altra persona e lo accoltellarono. Entrambi furono condannati per omicidio nel 2023."
+        },
+        "ja": {
+          "title": "Ronan Kanda · 殺人事件",
+          "summary": "レーンズフィールドで16歳のローナンは別人と間違われ、刺殺された。2023年に襲撃した2人が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Ronan Kanda · убийство",
+          "summary": "В Лейнсфилде двое нападавших приняли 16-летнего Ронана за другого и ударили его ножом. В 2023 году обоих осудили за убийство."
+        },
+        "uk": {
+          "title": "Ronan Kanda · вбивство",
+          "summary": "У Лейнсфілді двоє нападників сплутали 16-річного Ронана з іншою людиною й ударили його ножем. У 2023 році обох засудили за вбивство."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Veadhesa-and-Shergill-sentencing-.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2023/07/R-v-Veadhesa-and-Shergill-sentencing-.pdf#page=1"
+      },
+      {
+        "label": "West Midlands Police",
+        "url": "https://www.westmidlands.police.uk/news/west-midlands/news/news/2026/may/sceptre-acc-joins-school-assemble-focussing-on-knife-crime/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Primrose Hill, London (orientacyjnie)",
+        "en": "Primrose Hill, London (approximate)"
+      },
+      "center": [
+        51.54,
+        -0.16
+      ]
+    },
+    "case": {
+      "id": "gb-harry-pitman-2023",
+      "place": "gb-harry-pitman-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Harry Pitman · zabójstwo",
+          "summary": "31 grudnia 2023 r. na Primrose Hill ludzie czekali na fajerwerki, gdy zginął tam 16-letni Harry. W 2025 r. po ponownym procesie zapadł wyrok skazujący za zabójstwo."
+        },
+        "en": {
+          "title": "Harry Pitman · murder",
+          "summary": "Harry, 16, was fatally stabbed on Primrose Hill as crowds awaited fireworks on 31 December 2023. A retrial ended in a murder conviction in 2025."
+        },
+        "de": {
+          "title": "Harry Pitman · Mord",
+          "summary": "Am 31. Dezember 2023 wurde der 16-jährige Harry auf dem Primrose Hill erstochen, während die Menge aufs Feuerwerk wartete. 2025 endete der zweite Prozess mit einem Schuldspruch wegen Mordes."
+        },
+        "es": {
+          "title": "Harry Pitman · asesinato",
+          "summary": "El 31 de diciembre de 2023 Harry, de 16 años, murió apuñalado en Primrose Hill mientras la multitud esperaba los fuegos artificiales. El segundo juicio terminó en 2025 con una condena por asesinato."
+        },
+        "it": {
+          "title": "Harry Pitman · omicidio",
+          "summary": "Il 31 dicembre 2023 Harry, 16 anni, fu accoltellato a morte a Primrose Hill mentre la folla aspettava i fuochi d’artificio. Il secondo processo si concluse nel 2025 con una condanna per omicidio."
+        },
+        "ja": {
+          "title": "Harry Pitman · 殺人事件",
+          "summary": "2023年12月31日、花火を待つ人々が集まるプリムローズ・ヒルで16歳のハリーが刺殺された。2025年、二度目の裁判で殺人罪の有罪評決が出た。"
+        },
+        "ru": {
+          "title": "Harry Pitman · убийство",
+          "summary": "31 декабря 2023 года на Примроуз-Хилл, где люди ждали фейерверка, смертельно ранили ножом 16-летнего Гарри. В 2025 году повторный процесс завершился обвинительным вердиктом по делу об убийстве."
+        },
+        "uk": {
+          "title": "Harry Pitman · вбивство",
+          "summary": "31 грудня 2023 року на Примроуз-Гілл, де люди чекали на феєрверк, смертельно поранили ножем 16-річного Гаррі. У 2025 році повторний суд завершився обвинувальним вердиктом у справі про вбивство."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2025/11/The-King-v-Areece-Lloyd-Hall.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2025/11/The-King-v-Areece-Lloyd-Hall.pdf#page=1"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/2025-11-10/teenager-jailed-for-murder-of-16-year-old-harry-pitman-on-new-years-eve"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Sutton, London (orientacyjnie)",
+        "en": "Sutton, London (approximate)"
+      },
+      "center": [
+        51.36,
+        -0.19
+      ]
+    },
+    "case": {
+      "id": "gb-ellie-butler-2013",
+      "place": "gb-ellie-butler-2013-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2013,
+        2016
+      ],
+      "text": {
+        "pl": {
+          "title": "Ellie Butler · zabójstwo",
+          "summary": "W 2013 r. sześcioletnia Ellie zginęła w domu w Sutton. W 2016 r. sąd skazał jej ojca za zabójstwo na dożywocie."
+        },
+        "en": {
+          "title": "Ellie Butler · murder",
+          "summary": "Six-year-old Ellie died at home in Sutton in 2013. Her father was sentenced to life for her murder in 2016."
+        },
+        "de": {
+          "title": "Ellie Butler · Mord",
+          "summary": "Die sechsjährige Ellie starb 2013 zu Hause in Sutton. Ihr Vater wurde 2016 wegen Mordes zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Ellie Butler · asesinato",
+          "summary": "Ellie, de seis años, murió en su casa de Sutton en 2013. En 2016 su padre fue condenado a cadena perpetua por su asesinato."
+        },
+        "it": {
+          "title": "Ellie Butler · omicidio",
+          "summary": "Nel 2013 Ellie, sei anni, morì in casa a Sutton. Nel 2016 il padre fu condannato all’ergastolo per il suo omicidio."
+        },
+        "ja": {
+          "title": "Ellie Butler · 殺人事件",
+          "summary": "2013年、6歳のエリーがサットンの自宅で死亡した。2016年に父親が殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Ellie Butler · убийство",
+          "summary": "В 2013 году шестилетняя Элли погибла дома в Саттоне. В 2016 году её отца приговорили к пожизненному заключению за убийство дочери."
+        },
+        "uk": {
+          "title": "Ellie Butler · вбивство",
+          "summary": "У 2013 році шестирічна Еллі загинула вдома в Саттоні. У 2016 році її батька засудили до довічного ув’язнення за вбивство доньки."
+        }
+      },
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2016/jun/21/ben-butler-found-guilty-of-murdering-six-year-old-daughter-ellie"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2016/jun/21/ben-butler-found-guilty-of-murdering-six-year-old-daughter-ellie"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/london/2018-02-23/mother-of-murdered-ellie-butler-loses-bid-to-overturn-convictions"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Lee, London (orientacyjnie)",
+        "en": "Lee, London (approximate)"
+      },
+      "center": [
+        51.46,
+        0.01
+      ]
+    },
+    "case": {
+      "id": "gb-jimmy-mizen-2008",
+      "place": "gb-jimmy-mizen-2008-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2008,
+        2009
+      ],
+      "text": {
+        "pl": {
+          "title": "Jimmy Mizen · zabójstwo",
+          "summary": "W maju 2008 r. w londyńskiej piekarni 16-letniego Jimmy’ego śmiertelnie zraniło rzucone naczynie. Rok później sprawcę skazano za zabójstwo na dożywocie."
+        },
+        "en": {
+          "title": "Jimmy Mizen · murder",
+          "summary": "In May 2008 a dish thrown in a London bakery fatally injured Jimmy, 16. The attacker received a life sentence for murder in 2009."
+        },
+        "de": {
+          "title": "Jimmy Mizen · Mord",
+          "summary": "Im Mai 2008 wurde der 16-jährige Jimmy in einer Londoner Bäckerei durch eine geworfene Schale tödlich verletzt. 2009 erhielt der Täter wegen Mordes lebenslange Haft."
+        },
+        "es": {
+          "title": "Jimmy Mizen · asesinato",
+          "summary": "En mayo de 2008 una fuente arrojada en una panadería de Londres hirió de muerte a Jimmy, de 16 años. En 2009 el agresor fue condenado a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Jimmy Mizen · omicidio",
+          "summary": "Nel maggio 2008 una pirofila lanciata in una panetteria londinese ferì a morte Jimmy, 16 anni. Nel 2009 l’aggressore fu condannato all’ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "Jimmy Mizen · 殺人事件",
+          "summary": "2008年5月、ロンドンのパン店で投げつけられた耐熱皿で16歳のジミーが致命傷を負った。翌年、加害者は殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Jimmy Mizen · убийство",
+          "summary": "В мае 2008 года в лондонской пекарне брошенная форма для запекания смертельно ранила 16-летнего Джимми. В 2009 году нападавшего осудили за убийство на пожизненный срок."
+        },
+        "uk": {
+          "title": "Jimmy Mizen · вбивство",
+          "summary": "У травні 2008 року в лондонській пекарні кинута форма для випікання смертельно поранила 16-річного Джиммі. У 2009 році нападника засудили за вбивство до довічного ув’язнення."
+        }
+      },
+      "source": [
+        "Sky News",
+        "https://news.sky.com/story/rapper-recalled-to-prison-after-boasting-about-schoolboy-murder-loses-bid-for-release-but-move-to-open-jail-approved-13491115"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/rapper-recalled-to-prison-after-boasting-about-schoolboy-murder-loses-bid-for-release-but-move-to-open-jail-approved-13491115"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/2025-01-17/killer-of-schoolboy-jimmy-mizen-recalled-to-prison-after-boasting"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Horsforth, Leeds (orientacyjnie)",
+        "en": "Horsforth, Leeds (approximate)"
+      },
+      "center": [
+        53.84,
+        -1.64
+      ]
+    },
+    "case": {
+      "id": "gb-alfie-lewis-2023",
+      "place": "gb-alfie-lewis-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Alfie Lewis · zabójstwo",
+          "summary": "7 listopada 2023 r. 15-letni Alfie został śmiertelnie raniony nożem przy szkole w Horsforth. W 2024 r. ława przysięgłych uznała nastolatka za winnego zabójstwa."
+        },
+        "en": {
+          "title": "Alfie Lewis · murder",
+          "summary": "Alfie, 15, was fatally stabbed near a school in Horsforth on 7 November 2023. A jury convicted a teenager of his murder in 2024."
+        },
+        "de": {
+          "title": "Alfie Lewis · Mord",
+          "summary": "Am 7. November 2023 wurde der 15-jährige Alfie bei einer Schule in Horsforth erstochen. 2024 sprachen Geschworene einen Jugendlichen des Mordes schuldig."
+        },
+        "es": {
+          "title": "Alfie Lewis · asesinato",
+          "summary": "El 7 de noviembre de 2023 Alfie, de 15 años, murió apuñalado cerca de una escuela en Horsforth. En 2024 un jurado declaró culpable de asesinato a un adolescente."
+        },
+        "it": {
+          "title": "Alfie Lewis · omicidio",
+          "summary": "Il 7 novembre 2023 Alfie, 15 anni, fu accoltellato a morte vicino a una scuola di Horsforth. Nel 2024 una giuria riconobbe un adolescente colpevole di omicidio."
+        },
+        "ja": {
+          "title": "Alfie Lewis · 殺人事件",
+          "summary": "2023年11月7日、ホースフォースの学校近くで15歳のアルフィーが刺殺された。2024年に陪審は少年に殺人罪で有罪評決を下した。"
+        },
+        "ru": {
+          "title": "Alfie Lewis · убийство",
+          "summary": "7 ноября 2023 года у школы в Хорсфорте смертельно ранили ножом 15-летнего Алфи. В 2024 году присяжные признали подростка виновным в убийстве."
+        },
+        "uk": {
+          "title": "Alfie Lewis · вбивство",
+          "summary": "7 листопада 2023 року біля школи в Горсфорті смертельно поранили ножем 15-річного Алфі. У 2024 році присяжні визнали підлітка винним у вбивстві."
+        }
+      },
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/calendar/2024-06-21/boy-15-detained-for-life-for-murder-of-alfie-lewis-outside-school"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/calendar/2024-06-21/boy-15-detained-for-life-for-murder-of-alfie-lewis-outside-school"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/article/2024/may/03/teenage-boy-found-guilty-of-leeds-of-alfie-lewis-15-outside-school"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Warnham (orientacyjnie)",
+        "en": "Warnham (approximate)"
+      },
+      "center": [
+        51.09,
+        -0.35
+      ]
+    },
+    "case": {
+      "id": "gb-charlie-cosser-2023",
+      "place": "gb-charlie-cosser-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Charlie Cosser · zabójstwo",
+          "summary": "W lipcu 2023 r. podczas przyjęcia w Warnham 17-letni Charlie został trzykrotnie ugodzony nożem. W 2024 r. sąd skazał napastnika za zabójstwo."
+        },
+        "en": {
+          "title": "Charlie Cosser · murder",
+          "summary": "Charlie, 17, was stabbed three times at a party in Warnham in July 2023. His attacker was convicted of murder in 2024."
+        },
+        "de": {
+          "title": "Charlie Cosser · Mord",
+          "summary": "Im Juli 2023 wurde der 17-jährige Charlie auf einer Feier in Warnham mit drei Messerstichen verletzt. 2024 wurde der Angreifer wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Charlie Cosser · asesinato",
+          "summary": "En julio de 2023 Charlie, de 17 años, recibió tres puñaladas en una fiesta en Warnham. En 2024 el agresor fue condenado por asesinato."
+        },
+        "it": {
+          "title": "Charlie Cosser · omicidio",
+          "summary": "Nel luglio 2023 Charlie, 17 anni, ricevette tre coltellate a una festa a Warnham. Nel 2024 l’aggressore fu condannato per omicidio."
+        },
+        "ja": {
+          "title": "Charlie Cosser · 殺人事件",
+          "summary": "2023年7月、ウォーナムのパーティーで17歳のチャーリーが刃物で3回刺された。2024年に加害者が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Charlie Cosser · убийство",
+          "summary": "В июле 2023 года на вечеринке в Уорнеме 17-летнему Чарли нанесли три ножевых ранения. В 2024 году нападавшего осудили за убийство."
+        },
+        "uk": {
+          "title": "Charlie Cosser · вбивство",
+          "summary": "У липні 2023 року на вечірці у Ворнемі 17-річному Чарлі завдали трьох ножових поранень. У 2024 році нападника засудили за вбивство."
+        }
+      },
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/meridian/2024-06-19/teenage-murderer-of-17-year-old-stabbed-at-party-named-for-first-time"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/meridian/2024-06-19/teenage-murderer-of-17-year-old-stabbed-at-party-named-for-first-time"
+      },
+      {
+        "label": "Sussex News",
+        "url": "https://sussexonlinenews.co.uk/2024/06/04/teenage-boy-found-guilty-of-knife-murder-at-party/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2026-12-31",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Hexham (orientacyjnie)",
+        "en": "Hexham (approximate)"
+      },
+      "center": [
+        54.97,
+        -2.1
+      ]
+    },
+    "case": {
+      "id": "gb-holly-newton-2023",
+      "place": "gb-holly-newton-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Holly Newton · zabójstwo",
+          "summary": "W styczniu 2023 r. były chłopak śledził 15-letnią Holly w Hexham, a potem zaatakował ją nożem. W 2024 r. został skazany za jej zabójstwo."
+        },
+        "en": {
+          "title": "Holly Newton · murder",
+          "summary": "In January 2023 Holly’s former boyfriend followed the 15-year-old through Hexham before stabbing her. He was convicted of murder in 2024."
+        },
+        "de": {
+          "title": "Holly Newton · Mord",
+          "summary": "Im Januar 2023 folgte Hollys Exfreund der 15-Jährigen durch Hexham und erstach sie. 2024 wurde er wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Holly Newton · asesinato",
+          "summary": "En enero de 2023 el exnovio de Holly, de 15 años, la siguió por Hexham y la apuñaló. En 2024 fue condenado por su asesinato."
+        },
+        "it": {
+          "title": "Holly Newton · omicidio",
+          "summary": "Nel gennaio 2023 l’ex fidanzato di Holly seguì la quindicenne per le strade di Hexham e la accoltellò. Nel 2024 fu condannato per il suo omicidio."
+        },
+        "ja": {
+          "title": "Holly Newton · 殺人事件",
+          "summary": "2023年1月、15歳のホリーはヘクサムで元交際相手につけられ、刺殺された。元交際相手は2024年に殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Holly Newton · убийство",
+          "summary": "В январе 2023 года бывший парень 15-летней Холли шёл за ней по Хексему, а затем напал с ножом. В 2024 году его осудили за её убийство."
+        },
+        "uk": {
+          "title": "Holly Newton · вбивство",
+          "summary": "У січні 2023 року колишній хлопець 15-річної Голлі йшов за нею вулицями Гексема, а потім напав із ножем. У 2024 році його засудили за її вбивство."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2024/11/R-v-Macphail-sentencing-remarks_.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2024/11/R-v-Macphail-sentencing-remarks_.pdf#page=1"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/tyne-tees/2024-11-01/holly-newtons-killer-detained-for-life-with-a-minimum-term-of-17-years"
+      }
+    ]
+  }
+]
