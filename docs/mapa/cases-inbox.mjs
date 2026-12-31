@@ -32488,3 +32488,323 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "pk-salman-taseer-2011-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Islamabad (orientacyjnie)",
+      "en": "Islamabad (approximate)"
+    },
+    "center": [
+      33.71,
+      73.06
+    ]
+  },
+  "pk-malala-yousafzai-2012-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Mingora (orientacyjnie)",
+      "en": "Mingora (approximate)"
+    },
+    "center": [
+      34.77,
+      72.36
+    ]
+  },
+  "pk-peshawar-school-2014-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Peszawar (orientacyjnie)",
+      "en": "Peshawar (approximate)"
+    },
+    "center": [
+      34.01,
+      71.54
+    ]
+  },
+  "pk-qandeel-baloch-2016-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Multan (orientacyjnie)",
+      "en": "Multan (approximate)"
+    },
+    "center": [
+      30.16,
+      71.52
+    ]
+  },
+  "pk-mashal-khan-2017-city": {
+    "country": "PK",
+    "name": {
+      "pl": "Mardan (orientacyjnie)",
+      "en": "Mardan (approximate)"
+    },
+    "center": [
+      34.2,
+      72.05
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "pk-salman-taseer-2011",
+    "place": "pk-salman-taseer-2011-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2011
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Salmana Taseera",
+        "summary": "4 stycznia 2011 r. gubernator Pendżabu Salman Taseer został zastrzelony na targu Kohsar w Islamabadzie przez własnego ochroniarza Mumtaza Qadriego. Qadri przyznał, że zabił go za krytykę pakistańskiego prawa o bluźnierstwie i obronę Asii Bibi. Sąd antyterrorystyczny skazał Qadriego na śmierć, Sąd Najwyższy odrzucił odwołanie, a egzekucję wykonano w więzieniu Adiala 29 lutego 2016 r."
+      },
+      "en": {
+        "title": "Assassination of Salman Taseer",
+        "summary": "On 4 January 2011 Punjab governor Salman Taseer was shot dead at Kohsar Market in Islamabad by his own bodyguard, Mumtaz Qadri. Qadri admitted killing him over his criticism of Pakistan's blasphemy law and defence of Asia Bibi. An anti-terrorism court sentenced Qadri to death, the Supreme Court rejected his appeal, and he was hanged at Adiala Jail on 29 February 2016."
+      },
+      "de": {
+        "title": "Ermordung Salman Taseers",
+        "summary": "Am 4. Januar 2011 wurde der Gouverneur des Punjab, Salman Taseer, auf dem Kohsar-Markt in Islamabad von seinem eigenen Leibwächter Mumtaz Qadri erschossen. Qadri gestand, ihn wegen seiner Kritik am pakistanischen Blasphemiegesetz und seiner Verteidigung von Asia Bibi getötet zu haben. Ein Anti-Terror-Gericht verurteilte Qadri zum Tode, der Oberste Gerichtshof wies seine Berufung zurück, und er wurde am 29. Februar 2016 im Adiala-Gefängnis gehängt."
+      },
+      "es": {
+        "title": "Asesinato de Salman Taseer",
+        "summary": "El 4 de enero de 2011 el gobernador del Punyab, Salman Taseer, fue tiroteado en el mercado Kohsar de Islamabad por su propio guardaespaldas, Mumtaz Qadri. Qadri admitió haberlo matado por criticar la ley de blasfemia de Pakistán y defender a Asia Bibi. Un tribunal antiterrorista lo condenó a muerte, el Tribunal Supremo rechazó su apelación y fue ahorcado en la cárcel de Adiala el 29 de febrero de 2016."
+      },
+      "it": {
+        "title": "Assassinio di Salman Taseer",
+        "summary": "Il 4 gennaio 2011 il governatore del Punjab Salman Taseer fu ucciso a colpi di arma da fuoco al mercato Kohsar di Islamabad dalla sua guardia del corpo, Mumtaz Qadri. Qadri ammise di averlo ucciso per le critiche alla legge pakistana sulla blasfemia e la difesa di Asia Bibi. Un tribunale antiterrorismo lo condannò a morte, la Corte Suprema respinse l'appello e fu impiccato nel carcere di Adiala il 29 febbraio 2016."
+      },
+      "ja": {
+        "title": "サルマン・タスィール暗殺",
+        "summary": "2011年1月4日、パンジャーブ州知事サルマン・タスィールはイスラマバードのコーサル市場で護衛のムムターズ・カドリーに射殺された。カドリーは、パキスタンの冒涜法への批判とアーシア・ビービー擁護が理由だと認めた。反テロ裁判所は死刑判決を下し、最高裁は上訴を退け、カドリーは2016年2月29日にアディヤラ刑務所で絞首刑に処された。"
+      },
+      "ru": {
+        "title": "Убийство Салмана Тасира",
+        "summary": "4 января 2011 года губернатор Пенджаба Салман Тасир был застрелен на рынке Кохсар в Исламабаде собственным телохранителем Мумтазом Кадри. Кадри признал, что убил его за критику пакистанского закона о богохульстве и защиту Асии Биби. Антитеррористический суд приговорил Кадри к смерти, Верховный суд отклонил апелляцию, и его повесили в тюрьме Адиала 29 февраля 2016 года."
+      },
+      "uk": {
+        "title": "Вбивство Салмана Тасіра",
+        "summary": "4 січня 2011 року губернатора Пенджабу Салмана Тасіра застрелив на ринку Кохсар в Ісламабаді його власний охоронець Мумтаз Кадрі. Кадрі визнав, що вбив його за критику пакистанського закону про богохульство й захист Асії Бібі. Антитерористичний суд засудив Кадрі до смерті, Верховний суд відхилив апеляцію, і його повісили у в'язниці Адіала 29 лютого 2016 року."
+      }
+    },
+    "source": [
+      "amnesty.org",
+      "https://www.amnesty.org/en/latest/press-release/2016/02/pakistan-execution-no-way-to-deliver-justice-for-salman-taseer-murder/"
+    ],
+    "keywords": [
+      "Salman Taseer",
+      "Mumtaz Qadri",
+      "Asia Bibi"
+    ]
+  },
+  {
+    "id": "pk-malala-yousafzai-2012",
+    "place": "pk-malala-yousafzai-2012-city",
+    "category": "terrorism",
+    "status": "ongoing",
+    "years": [
+      2012
+    ],
+    "text": {
+      "pl": {
+        "title": "Zamach na Malalę Yousafzai",
+        "summary": "9 października 2012 r. 15-letnia Malala Yousafzai, działaczka na rzecz edukacji dziewcząt, została postrzelona w głowę w autobusie szkolnym w Mingorze w dolinie Swat przez napastnika pakistańskich talibów. Przeżyła po leczeniu w Pakistanie i Wielkiej Brytanii, a w 2014 r. otrzymała Pokojową Nagrodę Nobla. Sąd antyterrorystyczny skazał dwóch mężczyzn na dożywocie; domniemany strzelec Ataullah Khan uciekł do Afganistanu."
+      },
+      "en": {
+        "title": "Attack on Malala Yousafzai",
+        "summary": "On 9 October 2012, 15-year-old Malala Yousafzai, a campaigner for girls' education, was shot in the head on a school bus in Mingora in the Swat Valley by a Pakistani Taliban gunman. She survived after treatment in Pakistan and Britain and received the Nobel Peace Prize in 2014. An anti-terrorism court sentenced two men to life imprisonment; the alleged gunman, Ataullah Khan, fled to Afghanistan."
+      },
+      "de": {
+        "title": "Anschlag auf Malala Yousafzai",
+        "summary": "Am 9. Oktober 2012 wurde die 15-jährige Malala Yousafzai, Aktivistin für Mädchenbildung, in einem Schulbus in Mingora im Swat-Tal von einem Schützen der pakistanischen Taliban in den Kopf geschossen. Sie überlebte nach Behandlung in Pakistan und Großbritannien und erhielt 2014 den Friedensnobelpreis. Ein Anti-Terror-Gericht verurteilte zwei Männer zu lebenslanger Haft; der mutmaßliche Schütze Ataullah Khan floh nach Afghanistan."
+      },
+      "es": {
+        "title": "Atentado contra Malala Yousafzai",
+        "summary": "El 9 de octubre de 2012 Malala Yousafzai, activista de 15 años por la educación de las niñas, recibió un disparo en la cabeza en un autobús escolar en Mingora, en el valle de Swat, por un pistolero de los talibanes pakistaníes. Sobrevivió tras tratarse en Pakistán y Reino Unido y recibió el Nobel de la Paz en 2014. Un tribunal antiterrorista condenó a dos hombres a cadena perpetua; el presunto tirador, Ataullah Khan, huyó a Afganistán."
+      },
+      "it": {
+        "title": "Attentato a Malala Yousafzai",
+        "summary": "Il 9 ottobre 2012 Malala Yousafzai, attivista quindicenne per l'istruzione delle ragazze, fu colpita alla testa su uno scuolabus a Mingora, nella valle di Swat, da un uomo armato dei talebani pakistani. Sopravvisse dopo cure in Pakistan e Gran Bretagna e nel 2014 ricevette il Nobel per la pace. Un tribunale antiterrorismo condannò due uomini all'ergastolo; il presunto sparatore, Ataullah Khan, fuggì in Afghanistan."
+      },
+      "ja": {
+        "title": "マララ・ユスフザイ襲撃事件",
+        "summary": "2012年10月9日、女子教育活動家の15歳マララ・ユスフザイはスワート渓谷ミンゴラのスクールバスでパキスタンのタリバンの銃撃犯に頭部を撃たれた。パキスタンと英国での治療を経て一命を取り留め、2014年にノーベル平和賞を受けた。反テロ裁判所は2人に終身刑を言い渡し、実行犯とされるアタウッラー・ハーンはアフガニスタンへ逃亡した。"
+      },
+      "ru": {
+        "title": "Покушение на Малалу Юсуфзай",
+        "summary": "9 октября 2012 года 15-летняя Малала Юсуфзай, активистка за образование девочек, получила пулевое ранение в голову в школьном автобусе в Мингоре в долине Сват от стрелка пакистанских талибов. Она выжила после лечения в Пакистане и Великобритании и в 2014 году получила Нобелевскую премию мира. Антитеррористический суд приговорил двоих мужчин к пожизненному заключению; предполагаемый стрелок Атаулла Хан бежал в Афганистан."
+      },
+      "uk": {
+        "title": "Замах на Малалу Юсуфзай",
+        "summary": "9 жовтня 2012 року 15-річна Малала Юсуфзай, активістка за освіту дівчат, дістала поранення в голову в шкільному автобусі в Мінгорі в долині Сват від стрільця пакистанських талібів. Вона вижила після лікування в Пакистані та Великій Британії й у 2014 році отримала Нобелівську премію миру. Антитерористичний суд засудив двох чоловіків до довічного ув'язнення; імовірний стрілець Атаулла Хан утік до Афганістану."
+      }
+    },
+    "source": [
+      "ecoi.net",
+      "https://www.ecoi.net/en/document/1242512.html"
+    ],
+    "keywords": [
+      "Malala Yousafzai",
+      "Mingora",
+      "Swat"
+    ]
+  },
+  {
+    "id": "pk-peshawar-school-2014",
+    "place": "pk-peshawar-school-2014-city",
+    "category": "terrorism",
+    "status": "resolved",
+    "years": [
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Masakra w szkole w Peszawarze",
+        "summary": "16 grudnia 2014 r. bojownicy pakistańskich talibów zaatakowali Army Public School w Peszawarze, zabijając około 150 osób, w tym co najmniej 134 uczniów, i raniąc ponad sto osób. Wszyscy napastnicy zginęli podczas akcji ratunkowej. Atak, odwet za operację wojskową w Waziristanie Północnym, doprowadził do zniesienia moratorium na karę śmierci w sprawach terrorystycznych. Czterech wspólników powieszono w 2015 r."
+      },
+      "en": {
+        "title": "Peshawar school massacre",
+        "summary": "On 16 December 2014 Pakistani Taliban fighters attacked the Army Public School in Peshawar, killing about 150 people, including at least 134 students, and injuring more than a hundred. All the attackers died during the rescue operation. The attack, revenge for a military offensive in North Waziristan, led to the lifting of the death-penalty moratorium in terrorism cases. Four accomplices were hanged in 2015."
+      },
+      "de": {
+        "title": "Massaker an der Schule in Peschawar",
+        "summary": "Am 16. Dezember 2014 griffen Kämpfer der pakistanischen Taliban die Army Public School in Peschawar an und töteten etwa 150 Menschen, darunter mindestens 134 Schüler; über hundert wurden verletzt. Alle Angreifer starben bei der Rettungsaktion. Der Angriff als Rache für eine Militäroffensive in Nord-Waziristan führte zur Aufhebung des Hinrichtungsmoratoriums in Terrorfällen. Vier Komplizen wurden 2015 gehängt."
+      },
+      "es": {
+        "title": "Masacre en la escuela de Peshawar",
+        "summary": "El 16 de diciembre de 2014 combatientes de los talibanes pakistaníes atacaron la Army Public School de Peshawar, matando a unas 150 personas, entre ellas al menos 134 estudiantes, e hiriendo a más de cien. Todos los atacantes murieron durante el rescate. El ataque, venganza por una ofensiva militar en Waziristán del Norte, llevó a levantar la moratoria de la pena de muerte en casos de terrorismo. Cuatro cómplices fueron ahorcados en 2015."
+      },
+      "it": {
+        "title": "Massacro nella scuola di Peshawar",
+        "summary": "Il 16 dicembre 2014 combattenti dei talebani pakistani attaccarono la Army Public School di Peshawar, uccidendo circa 150 persone, tra cui almeno 134 studenti, e ferendone oltre cento. Tutti gli attentatori morirono durante l'operazione di soccorso. L'attacco, vendetta per un'offensiva militare nel Waziristan del Nord, portò alla revoca della moratoria sulla pena di morte nei casi di terrorismo. Quattro complici furono impiccati nel 2015."
+      },
+      "ja": {
+        "title": "ペシャーワル学校襲撃事件",
+        "summary": "2014年12月16日、パキスタンのタリバン戦闘員がペシャーワルのアーミー・パブリック・スクールを襲撃し、生徒少なくとも134人を含む約150人を殺害、100人以上を負傷させた。襲撃者は全員救出作戦で死亡した。北ワズィーリスターンでの軍事作戦への報復とされる攻撃を受け、テロ事件での死刑執行停止が解除された。共犯者4人は2015年に絞首刑に処された。"
+      },
+      "ru": {
+        "title": "Массовое убийство в школе в Пешаваре",
+        "summary": "16 декабря 2014 года боевики пакистанских талибов напали на Army Public School в Пешаваре, убив около 150 человек, включая не менее 134 учащихся, и ранив более ста. Все нападавшие погибли во время спасательной операции. Нападение, месть за военное наступление в Северном Вазиристане, привело к отмене моратория на смертную казнь по террористическим делам. Четверых сообщников повесили в 2015 году."
+      },
+      "uk": {
+        "title": "Масове вбивство в школі в Пешаварі",
+        "summary": "16 грудня 2014 року бойовики пакистанських талібів напали на Army Public School у Пешаварі, вбивши близько 150 людей, зокрема щонайменше 134 учнів, і поранивши понад сто. Усі нападники загинули під час рятувальної операції. Напад, помста за військовий наступ у Північному Вазіристані, призвів до скасування мораторію на смертну кару в терористичних справах. Чотирьох спільників повісили у 2015 році."
+      }
+    },
+    "source": [
+      "britannica.com",
+      "https://www.britannica.com/event/Peshawar-school-massacre"
+    ],
+    "keywords": [
+      "Peshawar",
+      "Army Public School",
+      "TTP"
+    ]
+  },
+  {
+    "id": "pk-qandeel-baloch-2016",
+    "place": "pk-qandeel-baloch-2016-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Qandeel Baloch",
+        "summary": "Qandeel Baloch, 26-letnia gwiazda mediów społecznościowych, została uduszona w domu rodziców w Multanie w lipcu 2016 r. Jej brat Muhammad Waseem przyznał się przed kamerami, że zabił ją z powodu jej aktywności w sieci, a w 2019 r. skazano go na dożywocie. 14 lutego 2022 r. Sąd Najwyższy w Lahaurze uniewinnił go po przebaczeniu rodziny i odrzuceniu przyznania się; państwo odwołało się do Sądu Najwyższego Pakistanu."
+      },
+      "en": {
+        "title": "Murder of Qandeel Baloch",
+        "summary": "Qandeel Baloch, a 26-year-old social media star, was strangled at her parents' home in Multan in July 2016. Her brother Muhammad Waseem admitted on camera that he had killed her over her online activity, and in 2019 he was sentenced to life imprisonment. On 14 February 2022 the Lahore High Court acquitted him after the family forgave him and his confession was set aside; the state appealed to Pakistan's Supreme Court."
+      },
+      "de": {
+        "title": "Mord an Qandeel Baloch",
+        "summary": "Qandeel Baloch, ein 26-jähriger Social-Media-Star, wurde im Juli 2016 im Haus ihrer Eltern in Multan erdrosselt. Ihr Bruder Muhammad Waseem gestand vor Kameras, sie wegen ihrer Online-Aktivitäten getötet zu haben, und wurde 2019 zu lebenslanger Haft verurteilt. Am 14. Februar 2022 sprach der Lahore High Court ihn frei, nachdem die Familie ihm vergeben und sein Geständnis verworfen worden war; der Staat legte Berufung beim Obersten Gerichtshof Pakistans ein."
+      },
+      "es": {
+        "title": "Asesinato de Qandeel Baloch",
+        "summary": "Qandeel Baloch, estrella de redes sociales de 26 años, fue estrangulada en casa de sus padres en Multán en julio de 2016. Su hermano Muhammad Waseem admitió ante las cámaras haberla matado por su actividad en línea y en 2019 fue condenado a cadena perpetua. El 14 de febrero de 2022 el Tribunal Superior de Lahore lo absolvió tras el perdón familiar y la anulación de su confesión; el estado apeló ante el Tribunal Supremo de Pakistán."
+      },
+      "it": {
+        "title": "Omicidio di Qandeel Baloch",
+        "summary": "Qandeel Baloch, star dei social media di 26 anni, fu strangolata a casa dei genitori a Multan nel luglio 2016. Il fratello Muhammad Waseem ammise davanti alle telecamere di averla uccisa per la sua attività online e nel 2019 fu condannato all'ergastolo. Il 14 febbraio 2022 l'Alta Corte di Lahore lo assolse dopo il perdono della famiglia e l'annullamento della confessione; lo stato ricorse alla Corte Suprema del Pakistan."
+      },
+      "ja": {
+        "title": "カンディール・バローチ殺害事件",
+        "summary": "26歳のSNSスター、カンディール・バローチは2016年7月にムルタンの実家で絞殺された。兄ムハンマド・ワスィームはカメラの前でオンライン活動を理由に殺したと認め、2019年に終身刑判決を受けた。2022年2月14日、ラホール高等裁判所は家族の赦しと自白の排除を受けて無罪とし、国はパキスタン最高裁に上訴した。"
+      },
+      "ru": {
+        "title": "Убийство Кандиль Балоч",
+        "summary": "Кандиль Балоч, 26-летняя звезда соцсетей, была задушена в доме родителей в Мултане в июле 2016 года. Её брат Мухаммад Васим признал перед камерами, что убил её из-за её активности в сети, и в 2019 году был приговорён к пожизненному заключению. 14 февраля 2022 года Высокий суд Лахора оправдал его после прощения семьи и признания его признания недопустимым; государство обжаловало решение в Верховном суде Пакистана."
+      },
+      "uk": {
+        "title": "Вбивство Кандиль Балоч",
+        "summary": "Кандиль Балоч, 26-річну зірку соцмереж, задушили в домі батьків у Мултані в липні 2016 року. Її брат Мухаммад Васім визнав перед камерами, що вбив її через активність у мережі, і у 2019 році його засудили до довічного ув'язнення. 14 лютого 2022 року Високий суд Лахора виправдав його після прощення родини й визнання зізнання недопустимим; держава оскаржила рішення у Верховному суді Пакистану."
+      }
+    },
+    "source": [
+      "tbsnews.net",
+      "https://www.tbsnews.net/world/south-asia/pakistan-appeals-court-frees-brother-convicted-honour-killing-social-media-star?amp"
+    ],
+    "keywords": [
+      "Qandeel Baloch",
+      "Muhammad Waseem",
+      "Multan"
+    ]
+  },
+  {
+    "id": "pk-mashal-khan-2017",
+    "place": "pk-mashal-khan-2017-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2017
+    ],
+    "text": {
+      "pl": {
+        "title": "Lincz Mashala Khana",
+        "summary": "13 kwietnia 2017 r. student dziennikarstwa Mashal Khan został pobity i zastrzelony przez tłum kolegów na Uniwersytecie Abdula Wali Khana w Mardanie po oskarżeniach o bluźnierstwo w sieci. Zespół śledczy ustalił, że zarzuty bluźnierstwa nie miały podstaw. W 2018 r. sąd antyterrorystyczny skazał 31 mężczyzn, w tym strzelca na śmierć; karę śmierci zamieniono w 2020 r. na dożywocie, a odwołania do Sądu Najwyższego pozostawały w toku."
+      },
+      "en": {
+        "title": "Lynching of Mashal Khan",
+        "summary": "On 13 April 2017 journalism student Mashal Khan was beaten and shot by a mob of fellow students at Abdul Wali Khan University in Mardan after allegations of blasphemy online. A joint investigation team found the blasphemy claims unfounded. In 2018 an anti-terrorism court convicted 31 men, the shooter receiving a death sentence; it was commuted to life imprisonment in 2020, with Supreme Court appeals still pending."
+      },
+      "de": {
+        "title": "Lynchmord an Mashal Khan",
+        "summary": "Am 13. April 2017 wurde der Journalistikstudent Mashal Khan an der Abdul-Wali-Khan-Universität in Mardan von einem Mob aus Kommilitonen nach Blasphemievorwürfen im Netz geschlagen und erschossen. Ein gemeinsames Ermittlungsteam befand die Vorwürfe für unbegründet. 2018 verurteilte ein Anti-Terror-Gericht 31 Männer, den Schützen zum Tode; die Strafe wurde 2020 in lebenslange Haft umgewandelt, Berufungen beim Obersten Gerichtshof blieben anhängig."
+      },
+      "es": {
+        "title": "Linchamiento de Mashal Khan",
+        "summary": "El 13 de abril de 2017 el estudiante de periodismo Mashal Khan fue golpeado y tiroteado por una turba de compañeros en la Universidad Abdul Wali Khan de Mardan tras acusaciones de blasfemia en línea. Un equipo conjunto de investigación consideró infundadas las acusaciones. En 2018 un tribunal antiterrorista condenó a 31 hombres, al tirador a muerte; la pena se conmutó por cadena perpetua en 2020 y las apelaciones ante el Tribunal Supremo seguían pendientes."
+      },
+      "it": {
+        "title": "Linciaggio di Mashal Khan",
+        "summary": "Il 13 aprile 2017 lo studente di giornalismo Mashal Khan fu picchiato e ucciso a colpi di arma da fuoco da una folla di compagni all'Università Abdul Wali Khan di Mardan dopo accuse di blasfemia online. Una squadra investigativa congiunta ritenne le accuse infondate. Nel 2018 un tribunale antiterrorismo condannò 31 uomini, lo sparatore a morte; la pena fu commutata in ergastolo nel 2020, con ricorsi alla Corte Suprema ancora pendenti."
+      },
+      "ja": {
+        "title": "マシャル・ハーン私刑事件",
+        "summary": "2017年4月13日、ジャーナリズム専攻の学生マシャル・ハーンは、オンラインでの冒涜疑惑の後、マルダーンのアブドゥル・ワリー・ハーン大学で同級生の群衆に殴打され射殺された。合同捜査チームは冒涜の主張に根拠がないと判断した。2018年、反テロ裁判所は31人に有罪判決を下し、銃撃犯は死刑となったが2020年に終身刑へ減刑され、最高裁への上訴が係属中だった。"
+      },
+      "ru": {
+        "title": "Линчевание Машала Хана",
+        "summary": "13 апреля 2017 года студент-журналист Машал Хан был избит и застрелен толпой сокурсников в Университете Абдула Вали Хана в Мардане после обвинений в богохульстве в сети. Совместная следственная группа признала обвинения необоснованными. В 2018 году антитеррористический суд осудил 31 мужчину, стрелка — к смерти; в 2020 году приговор заменили пожизненным заключением, апелляции в Верховном суде оставались на рассмотрении."
+      },
+      "uk": {
+        "title": "Лінчування Машала Хана",
+        "summary": "13 квітня 2017 року студента-журналіста Машала Хана побив і застрелив натовп однокурсників в Університеті Абдула Валі Хана в Мардані після звинувачень у богохульстві в мережі. Спільна слідча група визнала звинувачення безпідставними. У 2018 році антитерористичний суд засудив 31 чоловіка, стрільця — до смерті; у 2020 році вирок замінили довічним ув'язненням, апеляції у Верховному суді лишалися на розгляді."
+      }
+    },
+    "source": [
+      "en.m.wikipedia.org",
+      "https://en.m.wikipedia.org/wiki/Lynching_of_Mashal_Khan"
+    ],
+    "keywords": [
+      "Mashal Khan",
+      "Mardan"
+    ]
+  }
+]);

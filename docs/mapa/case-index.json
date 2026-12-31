@@ -1,5 +1,5 @@
 {
-  "count": 2291,
+  "count": 2296,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -18375,6 +18375,24 @@
       ]
     },
     {
+      "id": "pk-malala-yousafzai-2012",
+      "place": "pk-malala-yousafzai-2012-city",
+      "country": "PK",
+      "years": [
+        2012
+      ],
+      "title": "Zamach na Malalę Yousafzai",
+      "keywords": [
+        "Malala Yousafzai",
+        "Mingora",
+        "Swat"
+      ],
+      "source": [
+        "ecoi.net",
+        "https://www.ecoi.net/en/document/1242512.html"
+      ]
+    },
+    {
       "id": "pk-marriott-islamabad-2008",
       "place": "pk-marriott-islamabad-2008-city",
       "country": "PK",
@@ -18392,6 +18410,59 @@
       ]
     },
     {
+      "id": "pk-mashal-khan-2017",
+      "place": "pk-mashal-khan-2017-city",
+      "country": "PK",
+      "years": [
+        2017
+      ],
+      "title": "Lincz Mashala Khana",
+      "keywords": [
+        "Mashal Khan",
+        "Mardan"
+      ],
+      "source": [
+        "en.m.wikipedia.org",
+        "https://en.m.wikipedia.org/wiki/Lynching_of_Mashal_Khan"
+      ]
+    },
+    {
+      "id": "pk-peshawar-school-2014",
+      "place": "pk-peshawar-school-2014-city",
+      "country": "PK",
+      "years": [
+        2014
+      ],
+      "title": "Masakra w szkole w Peszawarze",
+      "keywords": [
+        "Peshawar",
+        "Army Public School",
+        "TTP"
+      ],
+      "source": [
+        "britannica.com",
+        "https://www.britannica.com/event/Peshawar-school-massacre"
+      ]
+    },
+    {
+      "id": "pk-qandeel-baloch-2016",
+      "place": "pk-qandeel-baloch-2016-city",
+      "country": "PK",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo Qandeel Baloch",
+      "keywords": [
+        "Qandeel Baloch",
+        "Muhammad Waseem",
+        "Multan"
+      ],
+      "source": [
+        "tbsnews.net",
+        "https://www.tbsnews.net/world/south-asia/pakistan-appeals-court-frees-brother-convicted-honour-killing-social-media-star?amp"
+      ]
+    },
+    {
       "id": "pk-saleem-shahzad-2011",
       "place": "pk-saleem-shahzad-2011-city",
       "country": "PK",
@@ -18402,6 +18473,24 @@
       "source": [
         "Committee to Protect Journalists",
         "https://cpj.org/reports/2013/05/pakistan-roots-impunity-journalists-killed/amp/"
+      ]
+    },
+    {
+      "id": "pk-salman-taseer-2011",
+      "place": "pk-salman-taseer-2011-city",
+      "country": "PK",
+      "years": [
+        2011
+      ],
+      "title": "Zabójstwo Salmana Taseera",
+      "keywords": [
+        "Salman Taseer",
+        "Mumtaz Qadri",
+        "Asia Bibi"
+      ],
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/en/latest/press-release/2016/02/pakistan-execution-no-way-to-deliver-justice-for-salman-taseer-murder/"
       ]
     },
     {
