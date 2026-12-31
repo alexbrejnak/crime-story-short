@@ -33581,3 +33581,135 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "ke-shakahola-mackenzie-2023-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Malindi (orientacyjnie)",
+      "en": "Malindi (approximate)"
+    },
+    "center": [
+      -3.22,
+      40.12
+    ]
+  },
+  "ke-chris-msando-2017-city": {
+    "country": "KE",
+    "name": {
+      "pl": "Kikuyu (orientacyjnie)",
+      "en": "Kikuyu (approximate)"
+    },
+    "center": [
+      -1.25,
+      36.66
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ke-shakahola-mackenzie-2023",
+    "place": "ke-shakahola-mackenzie-2023-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2023
+    ],
+    "text": {
+      "pl": {
+        "title": "Masakra w lesie Shakahola",
+        "summary": "W kwietniu 2023 r. policja zaczęła odkrywać masowe groby w lesie Shakahola koło Malindi, gdzie pastor Paul Mackenzie nakłaniał wyznawców do zagłodzenia się wraz z dziećmi. Według kenijskiej komisji praw człowieka odnaleziono tam 448 ciał. W październiku 2026 r. Mackenzie i współoskarżeni zostali skazani za morderstwo 191 osób, a w listopadzie 2026 r. Mackenzie otrzymał łącznie 200 lat więzienia; sprawy poboczne trwały dalej."
+      },
+      "en": {
+        "title": "Shakahola forest massacre",
+        "summary": "In April 2023 police began uncovering mass graves in Shakahola Forest near Malindi, where pastor Paul Mackenzie had urged followers to starve themselves to death along with their children. Kenya's human rights commission says 448 bodies were ultimately found there. In October 2026 Mackenzie and co-accused were convicted of murdering 191 people, and in November 2026 Mackenzie received a total of 200 years in prison; related cases continued."
+      },
+      "de": {
+        "title": "Massaker im Shakahola-Wald",
+        "summary": "Im April 2023 begann die Polizei, Massengräber im Shakahola-Wald nahe Malindi zu entdecken, wo Pastor Paul Mackenzie Anhänger gedrängt hatte, sich samt ihren Kindern zu Tode zu hungern. Nach Angaben der kenianischen Menschenrechtskommission wurden dort letztlich 448 Leichen gefunden. Im Oktober 2026 wurden Mackenzie und Mitangeklagte wegen Mordes an 191 Menschen verurteilt; im November 2026 erhielt Mackenzie insgesamt 200 Jahre Haft. Weitere Verfahren liefen weiter."
+      },
+      "es": {
+        "title": "Masacre del bosque de Shakahola",
+        "summary": "En abril de 2023 la policía empezó a descubrir fosas comunes en el bosque de Shakahola, cerca de Malindi, donde el pastor Paul Mackenzie había instado a sus seguidores a dejarse morir de hambre junto a sus hijos. Según la comisión keniana de derechos humanos, allí se hallaron finalmente 448 cuerpos. En octubre de 2026 Mackenzie y sus coacusados fueron condenados por el asesinato de 191 personas, y en noviembre de 2026 Mackenzie recibió en total 200 años de prisión; otros casos seguían abiertos."
+      },
+      "it": {
+        "title": "Massacro nella foresta di Shakahola",
+        "summary": "Nell'aprile 2023 la polizia iniziò a scoprire fosse comuni nella foresta di Shakahola vicino a Malindi, dove il pastore Paul Mackenzie aveva spinto i seguaci a lasciarsi morire di fame insieme ai figli. Secondo la commissione keniana per i diritti umani, vi furono infine trovati 448 corpi. Nell'ottobre 2026 Mackenzie e i coimputati furono condannati per l'omicidio di 191 persone e nel novembre 2026 Mackenzie ricevette in totale 200 anni di carcere; altri procedimenti proseguivano."
+      },
+      "ja": {
+        "title": "シャカホラの森大量死事件",
+        "summary": "2023年4月、マリンディ近くのシャカホラの森で集団墓地が発見され始めた。そこでは牧師ポール・マッケンジーが信者に子どもとともに餓死するよう促していた。ケニア人権委員会によれば、最終的に448体の遺体が見つかった。2026年10月、マッケンジーと共犯者は191人の殺害で有罪となり、同年11月にマッケンジーは合計懲役200年を言い渡された。関連事件の審理は続いた。"
+      },
+      "ru": {
+        "title": "Массовое убийство в лесу Шакахола",
+        "summary": "В апреле 2023 года полиция начала обнаруживать массовые захоронения в лесу Шакахола возле Малинди, где пастор Пол Макензи побуждал последователей уморить голодом себя и своих детей. По данным кенийской комиссии по правам человека, там в итоге нашли 448 тел. В октябре 2026 года Макензи и сообщников признали виновными в убийстве 191 человека, а в ноябре 2026 года Макензи получил в общей сложности 200 лет тюрьмы; связанные дела продолжались."
+      },
+      "uk": {
+        "title": "Масове вбивство в лісі Шакахола",
+        "summary": "У квітні 2023 року поліція почала виявляти масові поховання в лісі Шакахола біля Малінді, де пастор Пол Макензі спонукав послідовників заморити голодом себе й своїх дітей. За даними кенійської комісії з прав людини, там зрештою знайшли 448 тіл. У жовтні 2026 року Макензі та спільників визнали винними у вбивстві 191 людини, а в листопаді 2026 року Макензі отримав загалом 200 років в'язниці; пов'язані справи тривали далі."
+      }
+    },
+    "source": [
+      "reuters.com",
+      "https://www.reuters.com/world/africa/kenyan-court-sentences-cult-leader-200-years-prison-murder-190-children-2026-11-06/"
+    ],
+    "keywords": [
+      "Shakahola",
+      "Paul Mackenzie",
+      "Malindi"
+    ]
+  },
+  {
+    "id": "ke-chris-msando-2017",
+    "place": "ke-chris-msando-2017-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2017
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Chrisa Msando",
+        "summary": "Christopher Msando, pełniący obowiązki dyrektora ICT kenijskiej komisji wyborczej IEBC, zaginął po wywiadzie telewizyjnym wieczorem 28 lipca 2017 r., dziesięć dni przed wyborami. Jego ciało, ze śladami tortur i uduszenia, zidentyfikowano 31 lipca w kostnicy w Nairobi; znaleziono je koło Kikuyu wraz z ciałem Carol Ngumbu. Nikt nie został skutecznie oskarżony o te morderstwa, a akta śledztwa pozostawały otwarte."
+      },
+      "en": {
+        "title": "Murder of Chris Msando",
+        "summary": "Christopher Msando, acting ICT director of Kenya's electoral commission IEBC, vanished after a television interview on the evening of 28 July 2017, ten days before the election. His body, showing signs of torture and strangulation, was identified on 31 July at Nairobi's city mortuary; it had been found near Kikuyu alongside Carol Ngumbu. Nobody has been successfully prosecuted for the murders and the investigation file remained open."
+      },
+      "de": {
+        "title": "Ermordung Chris Msandos",
+        "summary": "Christopher Msando, amtierender ICT-Direktor der kenianischen Wahlkommission IEBC, verschwand nach einem Fernsehinterview am Abend des 28. Juli 2017, zehn Tage vor der Wahl. Seine Leiche mit Spuren von Folter und Strangulation wurde am 31. Juli in der Leichenhalle von Nairobi identifiziert; gefunden worden war sie nahe Kikuyu neben Carol Ngumbu. Niemand wurde wegen der Morde erfolgreich angeklagt, die Ermittlungsakte blieb offen."
+      },
+      "es": {
+        "title": "Asesinato de Chris Msando",
+        "summary": "Christopher Msando, director interino de TIC de la comisión electoral keniana IEBC, desapareció tras una entrevista televisiva la noche del 28 de julio de 2017, diez días antes de las elecciones. Su cuerpo, con signos de tortura y estrangulamiento, fue identificado el 31 de julio en la morgue de Nairobi; había aparecido cerca de Kikuyu junto a Carol Ngumbu. Nadie ha sido procesado con éxito por los asesinatos y el expediente seguía abierto."
+      },
+      "it": {
+        "title": "Omicidio di Chris Msando",
+        "summary": "Christopher Msando, direttore ICT facente funzione della commissione elettorale keniana IEBC, scomparve dopo un'intervista televisiva la sera del 28 luglio 2017, dieci giorni prima delle elezioni. Il suo corpo, con segni di tortura e strangolamento, fu identificato il 31 luglio all'obitorio di Nairobi; era stato trovato vicino a Kikuyu accanto a Carol Ngumbu. Nessuno è stato perseguito con successo per gli omicidi e il fascicolo restava aperto."
+      },
+      "ja": {
+        "title": "クリス・ムサンド殺害事件",
+        "summary": "ケニア選挙管理委員会IEBCのICT部長代理クリストファー・ムサンドは、選挙の10日前である2017年7月28日夜のテレビ出演後に行方不明となった。拷問と絞殺の痕跡のある遺体は7月31日にナイロビ市営安置所で身元が確認された。遺体はキクユ近くでキャロル・ングンブとともに発見されていた。これらの殺人で起訴に至った者はおらず、捜査ファイルは開かれたままだった。"
+      },
+      "ru": {
+        "title": "Убийство Криса Мсандо",
+        "summary": "Кристофер Мсандо, исполнявший обязанности директора по ИКТ кенийской избирательной комиссии IEBC, исчез после телеинтервью вечером 28 июля 2017 года, за десять дней до выборов. Его тело со следами пыток и удушения опознали 31 июля в городском морге Найроби; его нашли возле Кикую рядом с Кэрол Нгумбу. Никого успешно не привлекли к ответственности за эти убийства, а материалы расследования оставались открытыми."
+      },
+      "uk": {
+        "title": "Вбивство Кріса Мсандо",
+        "summary": "Крістофер Мсандо, який виконував обов'язки директора з ІКТ кенійської виборчої комісії IEBC, зник після телеінтерв'ю ввечері 28 липня 2017 року, за десять днів до виборів. Його тіло зі слідами тортур і удушення впізнали 31 липня в міському морзі Найробі; його знайшли біля Кікую поруч із Керол Нгумбу. Нікого успішно не притягнули до відповідальності за ці вбивства, а матеріали розслідування лишалися відкритими."
+      }
+    },
+    "source": [
+      "hrw.org",
+      "https://www.hrw.org/news/2017/07/31/kenya-investigate-electoral-officials-killing"
+    ],
+    "keywords": [
+      "Chris Msando",
+      "IEBC",
+      "Carol Ngumbu"
+    ]
+  }
+]);

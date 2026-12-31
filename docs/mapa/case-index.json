@@ -1,5 +1,5 @@
 {
-  "count": 2308,
+  "count": 2310,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -13892,6 +13892,24 @@
       ]
     },
     {
+      "id": "ke-chris-msando-2017",
+      "place": "ke-chris-msando-2017-city",
+      "country": "KE",
+      "years": [
+        2017
+      ],
+      "title": "Zabójstwo Chrisa Msando",
+      "keywords": [
+        "Chris Msando",
+        "IEBC",
+        "Carol Ngumbu"
+      ],
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/news/2017/07/31/kenya-investigate-electoral-officials-killing"
+      ]
+    },
+    {
       "id": "ke-dusitd2-attack-2019",
       "place": "ke-dusitd2-attack-2019-city",
       "country": "KE",
@@ -14024,6 +14042,24 @@
       "source": [
         "thestandard.ke",
         "https://thestandard.ke/business/national/article/2001511669/why-speculation-on-ouko-death-persists"
+      ]
+    },
+    {
+      "id": "ke-shakahola-mackenzie-2023",
+      "place": "ke-shakahola-mackenzie-2023-city",
+      "country": "KE",
+      "years": [
+        2023
+      ],
+      "title": "Masakra w lesie Shakahola",
+      "keywords": [
+        "Shakahola",
+        "Paul Mackenzie",
+        "Malindi"
+      ],
+      "source": [
+        "reuters.com",
+        "https://www.reuters.com/world/africa/kenyan-court-sentences-cult-leader-200-years-prison-murder-190-children-2026-11-06/"
       ]
     },
     {
