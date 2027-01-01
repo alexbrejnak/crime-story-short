@@ -1,1 +1,744 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Woolwich, London (orientacyjnie)",
+        "en": "Woolwich, London (approximate)"
+      },
+      "center": [
+        51.48,
+        0.06
+      ]
+    },
+    "case": {
+      "id": "gb-kelyan-bokassa-2025",
+      "place": "gb-kelyan-bokassa-2025-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Kelyan Bokassa · zabójstwo",
+          "summary": "7 stycznia 2025 r. 14-letni Kelyan zginął w autobusie linii 472 w Woolwich. Dwaj nastolatkowie przyznali się do zabójstwa i zostali skazani."
+        },
+        "en": {
+          "title": "Kelyan Bokassa · murder",
+          "summary": "Kelyan, 14, was killed on a route 472 bus in Woolwich on 7 January 2025. Two teenagers pleaded guilty to murder and were sentenced."
+        },
+        "de": {
+          "title": "Kelyan Bokassa · Mord",
+          "summary": "Am 7. Januar 2025 wurde der 14-jährige Kelyan in Woolwich im Bus der Linie 472 getötet. Zwei Jugendliche bekannten sich des Mordes schuldig und wurden verurteilt."
+        },
+        "es": {
+          "title": "Kelyan Bokassa · asesinato",
+          "summary": "Kelyan, de 14 años, murió en un ataque en el autobús 472 en Woolwich el 7 de enero de 2025. Dos adolescentes se declararon culpables de asesinato y fueron condenados."
+        },
+        "it": {
+          "title": "Kelyan Bokassa · omicidio",
+          "summary": "Il 7 gennaio 2025 Kelyan, 14 anni, fu ucciso sull’autobus 472 a Woolwich. Due adolescenti si dichiararono colpevoli di omicidio e furono condannati."
+        },
+        "ja": {
+          "title": "Kelyan Bokassa · 殺人事件",
+          "summary": "2025年1月7日、ウーリッジの472番バスで14歳のケリアンが殺害された。少年2人が殺人罪を認め、判決を受けた。"
+        },
+        "ru": {
+          "title": "Kelyan Bokassa · убийство",
+          "summary": "7 января 2025 года в Вулидже в автобусе № 472 убили 14-летнего Келиана. Двое подростков признали вину в убийстве и были осуждены."
+        },
+        "uk": {
+          "title": "Kelyan Bokassa · вбивство",
+          "summary": "7 січня 2025 року у Вуліджі в автобусі № 472 вбили 14-річного Келіана. Двоє підлітків визнали провину у вбивстві й були засуджені."
+        }
+      },
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/london-north/news/two-youths-jailed-bus-machete-murder-14-year-old"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/london-north/news/two-youths-jailed-bus-machete-murder-14-year-old"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2025/07/Rex-v-A-and-B-1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Boston, Lincolnshire (orientacyjnie)",
+        "en": "Boston, Lincolnshire (approximate)"
+      },
+      "center": [
+        52.98,
+        -0.03
+      ]
+    },
+    "case": {
+      "id": "gb-lilia-valutyte-2022",
+      "place": "gb-lilia-valutyte-2022-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2022,
+        2026
+      ],
+      "text": {
+        "pl": {
+          "title": "Lilia Valutyte · zabójstwo",
+          "summary": "W lipcu 2022 r. dziewięcioletnia Lilia zginęła przed sklepem w Bostonie w hrabstwie Lincolnshire. W lutym 2026 r. ława przysięgłych uznała napastnika za winnego zabójstwa."
+        },
+        "en": {
+          "title": "Lilia Valutyte · murder",
+          "summary": "Nine-year-old Lilia was killed outside a shop in Boston, Lincolnshire, in July 2022. A jury convicted her attacker of murder in February 2026."
+        },
+        "de": {
+          "title": "Lilia Valutyte · Mord",
+          "summary": "Im Juli 2022 wurde die neunjährige Lilia vor einem Geschäft in Boston in Lincolnshire getötet. Im Februar 2026 sprachen Geschworene den Angreifer des Mordes schuldig."
+        },
+        "es": {
+          "title": "Lilia Valutyte · asesinato",
+          "summary": "En julio de 2022 Lilia, de nueve años, murió frente a una tienda de Boston, Lincolnshire. En febrero de 2026 un jurado declaró culpable de asesinato al agresor."
+        },
+        "it": {
+          "title": "Lilia Valutyte · omicidio",
+          "summary": "Nel luglio 2022 Lilia, nove anni, fu uccisa davanti a un negozio a Boston, nel Lincolnshire. Nel febbraio 2026 una giuria riconobbe l’aggressore colpevole di omicidio."
+        },
+        "ja": {
+          "title": "Lilia Valutyte · 殺人事件",
+          "summary": "2022年7月、リンカンシャー州ボストンの店先で9歳のリリアが殺害された。2026年2月、陪審は襲撃した男に殺人罪で有罪評決を下した。"
+        },
+        "ru": {
+          "title": "Lilia Valutyte · убийство",
+          "summary": "В июле 2022 года у магазина в Бостоне в графстве Линкольншир убили девятилетнюю Лилию. В феврале 2026 года присяжные признали нападавшего виновным в убийстве."
+        },
+        "uk": {
+          "title": "Lilia Valutyte · вбивство",
+          "summary": "У липні 2022 року біля магазину в Бостоні у графстві Лінкольншир убили дев’ятирічну Лілію. У лютому 2026 року присяжні визнали нападника винним у вбивстві."
+        }
+      },
+      "source": [
+        "Lincolnshire Police",
+        "https://www.lincs.police.uk/news/lincolnshire/news/2026/feb/deividas-skebas-given-life-sentence-for-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Lincolnshire Police",
+        "url": "https://www.lincs.police.uk/news/lincolnshire/news/2026/feb/deividas-skebas-given-life-sentence-for-murder/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/calendar/2026-02-25/man-who-stabbed-nine-year-old-girl-to-death-in-street-jailed"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Linton, Derbyshire (orientacyjnie)",
+        "en": "Linton, Derbyshire (approximate)"
+      },
+      "center": [
+        52.75,
+        -1.59
+      ]
+    },
+    "case": {
+      "id": "gb-jacob-crouch-2020",
+      "place": "gb-jacob-crouch-2020-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2020,
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Jacob Crouch · zabójstwo",
+          "summary": "30 grudnia 2020 r. w domu w Linton zmarł dziesięciomiesięczny Jacob. W 2023 r. sąd skazał jego ojczyma za zabójstwo na dożywocie."
+        },
+        "en": {
+          "title": "Jacob Crouch · murder",
+          "summary": "Ten-month-old Jacob died at home in Linton on 30 December 2020. His stepfather was sentenced to life for murder in 2023."
+        },
+        "de": {
+          "title": "Jacob Crouch · Mord",
+          "summary": "Der zehn Monate alte Jacob starb am 30. Dezember 2020 zu Hause in Linton. Sein Stiefvater wurde 2023 wegen Mordes zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Jacob Crouch · asesinato",
+          "summary": "Jacob, de diez meses, murió en su casa de Linton el 30 de diciembre de 2020. En 2023 su padrastro fue condenado a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Jacob Crouch · omicidio",
+          "summary": "Jacob, dieci mesi, morì a casa a Linton il 30 dicembre 2020. Nel 2023 il patrigno fu condannato all’ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "Jacob Crouch · 殺人事件",
+          "summary": "2020年12月30日、リントンの自宅で生後10か月のジェイコブが死亡した。2023年、継父が殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Jacob Crouch · убийство",
+          "summary": "30 декабря 2020 года дома в Линтоне умер десятимесячный Джейкоб. В 2023 году его отчима приговорили к пожизненному заключению за убийство."
+        },
+        "uk": {
+          "title": "Jacob Crouch · вбивство",
+          "summary": "30 грудня 2020 року вдома в Лінтоні помер десятимісячний Джейкоб. У 2023 році його вітчима засудили до довічного ув’язнення за вбивство."
+        }
+      },
+      "source": [
+        "Derbyshire Constabulary",
+        "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/august/jacob-crouch-step-father-who-murdered-ten-month-old-baby-jailed-for-life/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Derbyshire Constabulary",
+        "url": "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/august/jacob-crouch-step-father-who-murdered-ten-month-old-baby-jailed-for-life/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/central/2023-08-04/jacob-crouch-stepdad-jailed-for-life"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Thornton Heath (orientacyjnie)",
+        "en": "Thornton Heath (approximate)"
+      },
+      "center": [
+        51.4,
+        -0.1
+      ]
+    },
+    "case": {
+      "id": "gb-kyrell-matthews-2019",
+      "place": "gb-kyrell-matthews-2019-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2019,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Kyrell Matthews · zabójstwo",
+          "summary": "W procesie po śmierci dwuletniego Kyrella w Thornton Heath dowodem były domowe nagrania. W 2022 r. za zabójstwo chłopca skazano partnera jego matki."
+        },
+        "en": {
+          "title": "Kyrell Matthews · murder",
+          "summary": "Recordings made at home were evidence in the trial over the death of two-year-old Kyrell in Thornton Heath. His mother’s partner was convicted of murder in 2022."
+        },
+        "de": {
+          "title": "Kyrell Matthews · Mord",
+          "summary": "Im Prozess um den Tod des zweijährigen Kyrell in Thornton Heath dienten Tonaufnahmen aus der Wohnung als Beweise. Der Partner seiner Mutter wurde 2022 wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Kyrell Matthews · asesinato",
+          "summary": "Las grabaciones domésticas sirvieron de prueba en el juicio por la muerte de Kyrell, de dos años, en Thornton Heath. En 2022 la pareja de su madre fue condenada por asesinato."
+        },
+        "it": {
+          "title": "Kyrell Matthews · omicidio",
+          "summary": "Nel processo per la morte di Kyrell, due anni, a Thornton Heath furono usate registrazioni domestiche. Nel 2022 il compagno della madre fu condannato per omicidio."
+        },
+        "ja": {
+          "title": "Kyrell Matthews · 殺人事件",
+          "summary": "ソーントン・ヒースで2歳のカイレルが死亡した事件の裁判では、自宅の録音が証拠となった。2022年、母親の交際相手が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Kyrell Matthews · убийство",
+          "summary": "В суде по делу о смерти двухлетнего Кайрелла в Торнтон-Хит использовали домашние аудиозаписи. В 2022 году партнёра его матери осудили за убийство."
+        },
+        "uk": {
+          "title": "Kyrell Matthews · вбивство",
+          "summary": "На суді у справі про смерть дворічного Кайрелла в Торнтон-Гіт використали домашні аудіозаписи. У 2022 році партнера його матері засудили за вбивство."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brown-and-Shirley-sentencing-250322.pdf#page=1"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brown-and-Shirley-sentencing-250322.pdf#page=1"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/london/2022-03-25/man-jailed-over-murder-of-kyrell-matthews-in-abuse-captured-in-phone-recordings"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Barrow-in-Furness (orientacyjnie)",
+        "en": "Barrow-in-Furness (approximate)"
+      },
+      "center": [
+        54.11,
+        -3.23
+      ]
+    },
+    "case": {
+      "id": "gb-leiland-james-corkill-2021",
+      "place": "gb-leiland-james-corkill-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021,
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Leiland-James Corkill · zabójstwo",
+          "summary": "Roczny Leiland-James zmarł w styczniu 2021 r. W 2022 r. kobietę, która starała się o jego adopcję, skazano za zabójstwo."
+        },
+        "en": {
+          "title": "Leiland-James Corkill · murder",
+          "summary": "One-year-old Leiland-James died in January 2021. In 2022 the woman seeking to adopt him was convicted of murder."
+        },
+        "de": {
+          "title": "Leiland-James Corkill · Mord",
+          "summary": "Der einjährige Leiland-James starb im Januar 2021. 2022 wurde die Frau, die ihn adoptieren wollte, wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Leiland-James Corkill · asesinato",
+          "summary": "Leiland-James, de un año, murió en enero de 2021. En 2022 la mujer que quería adoptarlo fue condenada por asesinato."
+        },
+        "it": {
+          "title": "Leiland-James Corkill · omicidio",
+          "summary": "Leiland-James, un anno, morì nel gennaio 2021. Nel 2022 la donna che voleva adottarlo fu condannata per omicidio."
+        },
+        "ja": {
+          "title": "Leiland-James Corkill · 殺人事件",
+          "summary": "2021年1月、1歳のリーランド・ジェームズが死亡した。翌年、養子縁組を進めていた女性が殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Leiland-James Corkill · убийство",
+          "summary": "В январе 2021 года умер годовалый Лиланд-Джеймс. В 2022 году женщину, которая хотела его усыновить, осудили за убийство."
+        },
+        "uk": {
+          "title": "Leiland-James Corkill · вбивство",
+          "summary": "У січні 2021 року помер однорічний Ліланд-Джеймс. У 2022 році жінку, яка хотіла його усиновити, засудили за вбивство."
+        }
+      },
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2022/may/17/woman-leiland-james-corkill-laura-castle-convicted-murdering-boy-adopt"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2022/may/17/woman-leiland-james-corkill-laura-castle-convicted-murdering-boy-adopt"
+      },
+      {
+        "label": "Sky News",
+        "url": "https://news.sky.com/story/leiland-james-corkill-death-former-care-worker-jailed-for-life-after-murdering-baby-she-was-hoping-to-adopt-12620933"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Darlington (orientacyjnie)",
+        "en": "Darlington (approximate)"
+      },
+      "center": [
+        54.52,
+        -1.55
+      ]
+    },
+    "case": {
+      "id": "gb-scarlett-vickers-2024",
+      "place": "gb-scarlett-vickers-2024-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2024,
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Scarlett Vickers · zabójstwo",
+          "summary": "W 2024 r. Scarlett zmarła po ugodzeniu nożem w domu w Darlington. Jej ojciec twierdził, że był to wypadek. W 2025 r. skazano go za zabójstwo."
+        },
+        "en": {
+          "title": "Scarlett Vickers · murder",
+          "summary": "Scarlett died after being stabbed at home in Darlington in 2024. Her father claimed it was an accident. He was convicted of murder in 2025."
+        },
+        "de": {
+          "title": "Scarlett Vickers · Mord",
+          "summary": "Scarlett starb 2024 nach einem Messerstich zu Hause in Darlington. Ihr Vater sprach von einem Unfall. 2025 wurde er wegen Mordes verurteilt."
+        },
+        "es": {
+          "title": "Scarlett Vickers · asesinato",
+          "summary": "Scarlett murió apuñalada en su casa de Darlington en 2024. Su padre afirmó que fue un accidente. En 2025 fue condenado por asesinato."
+        },
+        "it": {
+          "title": "Scarlett Vickers · omicidio",
+          "summary": "Scarlett morì accoltellata in casa a Darlington nel 2024. Il padre sostenne che fosse un incidente. Nel 2025 fu condannato per omicidio."
+        },
+        "ja": {
+          "title": "Scarlett Vickers · 殺人事件",
+          "summary": "2024年、ダーリントンの自宅でスカーレットが刃物で刺され死亡した。父親は事故だと主張したが、2025年に殺人罪で有罪となった。"
+        },
+        "ru": {
+          "title": "Scarlett Vickers · убийство",
+          "summary": "В 2024 году Скарлетт умерла от ножевого ранения дома в Дарлингтоне. Отец утверждал, что это несчастный случай. В 2025 году его осудили за убийство."
+        },
+        "uk": {
+          "title": "Scarlett Vickers · вбивство",
+          "summary": "У 2024 році Скарлетт померла від ножового поранення вдома в Дарлінгтоні. Батько називав це нещасним випадком. У 2025 році його засудили за вбивство."
+        }
+      },
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/north-east/news/father-jailed-murdering-his-daughter-play-fight"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/north-east/news/father-jailed-murdering-his-daughter-play-fight"
+      },
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2025/02/R-v-Simon-Vickers.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Brantham (orientacyjnie)",
+        "en": "Brantham (approximate)"
+      },
+      "center": [
+        51.96,
+        1.07
+      ]
+    },
+    "case": {
+      "id": "gb-anita-rose-2024",
+      "place": "gb-anita-rose-2024-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2024,
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Anita Rose · zabójstwo",
+          "summary": "24 lipca 2024 r. Anita wyszła z psem na spacer w Brantham. Znaleziono ją ciężko ranną na ścieżce. W 2025 r. napastnika skazano za zabójstwo na dożywocie."
+        },
+        "en": {
+          "title": "Anita Rose · murder",
+          "summary": "Anita went out to walk her dog in Brantham on 24 July 2024. She was found critically injured on a footpath. Her attacker was sentenced to life for murder in 2025."
+        },
+        "de": {
+          "title": "Anita Rose · Mord",
+          "summary": "Anita ging am 24. Juli 2024 in Brantham mit ihrem Hund spazieren. Sie wurde schwer verletzt auf einem Fußweg gefunden. 2025 erhielt der Täter wegen Mordes lebenslange Haft."
+        },
+        "es": {
+          "title": "Anita Rose · asesinato",
+          "summary": "Anita salió a pasear a su perro en Brantham el 24 de julio de 2024. La encontraron gravemente herida en un sendero. En 2025 el agresor fue condenado a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Anita Rose · omicidio",
+          "summary": "Il 24 luglio 2024 Anita uscì con il cane a Brantham. Fu trovata gravemente ferita su un sentiero. Nel 2025 l’aggressore fu condannato all’ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "Anita Rose · 殺人事件",
+          "summary": "2024年7月24日、ブランサムで犬の散歩に出たアニタが歩道で重傷を負って発見された。翌年、襲撃した男に殺人罪で終身刑が言い渡された。"
+        },
+        "ru": {
+          "title": "Anita Rose · убийство",
+          "summary": "24 июля 2024 года Анита вышла с собакой на прогулку в Брантеме. Её нашли на тропинке с тяжёлыми травмами. В 2025 году нападавшего приговорили к пожизненному заключению за убийство."
+        },
+        "uk": {
+          "title": "Anita Rose · вбивство",
+          "summary": "24 липня 2024 року Аніта вийшла на прогулянку із собакою в Брантемі. Її знайшли на стежці з тяжкими травмами. У 2025 році нападника засудили до довічного ув’язнення за вбивство."
+        }
+      },
+      "source": [
+        "Suffolk Constabulary",
+        "https://www.suffolk.police.uk/news/suffolk/news/news/2024/july/brantham---man-convicted-of-the-murder-of-anita-rose/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Suffolk Constabulary",
+        "url": "https://www.suffolk.police.uk/news/suffolk/news/news/2024/july/brantham---man-convicted-of-the-murder-of-anita-rose/"
+      },
+      {
+        "label": "Crown Prosecution Service",
+        "url": "https://www.cps.gov.uk/cy/node/26801"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Sutton, London (orientacyjnie)",
+        "en": "Sutton, London (approximate)"
+      },
+      "center": [
+        51.36,
+        -0.19
+      ]
+    },
+    "case": {
+      "id": "gb-sarah-mayhew-2024",
+      "place": "gb-sarah-mayhew-2024-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2024,
+        2025
+      ],
+      "text": {
+        "pl": {
+          "title": "Sarah Mayhew · zabójstwo",
+          "summary": "W marcu 2024 r. 38-letnia Sarah zginęła w mieszkaniu w Sutton. Dwie osoby przyznały się do zabójstwa. W styczniu 2025 r. obie usłyszały wyroki dożywocia."
+        },
+        "en": {
+          "title": "Sarah Mayhew · murder",
+          "summary": "Sarah, 38, was killed in a flat in Sutton in March 2024. Two people pleaded guilty to murder and received life sentences in January 2025."
+        },
+        "de": {
+          "title": "Sarah Mayhew · Mord",
+          "summary": "Die 38-jährige Sarah wurde im März 2024 in einer Wohnung in Sutton getötet. Zwei Personen bekannten sich des Mordes schuldig und erhielten im Januar 2025 lebenslange Haftstrafen."
+        },
+        "es": {
+          "title": "Sarah Mayhew · asesinato",
+          "summary": "Sarah, de 38 años, fue asesinada en un piso de Sutton en marzo de 2024. Dos personas se declararon culpables de asesinato y fueron condenadas a cadena perpetua en enero de 2025."
+        },
+        "it": {
+          "title": "Sarah Mayhew · omicidio",
+          "summary": "Sarah, 38 anni, fu uccisa in un appartamento a Sutton nel marzo 2024. Due persone si dichiararono colpevoli di omicidio e furono condannate all’ergastolo nel gennaio 2025."
+        },
+        "ja": {
+          "title": "Sarah Mayhew · 殺人事件",
+          "summary": "2024年3月、サットンの集合住宅で38歳のサラが殺害された。2人が殺人罪を認め、2025年1月にいずれも終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Sarah Mayhew · убийство",
+          "summary": "В марте 2024 года в квартире в Саттоне убили 38-летнюю Сару. Двое признали вину в убийстве и в январе 2025 года получили пожизненные сроки."
+        },
+        "uk": {
+          "title": "Sarah Mayhew · вбивство",
+          "summary": "У березні 2024 року у квартирі в Саттоні вбили 38-річну Сару. Двоє людей визнали провину у вбивстві й у січні 2025 року отримали довічні строки."
+        }
+      },
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2025/01/R-v-Sansom-and-Watt.pdf#page=10"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Courts and Tribunals Judiciary",
+        "url": "https://www.judiciary.uk/wp-content/uploads/2025/01/R-v-Sansom-and-Watt.pdf#page=10"
+      },
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2025/jan/30/couple-jailed-murder-sarah-mayhew-london"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Lincoln (orientacyjnie)",
+        "en": "Lincoln (approximate)"
+      },
+      "center": [
+        53.23,
+        -0.54
+      ]
+    },
+    "case": {
+      "id": "gb-holly-bramley-2023",
+      "place": "gb-holly-bramley-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023,
+        2024
+      ],
+      "text": {
+        "pl": {
+          "title": "Holly Bramley · zabójstwo",
+          "summary": "W marcu 2023 r. 26-letnia Holly zginęła w mieszkaniu w Lincoln. Jej mąż początkowo zaprzeczał, potem przyznał się do zabójstwa. W 2024 r. sąd skazał go na dożywocie."
+        },
+        "en": {
+          "title": "Holly Bramley · murder",
+          "summary": "Holly, 26, was killed in a flat in Lincoln in March 2023. Her husband initially denied murder but later pleaded guilty. He was sentenced to life in 2024."
+        },
+        "de": {
+          "title": "Holly Bramley · Mord",
+          "summary": "Die 26-jährige Holly wurde im März 2023 in einer Wohnung in Lincoln getötet. Ihr Mann bestritt die Tat zunächst, bekannte sich dann des Mordes schuldig und erhielt 2024 lebenslange Haft."
+        },
+        "es": {
+          "title": "Holly Bramley · asesinato",
+          "summary": "Holly, de 26 años, fue asesinada en un piso de Lincoln en marzo de 2023. Su marido primero lo negó y luego se declaró culpable de asesinato. En 2024 fue condenado a cadena perpetua."
+        },
+        "it": {
+          "title": "Holly Bramley · omicidio",
+          "summary": "Holly, 26 anni, fu uccisa in un appartamento a Lincoln nel marzo 2023. Il marito prima negò e poi si dichiarò colpevole di omicidio. Nel 2024 fu condannato all’ergastolo."
+        },
+        "ja": {
+          "title": "Holly Bramley · 殺人事件",
+          "summary": "2023年3月、リンカンの集合住宅で26歳のホリーが殺害された。夫は当初否認したが、その後殺人罪を認め、2024年に終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Holly Bramley · убийство",
+          "summary": "В марте 2023 года в квартире в Линкольне убили 26-летнюю Холли. Её муж сначала отрицал вину, затем признался в убийстве. В 2024 году его приговорили к пожизненному заключению."
+        },
+        "uk": {
+          "title": "Holly Bramley · вбивство",
+          "summary": "У березні 2023 року у квартирі в Лінкольні вбили 26-річну Голлі. Її чоловік спершу заперечував провину, а потім зізнався у вбивстві. У 2024 році його засудили до довічного ув’язнення."
+        }
+      },
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2024/apr/08/man-jailed-for-life-murdering-dismembering-wife-lincoln"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2024/apr/08/man-jailed-for-life-murdering-dismembering-wife-lincoln"
+      },
+      {
+        "label": "Lincolnshire Police",
+        "url": "https://www.lincs.police.uk/news/lincolnshire/news/2024/apr-2024/a-family-tribute-to-holly-bramley-latterly-metson/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/calendar/2024-04-08/man-who-cut-up-wifes-body-and-paid-friend-to-dispose-of-remains-sentenced"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Asia",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "GB",
+      "name": {
+        "pl": "Ilkeston (orientacyjnie)",
+        "en": "Ilkeston (approximate)"
+      },
+      "center": [
+        52.97,
+        -1.31
+      ]
+    },
+    "case": {
+      "id": "gb-sarah-henshaw-2023",
+      "place": "gb-sarah-henshaw-2023-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2023
+      ],
+      "text": {
+        "pl": {
+          "title": "Sarah Henshaw · zabójstwo",
+          "summary": "W czerwcu 2023 r. Sarah zginęła w swoim domu w Ilkeston. Jej były partner mówił bliskim, że wyszła. W grudniu skazano go za zabójstwo na dożywocie."
+        },
+        "en": {
+          "title": "Sarah Henshaw · murder",
+          "summary": "Sarah was killed at home in Ilkeston in June 2023. Her former partner told relatives she had gone out. In December he was sentenced to life for murder."
+        },
+        "de": {
+          "title": "Sarah Henshaw · Mord",
+          "summary": "Sarah wurde im Juni 2023 zu Hause in Ilkeston getötet. Ihr Expartner sagte Angehörigen, sie sei weggegangen. Im Dezember wurde er wegen Mordes zu lebenslanger Haft verurteilt."
+        },
+        "es": {
+          "title": "Sarah Henshaw · asesinato",
+          "summary": "Sarah fue asesinada en su casa de Ilkeston en junio de 2023. Su expareja dijo a la familia que había salido. En diciembre fue condenado a cadena perpetua por asesinato."
+        },
+        "it": {
+          "title": "Sarah Henshaw · omicidio",
+          "summary": "Sarah fu uccisa in casa a Ilkeston nel giugno 2023. L’ex compagno disse ai familiari che era uscita. A dicembre fu condannato all’ergastolo per omicidio."
+        },
+        "ja": {
+          "title": "Sarah Henshaw · 殺人事件",
+          "summary": "2023年6月、イルケストンの自宅でサラが殺害された。元交際相手は家族に彼女が外出したと話した。12月、男は殺人罪で終身刑を言い渡された。"
+        },
+        "ru": {
+          "title": "Sarah Henshaw · убийство",
+          "summary": "В июне 2023 года Сару убили дома в Илкестоне. Её бывший партнёр сказал родным, что она ушла. В декабре его приговорили к пожизненному заключению за убийство."
+        },
+        "uk": {
+          "title": "Sarah Henshaw · вбивство",
+          "summary": "У червні 2023 року Сару вбили вдома в Ілкестоні. Її колишній партнер сказав рідним, що вона пішла. У грудні його засудили до довічного ув’язнення за вбивство."
+        }
+      },
+      "source": [
+        "Derbyshire Constabulary",
+        "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/december/sarah-henshaw-darren-hall-handed-life-sentence-for-murder/"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "Derbyshire Constabulary",
+        "url": "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/december/sarah-henshaw-darren-hall-handed-life-sentence-for-murder/"
+      },
+      {
+        "label": "ITV News",
+        "url": "https://www.itv.com/news/central/2023-12-19/monster-jailed-for-murdering-sarah-henshaw-and-dumping-body-near-m1-lay-by"
+      }
+    ]
+  }
+]
