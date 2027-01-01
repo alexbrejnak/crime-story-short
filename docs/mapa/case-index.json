@@ -1,5 +1,5 @@
 {
-  "count": 2347,
+  "count": 2352,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9297,6 +9297,66 @@
       ]
     },
     {
+      "id": "gh-castro-janet-bandu-2014",
+      "place": "gh-castro-janet-bandu-2014-city",
+      "country": "GH",
+      "years": [
+        2014
+      ],
+      "title": "Zniknięcie Castro i Janet Bandu",
+      "keywords": [
+        "Castro",
+        "Theophilus Tagoe",
+        "Janet Bandu",
+        "Ada Foah",
+        "Asamoah Gyan"
+      ],
+      "source": [
+        "theghanareport.com",
+        "https://theghanareport.com/today-marks-the-eighth-anniversary-of-castros-disappearance/"
+      ]
+    },
+    {
+      "id": "gh-ibrahim-kaaka-ejura-2021",
+      "place": "gh-ibrahim-kaaka-ejura-2021-city",
+      "country": "GH",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwo Ibrahima „Kaaki” i strzelanina w Ejurze",
+      "keywords": [
+        "Ibrahim Mohammed Kaaka",
+        "Macho Kaaka",
+        "Ejura",
+        "Mutala Mohammed",
+        "Abdul Nasir Yusif"
+      ],
+      "source": [
+        "ghanaiantimes.com.gh",
+        "https://ghanaiantimes.com.gh/court-stops-1-year-anniv-of-ejura-shooting-victims/"
+      ]
+    },
+    {
+      "id": "gh-kasoa-ishmael-mensah-abdallah-2021",
+      "place": "gh-kasoa-ishmael-mensah-abdallah-2021-city",
+      "country": "GH",
+      "years": [
+        2021
+      ],
+      "title": "Rytualne zabójstwo Ishmaela Mensaha Abdallaha w Kasoa",
+      "keywords": [
+        "Ishmael Mensah Abdallah",
+        "Nicholas Kini",
+        "Felix Nyarko",
+        "Kasoa ritual murder",
+        "Lamptey Mills"
+      ],
+      "source": [
+        "The Ghana Report",
+        "https://dev.theghanareport.com/kasoa-ritual-murder-one-suspect-sentenced-to-life-in-prison/"
+      ]
+    },
+    {
       "id": "gh-kulungugu-nkrumah-bomb-1962",
       "place": "gh-kulungugu-nkrumah-bomb-1962-city",
       "country": "GH",
@@ -9316,6 +9376,54 @@
       "source": [
         "Ghana Law Hub",
         "https://ghanalawhub.com/the-adamafio-treason-trial-and-the-fall-of-ghanas-first-republic/"
+      ]
+    },
+    {
+      "id": "gh-kumasi-canadian-women-kidnapping-2019",
+      "place": "gh-kumasi-canadian-women-kidnapping-2019-city",
+      "country": "GH",
+      "years": [
+        2019
+      ],
+      "title": "Porwanie dwóch Kanadyjek w Kumasi",
+      "keywords": [
+        "Lauren Tilley",
+        "Lauren Tiley",
+        "Bailey Chitty",
+        "Bailey Chilley",
+        "Sampson Agharlor",
+        "Elvis Ojiyorwe",
+        "Jeff Omarsar",
+        "Yusif Yakubu",
+        "Kumasi",
+        "Youth Challenge International"
+      ],
+      "source": [
+        "The Ghana Report",
+        "https://theghanareport.com/canadian-girls-kidnappers-sentenced-to-40-years-imprisonment/"
+      ]
+    },
+    {
+      "id": "gh-mankessim-ekow-quansah-hayford-2020",
+      "place": "gh-mankessim-ekow-quansah-hayford-2020-city",
+      "country": "GH",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo posła Ekowa Quansaha Hayforda koło Mankessim",
+      "keywords": [
+        "Ekow Quansah Hayford",
+        "Ekow Kwansah-Hayford",
+        "Mfantseman",
+        "Abeadze Dominase",
+        "Mankessim",
+        "Alhassan Abubakar",
+        "Naziru Fudailu Nash",
+        "Jibor Ali"
+      ],
+      "source": [
+        "Ghanaian Times",
+        "https://ghanaiantimes.com.gh/8-to-appear-in-court-over-murder-of-mfantseman-mp/"
       ]
     },
     {

@@ -36033,3 +36033,342 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gh-kasoa-ishmael-mensah-abdallah-2021-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Kasoa (orientacyjnie)",
+      "en": "Kasoa (approximate)"
+    },
+    "center": [
+      5.534,
+      -0.416
+    ]
+  },
+  "gh-mankessim-ekow-quansah-hayford-2020-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Mankessim (orientacyjnie)",
+      "en": "Mankessim (approximate)"
+    },
+    "center": [
+      5.27,
+      -1.02
+    ]
+  },
+  "gh-kumasi-canadian-women-kidnapping-2019-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Kumasi (orientacyjnie)",
+      "en": "Kumasi (approximate)"
+    },
+    "center": [
+      6.688,
+      -1.624
+    ]
+  },
+  "gh-ibrahim-kaaka-ejura-2021-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Ejura (orientacyjnie)",
+      "en": "Ejura (approximate)"
+    },
+    "center": [
+      7.38,
+      -1.36
+    ]
+  },
+  "gh-castro-janet-bandu-2014-city": {
+    "country": "GH",
+    "name": {
+      "pl": "Ada Foah (orientacyjnie)",
+      "en": "Ada Foah (approximate)"
+    },
+    "center": [
+      5.78,
+      0.63
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gh-kasoa-ishmael-mensah-abdallah-2021",
+    "place": "gh-kasoa-ishmael-mensah-abdallah-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Rytualne zabójstwo Ishmaela Mensaha Abdallaha w Kasoa",
+        "summary": "Dziesięcioletni Ishmael Mensah Abdallah zginął 3 kwietnia 2021 roku w Kasoa po zwabieniu do niedokończonego budynku. Sąd ustalił, że sprawcy chcieli wykorzystać go w rytuale mającym przynieść bogactwo. W październiku 2024 roku ława przysięgłych jednomyślnie uznała Nicholasa Kiniego, mającego wówczas 18 lat, oraz 15-letniego współoskarżonego za winnych morderstwa i zmowy. Kini otrzymał dożywocie, a młodszy w styczniu 2025 roku 12 miesięcy w ośrodku poprawczym."
+      },
+      "en": {
+        "title": "Ritual murder of Ishmael Mensah Abdallah in Kasoa",
+        "summary": "Ten-year-old Ishmael Mensah Abdallah died on 3 April 2021 in Kasoa after being lured into an unfinished building. The court found that the perpetrators wanted to use him in a ritual meant to bring wealth. In October 2024, a jury unanimously found Nicholas Kini, then aged 18, and his 15-year-old co-accused guilty of murder and conspiracy. Kini received life imprisonment, and the younger boy received 12 months in a correctional centre in January 2025."
+      },
+      "de": {
+        "title": "Ritualmord an Ishmael Mensah Abdallah in Kasoa",
+        "summary": "Der zehnjährige Ishmael Mensah Abdallah starb am 3. April 2021 in Kasoa, nachdem er in ein unfertiges Gebäude gelockt worden war. Das Gericht stellte fest, dass die Täter ihn für ein Ritual nutzen wollten, das Reichtum bringen sollte. Im Oktober 2024 befand eine Jury Nicholas Kini, damals 18 Jahre alt, und seinen 15-jährigen Mitangeklagten einstimmig des Mordes und der Verschwörung für schuldig. Kini erhielt eine lebenslange Haftstrafe, der Jüngere im Januar 2025 zwölf Monate in einer Erziehungsanstalt."
+      },
+      "es": {
+        "title": "Asesinato ritual de Ishmael Mensah Abdallah en Kasoa",
+        "summary": "Ishmael Mensah Abdallah, de diez años, murió el 3 de abril de 2021 en Kasoa tras ser atraído a un edificio sin terminar. El tribunal determinó que los autores querían utilizarlo en un ritual destinado a traer riqueza. En octubre de 2024, un jurado declaró por unanimidad culpables de asesinato y conspiración a Nicholas Kini, entonces de 18 años, y a su coacusado de 15 años. Kini recibió cadena perpetua y el menor, en enero de 2025, doce meses en un centro correccional."
+      },
+      "it": {
+        "title": "Omicidio rituale di Ishmael Mensah Abdallah a Kasoa",
+        "summary": "Ishmael Mensah Abdallah, di dieci anni, morì il 3 aprile 2021 a Kasoa dopo essere stato attirato in un edificio incompiuto. Il tribunale accertò che gli autori volevano usarlo in un rituale destinato a portare ricchezza. Nell'ottobre 2024 una giuria dichiarò all'unanimità Nicholas Kini, allora diciottenne, e il coimputato quindicenne colpevoli di omicidio e cospirazione. Kini ricevette l'ergastolo e il più giovane, nel gennaio 2025, dodici mesi in un istituto correzionale."
+      },
+      "ja": {
+        "title": "カソアでのイシュマエル・メンサ・アブダラ儀式殺人",
+        "summary": "10歳のイシュマエル・メンサ・アブダラは、未完成の建物におびき寄せられた後、2021年4月3日にカソアで死亡した。裁判所は、犯人らが富をもたらすとされる儀式に彼を利用しようとしたと認定した。2024年10月、陪審は当時18歳だったニコラス・キニと15歳の共同被告を殺人と共謀の罪で全員一致で有罪とした。キニは終身刑を受け、年少の少年は2025年1月に矯正施設で12か月を言い渡された。"
+      },
+      "ru": {
+        "title": "Ритуальное убийство Ишмаэля Менсаха Абдаллаха в Касоа",
+        "summary": "Десятилетний Ишмаэль Менсах Абдаллах погиб 3 апреля 2021 года в Касоа после того, как его заманили в недостроенное здание. Суд установил, что преступники хотели использовать его в ритуале, который должен был принести богатство. В октябре 2024 года присяжные единогласно признали Николаса Кини, которому тогда было 18 лет, и его 15-летнего сообвиняемого виновными в убийстве и сговоре. Кини получил пожизненное заключение, а младший в январе 2025 года — 12 месяцев в исправительном центре."
+      },
+      "uk": {
+        "title": "Ритуальне вбивство Ішмаеля Менсаха Абдаллаха в Касоа",
+        "summary": "Десятирічний Ішмаель Менсах Абдаллах загинув 3 квітня 2021 року в Касоа після того, як його заманили до недобудованої будівлі. Суд установив, що злочинці хотіли використати його в ритуалі, який мав принести багатство. У жовтні 2024 року присяжні одноголосно визнали Ніколаса Кіні, якому тоді було 18 років, і його 15-річного співобвинуваченого винними у вбивстві та змові. Кіні отримав довічне ув'язнення, а молодший у січні 2025 року — 12 місяців у виправному центрі."
+      }
+    },
+    "source": [
+      "The Ghana Report",
+      "https://dev.theghanareport.com/kasoa-ritual-murder-one-suspect-sentenced-to-life-in-prison/"
+    ],
+    "keywords": [
+      "Ishmael Mensah Abdallah",
+      "Nicholas Kini",
+      "Felix Nyarko",
+      "Kasoa ritual murder",
+      "Lamptey Mills"
+    ]
+  },
+  {
+    "id": "gh-mankessim-ekow-quansah-hayford-2020",
+    "place": "gh-mankessim-ekow-quansah-hayford-2020-city",
+    "category": "homicide",
+    "status": "ongoing",
+    "years": [
+      2020
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo posła Ekowa Quansaha Hayforda koło Mankessim",
+        "summary": "Poseł Ekow Quansah Hayford został zastrzelony około godziny 1.00 w nocy 9 października 2020 roku, gdy uzbrojeni napastnicy zatrzymali jego samochód na drodze Abeadze Dominase–Mankessim podczas powrotu z kampanii. Według prokuratury zabrano mu telefon i zażądano pieniędzy, a on proponował zapłatę w domu. Kilku mężczyzn oskarżono o rozbój, a później pięciu o zmowę w celu morderstwa i rozboju; początkowo oskarżeni nie przyznawali się do winy, a prawomocnego wyroku nie odnaleziono."
+      },
+      "en": {
+        "title": "Murder of MP Ekow Quansah Hayford near Mankessim",
+        "summary": "MP Ekow Quansah Hayford was shot dead at about 1.00 a.m. on 9 October 2020, when armed attackers stopped his car on the Abeadze Dominase–Mankessim road as he returned from campaigning. According to prosecutors, his phone was taken and money demanded, and he offered to pay at home. Several men were charged with robbery, and later five with conspiracy to murder and rob; the accused initially pleaded not guilty, and no final judgment was found."
+      },
+      "de": {
+        "title": "Ermordung des Abgeordneten Ekow Quansah Hayford bei Mankessim",
+        "summary": "Der Abgeordnete Ekow Quansah Hayford wurde am 9. Oktober 2020 gegen 1.00 Uhr nachts erschossen, als bewaffnete Angreifer sein Auto auf der Straße Abeadze Dominase–Mankessim auf dem Rückweg von einer Wahlkampftour anhielten. Laut Staatsanwaltschaft wurde ihm das Telefon abgenommen und Geld gefordert, und er bot an, zu Hause zu zahlen. Mehrere Männer wurden wegen Raubes angeklagt, später fünf wegen Verschwörung zu Mord und Raub; die Angeklagten bekannten sich zunächst nicht schuldig, und ein rechtskräftiges Urteil wurde nicht gefunden."
+      },
+      "es": {
+        "title": "Asesinato del diputado Ekow Quansah Hayford cerca de Mankessim",
+        "summary": "El diputado Ekow Quansah Hayford fue asesinado a tiros hacia la 1.00 de la madrugada del 9 de octubre de 2020, cuando atacantes armados detuvieron su coche en la carretera Abeadze Dominase–Mankessim al regresar de la campaña. Según la fiscalía, le quitaron el teléfono y exigieron dinero, y él ofreció pagar en casa. Varios hombres fueron acusados de robo y, más tarde, cinco de conspiración para asesinar y robar; los acusados inicialmente se declararon no culpables y no se encontró una sentencia firme."
+      },
+      "it": {
+        "title": "Omicidio del deputato Ekow Quansah Hayford vicino a Mankessim",
+        "summary": "Il deputato Ekow Quansah Hayford fu ucciso a colpi d'arma da fuoco verso l'1.00 di notte del 9 ottobre 2020, quando aggressori armati fermarono la sua auto sulla strada Abeadze Dominase–Mankessim mentre tornava dalla campagna elettorale. Secondo l'accusa, gli fu preso il telefono e gli fu chiesto denaro, e lui offrì di pagare a casa. Diversi uomini furono accusati di rapina e, in seguito, cinque di cospirazione per omicidio e rapina; gli imputati inizialmente si dichiararono non colpevoli e non è stata trovata una sentenza definitiva."
+      },
+      "ja": {
+        "title": "マンケッシム近郊でのエコウ・クアンサ・ヘイフォード議員殺害",
+        "summary": "エコウ・クアンサ・ヘイフォード議員は、選挙運動から戻る途中、アベアゼ・ドミナーゼ―マンケッシム道路で武装した襲撃者に車を止められ、2020年10月9日午前1時ごろ射殺された。検察によれば、電話を奪われ金銭を要求され、彼は自宅で支払うと提案した。複数の男が強盗で起訴され、後に5人が殺人と強盗の共謀で起訴された。被告らは当初無罪を主張し、確定判決は見つからなかった。"
+      },
+      "ru": {
+        "title": "Убийство депутата Экова Куансаха Хейфорда возле Манкессима",
+        "summary": "Депутат Эков Куансах Хейфорд был застрелен около 1.00 ночи 9 октября 2020 года, когда вооружённые нападавшие остановили его автомобиль на дороге Абеадзе Доминасе–Манкессим по возвращении с предвыборной кампании. По версии прокуратуры, у него забрали телефон и потребовали деньги, а он предложил заплатить дома. Несколько мужчин были обвинены в разбое, а позднее пятеро — в сговоре с целью убийства и разбоя; обвиняемые первоначально не признавали вину, а окончательного приговора не найдено."
+      },
+      "uk": {
+        "title": "Вбивство депутата Екова Куансаха Гейфорда біля Манкессіма",
+        "summary": "Депутат Еков Куансах Гейфорд був застрелений близько 1.00 ночі 9 жовтня 2020 року, коли озброєні нападники зупинили його автомобіль на дорозі Абеадзе Домінасе–Манкессім під час повернення з виборчої кампанії. За версією прокуратури, у нього забрали телефон і вимагали гроші, а він запропонував заплатити вдома. Кількох чоловіків обвинуватили в розбої, а пізніше п'ятьох — у змові з метою вбивства та розбою; обвинувачені спочатку не визнавали провини, а остаточного вироку не знайдено."
+      }
+    },
+    "source": [
+      "Ghanaian Times",
+      "https://ghanaiantimes.com.gh/8-to-appear-in-court-over-murder-of-mfantseman-mp/"
+    ],
+    "keywords": [
+      "Ekow Quansah Hayford",
+      "Ekow Kwansah-Hayford",
+      "Mfantseman",
+      "Abeadze Dominase",
+      "Mankessim",
+      "Alhassan Abubakar",
+      "Naziru Fudailu Nash",
+      "Jibor Ali"
+    ]
+  },
+  {
+    "id": "gh-kumasi-canadian-women-kidnapping-2019",
+    "place": "gh-kumasi-canadian-women-kidnapping-2019-city",
+    "category": "kidnapping",
+    "status": "resolved",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Porwanie dwóch Kanadyjek w Kumasi",
+        "summary": "Dwie kanadyjskie wolontariuszki, Lauren Tilley i Bailey Chitty, porwano 4 czerwca 2019 roku w Kumasi i przetrzymywano w niedokończonym budynku, żądając 800 tysięcy dolarów okupu. Służby bezpieczeństwa uwolniły je 12 czerwca, bez obrażeń fizycznych. W grudniu 2022 roku sąd skazał Sampsona Agharlora, Elvisa Ojiyorwego, Jeffa Omarsara i Yusifa Yakubu za zmowę i porwanie, wymierzając każdemu po dziesięć lat ciężkich robót."
+      },
+      "en": {
+        "title": "Kidnapping of two Canadian women in Kumasi",
+        "summary": "Two Canadian volunteers, Lauren Tilley and Bailey Chitty, were kidnapped on 4 June 2019 in Kumasi and held in an unfinished building while an 800,000-dollar ransom was demanded. Security forces freed them on 12 June, physically unhurt. In December 2022, a court convicted Sampson Agharlor, Elvis Ojiyorwe, Jeff Omarsar and Yusif Yakubu of conspiracy and kidnapping, sentencing each to ten years' hard labour."
+      },
+      "de": {
+        "title": "Entführung zweier Kanadierinnen in Kumasi",
+        "summary": "Zwei kanadische Freiwillige, Lauren Tilley und Bailey Chitty, wurden am 4. Juni 2019 in Kumasi entführt und in einem unfertigen Gebäude festgehalten, während 800.000 Dollar Lösegeld gefordert wurden. Sicherheitskräfte befreiten sie am 12. Juni körperlich unverletzt. Im Dezember 2022 verurteilte ein Gericht Sampson Agharlor, Elvis Ojiyorwe, Jeff Omarsar und Yusif Yakubu wegen Verschwörung und Entführung und verhängte gegen jeden zehn Jahre Zwangsarbeit."
+      },
+      "es": {
+        "title": "Secuestro de dos canadienses en Kumasi",
+        "summary": "Dos voluntarias canadienses, Lauren Tilley y Bailey Chitty, fueron secuestradas el 4 de junio de 2019 en Kumasi y retenidas en un edificio sin terminar mientras se exigía un rescate de 800.000 dólares. Las fuerzas de seguridad las liberaron el 12 de junio, sin lesiones físicas. En diciembre de 2022, un tribunal condenó a Sampson Agharlor, Elvis Ojiyorwe, Jeff Omarsar y Yusif Yakubu por conspiración y secuestro, imponiendo a cada uno diez años de trabajos forzados."
+      },
+      "it": {
+        "title": "Rapimento di due canadesi a Kumasi",
+        "summary": "Due volontarie canadesi, Lauren Tilley e Bailey Chitty, furono rapite il 4 giugno 2019 a Kumasi e trattenute in un edificio incompiuto mentre veniva chiesto un riscatto di 800.000 dollari. Le forze di sicurezza le liberarono il 12 giugno, fisicamente illese. Nel dicembre 2022 un tribunale condannò Sampson Agharlor, Elvis Ojiyorwe, Jeff Omarsar e Yusif Yakubu per cospirazione e rapimento, infliggendo a ciascuno dieci anni di lavori forzati."
+      },
+      "ja": {
+        "title": "クマシでのカナダ人女性2人の誘拐",
+        "summary": "カナダ人ボランティアのローレン・ティリーとベイリー・チッティは、2019年6月4日にクマシで誘拐され、80万ドルの身代金が要求される間、未完成の建物に監禁された。治安部隊は6月12日に身体にけがのない状態で2人を解放した。2022年12月、裁判所はサンプソン・アガーロル、エルヴィス・オジヨルウェ、ジェフ・オマルサル、ユシフ・ヤクブを共謀と誘拐の罪で有罪とし、それぞれに重労働10年を言い渡した。"
+      },
+      "ru": {
+        "title": "Похищение двух канадок в Кумаси",
+        "summary": "Две канадские волонтёрки, Лорен Тилли и Бейли Читти, были похищены 4 июня 2019 года в Кумаси и удерживались в недостроенном здании, пока похитители требовали выкуп в 800 тысяч долларов. Силовики освободили их 12 июня без физических травм. В декабре 2022 года суд признал Сэмпсона Агарлора, Элвиса Оджийорве, Джеффа Омарсара и Юсифа Якубу виновными в сговоре и похищении, приговорив каждого к десяти годам каторжных работ."
+      },
+      "uk": {
+        "title": "Викрадення двох канадок у Кумасі",
+        "summary": "Дві канадські волонтерки, Лорен Тіллі та Бейлі Чітті, були викрадені 4 червня 2019 року в Кумасі й утримувалися в недобудованій будівлі, поки викрадачі вимагали викуп у 800 тисяч доларів. Силовики звільнили їх 12 червня без фізичних травм. У грудні 2022 року суд визнав Семпсона Агарлора, Елвіса Оджійорве, Джеффа Омарсара та Юсифа Якубу винними у змові та викраденні, засудивши кожного до десяти років каторжних робіт."
+      }
+    },
+    "source": [
+      "The Ghana Report",
+      "https://theghanareport.com/canadian-girls-kidnappers-sentenced-to-40-years-imprisonment/"
+    ],
+    "keywords": [
+      "Lauren Tilley",
+      "Lauren Tiley",
+      "Bailey Chitty",
+      "Bailey Chilley",
+      "Sampson Agharlor",
+      "Elvis Ojiyorwe",
+      "Jeff Omarsar",
+      "Yusif Yakubu",
+      "Kumasi",
+      "Youth Challenge International"
+    ]
+  },
+  {
+    "id": "gh-ibrahim-kaaka-ejura-2021",
+    "place": "gh-ibrahim-kaaka-ejura-2021-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Ibrahima „Kaaki” i strzelanina w Ejurze",
+        "summary": "W nocy z 26 na 27 czerwca 2021 roku aktywista społeczny Ibrahim Mohammed, znany jako Kaaka, został pobity w Ejurze w drodze do domu i zmarł 28 czerwca w szpitalu w Kumasi. Po jego pogrzebie 29 czerwca siły bezpieczeństwa strzelały do protestujących, zabijając Mutalę Mohammeda i Abdula Nasira Yusifa oraz raniąc innych. Trzem podejrzanym postawiono zarzuty spisku w celu zabójstwa; w marcu 2022 roku dwóch zwolniono za kaucją."
+      },
+      "en": {
+        "title": "Killing of Ibrahim “Kaaka” and the Ejura shootings",
+        "summary": "On the night of 26–27 June 2021, social activist Ibrahim Mohammed, known as Kaaka, was beaten in Ejura on his way home and died on 28 June in a hospital in Kumasi. After his burial on 29 June, security forces shot at protesters, killing Mutala Mohammed and Abdul Nasir Yusif and wounding others. Three suspects were charged with conspiracy to commit murder; in March 2022 two were released on bail."
+      },
+      "de": {
+        "title": "Tötung von Ibrahim „Kaaka“ und Schüsse in Ejura",
+        "summary": "In der Nacht vom 26. auf den 27. Juni 2021 wurde der Sozialaktivist Ibrahim Mohammed, bekannt als Kaaka, in Ejura auf dem Heimweg geschlagen und starb am 28. Juni in einem Krankenhaus in Kumasi. Nach seiner Beerdigung am 29. Juni schossen Sicherheitskräfte auf Protestierende, töteten Mutala Mohammed und Abdul Nasir Yusif und verwundeten andere. Drei Verdächtige wurden der Verschwörung zum Mord angeklagt; im März 2022 kamen zwei gegen Kaution frei."
+      },
+      "es": {
+        "title": "Asesinato de Ibrahim «Kaaka» y tiroteo en Ejura",
+        "summary": "En la noche del 26 al 27 de junio de 2021, el activista social Ibrahim Mohammed, conocido como Kaaka, fue golpeado en Ejura de camino a casa y murió el 28 de junio en un hospital de Kumasi. Tras su entierro, el 29 de junio, las fuerzas de seguridad dispararon contra manifestantes, matando a Mutala Mohammed y Abdul Nasir Yusif e hiriendo a otros. Tres sospechosos fueron acusados de conspiración para cometer asesinato; en marzo de 2022 dos quedaron en libertad bajo fianza."
+      },
+      "it": {
+        "title": "Uccisione di Ibrahim «Kaaka» e sparatoria a Ejura",
+        "summary": "Nella notte tra il 26 e il 27 giugno 2021 l'attivista sociale Ibrahim Mohammed, noto come Kaaka, fu picchiato a Ejura mentre tornava a casa e morì il 28 giugno in un ospedale di Kumasi. Dopo la sua sepoltura, il 29 giugno, le forze di sicurezza spararono sui manifestanti, uccidendo Mutala Mohammed e Abdul Nasir Yusif e ferendo altri. Tre sospetti furono accusati di cospirazione per omicidio; nel marzo 2022 due furono rilasciati su cauzione."
+      },
+      "ja": {
+        "title": "イブラヒム「カアカ」殺害とエジュラ銃撃",
+        "summary": "2021年6月26日から27日にかけての夜、社会活動家イブラヒム・モハメド（通称カアカ）はエジュラで帰宅途中に殴打され、6月28日にクマシの病院で死亡した。6月29日の埋葬後、治安部隊が抗議者に発砲し、ムタラ・モハメドとアブドゥル・ナシル・ユシフを殺害し、他にも負傷者を出した。容疑者3人が殺人共謀で起訴され、2022年3月に2人が保釈された。"
+      },
+      "ru": {
+        "title": "Убийство Ибрагима «Кааки» и стрельба в Эджуре",
+        "summary": "В ночь с 26 на 27 июня 2021 года общественного активиста Ибрагима Мохаммеда, известного как Каака, избили в Эджуре по дороге домой, и 28 июня он умер в больнице в Кумаси. После его похорон 29 июня силы безопасности стреляли по протестующим, убив Муталу Мохаммеда и Абдула Насира Юсифа и ранив других. Трём подозреваемым предъявили обвинение в сговоре с целью убийства; в марте 2022 года двоих отпустили под залог."
+      },
+      "uk": {
+        "title": "Вбивство Ібрагіма «Кааки» та стрілянина в Еджурі",
+        "summary": "У ніч з 26 на 27 червня 2021 року громадського активіста Ібрагіма Мохаммеда, відомого як Каака, побили в Еджурі дорогою додому, і 28 червня він помер у лікарні в Кумасі. Після його поховання 29 червня сили безпеки стріляли по протестувальниках, убивши Муталу Мохаммеда й Абдула Насіра Юсіфа та поранивши інших. Трьом підозрюваним висунули звинувачення у змові з метою вбивства; у березні 2022 року двох відпустили під заставу."
+      }
+    },
+    "source": [
+      "ghanaiantimes.com.gh",
+      "https://ghanaiantimes.com.gh/court-stops-1-year-anniv-of-ejura-shooting-victims/"
+    ],
+    "keywords": [
+      "Ibrahim Mohammed Kaaka",
+      "Macho Kaaka",
+      "Ejura",
+      "Mutala Mohammed",
+      "Abdul Nasir Yusif"
+    ]
+  },
+  {
+    "id": "gh-castro-janet-bandu-2014",
+    "place": "gh-castro-janet-bandu-2014-city",
+    "category": "missing",
+    "status": "unresolved",
+    "years": [
+      2014
+    ],
+    "text": {
+      "pl": {
+        "title": "Zniknięcie Castro i Janet Bandu",
+        "summary": "6 lipca 2014 roku muzyk Theophilus Tagoe, znany jako Castro, i Janet Bandu zniknęli podczas rejsu skuterem wodnym w estuarium Ada, przebywając na wakacjach z braćmi Gyan. Skuter odnaleziono tego samego dnia, lecz ciał nie znaleziono mimo poszukiwań policji. Po siedmiu latach Castro uznano prawnie za zmarłego na podstawie ghańskiej ustawy dowodowej. Asamoah Gyan zaprzeczył zarzutom o udział w zniknięciu, a dowodów przestępstwa nie przedstawiono."
+      },
+      "en": {
+        "title": "Disappearance of Castro and Janet Bandu",
+        "summary": "On 6 July 2014, musician Theophilus Tagoe, known as Castro, and Janet Bandu disappeared during a jet ski ride in the Ada estuary while on holiday with the Gyan brothers. The jet ski was recovered the same day, but their bodies were not found despite police searches. After seven years, Castro was legally presumed dead under Ghana's Evidence Act. Asamoah Gyan denied allegations of involvement in the disappearance, and no evidence of a crime was presented."
+      },
+      "de": {
+        "title": "Verschwinden von Castro und Janet Bandu",
+        "summary": "Am 6. Juli 2014 verschwanden der Musiker Theophilus Tagoe, bekannt als Castro, und Janet Bandu während einer Jetski-Fahrt im Ada-Ästuar, als sie mit den Gyan-Brüdern Urlaub machten. Der Jetski wurde noch am selben Tag gefunden, ihre Leichen jedoch trotz polizeilicher Suche nicht. Nach sieben Jahren galt Castro nach Ghanas Beweisgesetz rechtlich als verstorben. Asamoah Gyan wies Vorwürfe einer Beteiligung am Verschwinden zurück, und Beweise für ein Verbrechen wurden nicht vorgelegt."
+      },
+      "es": {
+        "title": "Desaparición de Castro y Janet Bandu",
+        "summary": "El 6 de julio de 2014, el músico Theophilus Tagoe, conocido como Castro, y Janet Bandu desaparecieron durante un paseo en moto acuática en el estuario de Ada, mientras estaban de vacaciones con los hermanos Gyan. La moto acuática se recuperó el mismo día, pero sus cuerpos no aparecieron pese a las búsquedas policiales. Tras siete años, Castro fue considerado legalmente fallecido según la ley de pruebas de Ghana. Asamoah Gyan negó las acusaciones de implicación en la desaparición y no se presentaron pruebas de un delito."
+      },
+      "it": {
+        "title": "Scomparsa di Castro e Janet Bandu",
+        "summary": "Il 6 luglio 2014 il musicista Theophilus Tagoe, noto come Castro, e Janet Bandu scomparvero durante un giro in moto d'acqua nell'estuario di Ada, mentre erano in vacanza con i fratelli Gyan. La moto d'acqua fu ritrovata lo stesso giorno, ma i loro corpi non furono trovati nonostante le ricerche della polizia. Dopo sette anni Castro fu legalmente presunto morto in base alla legge ghanese sulle prove. Asamoah Gyan negò le accuse di coinvolgimento nella scomparsa e non furono presentate prove di un reato."
+      },
+      "ja": {
+        "title": "カストロとジャネット・バンドゥの失踪",
+        "summary": "2014年7月6日、音楽家テオフィルス・タゴー（通称カストロ）とジャネット・バンドゥは、ギャン兄弟との休暇中、アダ河口で水上バイクに乗っている間に失踪した。水上バイクは同日に回収されたが、警察の捜索にもかかわらず遺体は見つからなかった。7年後、カストロはガーナの証拠法に基づき法的に死亡したとみなされた。アサモア・ギャンは失踪への関与の主張を否定し、犯罪の証拠は示されなかった。"
+      },
+      "ru": {
+        "title": "Исчезновение Кастро и Джанет Банду",
+        "summary": "6 июля 2014 года музыкант Теофилус Тагое, известный как Кастро, и Джанет Банду исчезли во время поездки на гидроцикле в эстуарии Ада, отдыхая с братьями Гьян. Гидроцикл нашли в тот же день, но тела не обнаружили, несмотря на поиски полиции. Через семь лет Кастро по закону Ганы о доказательствах стали юридически считать умершим. Асамоа Гьян отрицал обвинения в причастности к исчезновению, а доказательств преступления представлено не было."
+      },
+      "uk": {
+        "title": "Зникнення Кастро і Джанет Банду",
+        "summary": "6 липня 2014 року музикант Теофілус Тагое, відомий як Кастро, і Джанет Банду зникли під час поїздки на водному мотоциклі в естуарії Ада, відпочиваючи з братами Г'ян. Водний мотоцикл знайшли того самого дня, але тіл не виявили, попри пошуки поліції. Через сім років Кастро за ганським законом про докази стали юридично вважати померлим. Асамоа Г'ян заперечував звинувачення у причетності до зникнення, а доказів злочину представлено не було."
+      }
+    },
+    "source": [
+      "theghanareport.com",
+      "https://theghanareport.com/today-marks-the-eighth-anniversary-of-castros-disappearance/"
+    ],
+    "keywords": [
+      "Castro",
+      "Theophilus Tagoe",
+      "Janet Bandu",
+      "Ada Foah",
+      "Asamoah Gyan"
+    ]
+  }
+]);
