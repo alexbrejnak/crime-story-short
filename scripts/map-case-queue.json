@@ -1,1 +1,938 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Lagos (orientacyjnie)",
+        "en": "Lagos (approximate)"
+      },
+      "center": [
+        6.52,
+        3.37
+      ]
+    },
+    "case": {
+      "id": "ng-murtala-mohammed-assassination-1976",
+      "place": "ng-murtala-mohammed-assassination-1976-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1976
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Murtalę Mohammeda",
+          "summary": "13 lutego 1976 roku w Lagos żołnierze uczestniczący w nieudanym zamachu stanu pod wodzą podpułkownika Bukara Suki Dimki zaatakowali samochód głowy państwa, generała Murtali Mohammeda, w dzielnicy Ikoyi. Zginęli także jego adiutant i kierowca. Zamach szybko upadł, Dimkę schwytano, osądzono przez sąd wojskowy i stracono 15 maja 1976 roku wraz z innymi skazanymi spiskowcami."
+        },
+        "en": {
+          "title": "Assassination of Murtala Mohammed",
+          "summary": "On 13 February 1976 in Lagos, soldiers taking part in a failed coup led by Lieutenant Colonel Bukar Suka Dimka ambushed the car of head of state General Murtala Mohammed in the Ikoyi district. His aide-de-camp and driver were also killed. The coup quickly collapsed; Dimka was captured, tried by a military tribunal and executed on 15 May 1976 with other convicted conspirators."
+        },
+        "de": {
+          "title": "Attentat auf Murtala Mohammed",
+          "summary": "Am 13. Februar 1976 griffen in Lagos Soldaten eines gescheiterten Putsches unter Oberstleutnant Bukar Suka Dimka im Stadtteil Ikoyi das Auto des Staatschefs General Murtala Mohammed an. Auch sein Adjutant und sein Fahrer wurden getötet. Der Putsch brach rasch zusammen; Dimka wurde gefasst, vor einem Militärgericht verurteilt und am 15. Mai 1976 mit anderen verurteilten Verschwörern hingerichtet."
+        },
+        "es": {
+          "title": "Asesinato de Murtala Mohammed",
+          "summary": "El 13 de febrero de 1976, en Lagos, soldados de un golpe fallido liderado por el teniente coronel Bukar Suka Dimka emboscaron en el distrito de Ikoyi el coche del jefe de Estado, el general Murtala Mohammed. También murieron su ayudante y su conductor. El golpe fracasó rápidamente; Dimka fue capturado, juzgado por un tribunal militar y ejecutado el 15 de mayo de 1976 con otros conspiradores condenados."
+        },
+        "it": {
+          "title": "Assassinio di Murtala Mohammed",
+          "summary": "Il 13 febbraio 1976 a Lagos, soldati di un colpo di Stato fallito guidato dal tenente colonnello Bukar Suka Dimka tesero un agguato nel quartiere di Ikoyi all'auto del capo di Stato, il generale Murtala Mohammed. Morirono anche il suo aiutante e l'autista. Il colpo crollò rapidamente; Dimka fu catturato, processato da un tribunale militare e giustiziato il 15 maggio 1976 con altri cospiratori condannati."
+        },
+        "ja": {
+          "title": "ムルタラ・モハメド暗殺",
+          "summary": "1976年2月13日、ラゴスでブカル・スカ・ディムカ中佐率いる失敗したクーデターの兵士が、イコイ地区で国家元首ムルタラ・モハメド将軍の車を襲撃した。副官と運転手も殺害された。クーデターはすぐに崩壊し、ディムカは逮捕され軍事法廷で裁かれ、1976年5月15日に他の有罪となった共謀者らとともに処刑された。"
+        },
+        "ru": {
+          "title": "Убийство Мурталы Мохаммеда",
+          "summary": "13 февраля 1976 года в Лагосе солдаты неудавшегося переворота под руководством подполковника Букара Суки Димки устроили засаду в районе Икойи на автомобиль главы государства генерала Мурталы Мохаммеда. Погибли также его адъютант и водитель. Переворот быстро провалился; Димку схватили, судили военным трибуналом и казнили 15 мая 1976 года вместе с другими осуждёнными заговорщиками."
+        },
+        "uk": {
+          "title": "Вбивство Муртали Мохаммеда",
+          "summary": "13 лютого 1976 року в Лагосі солдати невдалого перевороту під керівництвом підполковника Букара Суки Дімки влаштували засідку в районі Ікойї на автомобіль глави держави генерала Муртали Мохаммеда. Загинули також його ад'ютант і водій. Переворот швидко провалився; Дімку схопили, судили військовим трибуналом і стратили 15 травня 1976 року разом з іншими засудженими змовниками."
+        }
+      },
+      "source": [
+        "businessday.ng",
+        "https://businessday.ng/uncategorized/article/murtala-muhammed-the-man-who-ruled-for-200-days-and-never-left-nigerias-memory/"
+      ],
+      "keywords": [
+        "Murtala Mohammed",
+        "Bukar Suka Dimka",
+        "Lagos"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "businessday.ng",
+        "url": "https://businessday.ng/uncategorized/article/murtala-muhammed-the-man-who-ruled-for-200-days-and-never-left-nigerias-memory/"
+      },
+      {
+        "label": "cfrmagazine.com",
+        "url": "https://www.cfrmagazine.com/2017/10/february-13th-1976-coup-by-lt-col-bukar-dimka.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Port Harcourt (orientacyjnie)",
+        "en": "Port Harcourt (approximate)"
+      },
+      "center": [
+        4.82,
+        7.05
+      ]
+    },
+    "case": {
+      "id": "ng-ken-saro-wiwa-ogoni-nine-1995",
+      "place": "ng-ken-saro-wiwa-ogoni-nine-1995-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        1995
+      ],
+      "text": {
+        "pl": {
+          "title": "Egzekucja Kena Saro-Wiwy i Ogoni Nine",
+          "summary": "10 listopada 1995 roku w Port Harcourt reżim wojskowy Saniego Abachy powiesił pisarza i aktywistę Kena Saro-Wiwę oraz ośmiu innych liderów Ogoni, skazanych przez specjalny trybunał za rzekome podżeganie do zabójstwa czterech wodzów. Proces krytykowano jako niesprawiedliwy. 12 czerwca 2025 roku prezydent Bola Tinubu pośmiertnie ich ułaskawił i odznaczył, lecz wyroków formalnie nie unieważniono."
+        },
+        "en": {
+          "title": "Execution of Ken Saro-Wiwa and the Ogoni Nine",
+          "summary": "On 10 November 1995 in Port Harcourt, Sani Abacha's military regime hanged writer and activist Ken Saro-Wiwa and eight other Ogoni leaders, convicted by a special tribunal of allegedly inciting the murder of four chiefs. The trial was criticised as unfair. On 12 June 2025 President Bola Tinubu posthumously pardoned and honoured them, but the convictions were not formally overturned."
+        },
+        "de": {
+          "title": "Hinrichtung von Ken Saro-Wiwa und den Ogoni Nine",
+          "summary": "Am 10. November 1995 ließ das Militärregime Sani Abachas in Port Harcourt den Schriftsteller und Aktivisten Ken Saro-Wiwa und acht weitere Ogoni-Anführer hängen, die ein Sondertribunal wegen angeblicher Anstiftung zum Mord an vier Häuptlingen verurteilt hatte. Der Prozess galt als unfair. Am 12. Juni 2025 begnadigte und ehrte Präsident Bola Tinubu sie posthum, doch die Urteile wurden nicht formell aufgehoben."
+        },
+        "es": {
+          "title": "Ejecución de Ken Saro-Wiwa y los Nueve Ogoni",
+          "summary": "El 10 de noviembre de 1995, en Port Harcourt, el régimen militar de Sani Abacha ahorcó al escritor y activista Ken Saro-Wiwa y a otros ocho líderes ogoni, condenados por un tribunal especial por presuntamente incitar al asesinato de cuatro jefes. El juicio fue criticado como injusto. El 12 de junio de 2025 el presidente Bola Tinubu los indultó y honró póstumamente, pero las condenas no fueron anuladas formalmente."
+        },
+        "it": {
+          "title": "Esecuzione di Ken Saro-Wiwa e dei Nove Ogoni",
+          "summary": "Il 10 novembre 1995 a Port Harcourt, il regime militare di Sani Abacha impiccò lo scrittore e attivista Ken Saro-Wiwa e altri otto leader ogoni, condannati da un tribunale speciale per presunto incitamento all'omicidio di quattro capi. Il processo fu criticato come iniquo. Il 12 giugno 2025 il presidente Bola Tinubu li graziò e onorò postumi, ma le condanne non furono formalmente annullate."
+        },
+        "ja": {
+          "title": "ケン・サロウィワとオゴニ・ナインの処刑",
+          "summary": "1995年11月10日、ポートハーコートでサニ・アバチャ軍事政権は、4人の首長の殺害を扇動したとして特別法廷で有罪とされた作家・活動家ケン・サロウィワと他の8人のオゴニ指導者を絞首刑にした。裁判は不公正と批判された。2025年6月12日、ボラ・ティヌブ大統領は彼らを死後に恩赦し顕彰したが、有罪判決は正式には覆されなかった。"
+        },
+        "ru": {
+          "title": "Казнь Кена Саро-Вивы и «Огони Найн»",
+          "summary": "10 ноября 1995 года в Порт-Харкорте военный режим Сани Абачи повесил писателя и активиста Кена Саро-Виву и ещё восемь лидеров огони, осуждённых специальным трибуналом за якобы подстрекательство к убийству четырёх вождей. Процесс критиковали как несправедливый. 12 июня 2025 года президент Бола Тинубу посмертно помиловал и наградил их, но приговоры формально не отменили."
+        },
+        "uk": {
+          "title": "Страта Кена Саро-Віви та «Огоні Найн»",
+          "summary": "10 листопада 1995 року в Порт-Гаркорті військовий режим Сані Абачі повісив письменника й активіста Кена Саро-Віву та ще вісьмох лідерів огоні, засуджених спеціальним трибуналом за нібито підбурювання до вбивства чотирьох вождів. Процес критикували як несправедливий. 12 червня 2025 року президент Бола Тінубу посмертно помилував і відзначив їх, але вироки формально не скасували."
+        }
+      },
+      "source": [
+        "amnesty.org.ng",
+        "https://www.amnesty.org.ng/2025/11/10/nigeria-government-must-clear-names-of-executed-activists-ogoni-nine/"
+      ],
+      "keywords": [
+        "Ken Saro-Wiwa",
+        "Ogoni Nine",
+        "Port Harcourt"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnesty.org.ng",
+        "url": "https://www.amnesty.org.ng/2025/11/10/nigeria-government-must-clear-names-of-executed-activists-ogoni-nine/"
+      },
+      {
+        "label": "silverbirdtv.com",
+        "url": "https://silverbirdtv.com/president-tinubu-grants-presidential-pardon-to-ken-saro-wiwa-eight-others/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Owerri (orientacyjnie)",
+        "en": "Owerri (approximate)"
+      },
+      "center": [
+        5.48,
+        7.03
+      ]
+    },
+    "case": {
+      "id": "ng-otokoto-ikechukwu-okoronkwo-1996",
+      "place": "ng-otokoto-ikechukwu-okoronkwo-1996-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        1996
+      ],
+      "text": {
+        "pl": {
+          "title": "Rytualne zabójstwo w hotelu Otokoto",
+          "summary": "19 września 1996 roku w hotelu Otokoto w Owerri zamordowano jedenastoletniego Anthony'ego Ikechukwu Okoronkwo, sprzedawcę orzeszków ziemnych. Pracownik hotelu zwabił go do środka, odurzył i ściął mu głowę, rzekomo do rytuału. Właściciela hotelu Vincenta Duru i innych oskarżono; w 2003 roku skazano ich na śmierć, a Sąd Najwyższy oddalił apelację Duru w grudniu 2016 roku."
+        },
+        "en": {
+          "title": "Otokoto hotel ritual murder",
+          "summary": "On 19 September 1996, eleven-year-old groundnut seller Anthony Ikechukwu Okoronkwo was murdered at the Otokoto Hotel in Owerri. A hotel worker lured him inside, drugged him and beheaded him, allegedly for a ritual. Hotel owner Vincent Duru and others were charged; in 2003 they were sentenced to death, and the Supreme Court dismissed Duru's appeal in December 2016."
+        },
+        "de": {
+          "title": "Ritualmord im Otokoto-Hotel",
+          "summary": "Am 19. September 1996 wurde der elfjährige Erdnussverkäufer Anthony Ikechukwu Okoronkwo im Otokoto-Hotel in Owerri ermordet. Ein Hotelangestellter lockte ihn hinein, betäubte ihn und enthauptete ihn, angeblich für ein Ritual. Hotelbesitzer Vincent Duru und andere wurden angeklagt; 2003 wurden sie zum Tode verurteilt, und das Oberste Gericht wies Durus Berufung im Dezember 2016 ab."
+        },
+        "es": {
+          "title": "Asesinato ritual en el hotel Otokoto",
+          "summary": "El 19 de septiembre de 1996, Anthony Ikechukwu Okoronkwo, vendedor de cacahuetes de once años, fue asesinado en el hotel Otokoto de Owerri. Un empleado lo atrajo al interior, lo drogó y lo decapitó, presuntamente para un ritual. El propietario Vincent Duru y otros fueron acusados; en 2003 fueron condenados a muerte y el Tribunal Supremo rechazó la apelación de Duru en diciembre de 2016."
+        },
+        "it": {
+          "title": "Omicidio rituale all'hotel Otokoto",
+          "summary": "Il 19 settembre 1996 Anthony Ikechukwu Okoronkwo, venditore di arachidi di undici anni, fu ucciso all'hotel Otokoto di Owerri. Un dipendente lo attirò dentro, lo drogò e lo decapitò, presumibilmente per un rituale. Il proprietario Vincent Duru e altri furono accusati; nel 2003 furono condannati a morte e la Corte Suprema respinse l'appello di Duru nel dicembre 2016."
+        },
+        "ja": {
+          "title": "オトコト・ホテル儀式殺人",
+          "summary": "1996年9月19日、11歳の落花生売りアンソニー・イケチュク・オコロンクウォがオウェリのオトコト・ホテルで殺害された。ホテル従業員が彼を中に誘い込み、薬を盛って斬首した。儀式のためとされる。ホテル所有者ヴィンセント・ドゥルらが起訴され、2003年に死刑判決を受け、最高裁は2016年12月にドゥルの上訴を棄却した。"
+        },
+        "ru": {
+          "title": "Ритуальное убийство в отеле «Отокото»",
+          "summary": "19 сентября 1996 года в отеле «Отокото» в Оверри убили одиннадцатилетнего продавца арахиса Энтони Икечукву Окоронкво. Работник отеля заманил его внутрь, опоил и обезглавил, якобы для ритуала. Владельца отеля Винсента Дуру и других обвинили; в 2003 году их приговорили к смерти, а Верховный суд отклонил апелляцию Дуру в декабре 2016 года."
+        },
+        "uk": {
+          "title": "Ритуальне вбивство в готелі «Отокото»",
+          "summary": "19 вересня 1996 року в готелі «Отокото» в Оверрі вбили одинадцятирічного продавця арахісу Ентоні Ікечукву Окоронкво. Працівник готелю заманив його всередину, напоїв наркотиком і відтяв голову, нібито для ритуалу. Власника готелю Вінсента Дуру та інших звинуватили; 2003 року їх засудили до смерті, а Верховний суд відхилив апеляцію Дуру в грудні 2016 року."
+        }
+      },
+      "source": [
+        "nicnadr.gov.ng",
+        "https://nicnadr.gov.ng/judgement/details.php?id=2291"
+      ],
+      "keywords": [
+        "Ikechukwu Okoronkwo",
+        "Vincent Duru Otokoto",
+        "Owerri"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "nicnadr.gov.ng",
+        "url": "https://nicnadr.gov.ng/judgement/details.php?id=2291"
+      },
+      {
+        "label": "thecitizenng.com",
+        "url": "https://thecitizenng.com/85751-2/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Ibadan (orientacyjnie)",
+        "en": "Ibadan (approximate)"
+      },
+      "center": [
+        7.38,
+        3.95
+      ]
+    },
+    "case": {
+      "id": "ng-bola-ige-assassination-2001",
+      "place": "ng-bola-ige-assassination-2001-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2001
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na Bolę Ige",
+          "summary": "23 grudnia 2001 roku uzbrojeni napastnicy zastrzelili w jego domu w dzielnicy Bodija w Ibadanie Bolę Ige, prokuratora generalnego i ministra sprawiedliwości Nigerii. Aresztowano i oskarżono kilku podejrzanych, lecz sąd w Ibadanie uniewinnił ich w 2004 roku z powodu niewystarczających dowodów. Nikt nie został skazany za to zabójstwo, więc sprawa pozostaje nierozwiązana."
+        },
+        "en": {
+          "title": "Assassination of Bola Ige",
+          "summary": "On 23 December 2001, armed attackers shot Bola Ige, Nigeria's attorney general and minister of justice, at his home in the Bodija district of Ibadan. Several suspects were arrested and charged, but an Ibadan court acquitted them in 2004 for lack of sufficient evidence. No one has been convicted of the murder, so the case remains unresolved."
+        },
+        "de": {
+          "title": "Attentat auf Bola Ige",
+          "summary": "Am 23. Dezember 2001 erschossen bewaffnete Angreifer Bola Ige, Generalstaatsanwalt und Justizminister Nigerias, in seinem Haus im Stadtteil Bodija von Ibadan. Mehrere Verdächtige wurden festgenommen und angeklagt, doch ein Gericht in Ibadan sprach sie 2004 aus Mangel an ausreichenden Beweisen frei. Niemand wurde für den Mord verurteilt, der Fall bleibt ungelöst."
+        },
+        "es": {
+          "title": "Asesinato de Bola Ige",
+          "summary": "El 23 de diciembre de 2001, atacantes armados mataron a tiros a Bola Ige, fiscal general y ministro de Justicia de Nigeria, en su casa del distrito de Bodija, en Ibadán. Varios sospechosos fueron detenidos y acusados, pero un tribunal de Ibadán los absolvió en 2004 por falta de pruebas suficientes. Nadie ha sido condenado por el asesinato, así que el caso sigue sin resolver."
+        },
+        "it": {
+          "title": "Assassinio di Bola Ige",
+          "summary": "Il 23 dicembre 2001 aggressori armati uccisero a colpi di arma da fuoco Bola Ige, procuratore generale e ministro della Giustizia della Nigeria, nella sua casa nel quartiere Bodija di Ibadan. Diversi sospetti furono arrestati e accusati, ma un tribunale di Ibadan li assolse nel 2004 per insufficienza di prove. Nessuno è stato condannato per l'omicidio, quindi il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "ボラ・イゲ暗殺",
+          "summary": "2001年12月23日、武装した襲撃者がイバダンのボディジャ地区にある自宅で、ナイジェリアの司法長官兼法務大臣ボラ・イゲを射殺した。複数の容疑者が逮捕・起訴されたが、イバダンの裁判所は十分な証拠がないとして2004年に無罪とした。殺害で有罪となった者はおらず、事件は未解決のままである。"
+        },
+        "ru": {
+          "title": "Убийство Болы Иге",
+          "summary": "23 декабря 2001 года вооружённые нападавшие застрелили Болу Иге, генерального прокурора и министра юстиции Нигерии, в его доме в районе Бодия в Ибадане. Несколько подозреваемых арестовали и обвинили, но суд в Ибадане оправдал их в 2004 году из-за недостатка доказательств. Никто не был осуждён за это убийство, дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Вбивство Боли Іге",
+          "summary": "23 грудня 2001 року озброєні нападники застрелили Болу Іге, генерального прокурора й міністра юстиції Нігерії, у його будинку в районі Бодія в Ібадані. Кількох підозрюваних заарештували й звинуватили, але суд в Ібадані виправдав їх 2004 року через брак доказів. Нікого не засудили за це вбивство, справа лишається нерозкритою."
+        }
+      },
+      "source": [
+        "thisday.com.ng",
+        "https://thisday.com.ng/bola-ige-25-years-zero-answers/"
+      ],
+      "keywords": [
+        "Bola Ige",
+        "Bodija Ibadan",
+        "attorney general Nigeria"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thisday.com.ng",
+        "url": "https://thisday.com.ng/bola-ige-25-years-zero-answers/"
+      },
+      {
+        "label": "ivory-ng.com",
+        "url": "https://www.ivory-ng.com/adebayo-adedamola-pdp-gubernatorial-candidate-was-once-arraigned-for-murder-of-bola-ige/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Katsina (orientacyjnie)",
+        "en": "Katsina (approximate)"
+      },
+      "center": [
+        12.99,
+        7.6
+      ]
+    },
+    "case": {
+      "id": "ng-amina-lawal-2002",
+      "place": "ng-amina-lawal-2002-city",
+      "category": "justice",
+      "status": "resolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Amina Lawal skazana na ukamienowanie i uniewinniona",
+          "summary": "W marcu 2002 roku sąd szariatu w Bakori, w stanie Katsina, skazał Aminę Lawal na śmierć przez ukamienowanie za urodzenie dziecka poza małżeństwem. Wyrok podtrzymano w Funtua w sierpniu 2002 roku. 25 września 2003 roku sąd apelacyjny stanu Katsina stosunkiem głosów cztery do jednego unieważnił skazanie z powodu błędów proceduralnych i braku wystarczających dowodów, uniewinniając Lawal."
+        },
+        "en": {
+          "title": "Amina Lawal sentenced to stoning and acquitted",
+          "summary": "In March 2002 a Sharia court in Bakori, Katsina State, sentenced Amina Lawal to death by stoning for bearing a child outside marriage. The sentence was upheld in Funtua in August 2002. On 25 September 2003 the Katsina State appeal court, by four votes to one, overturned the conviction because of procedural errors and insufficient evidence, acquitting Lawal."
+        },
+        "de": {
+          "title": "Amina Lawal zur Steinigung verurteilt und freigesprochen",
+          "summary": "Im März 2002 verurteilte ein Scharia-Gericht in Bakori im Bundesstaat Katsina Amina Lawal wegen der Geburt eines Kindes außerhalb der Ehe zum Tod durch Steinigung. Das Urteil wurde im August 2002 in Funtua bestätigt. Am 25. September 2003 hob das Berufungsgericht von Katsina die Verurteilung mit vier zu einer Stimme wegen Verfahrensfehlern und unzureichender Beweise auf und sprach Lawal frei."
+        },
+        "es": {
+          "title": "Amina Lawal, condenada a lapidación y absuelta",
+          "summary": "En marzo de 2002, un tribunal de la sharía en Bakori, estado de Katsina, condenó a Amina Lawal a morir lapidada por tener un hijo fuera del matrimonio. La sentencia fue confirmada en Funtua en agosto de 2002. El 25 de septiembre de 2003, el tribunal de apelación de Katsina, por cuatro votos contra uno, anuló la condena por errores procesales y pruebas insuficientes, absolviendo a Lawal."
+        },
+        "it": {
+          "title": "Amina Lawal condannata alla lapidazione e assolta",
+          "summary": "Nel marzo 2002 un tribunale della sharia a Bakori, nello Stato di Katsina, condannò Amina Lawal a morte per lapidazione per aver avuto un figlio fuori dal matrimonio. La sentenza fu confermata a Funtua nell'agosto 2002. Il 25 settembre 2003 la corte d'appello di Katsina, con quattro voti contro uno, annullò la condanna per errori procedurali e prove insufficienti, assolvendo Lawal."
+        },
+        "ja": {
+          "title": "石打ち刑を宣告され無罪となったアミナ・ラワル",
+          "summary": "2002年3月、カツィナ州バコリのシャリーア裁判所は、婚外子を産んだとしてアミナ・ラワルに石打ちによる死刑を宣告した。判決は2002年8月にフントゥアで支持された。2003年9月25日、カツィナ州控訴裁判所は4対1で、手続き上の誤りと証拠不十分を理由に有罪判決を取り消し、ラワルに無罪を言い渡した。"
+        },
+        "ru": {
+          "title": "Амина Лаваль: приговор к побиванию камнями и оправдание",
+          "summary": "В марте 2002 года шариатский суд в Бакори, штат Кацина, приговорил Амину Лаваль к смерти через побивание камнями за рождение ребёнка вне брака. Приговор был подтверждён в Фунтуа в августе 2002 года. 25 сентября 2003 года апелляционный суд штата Кацина четырьмя голосами против одного отменил осуждение из-за процедурных ошибок и недостатка доказательств, оправдав Лаваль."
+        },
+        "uk": {
+          "title": "Аміна Лаваль: вирок до побиття камінням і виправдання",
+          "summary": "У березні 2002 року шаріатський суд у Бакорі, штат Кацина, засудив Аміну Лаваль до смерті через побиття камінням за народження дитини поза шлюбом. Вирок підтвердили у Фунтуї в серпні 2002 року. 25 вересня 2003 року апеляційний суд штату Кацина чотирма голосами проти одного скасував засудження через процесуальні помилки та брак доказів, виправдавши Лаваль."
+        }
+      },
+      "source": [
+        "thenewhumanitarian.org",
+        "https://www.thenewhumanitarian.org/news/2003/09/25/appeal-court-saves-woman-stoning-death"
+      ],
+      "keywords": [
+        "Amina Lawal",
+        "Katsina",
+        "Funtua"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thenewhumanitarian.org",
+        "url": "https://www.thenewhumanitarian.org/news/2003/09/25/appeal-court-saves-woman-stoning-death"
+      },
+      {
+        "label": "fidh.org",
+        "url": "https://www.fidh.org/en/region/Africa/nigeria/Stoning-to-Death-A-woman-saved-a"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Abudża (orientacyjnie)",
+        "en": "Abuja (approximate)"
+      },
+      "center": [
+        9.06,
+        7.49
+      ]
+    },
+    "case": {
+      "id": "ng-apo-six-2005",
+      "place": "ng-apo-six-2005-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2005
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwa Apo Six w Abudży",
+          "summary": "W nocy z 7 na 8 czerwca 2005 roku w Abudży policjanci zastrzelili sześcioro młodych cywilów związanych z dzielnicą Apo, znanych jako Apo Six. 9 marca 2017 roku sąd skazał dwóch byłych funkcjonariuszy na śmierć za zabójstwo dwóch ofiar, trzech oskarżonych uniewinnił z braku dowodów, a jeden pozostał zbiegiem; za śmierć pozostałych czterech nikt nie został skazany."
+        },
+        "en": {
+          "title": "The Apo Six killings in Abuja",
+          "summary": "On the night of 7-8 June 2005, police officers in Abuja shot dead six young civilians linked to the Apo district, known as the Apo Six. On 9 March 2017 a court sentenced two former officers to death for killing two of the victims, acquitted three defendants for lack of evidence, and one remained at large; nobody was convicted for the other four deaths."
+        },
+        "de": {
+          "title": "Die Apo-Six-Tötungen in Abuja",
+          "summary": "In der Nacht vom 7. auf den 8. Juni 2005 erschossen Polizisten in Abuja sechs junge Zivilisten aus dem Stadtteil Apo, bekannt als Apo Six. Am 9. März 2017 verurteilte ein Gericht zwei ehemalige Beamte wegen der Tötung zweier Opfer zum Tode, sprach drei Angeklagte aus Mangel an Beweisen frei, und einer blieb flüchtig; für die übrigen vier Todesfälle wurde niemand verurteilt."
+        },
+        "es": {
+          "title": "Los asesinatos de los Apo Six en Abuya",
+          "summary": "En la noche del 7 al 8 de junio de 2005, policías en Abuya mataron a tiros a seis jóvenes civiles vinculados al distrito de Apo, conocidos como los Apo Six. El 9 de marzo de 2017 un tribunal condenó a muerte a dos exagentes por matar a dos víctimas, absolvió a tres acusados por falta de pruebas y uno siguió fugado; nadie fue condenado por las otras cuatro muertes."
+        },
+        "it": {
+          "title": "Le uccisioni degli Apo Six ad Abuja",
+          "summary": "Nella notte tra il 7 e l'8 giugno 2005, agenti di polizia ad Abuja uccisero a colpi d'arma da fuoco sei giovani civili legati al quartiere di Apo, noti come Apo Six. Il 9 marzo 2017 un tribunale condannò a morte due ex agenti per l'uccisione di due vittime, assolse tre imputati per mancanza di prove e uno rimase latitante; nessuno fu condannato per le altre quattro morti."
+        },
+        "ja": {
+          "title": "アブジャのアポ・シックス殺害事件",
+          "summary": "2005年6月7日から8日の夜、アブジャで警察官がアポ地区に関わる若い市民6人を射殺し、「アポ・シックス」として知られるようになった。2017年3月9日、裁判所は元警察官2人に被害者2人の殺害で死刑を言い渡し、証拠不足で被告3人を無罪とし、1人は逃亡したままだった。残る4人の死については誰も有罪とならなかった。"
+        },
+        "ru": {
+          "title": "Убийства «Апо Сикс» в Абудже",
+          "summary": "В ночь с 7 на 8 июня 2005 года полицейские в Абудже застрелили шестерых молодых гражданских лиц, связанных с районом Апо и известных как «Апо Сикс». 9 марта 2017 года суд приговорил двух бывших сотрудников к смерти за убийство двух жертв, оправдал троих обвиняемых за недостатком доказательств, а один остался в бегах; за смерть остальных четырёх никто не был осуждён."
+        },
+        "uk": {
+          "title": "Вбивства «Апо Сікс» в Абуджі",
+          "summary": "У ніч із 7 на 8 червня 2005 року поліцейські в Абуджі застрелили шістьох молодих цивільних, пов'язаних із районом Апо і відомих як «Апо Сікс». 9 березня 2017 року суд засудив двох колишніх співробітників до смерті за вбивство двох жертв, виправдав трьох обвинувачених через брак доказів, а один залишився втікачем; за смерть інших чотирьох нікого не засудили."
+        }
+      },
+      "source": [
+        "thetrentonline.com",
+        "https://www.thetrentonline.com/policemen-killed-apo-6-sentenced-death/"
+      ],
+      "keywords": [
+        "Apo Six",
+        "Abuja",
+        "Ezekiel Acheneje"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thetrentonline.com",
+        "url": "https://www.thetrentonline.com/policemen-killed-apo-6-sentenced-death/"
+      },
+      {
+        "label": "thecitizenng.com",
+        "url": "https://thecitizenng.com/apo-6-court-sentences-2-ex-policemen-to-death/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Madalla (orientacyjnie)",
+        "en": "Madalla (approximate)"
+      },
+      "center": [
+        9.08,
+        7.22
+      ]
+    },
+    "case": {
+      "id": "ng-madalla-church-bombing-2011",
+      "place": "ng-madalla-church-bombing-2011-city",
+      "category": "terrorism",
+      "status": "ongoing",
+      "years": [
+        2011
+      ],
+      "text": {
+        "pl": {
+          "title": "Zamach na kościół św. Teresy w Madalli",
+          "summary": "25 grudnia 2011 roku zamach bombowy przy katolickim kościele św. Teresy w Madalli, niedaleko Abudży, zabił co najmniej 37 osób i ranił 57 kolejnych; odpowiedzialność przyjęło Boko Haram. 20 grudnia 2013 roku Kabiru Umar, zwany Kabiru Sokoto, został skazany na dożywocie w związku z atakiem. W 2026 roku wystąpił o zgodę na spóźnioną apelację, a wyrok nadal obowiązuje."
+        },
+        "en": {
+          "title": "Bombing of St Theresa's Church in Madalla",
+          "summary": "On 25 December 2011 a bomb attack at St Theresa's Catholic Church in Madalla, near Abuja, killed at least 37 people and injured 57 others; Boko Haram claimed responsibility. On 20 December 2013 Kabiru Umar, known as Kabiru Sokoto, was sentenced to life imprisonment in connection with the attack. In 2026 he sought permission for a late appeal, while the conviction remained in force."
+        },
+        "de": {
+          "title": "Anschlag auf die St.-Theresa-Kirche in Madalla",
+          "summary": "Am 25. Dezember 2011 tötete ein Bombenanschlag an der katholischen St.-Theresa-Kirche in Madalla nahe Abuja mindestens 37 Menschen und verletzte 57 weitere; Boko Haram bekannte sich dazu. Am 20. Dezember 2013 wurde Kabiru Umar, genannt Kabiru Sokoto, im Zusammenhang mit dem Anschlag zu lebenslanger Haft verurteilt. 2026 beantragte er die Zulassung einer verspäteten Berufung, während das Urteil weiter gilt."
+        },
+        "es": {
+          "title": "Atentado contra la iglesia de Santa Teresa en Madalla",
+          "summary": "El 25 de diciembre de 2011, un atentado con bomba en la iglesia católica de Santa Teresa en Madalla, cerca de Abuya, mató al menos a 37 personas e hirió a otras 57; Boko Haram reivindicó la autoría. El 20 de diciembre de 2013, Kabiru Umar, conocido como Kabiru Sokoto, fue condenado a cadena perpetua en relación con el ataque. En 2026 pidió permiso para una apelación tardía, mientras la condena seguía vigente."
+        },
+        "it": {
+          "title": "Attentato alla chiesa di Santa Teresa a Madalla",
+          "summary": "Il 25 dicembre 2011 un attentato dinamitardo presso la chiesa cattolica di Santa Teresa a Madalla, vicino ad Abuja, uccise almeno 37 persone e ne ferì altre 57; Boko Haram ne rivendicò la responsabilità. Il 20 dicembre 2013 Kabiru Umar, noto come Kabiru Sokoto, fu condannato all'ergastolo in relazione all'attacco. Nel 2026 chiese il permesso per un appello tardivo, mentre la condanna restava in vigore."
+        },
+        "ja": {
+          "title": "マダラの聖テレサ教会爆破事件",
+          "summary": "2011年12月25日、アブジャ近郊マダラのカトリック聖テレサ教会での爆弾攻撃により少なくとも37人が死亡し、57人が負傷した。ボコ・ハラムが犯行声明を出した。2013年12月20日、カビル・ソコトとして知られるカビル・ウマルはこの攻撃に関連して終身刑を言い渡された。2026年、彼は期限後の控訴許可を求めたが、有罪判決は有効なままである。"
+        },
+        "ru": {
+          "title": "Взрыв у церкви Святой Терезы в Мадале",
+          "summary": "25 декабря 2011 года взрыв у католической церкви Святой Терезы в Мадале, недалеко от Абуджи, убил не менее 37 человек и ранил ещё 57; ответственность взяла на себя «Боко Харам». 20 декабря 2013 года Кабиру Умар, известный как Кабиру Сокото, был приговорён к пожизненному заключению в связи с нападением. В 2026 году он попросил разрешения на позднюю апелляцию, а приговор оставался в силе."
+        },
+        "uk": {
+          "title": "Вибух біля церкви Святої Терези в Мадаллі",
+          "summary": "25 грудня 2011 року вибух біля католицької церкви Святої Терези в Мадаллі, недалеко від Абуджі, вбив щонайменше 37 людей і поранив ще 57; відповідальність взяло на себе «Боко Гарам». 20 грудня 2013 року Кабіру Умара, відомого як Кабіру Сокото, засудили до довічного ув'язнення у зв'язку з нападом. У 2026 році він попросив дозволу на пізню апеляцію, а вирок залишався чинним."
+        }
+      },
+      "source": [
+        "inquirer.ng",
+        "https://inquirer.ng/2026/05/18/boko-haram-convict-kabiru-sokoto-appeals-life-sentence/"
+      ],
+      "keywords": [
+        "Madalla",
+        "Kabiru Sokoto",
+        "Boko Haram"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "inquirer.ng",
+        "url": "https://inquirer.ng/2026/05/18/boko-haram-convict-kabiru-sokoto-appeals-life-sentence/"
+      },
+      {
+        "label": "features.hrw.org",
+        "url": "https://features.hrw.org/features/HRW_2014_report/Those_Terrible_Weeks_in_Their_Camp/chapter-4.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Chibok (orientacyjnie)",
+        "en": "Chibok (approximate)"
+      },
+      "center": [
+        10.88,
+        12.84
+      ]
+    },
+    "case": {
+      "id": "ng-chibok-schoolgirls-2014",
+      "place": "ng-chibok-schoolgirls-2014-city",
+      "category": "kidnapping",
+      "status": "unresolved",
+      "years": [
+        2014
+      ],
+      "text": {
+        "pl": {
+          "title": "Porwanie uczennic z Chibok",
+          "summary": "W nocy 14 kwietnia 2014 roku bojownicy Boko Haram uprowadzili 276 uczennic ze szkoły średniej w Chibok, w stanie Borno. Część dziewcząt uciekła, a 103 uwolniono w latach 2016-2017 w zamian za więźniów. Według raportu ONZ z września 2025 roku co najmniej 91 nadal przebywało w niewoli albo ich los pozostawał nieznany, więc sprawa pozostaje nierozwiązana."
+        },
+        "en": {
+          "title": "Kidnapping of the Chibok schoolgirls",
+          "summary": "On the night of 14 April 2014, Boko Haram fighters abducted 276 schoolgirls from a secondary school in Chibok, Borno State. Some of the girls escaped, and 103 were released in 2016-2017 in exchange for prisoners. According to a UN report from September 2025, at least 91 remained in captivity or their fate was unknown, so the case remains unresolved."
+        },
+        "de": {
+          "title": "Entführung der Schülerinnen von Chibok",
+          "summary": "In der Nacht des 14. April 2014 entführten Kämpfer von Boko Haram 276 Schülerinnen aus einer weiterführenden Schule in Chibok im Bundesstaat Borno. Einige Mädchen entkamen, und 103 wurden 2016-2017 im Austausch gegen Gefangene freigelassen. Nach einem UN-Bericht vom September 2025 blieben mindestens 91 in Gefangenschaft oder ihr Schicksal war unbekannt, sodass der Fall ungelöst bleibt."
+        },
+        "es": {
+          "title": "Secuestro de las escolares de Chibok",
+          "summary": "En la noche del 14 de abril de 2014, combatientes de Boko Haram secuestraron a 276 escolares de una escuela secundaria en Chibok, estado de Borno. Algunas niñas escaparon y 103 fueron liberadas en 2016-2017 a cambio de prisioneros. Según un informe de la ONU de septiembre de 2025, al menos 91 seguían en cautiverio o su destino era desconocido, por lo que el caso sigue sin resolverse."
+        },
+        "it": {
+          "title": "Rapimento delle studentesse di Chibok",
+          "summary": "Nella notte del 14 aprile 2014, combattenti di Boko Haram rapirono 276 studentesse da una scuola secondaria a Chibok, nello Stato di Borno. Alcune ragazze fuggirono e 103 furono liberate nel 2016-2017 in cambio di prigionieri. Secondo un rapporto ONU del settembre 2025, almeno 91 restavano in prigionia o il loro destino era sconosciuto, quindi il caso resta irrisolto."
+        },
+        "ja": {
+          "title": "チボク女子生徒誘拐事件",
+          "summary": "2014年4月14日の夜、ボコ・ハラムの戦闘員がボルノ州チボクの中等学校から女子生徒276人を誘拐した。一部の少女は逃げ、103人は2016年から2017年に囚人との交換で解放された。2025年9月の国連報告書によると、少なくとも91人が依然として拘束されているか行方が不明であり、事件は未解決のままである。"
+        },
+        "ru": {
+          "title": "Похищение школьниц из Чибока",
+          "summary": "В ночь на 14 апреля 2014 года боевики «Боко Харам» похитили 276 школьниц из средней школы в Чибоке, штат Борно. Часть девочек сбежала, а 103 были освобождены в 2016-2017 годах в обмен на заключённых. По докладу ООН от сентября 2025 года, не менее 91 по-прежнему находились в плену или их судьба была неизвестна, поэтому дело остаётся нераскрытым."
+        },
+        "uk": {
+          "title": "Викрадення школярок із Чибока",
+          "summary": "У ніч на 14 квітня 2014 року бойовики «Боко Гарам» викрали 276 школярок із середньої школи в Чибоку, штат Борно. Частина дівчат втекла, а 103 звільнили у 2016-2017 роках в обмін на в'язнів. За звітом ООН від вересня 2025 року, щонайменше 91 досі перебували в полоні або їхня доля була невідома, тож справа залишається нерозкритою."
+        }
+      },
+      "source": [
+        "ohchr.org",
+        "https://www.ohchr.org/en/press-releases/2025/09/nigeria-un-committee-finds-grave-and-systematic-violations-persist-after"
+      ],
+      "keywords": [
+        "Chibok",
+        "Boko Haram",
+        "Borno"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "ohchr.org",
+        "url": "https://www.ohchr.org/en/press-releases/2025/09/nigeria-un-committee-finds-grave-and-systematic-violations-persist-after"
+      },
+      {
+        "label": "amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/news/2024/04/nigeria-decade-after-boko-haram-attack-on-chibok-82-girls-still-in-captivity/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Buni Yadi (orientacyjnie)",
+        "en": "Buni Yadi (approximate)"
+      },
+      "center": [
+        11.27,
+        11.93
+      ]
+    },
+    "case": {
+      "id": "ng-buni-yadi-school-attack-2014",
+      "place": "ng-buni-yadi-school-attack-2014-city",
+      "category": "terrorism",
+      "status": "unresolved",
+      "years": [
+        2014
+      ],
+      "text": {
+        "pl": {
+          "title": "Atak na szkołę w Buni Yadi",
+          "summary": "W nocy z 24 na 25 lutego 2014 roku uzbrojeni napastnicy wdarli się do Federal Government College w Buni Yadi w stanie Yobe, podpalili internat i strzelali do uciekających uczniów. Władze podały, że zginęło 59 chłopców, a wszystkie 24 budynki szkoły spłonęły. Atak przypisano Boko Haram, lecz żadna grupa się do niego nie przyznała i nie odnotowano procesu sprawców."
+        },
+        "en": {
+          "title": "Attack on the school in Buni Yadi",
+          "summary": "On the night of 24-25 February 2014, armed attackers entered the Federal Government College in Buni Yadi, Yobe State, set the dormitory on fire and shot at fleeing students. Authorities said 59 boys were killed and all 24 school buildings burned down. The attack was attributed to Boko Haram, but no group claimed responsibility and no trial of the perpetrators has been reported."
+        },
+        "de": {
+          "title": "Angriff auf die Schule in Buni Yadi",
+          "summary": "In der Nacht vom 24. auf den 25. Februar 2014 drangen bewaffnete Angreifer in das Federal Government College in Buni Yadi im Bundesstaat Yobe ein, setzten das Internat in Brand und schossen auf fliehende Schüler. Nach Behördenangaben wurden 59 Jungen getötet und alle 24 Schulgebäude brannten nieder. Der Anschlag wurde Boko Haram zugeschrieben, doch keine Gruppe bekannte sich dazu, und ein Prozess gegen die Täter ist nicht bekannt."
+        },
+        "es": {
+          "title": "Ataque a la escuela de Buni Yadi",
+          "summary": "En la noche del 24 al 25 de febrero de 2014, atacantes armados entraron en el Federal Government College de Buni Yadi, en el estado de Yobe, incendiaron el dormitorio y dispararon contra los alumnos que huían. Las autoridades dijeron que murieron 59 chicos y que ardieron los 24 edificios de la escuela. El ataque se atribuyó a Boko Haram, pero ningún grupo lo reivindicó y no consta un juicio contra los autores."
+        },
+        "it": {
+          "title": "Attacco alla scuola di Buni Yadi",
+          "summary": "Nella notte tra il 24 e il 25 febbraio 2014, assalitori armati entrarono nel Federal Government College di Buni Yadi, nello Stato di Yobe, incendiarono il dormitorio e spararono agli studenti in fuga. Le autorità riferirono che furono uccisi 59 ragazzi e che tutti i 24 edifici della scuola bruciarono. L'attacco fu attribuito a Boko Haram, ma nessun gruppo lo rivendicò e non risulta un processo contro i responsabili."
+        },
+        "ja": {
+          "title": "ブニ・ヤディの学校襲撃",
+          "summary": "2014年2月24日から25日にかけての夜、武装した襲撃者がヨベ州ブニ・ヤディの連邦政府カレッジに侵入し、寮に放火して逃げる生徒たちに発砲した。当局によると少年59人が殺害され、学校の建物24棟すべてが焼失した。襲撃はボコ・ハラムの犯行とされたが、犯行声明を出した組織はなく、実行犯の裁判も報じられていない。"
+        },
+        "ru": {
+          "title": "Нападение на школу в Буни-Яди",
+          "summary": "В ночь с 24 на 25 февраля 2014 года вооружённые нападавшие проникли в Федеральный правительственный колледж в Буни-Яди, штат Йобе, подожгли общежитие и стреляли по убегавшим ученикам. Власти сообщили, что погибли 59 мальчиков, а все 24 здания школы сгорели. Нападение приписали «Боко Харам», но ни одна группировка не взяла на себя ответственность, а о суде над исполнителями не сообщалось."
+        },
+        "uk": {
+          "title": "Напад на школу в Буні-Яді",
+          "summary": "У ніч з 24 на 25 лютого 2014 року озброєні нападники проникли до Федерального урядового коледжу в Буні-Яді, штат Йобе, підпалили гуртожиток і стріляли по учнях, які тікали. Влада повідомила, що загинули 59 хлопців, а всі 24 будівлі школи згоріли. Напад приписали «Боко Харам», але жодне угруповання не взяло на себе відповідальність, а про суд над виконавцями не повідомлялося."
+        }
+      },
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/news/2014/07/15/nigeria-boko-haram-kills-2053-civilians-6-months"
+      ],
+      "keywords": [
+        "Buni Yadi",
+        "Boko Haram",
+        "Yobe"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "hrw.org",
+        "url": "https://www.hrw.org/news/2014/07/15/nigeria-boko-haram-kills-2053-civilians-6-months"
+      },
+      {
+        "label": "reliefweb.int",
+        "url": "https://reliefweb.int/report/nigeria/boko-haram-s-deadly-school-attack"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Lagos (orientacyjnie)",
+        "en": "Lagos (approximate)"
+      },
+      "center": [
+        6.52,
+        3.37
+      ]
+    },
+    "case": {
+      "id": "ng-evans-kidnapper-lagos-2017",
+      "place": "ng-evans-kidnapper-lagos-2017-city",
+      "category": "kidnapping",
+      "status": "ongoing",
+      "years": [
+        2017
+      ],
+      "text": {
+        "pl": {
+          "title": "Porywacz Evans z Lagos",
+          "summary": "Chukwudimeme Onwuamadike, znany jako Evans, został zatrzymany w Lagos 10 czerwca 2017 roku po latach porwań dla okupu. W lutym 2022 roku sąd w Lagos skazał go na dożywocie za porwanie przedsiębiorcy Donatusa Dunu, a we wrześniu 2022 roku na 21 lat za porwanie Sylvanusa Ahanonu. W październiku 2025 roku ponownie postawiono go przed sądem pod zarzutem zabójstwa dwóch policjantów; nie przyznał się do winy."
+        },
+        "en": {
+          "title": "Evans the kidnapper of Lagos",
+          "summary": "Chukwudimeme Onwuamadike, known as Evans, was arrested in Lagos on 10 June 2017 after years of kidnappings for ransom. In February 2022 a Lagos court sentenced him to life imprisonment for kidnapping businessman Donatus Dunu, and in September 2022 to 21 years for kidnapping Sylvanus Ahanonu. In October 2025 he was re-arraigned on charges of murdering two police officers; he pleaded not guilty."
+        },
+        "de": {
+          "title": "Der Entführer Evans aus Lagos",
+          "summary": "Chukwudimeme Onwuamadike, bekannt als Evans, wurde am 10. Juni 2017 in Lagos nach Jahren von Entführungen zur Lösegelderpressung festgenommen. Im Februar 2022 verurteilte ihn ein Gericht in Lagos zu lebenslanger Haft für die Entführung des Unternehmers Donatus Dunu und im September 2022 zu 21 Jahren für die Entführung von Sylvanus Ahanonu. Im Oktober 2025 wurde er wegen der Ermordung zweier Polizisten erneut angeklagt; er plädierte auf nicht schuldig."
+        },
+        "es": {
+          "title": "Evans, el secuestrador de Lagos",
+          "summary": "Chukwudimeme Onwuamadike, conocido como Evans, fue detenido en Lagos el 10 de junio de 2017 tras años de secuestros por rescate. En febrero de 2022 un tribunal de Lagos lo condenó a cadena perpetua por secuestrar al empresario Donatus Dunu, y en septiembre de 2022 a 21 años por secuestrar a Sylvanus Ahanonu. En octubre de 2025 volvió a ser acusado del asesinato de dos policías; se declaró no culpable."
+        },
+        "it": {
+          "title": "Evans, il rapitore di Lagos",
+          "summary": "Chukwudimeme Onwuamadike, noto come Evans, fu arrestato a Lagos il 10 giugno 2017 dopo anni di rapimenti a scopo di riscatto. Nel febbraio 2022 un tribunale di Lagos lo condannò all'ergastolo per il rapimento dell'imprenditore Donatus Dunu e nel settembre 2022 a 21 anni per il rapimento di Sylvanus Ahanonu. Nell'ottobre 2025 fu nuovamente incriminato per l'omicidio di due poliziotti; si dichiarò non colpevole."
+        },
+        "ja": {
+          "title": "ラゴスの誘拐犯エヴァンス",
+          "summary": "エヴァンスとして知られるチュクウディメメ・オンウアマディケは、長年にわたる身代金目的の誘拐の末、2017年6月10日にラゴスで逮捕された。2022年2月、ラゴスの裁判所は実業家ドナトゥス・ドゥヌの誘拐で終身刑を、同年9月にはシルヴァヌス・アハノヌの誘拐で懲役21年を言い渡した。2025年10月、警察官2人の殺害容疑で再び起訴されたが、無罪を主張した。"
+        },
+        "ru": {
+          "title": "Похититель Эванс из Лагоса",
+          "summary": "Чуквудидеме Онвуамадике, известный как Эванс, был задержан в Лагосе 10 июня 2017 года после многих лет похищений ради выкупа. В феврале 2022 года суд в Лагосе приговорил его к пожизненному заключению за похищение предпринимателя Донатуса Дуну, а в сентябре 2022 года — к 21 году за похищение Сильвануса Аханону. В октябре 2025 года ему вновь предъявили обвинение в убийстве двух полицейских; вину он не признал."
+        },
+        "uk": {
+          "title": "Викрадач Еванс із Лагоса",
+          "summary": "Чуквудімеме Онвуамадіке, відомий як Еванс, був затриманий у Лагосі 10 червня 2017 року після багатьох років викрадень заради викупу. У лютому 2022 року суд у Лагосі засудив його до довічного ув'язнення за викрадення підприємця Донатуса Дуну, а у вересні 2022 року — до 21 року за викрадення Сільвануса Аханону. У жовтні 2025 року йому знову висунули обвинувачення у вбивстві двох поліцейських; провини він не визнав."
+        }
+      },
+      "source": [
+        "businessday.ng",
+        "https://businessday.ng/news/article/evans-convicted-kidnapper-opts-for-plea-bargain-on-murder-kidnapping-charges/?amp"
+      ],
+      "keywords": [
+        "Evans",
+        "Chukwudimeme Onwuamadike",
+        "Lagos"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "businessday.ng",
+        "url": "https://businessday.ng/news/article/evans-convicted-kidnapper-opts-for-plea-bargain-on-murder-kidnapping-charges/?amp"
+      },
+      {
+        "label": "platformtimes.com.ng",
+        "url": "https://platformtimes.com.ng/evans-re-arraigned-for-alleged-killing-of-two-police-officers-in-lagos/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Sokoto (orientacyjnie)",
+        "en": "Sokoto (approximate)"
+      },
+      "center": [
+        13.06,
+        5.24
+      ]
+    },
+    "case": {
+      "id": "ng-deborah-samuel-sokoto-2022",
+      "place": "ng-deborah-samuel-sokoto-2022-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Deborah Samuel w Sokoto",
+          "summary": "12 maja 2022 roku Deborah Samuel Yakubu, studentka Shehu Shagari College of Education w Sokoto, została ukamienowana i spalona przez tłum kolegów po oskarżeniu o bluźnierstwo w grupowym czacie. Policja zatrzymała dwóch studentów, lecz oskarżono ich jedynie o spisek i zakłócanie porządku publicznego. 30 stycznia 2023 roku sąd skreślił sprawę z powodu nieobecności oskarżenia; nikt nie został skazany za jej zabójstwo."
+        },
+        "en": {
+          "title": "The killing of Deborah Samuel in Sokoto",
+          "summary": "On 12 May 2022 Deborah Samuel Yakubu, a student at the Shehu Shagari College of Education in Sokoto, was stoned and burned by a mob of fellow students after being accused of blasphemy in a group chat. Police arrested two students, but they were charged only with conspiracy and inciting public disturbance. On 30 January 2023 the court struck out the case because the prosecution failed to appear; nobody has been convicted of her killing."
+        },
+        "de": {
+          "title": "Die Tötung von Deborah Samuel in Sokoto",
+          "summary": "Am 12. Mai 2022 wurde Deborah Samuel Yakubu, Studentin am Shehu Shagari College of Education in Sokoto, von einem Mob aus Mitstudenten gesteinigt und verbrannt, nachdem sie in einem Gruppenchat der Blasphemie beschuldigt worden war. Die Polizei nahm zwei Studenten fest, angeklagt wurden sie jedoch nur wegen Verschwörung und Störung der öffentlichen Ordnung. Am 30. Januar 2023 strich das Gericht den Fall wegen des Nichterscheinens der Anklage; niemand wurde für ihre Tötung verurteilt."
+        },
+        "es": {
+          "title": "El asesinato de Deborah Samuel en Sokoto",
+          "summary": "El 12 de mayo de 2022 Deborah Samuel Yakubu, estudiante del Shehu Shagari College of Education de Sokoto, fue lapidada y quemada por una multitud de compañeros tras ser acusada de blasfemia en un chat de grupo. La policía detuvo a dos estudiantes, pero solo fueron acusados de conspiración e incitación al desorden público. El 30 de enero de 2023 el tribunal archivó el caso por la ausencia de la acusación; nadie ha sido condenado por su asesinato."
+        },
+        "it": {
+          "title": "L'uccisione di Deborah Samuel a Sokoto",
+          "summary": "Il 12 maggio 2022 Deborah Samuel Yakubu, studentessa dello Shehu Shagari College of Education di Sokoto, fu lapidata e bruciata da una folla di compagni dopo essere stata accusata di blasfemia in una chat di gruppo. La polizia arrestò due studenti, ma furono accusati solo di cospirazione e incitamento al disordine pubblico. Il 30 gennaio 2023 il tribunale cancellò il caso per l'assenza dell'accusa; nessuno è stato condannato per la sua uccisione."
+        },
+        "ja": {
+          "title": "ソコトでのデボラ・サミュエル殺害",
+          "summary": "2022年5月12日、ソコトのシェフ・シャガリ教育カレッジの学生デボラ・サミュエル・ヤクブは、グループチャットで冒涜したと非難された後、同級生の群衆に石を投げられ焼かれて殺された。警察は学生2人を逮捕したが、起訴されたのは共謀と公共の秩序を乱す扇動のみだった。2023年1月30日、検察側の欠席により裁判所は事件を打ち切った。彼女の殺害で有罪判決を受けた者はいない。"
+        },
+        "ru": {
+          "title": "Убийство Деборы Самуэль в Сокото",
+          "summary": "12 мая 2022 года Дебора Самуэль Якубу, студентка Педагогического колледжа имени Шеху Шагари в Сокото, была забита камнями и сожжена толпой сокурсников после обвинения в богохульстве в групповом чате. Полиция задержала двух студентов, но им предъявили лишь обвинения в сговоре и подстрекательстве к нарушению общественного порядка. 30 января 2023 года суд прекратил дело из-за неявки обвинения; никто не был осуждён за её убийство."
+        },
+        "uk": {
+          "title": "Вбивство Дебори Самуель у Сокото",
+          "summary": "12 травня 2022 року Дебора Самуель Якубу, студентка Педагогічного коледжу імені Шеху Шагарі в Сокото, була закидана камінням і спалена натовпом однокурсників після звинувачення в богохульстві в груповому чаті. Поліція затримала двох студентів, але їм висунули лише обвинувачення у змові та підбурюванні до порушення громадського порядку. 30 січня 2023 року суд закрив справу через неявку обвинувачення; нікого не було засуджено за її вбивство."
+        }
+      },
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/news/2022/05/16/student-nigeria-murdered-over-blasphemy-allegation"
+      ],
+      "keywords": [
+        "Deborah Samuel Yakubu",
+        "Sokoto",
+        "Shehu Shagari College"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "hrw.org",
+        "url": "https://www.hrw.org/news/2022/05/16/student-nigeria-murdered-over-blasphemy-allegation"
+      },
+      {
+        "label": "businesspost.ng",
+        "url": "https://businesspost.ng/general/blasphemy-group-renews-call-for-probe-prosecution-in-deborah-yakubus-demise/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-01",
+    "place": {
+      "country": "NG",
+      "name": {
+        "pl": "Owo (orientacyjnie)",
+        "en": "Owo (approximate)"
+      },
+      "center": [
+        7.2,
+        5.59
+      ]
+    },
+    "case": {
+      "id": "ng-owo-church-attack-2022",
+      "place": "ng-owo-church-attack-2022-city",
+      "category": "terrorism",
+      "status": "ongoing",
+      "years": [
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Atak na kościół w Owo",
+          "summary": "5 czerwca 2022 roku, podczas mszy w niedzielę Zesłania Ducha Świętego, napastnicy otworzyli ogień i zdetonowali ładunki w kościele św. Franciszka Ksawerego w Owo w stanie Ondo. Według sądu zginęło 41 wiernych, a ponad 100 zostało rannych. 3 czerwca 2026 roku sąd federalny w Abudży skazał czterech mężczyzn na karę śmierci za terroryzm, a piątego uniewinnił; obrona zapowiedziała apelację."
+        },
+        "en": {
+          "title": "Attack on the church in Owo",
+          "summary": "On 5 June 2022, during Pentecost Sunday Mass, attackers opened fire and detonated explosives at St Francis Xavier Catholic Church in Owo, Ondo State. According to the court, 41 worshippers were killed and more than 100 injured. On 3 June 2026 a federal court in Abuja sentenced four men to death for terrorism and acquitted a fifth; the defence said it would appeal."
+        },
+        "de": {
+          "title": "Anschlag auf die Kirche in Owo",
+          "summary": "Am 5. Juni 2022 eröffneten Angreifer während der Pfingstmesse in der Kirche St. Franz Xaver in Owo im Bundesstaat Ondo das Feuer und zündeten Sprengsätze. Nach Angaben des Gerichts wurden 41 Gläubige getötet und mehr als 100 verletzt. Am 3. Juni 2026 verurteilte ein Bundesgericht in Abuja vier Männer wegen Terrorismus zum Tode und sprach einen fünften frei; die Verteidigung kündigte Berufung an."
+        },
+        "es": {
+          "title": "Ataque a la iglesia de Owo",
+          "summary": "El 5 de junio de 2022, durante la misa del domingo de Pentecostés, unos atacantes abrieron fuego y detonaron explosivos en la iglesia de San Francisco Javier de Owo, en el estado de Ondo. Según el tribunal, murieron 41 fieles y más de 100 resultaron heridos. El 3 de junio de 2026 un tribunal federal de Abuya condenó a muerte a cuatro hombres por terrorismo y absolvió a un quinto; la defensa anunció que apelaría."
+        },
+        "it": {
+          "title": "Attacco alla chiesa di Owo",
+          "summary": "Il 5 giugno 2022, durante la messa della domenica di Pentecoste, alcuni assalitori aprirono il fuoco e fecero esplodere ordigni nella chiesa di San Francesco Saverio a Owo, nello Stato di Ondo. Secondo il tribunale, 41 fedeli furono uccisi e oltre 100 rimasero feriti. Il 3 giugno 2026 un tribunale federale di Abuja condannò a morte quattro uomini per terrorismo e ne assolse un quinto; la difesa annunciò l'appello."
+        },
+        "ja": {
+          "title": "オウォの教会襲撃",
+          "summary": "2022年6月5日、ペンテコステの日曜ミサの最中、襲撃者がオンド州オウォの聖フランシスコ・ザビエル教会で発砲し、爆発物を爆発させた。裁判所によると信徒41人が殺害され、100人以上が負傷した。2026年6月3日、アブジャの連邦裁判所は男4人にテロ罪で死刑を言い渡し、5人目を無罪とした。弁護側は控訴する意向を示した。"
+        },
+        "ru": {
+          "title": "Нападение на церковь в Ово",
+          "summary": "5 июня 2022 года, во время мессы в воскресенье Пятидесятницы, нападавшие открыли огонь и взорвали взрывные устройства в церкви Святого Франциска Ксаверия в Ово, штат Ондо. По данным суда, 41 прихожанин погиб и более 100 получили ранения. 3 июня 2026 года федеральный суд в Абудже приговорил четверых мужчин к смертной казни за терроризм и оправдал пятого; защита заявила об апелляции."
+        },
+        "uk": {
+          "title": "Напад на церкву в Ово",
+          "summary": "5 червня 2022 року, під час меси в неділю П'ятдесятниці, нападники відкрили вогонь і підірвали вибухові пристрої в церкві Святого Франциска Ксав'єра в Ово, штат Ондо. За даними суду, 41 парафіянин загинув і понад 100 дістали поранення. 3 червня 2026 року федеральний суд в Абуджі засудив чотирьох чоловіків до смертної кари за тероризм і виправдав п'ятого; захист заявив про апеляцію."
+        }
+      },
+      "source": [
+        "reuters.com",
+        "https://www.reuters.com/world/africa/nigerian-court-sentences-four-death-over-2022-owo-catholic-church-attack-2026-06-03/"
+      ],
+      "keywords": [
+        "Owo",
+        "St Francis Xavier",
+        "Ondo"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "reuters.com",
+        "url": "https://www.reuters.com/world/africa/nigerian-court-sentences-four-death-over-2022-owo-catholic-church-attack-2026-06-03/"
+      },
+      {
+        "label": "businessday.ng",
+        "url": "https://businessday.ng/news/article/court-sentences-four-convicted-in-owo-church-attack-to-death-by-hanging/?amp"
+      }
+    ]
+  }
+]
