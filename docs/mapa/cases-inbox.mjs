@@ -35390,3 +35390,303 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-esther-brown-2021-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Glasgow (orientacyjnie)",
+      "en": "Glasgow (approximate)"
+    },
+    "center": [
+      55.87,
+      -4.28
+    ]
+  },
+  "gb-lynda-spence-2011-city": {
+    "country": "GB",
+    "name": {
+      "pl": "West Kilbride (orientacyjnie)",
+      "en": "West Kilbride (approximate)"
+    },
+    "center": [
+      55.69,
+      -4.86
+    ]
+  },
+  "gb-karen-buckley-2015-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Glasgow (orientacyjnie)",
+      "en": "Glasgow (approximate)"
+    },
+    "center": [
+      55.87,
+      -4.27
+    ]
+  },
+  "gb-julie-reilly-2018-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Govan, Glasgow (orientacyjnie)",
+      "en": "Govan, Glasgow (approximate)"
+    },
+    "center": [
+      55.86,
+      -4.31
+    ]
+  },
+  "gb-surjit-singh-chhokar-1998-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Overtown, Wishaw (orientacyjnie)",
+      "en": "Overtown, Wishaw (approximate)"
+    },
+    "center": [
+      55.755,
+      -3.911
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-esther-brown-2021",
+    "place": "gb-esther-brown-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Esther Brown · zabójstwo",
+        "summary": "Monitoring zarejestrował napastnika za budynkiem, w którym mieszkała 67-letnia Esther w Glasgow. W 2021 r. przyznał się do gwałtu i zabójstwa. Sąd skazał go na dożywocie."
+      },
+      "en": {
+        "title": "Esther Brown · murder",
+        "summary": "CCTV captured the attacker behind the building where Esther, 67, lived in Glasgow. In 2021 he pleaded guilty to rape and murder and was sentenced to life."
+      },
+      "de": {
+        "title": "Esther Brown · Mord",
+        "summary": "Eine Kamera erfasste den Täter hinter dem Wohnhaus der 67-jährigen Esther in Glasgow. 2021 bekannte er sich der Vergewaltigung und des Mordes schuldig und erhielt lebenslange Haft."
+      },
+      "es": {
+        "title": "Esther Brown · asesinato",
+        "summary": "Una cámara grabó al agresor detrás del edificio donde vivía Esther, de 67 años, en Glasgow. En 2021 se declaró culpable de violación y asesinato y fue condenado a cadena perpetua."
+      },
+      "it": {
+        "title": "Esther Brown · omicidio",
+        "summary": "Una telecamera riprese l’aggressore dietro l’edificio in cui viveva Esther, 67 anni, a Glasgow. Nel 2021 si dichiarò colpevole di stupro e omicidio e fu condannato all’ergastolo."
+      },
+      "ja": {
+        "title": "Esther Brown · 殺人事件",
+        "summary": "グラスゴーで67歳のエスターが暮らす建物の裏にいた犯人の姿を防犯カメラが捉えた。2021年、男は強姦と殺人の罪を認め、終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Esther Brown · убийство",
+        "summary": "Камера сняла нападавшего за домом в Глазго, где жила 67-летняя Эстер. В 2021 году он признал вину в изнасиловании и убийстве и получил пожизненный срок."
+      },
+      "uk": {
+        "title": "Esther Brown · вбивство",
+        "summary": "Камера зафіксувала нападника за будинком у Глазго, де жила 67-річна Естер. У 2021 році він визнав провину у зґвалтуванні та вбивстві й отримав довічний строк."
+      }
+    },
+    "source": [
+      "Crown Office and Procurator Fiscal Service",
+      "https://www.copfs.gov.uk/about-copfs/news/man-jailed-for-murder-of-glasgow-woman-esther-brown/"
+    ]
+  },
+  {
+    "id": "gb-lynda-spence-2011",
+    "place": "gb-lynda-spence-2011-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2011,
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Lynda Spence · zabójstwo",
+        "summary": "W 2011 r. doradczyni finansowa Lynda Spence była przetrzymywana w mieszkaniu w West Kilbride. Choć nie odnaleziono wtedy jej ciała, w 2013 r. dwóch mężczyzn skazano za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Lynda Spence · murder",
+        "summary": "Financial adviser Lynda Spence was held in a flat in West Kilbride in 2011. Two men were sentenced to life for her murder in 2013, although her body had not been found."
+      },
+      "de": {
+        "title": "Lynda Spence · Mord",
+        "summary": "Die Finanzberaterin Lynda Spence wurde 2011 in einer Wohnung in West Kilbride festgehalten. Obwohl ihre Leiche damals nicht gefunden worden war, wurden 2013 zwei Männer wegen Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Lynda Spence · asesinato",
+        "summary": "En 2011 la asesora financiera Lynda Spence fue retenida en un piso de West Kilbride. En 2013 dos hombres fueron condenados a cadena perpetua por su asesinato, aunque aún no se había encontrado el cuerpo."
+      },
+      "it": {
+        "title": "Lynda Spence · omicidio",
+        "summary": "Nel 2011 la consulente finanziaria Lynda Spence fu tenuta prigioniera in un appartamento a West Kilbride. Nel 2013 due uomini furono condannati all’ergastolo per il suo omicidio, benché il corpo non fosse stato ritrovato."
+      },
+      "ja": {
+        "title": "Lynda Spence · 殺人事件",
+        "summary": "2011年、金融アドバイザーのリンダ・スペンスはウェスト・キルブライドの集合住宅に監禁された。遺体が見つからないまま、2013年に男2人が殺人罪で終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Lynda Spence · убийство",
+        "summary": "В 2011 году финансового консультанта Линду Спенс удерживали в квартире в Уэст-Килбрайде. В 2013 году двух мужчин приговорили к пожизненному заключению за её убийство, хотя тело к тому времени не нашли."
+      },
+      "uk": {
+        "title": "Lynda Spence · вбивство",
+        "summary": "У 2011 році фінансову консультантку Лінду Спенс утримували у квартирі у Вест-Кілбрайді. У 2013 році двох чоловіків засудили до довічного ув’язнення за її вбивство, хоча тіла на той час не знайшли."
+      }
+    },
+    "source": [
+      "Police Scotland",
+      "https://www.scotland.police.uk/what-s-happening/news/2022/march/update-lynda-spence-murder-2011/"
+    ]
+  },
+  {
+    "id": "gb-karen-buckley-2015",
+    "place": "gb-karen-buckley-2015-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2015
+    ],
+    "text": {
+      "pl": {
+        "title": "Karen Buckley · zabójstwo",
+        "summary": "W kwietniu 2015 r. po wyjściu z klubu w Glasgow 24-letnia studentka z Irlandii przyjęła propozycję podwiezienia. Kierowca przyznał się do jej zabójstwa. We wrześniu skazano go na dożywocie."
+      },
+      "en": {
+        "title": "Karen Buckley · murder",
+        "summary": "After leaving a Glasgow nightclub in April 2015, the 24-year-old Irish student accepted a lift. The driver pleaded guilty to her murder and was sentenced to life in September."
+      },
+      "de": {
+        "title": "Karen Buckley · Mord",
+        "summary": "Als die 24-jährige irische Studentin im April 2015 einen Club in Glasgow verließ, nahm sie eine Mitfahrgelegenheit an. Der Fahrer gestand den Mord und erhielt im September lebenslange Haft."
+      },
+      "es": {
+        "title": "Karen Buckley · asesinato",
+        "summary": "En abril de 2015, al salir de una discoteca de Glasgow, la estudiante irlandesa de 24 años aceptó que la llevaran en coche. El conductor se declaró culpable de su asesinato y en septiembre fue condenado a cadena perpetua."
+      },
+      "it": {
+        "title": "Karen Buckley · omicidio",
+        "summary": "Nell’aprile 2015, uscita da un locale di Glasgow, la studentessa irlandese di 24 anni accettò un passaggio. Il conducente si dichiarò colpevole dell’omicidio e a settembre fu condannato all’ergastolo."
+      },
+      "ja": {
+        "title": "Karen Buckley · 殺人事件",
+        "summary": "2015年4月、グラスゴーのクラブを出た24歳のアイルランド人学生は車で送るという申し出を受けた。運転していた男は彼女の殺害を認め、9月に終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Karen Buckley · убийство",
+        "summary": "В апреле 2015 года 24-летняя студентка из Ирландии вышла из клуба в Глазго и согласилась, чтобы её подвезли. Водитель признал вину в её убийстве. В сентябре его приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Karen Buckley · вбивство",
+        "summary": "У квітні 2015 року 24-річна студентка з Ірландії вийшла з клубу в Глазго й погодилася, щоб її підвезли. Водій визнав провину в її вбивстві. У вересні його засудили до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "The Irish Times",
+      "https://www.irishtimes.com/news/crime-and-law/alexander-pacteau-jailed-for-life-for-karen-buckley-murder-1.2344240"
+    ]
+  },
+  {
+    "id": "gb-julie-reilly-2018",
+    "place": "gb-julie-reilly-2018-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2018,
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Julie Reilly · zabójstwo",
+        "summary": "W lutym 2018 r. 47-letnia Julie zginęła w swoim mieszkaniu w dzielnicy Govan w Glasgow. Rok później sąd w Glasgow skazał sprawcę za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Julie Reilly · murder",
+        "summary": "Julie, 47, was killed in her flat in Govan, Glasgow, in February 2018. A year later the High Court in Glasgow sentenced her killer to life for murder."
+      },
+      "de": {
+        "title": "Julie Reilly · Mord",
+        "summary": "Im Februar 2018 wurde die 47-jährige Julie in ihrer Wohnung im Glasgower Stadtteil Govan getötet. Ein Jahr später verurteilte das Gericht in Glasgow den Täter wegen Mordes zu lebenslanger Haft."
+      },
+      "es": {
+        "title": "Julie Reilly · asesinato",
+        "summary": "En febrero de 2018 Julie, de 47 años, fue asesinada en su piso de Govan, en Glasgow. Un año después un tribunal de Glasgow condenó al autor a cadena perpetua por asesinato."
+      },
+      "it": {
+        "title": "Julie Reilly · omicidio",
+        "summary": "Nel febbraio 2018 Julie, 47 anni, fu uccisa nel suo appartamento a Govan, Glasgow. Un anno dopo il tribunale di Glasgow condannò il responsabile all’ergastolo per omicidio."
+      },
+      "ja": {
+        "title": "Julie Reilly · 殺人事件",
+        "summary": "2018年2月、グラスゴーのゴーヴァン地区の自宅で47歳のジュリーが殺害された。1年後、グラスゴーの裁判所は犯人に殺人罪で終身刑を言い渡した。"
+      },
+      "ru": {
+        "title": "Julie Reilly · убийство",
+        "summary": "В феврале 2018 года 47-летнюю Джули убили в её квартире в районе Гован в Глазго. Через год суд в Глазго приговорил убийцу к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Julie Reilly · вбивство",
+        "summary": "У лютому 2018 року 47-річну Джулі вбили в її квартирі в районі Гован у Глазго. Через рік суд у Глазго засудив убивцю до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "STV News",
+      "https://archive.news.stv.tv/west-central/1435243-murderer-butchered-gran-and-buried-her-body-parts.html"
+    ]
+  },
+  {
+    "id": "gb-surjit-singh-chhokar-1998",
+    "place": "gb-surjit-singh-chhokar-1998-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      1998,
+      1999,
+      2016
+    ],
+    "text": {
+      "pl": {
+        "title": "Surjit Singh Chhokar · zabójstwo",
+        "summary": "4 listopada 1998 r. w Overtown zginął od trzech ciosów nożem 32-letni kelner. W 1999 r. oskarżonego uniewinniono. Po ponownym procesie w 2016 r. skazano go za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Surjit Singh Chhokar · murder",
+        "summary": "A 32-year-old waiter was fatally stabbed in Overtown on 4 November 1998. The defendant was acquitted in 1999. A retrial in 2016 led to a murder conviction and a life sentence."
+      },
+      "de": {
+        "title": "Surjit Singh Chhokar · Mord",
+        "summary": "Am 4. November 1998 wurde in Overtown ein 32-jähriger Kellner erstochen. Der Angeklagte wurde 1999 freigesprochen. Nach einem neuen Prozess wurde er 2016 wegen Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Surjit Singh Chhokar · asesinato",
+        "summary": "El 4 de noviembre de 1998 un camarero de 32 años murió apuñalado en Overtown. El acusado fue absuelto en 1999. Tras un nuevo juicio en 2016 fue condenado a cadena perpetua por asesinato."
+      },
+      "it": {
+        "title": "Surjit Singh Chhokar · omicidio",
+        "summary": "Il 4 novembre 1998 un cameriere di 32 anni fu accoltellato a morte a Overtown. L’imputato fu assolto nel 1999. Dopo un nuovo processo nel 2016 fu condannato all’ergastolo per omicidio."
+      },
+      "ja": {
+        "title": "Surjit Singh Chhokar · 殺人事件",
+        "summary": "1998年11月4日、オーバータウンで32歳のウェイターが刺殺された。被告は1999年に無罪となったが、2016年に改めて裁判が行われ、殺人罪で終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Surjit Singh Chhokar · убийство",
+        "summary": "4 ноября 1998 года в Овертауне смертельно ранили ножом 32-летнего официанта. В 1999 году подсудимого оправдали. После повторного процесса в 2016 году его приговорили к пожизненному заключению за убийство."
+      },
+      "uk": {
+        "title": "Surjit Singh Chhokar · вбивство",
+        "summary": "4 листопада 1998 року в Овертауні смертельно поранили ножем 32-річного офіціанта. У 1999 році підсудного виправдали. Після повторного суду у 2016 році його засудили до довічного ув’язнення за вбивство."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk-news/2016/oct/05/man-found-guilty-murder-surjit-singh-chhokar-ronnie-coulter-retrial"
+    ]
+  }
+]);

@@ -1,5 +1,5 @@
 {
-  "count": 2337,
+  "count": 2342,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7800,6 +7800,19 @@
       ]
     },
     {
+      "id": "gb-esther-brown-2021",
+      "place": "gb-esther-brown-2021-city",
+      "country": "GB",
+      "years": [
+        2021
+      ],
+      "title": "Esther Brown · zabójstwo",
+      "source": [
+        "Crown Office and Procurator Fiscal Service",
+        "https://www.copfs.gov.uk/about-copfs/news/man-jailed-for-murder-of-glasgow-woman-esther-brown/"
+      ]
+    },
+    {
       "id": "gb-fawziyah-javed-2021",
       "place": "gb-fawziyah-javed-2021-city",
       "country": "GB",
@@ -8218,6 +8231,33 @@
       ]
     },
     {
+      "id": "gb-julie-reilly-2018",
+      "place": "gb-julie-reilly-2018-city",
+      "country": "GB",
+      "years": [
+        2018,
+        2019
+      ],
+      "title": "Julie Reilly · zabójstwo",
+      "source": [
+        "STV News",
+        "https://archive.news.stv.tv/west-central/1435243-murderer-butchered-gran-and-buried-her-body-parts.html"
+      ]
+    },
+    {
+      "id": "gb-karen-buckley-2015",
+      "place": "gb-karen-buckley-2015-city",
+      "country": "GB",
+      "years": [
+        2015
+      ],
+      "title": "Karen Buckley · zabójstwo",
+      "source": [
+        "The Irish Times",
+        "https://www.irishtimes.com/news/crime-and-law/alexander-pacteau-jailed-for-life-for-karen-buckley-murder-1.2344240"
+      ]
+    },
+    {
       "id": "gb-kelyan-bokassa-2025",
       "place": "gb-kelyan-bokassa-2025-city",
       "country": "GB",
@@ -8432,6 +8472,20 @@
       "source": [
         "Suffolk Constabulary",
         "https://www.suffolk.police.uk/news/suffolk/news/news/2026/may/luke-durbin--20th-anniversary-appeal-for-missing-hollesley-teenager/"
+      ]
+    },
+    {
+      "id": "gb-lynda-spence-2011",
+      "place": "gb-lynda-spence-2011-city",
+      "country": "GB",
+      "years": [
+        2011,
+        2013
+      ],
+      "title": "Lynda Spence · zabójstwo",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2022/march/update-lynda-spence-murder-2011/"
       ]
     },
     {
@@ -9012,6 +9066,21 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2012/aug/23/stephen-lawrence-murder-appeal"
+      ]
+    },
+    {
+      "id": "gb-surjit-singh-chhokar-1998",
+      "place": "gb-surjit-singh-chhokar-1998-city",
+      "country": "GB",
+      "years": [
+        1998,
+        1999,
+        2016
+      ],
+      "title": "Surjit Singh Chhokar · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2016/oct/05/man-found-guilty-murder-surjit-singh-chhokar-ronnie-coulter-retrial"
       ]
     },
     {
