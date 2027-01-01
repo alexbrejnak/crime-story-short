@@ -1,5 +1,5 @@
 {
-  "count": 2352,
+  "count": 2354,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9271,6 +9271,25 @@
       ]
     },
     {
+      "id": "gh-accra-stadium-disaster-2001",
+      "place": "gh-accra-stadium-disaster-2001-city",
+      "country": "GH",
+      "years": [
+        2001
+      ],
+      "title": "Katastrofa na stadionie w Akrze",
+      "keywords": [
+        "Accra Sports Stadium disaster",
+        "Hearts of Oak",
+        "Asante Kotoko",
+        "Sam Okudzeto commission"
+      ],
+      "source": [
+        "ghheadlines.com",
+        "https://ghheadlines.com/agency/citifm/20200509/135531217/never-again-remembering-the-darkest-day-in-ghana-football"
+      ]
+    },
+    {
       "id": "gh-accra-suale-2019",
       "place": "gh-accra",
       "country": "GH",
@@ -9314,6 +9333,25 @@
       "source": [
         "theghanareport.com",
         "https://theghanareport.com/today-marks-the-eighth-anniversary-of-castros-disappearance/"
+      ]
+    },
+    {
+      "id": "gh-emmanuel-benneh-2020",
+      "place": "gh-emmanuel-benneh-2020-city",
+      "country": "GH",
+      "years": [
+        2020
+      ],
+      "title": "Zabójstwo profesora Emmanuela Yawa Benneha",
+      "keywords": [
+        "Emmanuel Yaw Benneh",
+        "James Nana Womba",
+        "Ebenezer Kwayisi",
+        "Adjiringanor Accra"
+      ],
+      "source": [
+        "superlawgh.com",
+        "https://superlawgh.com/mason-jailed-30-years-over-prof-bennehs-murder/"
       ]
     },
     {
