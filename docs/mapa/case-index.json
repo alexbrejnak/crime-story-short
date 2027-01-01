@@ -1,5 +1,5 @@
 {
-  "count": 2310,
+  "count": 2315,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7957,6 +7957,20 @@
       ]
     },
     {
+      "id": "gb-jacob-crouch-2020",
+      "place": "gb-jacob-crouch-2020-city",
+      "country": "GB",
+      "years": [
+        2020,
+        2023
+      ],
+      "title": "Jacob Crouch · zabójstwo",
+      "source": [
+        "Derbyshire Constabulary",
+        "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/august/jacob-crouch-step-father-who-murdered-ten-month-old-baby-jailed-for-life/"
+      ]
+    },
+    {
       "id": "gb-james-bulger-1993",
       "place": "gb-james-bulger-1993-city",
       "country": "GB",
@@ -8104,6 +8118,19 @@
       ]
     },
     {
+      "id": "gb-kelyan-bokassa-2025",
+      "place": "gb-kelyan-bokassa-2025-city",
+      "country": "GB",
+      "years": [
+        2025
+      ],
+      "title": "Kelyan Bokassa · zabójstwo",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/london-north/news/two-youths-jailed-bus-machete-murder-14-year-old"
+      ]
+    },
+    {
       "id": "gb-klaus-fuchs-1950",
       "place": "gb-klaus-fuchs-1950-city",
       "country": "GB",
@@ -8131,6 +8158,34 @@
       ]
     },
     {
+      "id": "gb-kyrell-matthews-2019",
+      "place": "gb-kyrell-matthews-2019-city",
+      "country": "GB",
+      "years": [
+        2019,
+        2022
+      ],
+      "title": "Kyrell Matthews · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brown-and-Shirley-sentencing-250322.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-leiland-james-corkill-2021",
+      "place": "gb-leiland-james-corkill-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022
+      ],
+      "title": "Leiland-James Corkill · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2022/may/17/woman-leiland-james-corkill-laura-castle-convicted-murdering-boy-adopt"
+      ]
+    },
+    {
       "id": "gb-libby-squire-2019",
       "place": "gb-libby-squire-2019-city",
       "country": "GB",
@@ -8141,6 +8196,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk-news/2021/feb/12/libby-squire-murderer-jailed-pawel-relowicz"
+      ]
+    },
+    {
+      "id": "gb-lilia-valutyte-2022",
+      "place": "gb-lilia-valutyte-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2026
+      ],
+      "title": "Lilia Valutyte · zabójstwo",
+      "source": [
+        "Lincolnshire Police",
+        "https://www.lincs.police.uk/news/lincolnshire/news/2026/feb/deividas-skebas-given-life-sentence-for-murder/"
       ]
     },
     {
