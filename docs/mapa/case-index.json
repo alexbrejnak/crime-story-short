@@ -1,5 +1,5 @@
 {
-  "count": 2342,
+  "count": 2347,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -9204,6 +9204,73 @@
       ]
     },
     {
+      "id": "gh-accra-charles-quansah-1993",
+      "place": "gh-accra-charles-quansah-1993-city",
+      "country": "GH",
+      "years": [
+        1993,
+        2000
+      ],
+      "title": "Charles Quansah i zabójstwa kobiet",
+      "keywords": [
+        "Charles Quansah",
+        "Charles Ebo Quansah",
+        "Accra Strangler",
+        "Akua Serwaa",
+        "Joyce Boateng"
+      ],
+      "source": [
+        "Daily Post Ghana",
+        "https://www.dailypost.com.gh/quansahs-file-missing/"
+      ]
+    },
+    {
+      "id": "gh-accra-jb-danquah-adu-2016",
+      "place": "gh-accra-jb-danquah-adu-2016-city",
+      "country": "GH",
+      "years": [
+        2016
+      ],
+      "title": "Zabójstwo posła J.B. Danquaha-Adu w Akrze",
+      "keywords": [
+        "Joseph Boakye Danquah-Adu",
+        "J.B. Danquah-Adu",
+        "Daniel Asiedu",
+        "Sexy Don Don",
+        "Vincent Bosso",
+        "Shiashie",
+        "East Legon",
+        "Accra"
+      ],
+      "source": [
+        "SuperLawGH / Ghana News Agency",
+        "https://superlawgh.com/j-b-danquah-adu-murder-court-orders-retrial/"
+      ]
+    },
+    {
+      "id": "gh-accra-murdered-judges-1982",
+      "place": "gh-accra-murdered-judges-1982-city",
+      "country": "GH",
+      "years": [
+        1982
+      ],
+      "title": "Morderstwo trzech sędziów i majora Acquaha",
+      "keywords": [
+        "Cecilia Koranteng-Addow",
+        "Fred Poku Sarkodee",
+        "Kwadwo Agyei Agyepong",
+        "Sam Acquah",
+        "Joachim Amartey Kwei",
+        "Amartey Quaye",
+        "Bundase",
+        "Martyrs Day"
+      ],
+      "source": [
+        "Judicial Service of Ghana",
+        "https://judicial.gov.gh/index.php/about-the-judiciary/associations/association-of-judges-and-magistrates/96-home-page/284-historical-background-to-the-martyrs-of-the-rule-of-law"
+      ]
+    },
+    {
       "id": "gh-accra-suale-2019",
       "place": "gh-accra",
       "country": "GH",
@@ -9230,6 +9297,28 @@
       ]
     },
     {
+      "id": "gh-kulungugu-nkrumah-bomb-1962",
+      "place": "gh-kulungugu-nkrumah-bomb-1962-city",
+      "country": "GH",
+      "years": [
+        1962
+      ],
+      "title": "Zamach granatowy na Nkrumaha w Kulungugu",
+      "keywords": [
+        "Kwame Nkrumah",
+        "Kulungugu",
+        "Kulugungu",
+        "Tawia Adamafio",
+        "Ako Adjei",
+        "Cofie-Crabbe",
+        "Arku Korsah"
+      ],
+      "source": [
+        "Ghana Law Hub",
+        "https://ghanalawhub.com/the-adamafio-treason-trial-and-the-fall-of-ghanas-first-republic/"
+      ]
+    },
+    {
       "id": "gh-new-obuasi-mahama-2017",
       "place": "gh-new-obuasi",
       "country": "GH",
@@ -9240,6 +9329,29 @@
       "source": [
         "Ghana News Agency – przebieg samosądu i pierwszy wyrok",
         "https://gna.org.gh/2024/01/captain-mahama-trial-former-assemblyman-for-denkyira-obuasi-11-others-sentenced-to-life-imprisonment/"
+      ]
+    },
+    {
+      "id": "gh-takoradi-four-girls-2018",
+      "place": "gh-takoradi-four-girls-2018-city",
+      "country": "GH",
+      "years": [
+        2018
+      ],
+      "title": "Sprawa czterech dziewcząt z Takoradi",
+      "keywords": [
+        "Ruth Abakah",
+        "Priscilla Blessing Bentum",
+        "Ruth Love Quayson",
+        "Priscilla Koranchie",
+        "Samuel Udoetuk Wills",
+        "Samuel Udeotuk Wills",
+        "John Orji",
+        "John Oji"
+      ],
+      "source": [
+        "Bratislava Law Review (Comenius University)",
+        "https://blr.flaw.uniba.sk/index.php/BLR/article/download/284/208/1353"
       ]
     },
     {
