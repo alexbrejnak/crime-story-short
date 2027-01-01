@@ -1,5 +1,5 @@
 {
-  "count": 2325,
+  "count": 2330,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -16673,6 +16673,24 @@
       ]
     },
     {
+      "id": "ng-apo-six-2005",
+      "place": "ng-apo-six-2005-city",
+      "country": "NG",
+      "years": [
+        2005
+      ],
+      "title": "Zabójstwa Apo Six w Abudży",
+      "keywords": [
+        "Apo Six",
+        "Abuja",
+        "Ezekiel Acheneje"
+      ],
+      "source": [
+        "thetrentonline.com",
+        "https://www.thetrentonline.com/policemen-killed-apo-6-sentenced-death/"
+      ]
+    },
+    {
       "id": "ng-bola-ige-assassination-2001",
       "place": "ng-bola-ige-assassination-2001-city",
       "country": "NG",
@@ -16688,6 +16706,60 @@
       "source": [
         "thisday.com.ng",
         "https://thisday.com.ng/bola-ige-25-years-zero-answers/"
+      ]
+    },
+    {
+      "id": "ng-buni-yadi-school-attack-2014",
+      "place": "ng-buni-yadi-school-attack-2014-city",
+      "country": "NG",
+      "years": [
+        2014
+      ],
+      "title": "Atak na szkołę w Buni Yadi",
+      "keywords": [
+        "Buni Yadi",
+        "Boko Haram",
+        "Yobe"
+      ],
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/news/2014/07/15/nigeria-boko-haram-kills-2053-civilians-6-months"
+      ]
+    },
+    {
+      "id": "ng-chibok-schoolgirls-2014",
+      "place": "ng-chibok-schoolgirls-2014-city",
+      "country": "NG",
+      "years": [
+        2014
+      ],
+      "title": "Porwanie uczennic z Chibok",
+      "keywords": [
+        "Chibok",
+        "Boko Haram",
+        "Borno"
+      ],
+      "source": [
+        "ohchr.org",
+        "https://www.ohchr.org/en/press-releases/2025/09/nigeria-un-committee-finds-grave-and-systematic-violations-persist-after"
+      ]
+    },
+    {
+      "id": "ng-evans-kidnapper-lagos-2017",
+      "place": "ng-evans-kidnapper-lagos-2017-city",
+      "country": "NG",
+      "years": [
+        2017
+      ],
+      "title": "Porywacz Evans z Lagos",
+      "keywords": [
+        "Evans",
+        "Chukwudimeme Onwuamadike",
+        "Lagos"
+      ],
+      "source": [
+        "businessday.ng",
+        "https://businessday.ng/news/article/evans-convicted-kidnapper-opts-for-plea-bargain-on-murder-kidnapping-charges/?amp"
       ]
     },
     {
@@ -16745,6 +16817,24 @@
       "source": [
         "Amnesty International – relacja po zamachu (PDF)",
         "https://www.amnesty.org/es/wp-content/uploads/2021/06/afr440091996en.pdf#page=1"
+      ]
+    },
+    {
+      "id": "ng-madalla-church-bombing-2011",
+      "place": "ng-madalla-church-bombing-2011-city",
+      "country": "NG",
+      "years": [
+        2011
+      ],
+      "title": "Zamach na kościół św. Teresy w Madalli",
+      "keywords": [
+        "Madalla",
+        "Kabiru Sokoto",
+        "Boko Haram"
+      ],
+      "source": [
+        "inquirer.ng",
+        "https://inquirer.ng/2026/05/18/boko-haram-convict-kabiru-sokoto-appeals-life-sentence/"
       ]
     },
     {
