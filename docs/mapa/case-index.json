@@ -1,5 +1,5 @@
 {
-  "count": 2330,
+  "count": 2332,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -16745,6 +16745,24 @@
       ]
     },
     {
+      "id": "ng-deborah-samuel-sokoto-2022",
+      "place": "ng-deborah-samuel-sokoto-2022-city",
+      "country": "NG",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Deborah Samuel w Sokoto",
+      "keywords": [
+        "Deborah Samuel Yakubu",
+        "Sokoto",
+        "Shehu Shagari College"
+      ],
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/news/2022/05/16/student-nigeria-murdered-over-blasphemy-allegation"
+      ]
+    },
+    {
       "id": "ng-evans-kidnapper-lagos-2017",
       "place": "ng-evans-kidnapper-lagos-2017-city",
       "country": "NG",
@@ -16871,6 +16889,24 @@
       "source": [
         "nicnadr.gov.ng",
         "https://nicnadr.gov.ng/judgement/details.php?id=2291"
+      ]
+    },
+    {
+      "id": "ng-owo-church-attack-2022",
+      "place": "ng-owo-church-attack-2022-city",
+      "country": "NG",
+      "years": [
+        2022
+      ],
+      "title": "Atak na kościół w Owo",
+      "keywords": [
+        "Owo",
+        "St Francis Xavier",
+        "Ondo"
+      ],
+      "source": [
+        "reuters.com",
+        "https://www.reuters.com/world/africa/nigerian-court-sentences-four-death-over-2022-owo-catholic-church-attack-2026-06-03/"
       ]
     },
     {

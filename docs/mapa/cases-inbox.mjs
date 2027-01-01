@@ -34955,3 +34955,135 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "ng-deborah-samuel-sokoto-2022-city": {
+    "country": "NG",
+    "name": {
+      "pl": "Sokoto (orientacyjnie)",
+      "en": "Sokoto (approximate)"
+    },
+    "center": [
+      13.06,
+      5.24
+    ]
+  },
+  "ng-owo-church-attack-2022-city": {
+    "country": "NG",
+    "name": {
+      "pl": "Owo (orientacyjnie)",
+      "en": "Owo (approximate)"
+    },
+    "center": [
+      7.2,
+      5.59
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "ng-deborah-samuel-sokoto-2022",
+    "place": "ng-deborah-samuel-sokoto-2022-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Deborah Samuel w Sokoto",
+        "summary": "12 maja 2022 roku Deborah Samuel Yakubu, studentka Shehu Shagari College of Education w Sokoto, została ukamienowana i spalona przez tłum kolegów po oskarżeniu o bluźnierstwo w grupowym czacie. Policja zatrzymała dwóch studentów, lecz oskarżono ich jedynie o spisek i zakłócanie porządku publicznego. 30 stycznia 2023 roku sąd skreślił sprawę z powodu nieobecności oskarżenia; nikt nie został skazany za jej zabójstwo."
+      },
+      "en": {
+        "title": "The killing of Deborah Samuel in Sokoto",
+        "summary": "On 12 May 2022 Deborah Samuel Yakubu, a student at the Shehu Shagari College of Education in Sokoto, was stoned and burned by a mob of fellow students after being accused of blasphemy in a group chat. Police arrested two students, but they were charged only with conspiracy and inciting public disturbance. On 30 January 2023 the court struck out the case because the prosecution failed to appear; nobody has been convicted of her killing."
+      },
+      "de": {
+        "title": "Die Tötung von Deborah Samuel in Sokoto",
+        "summary": "Am 12. Mai 2022 wurde Deborah Samuel Yakubu, Studentin am Shehu Shagari College of Education in Sokoto, von einem Mob aus Mitstudenten gesteinigt und verbrannt, nachdem sie in einem Gruppenchat der Blasphemie beschuldigt worden war. Die Polizei nahm zwei Studenten fest, angeklagt wurden sie jedoch nur wegen Verschwörung und Störung der öffentlichen Ordnung. Am 30. Januar 2023 strich das Gericht den Fall wegen des Nichterscheinens der Anklage; niemand wurde für ihre Tötung verurteilt."
+      },
+      "es": {
+        "title": "El asesinato de Deborah Samuel en Sokoto",
+        "summary": "El 12 de mayo de 2022 Deborah Samuel Yakubu, estudiante del Shehu Shagari College of Education de Sokoto, fue lapidada y quemada por una multitud de compañeros tras ser acusada de blasfemia en un chat de grupo. La policía detuvo a dos estudiantes, pero solo fueron acusados de conspiración e incitación al desorden público. El 30 de enero de 2023 el tribunal archivó el caso por la ausencia de la acusación; nadie ha sido condenado por su asesinato."
+      },
+      "it": {
+        "title": "L'uccisione di Deborah Samuel a Sokoto",
+        "summary": "Il 12 maggio 2022 Deborah Samuel Yakubu, studentessa dello Shehu Shagari College of Education di Sokoto, fu lapidata e bruciata da una folla di compagni dopo essere stata accusata di blasfemia in una chat di gruppo. La polizia arrestò due studenti, ma furono accusati solo di cospirazione e incitamento al disordine pubblico. Il 30 gennaio 2023 il tribunale cancellò il caso per l'assenza dell'accusa; nessuno è stato condannato per la sua uccisione."
+      },
+      "ja": {
+        "title": "ソコトでのデボラ・サミュエル殺害",
+        "summary": "2022年5月12日、ソコトのシェフ・シャガリ教育カレッジの学生デボラ・サミュエル・ヤクブは、グループチャットで冒涜したと非難された後、同級生の群衆に石を投げられ焼かれて殺された。警察は学生2人を逮捕したが、起訴されたのは共謀と公共の秩序を乱す扇動のみだった。2023年1月30日、検察側の欠席により裁判所は事件を打ち切った。彼女の殺害で有罪判決を受けた者はいない。"
+      },
+      "ru": {
+        "title": "Убийство Деборы Самуэль в Сокото",
+        "summary": "12 мая 2022 года Дебора Самуэль Якубу, студентка Педагогического колледжа имени Шеху Шагари в Сокото, была забита камнями и сожжена толпой сокурсников после обвинения в богохульстве в групповом чате. Полиция задержала двух студентов, но им предъявили лишь обвинения в сговоре и подстрекательстве к нарушению общественного порядка. 30 января 2023 года суд прекратил дело из-за неявки обвинения; никто не был осуждён за её убийство."
+      },
+      "uk": {
+        "title": "Вбивство Дебори Самуель у Сокото",
+        "summary": "12 травня 2022 року Дебора Самуель Якубу, студентка Педагогічного коледжу імені Шеху Шагарі в Сокото, була закидана камінням і спалена натовпом однокурсників після звинувачення в богохульстві в груповому чаті. Поліція затримала двох студентів, але їм висунули лише обвинувачення у змові та підбурюванні до порушення громадського порядку. 30 січня 2023 року суд закрив справу через неявку обвинувачення; нікого не було засуджено за її вбивство."
+      }
+    },
+    "source": [
+      "hrw.org",
+      "https://www.hrw.org/news/2022/05/16/student-nigeria-murdered-over-blasphemy-allegation"
+    ],
+    "keywords": [
+      "Deborah Samuel Yakubu",
+      "Sokoto",
+      "Shehu Shagari College"
+    ]
+  },
+  {
+    "id": "ng-owo-church-attack-2022",
+    "place": "ng-owo-church-attack-2022-city",
+    "category": "terrorism",
+    "status": "ongoing",
+    "years": [
+      2022
+    ],
+    "text": {
+      "pl": {
+        "title": "Atak na kościół w Owo",
+        "summary": "5 czerwca 2022 roku, podczas mszy w niedzielę Zesłania Ducha Świętego, napastnicy otworzyli ogień i zdetonowali ładunki w kościele św. Franciszka Ksawerego w Owo w stanie Ondo. Według sądu zginęło 41 wiernych, a ponad 100 zostało rannych. 3 czerwca 2026 roku sąd federalny w Abudży skazał czterech mężczyzn na karę śmierci za terroryzm, a piątego uniewinnił; obrona zapowiedziała apelację."
+      },
+      "en": {
+        "title": "Attack on the church in Owo",
+        "summary": "On 5 June 2022, during Pentecost Sunday Mass, attackers opened fire and detonated explosives at St Francis Xavier Catholic Church in Owo, Ondo State. According to the court, 41 worshippers were killed and more than 100 injured. On 3 June 2026 a federal court in Abuja sentenced four men to death for terrorism and acquitted a fifth; the defence said it would appeal."
+      },
+      "de": {
+        "title": "Anschlag auf die Kirche in Owo",
+        "summary": "Am 5. Juni 2022 eröffneten Angreifer während der Pfingstmesse in der Kirche St. Franz Xaver in Owo im Bundesstaat Ondo das Feuer und zündeten Sprengsätze. Nach Angaben des Gerichts wurden 41 Gläubige getötet und mehr als 100 verletzt. Am 3. Juni 2026 verurteilte ein Bundesgericht in Abuja vier Männer wegen Terrorismus zum Tode und sprach einen fünften frei; die Verteidigung kündigte Berufung an."
+      },
+      "es": {
+        "title": "Ataque a la iglesia de Owo",
+        "summary": "El 5 de junio de 2022, durante la misa del domingo de Pentecostés, unos atacantes abrieron fuego y detonaron explosivos en la iglesia de San Francisco Javier de Owo, en el estado de Ondo. Según el tribunal, murieron 41 fieles y más de 100 resultaron heridos. El 3 de junio de 2026 un tribunal federal de Abuya condenó a muerte a cuatro hombres por terrorismo y absolvió a un quinto; la defensa anunció que apelaría."
+      },
+      "it": {
+        "title": "Attacco alla chiesa di Owo",
+        "summary": "Il 5 giugno 2022, durante la messa della domenica di Pentecoste, alcuni assalitori aprirono il fuoco e fecero esplodere ordigni nella chiesa di San Francesco Saverio a Owo, nello Stato di Ondo. Secondo il tribunale, 41 fedeli furono uccisi e oltre 100 rimasero feriti. Il 3 giugno 2026 un tribunale federale di Abuja condannò a morte quattro uomini per terrorismo e ne assolse un quinto; la difesa annunciò l'appello."
+      },
+      "ja": {
+        "title": "オウォの教会襲撃",
+        "summary": "2022年6月5日、ペンテコステの日曜ミサの最中、襲撃者がオンド州オウォの聖フランシスコ・ザビエル教会で発砲し、爆発物を爆発させた。裁判所によると信徒41人が殺害され、100人以上が負傷した。2026年6月3日、アブジャの連邦裁判所は男4人にテロ罪で死刑を言い渡し、5人目を無罪とした。弁護側は控訴する意向を示した。"
+      },
+      "ru": {
+        "title": "Нападение на церковь в Ово",
+        "summary": "5 июня 2022 года, во время мессы в воскресенье Пятидесятницы, нападавшие открыли огонь и взорвали взрывные устройства в церкви Святого Франциска Ксаверия в Ово, штат Ондо. По данным суда, 41 прихожанин погиб и более 100 получили ранения. 3 июня 2026 года федеральный суд в Абудже приговорил четверых мужчин к смертной казни за терроризм и оправдал пятого; защита заявила об апелляции."
+      },
+      "uk": {
+        "title": "Напад на церкву в Ово",
+        "summary": "5 червня 2022 року, під час меси в неділю П'ятдесятниці, нападники відкрили вогонь і підірвали вибухові пристрої в церкві Святого Франциска Ксав'єра в Ово, штат Ондо. За даними суду, 41 парафіянин загинув і понад 100 дістали поранення. 3 червня 2026 року федеральний суд в Абуджі засудив чотирьох чоловіків до смертної кари за тероризм і виправдав п'ятого; захист заявив про апеляцію."
+      }
+    },
+    "source": [
+      "reuters.com",
+      "https://www.reuters.com/world/africa/nigerian-court-sentences-four-death-over-2022-owo-catholic-church-attack-2026-06-03/"
+    ],
+    "keywords": [
+      "Owo",
+      "St Francis Xavier",
+      "Ondo"
+    ]
+  }
+]);
