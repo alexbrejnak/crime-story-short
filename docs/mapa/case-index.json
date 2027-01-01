@@ -1,5 +1,5 @@
 {
-  "count": 2332,
+  "count": 2337,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7276,6 +7276,20 @@
       ]
     },
     {
+      "id": "gb-amber-gibson-2021",
+      "place": "gb-amber-gibson-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2023
+      ],
+      "title": "Amber Gibson · zabójstwo",
+      "source": [
+        "Police Scotland",
+        "https://www.scotland.police.uk/what-s-happening/news/2023/july/man-convicted-of-amber-gibson-murder/"
+      ]
+    },
+    {
       "id": "gb-ambreen-gul-waqas-malik-2008",
       "place": "gb-ambreen-gul-waqas-malik-2008-city",
       "country": "GB",
@@ -7510,6 +7524,22 @@
       ]
     },
     {
+      "id": "gb-caroline-glachan-1996",
+      "place": "gb-caroline-glachan-1996-city",
+      "country": "GB",
+      "years": [
+        1996,
+        2023,
+        2024,
+        2025
+      ],
+      "title": "Caroline Glachan · zabójstwo",
+      "source": [
+        "High Court of Justiciary (Appeal Court)",
+        "https://www.scotcourts.gov.uk/media/hndcdi3d/2025hcjac6-appeal-against-conviction-and-sentence-by-andrew-kelly-and-donna-brand-against-hma.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-charlene-downes-2003",
       "place": "gb-charlene-downes-2003-city",
       "country": "GB",
@@ -7534,6 +7564,20 @@
       "source": [
         "ITV News",
         "https://www.itv.com/news/meridian/2024-06-19/teenage-murderer-of-17-year-old-stabbed-at-party-named-for-first-time"
+      ]
+    },
+    {
+      "id": "gb-claire-inglis-2021",
+      "place": "gb-claire-inglis-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2023
+      ],
+      "title": "Claire Inglis · zabójstwo",
+      "source": [
+        "Judiciary of Scotland",
+        "https://www.judiciary.scot/home/sentences-judgments/sentences-and-opinions/2023/10/25/hma-v-christopher-mcgowan"
       ]
     },
     {
@@ -8039,6 +8083,20 @@
       ]
     },
     {
+      "id": "gb-jill-barclay-2022",
+      "place": "gb-jill-barclay-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Jill Barclay · zabójstwo",
+      "source": [
+        "Crown Office and Procurator Fiscal Service",
+        "https://www.copfs.gov.uk/about-copfs/news/24-05-man-jailed-for-life-for-rape-and-murder-of-mother-of-two-in-aberdeen/"
+      ]
+    },
+    {
       "id": "gb-jill-dando-1999",
       "place": "gb-jill-dando-1999-city",
       "country": "GB",
@@ -8103,6 +8161,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2008/jul/23/ukcrime"
+      ]
+    },
+    {
+      "id": "gb-john-mackinnon-2022",
+      "place": "gb-john-mackinnon-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2024
+      ],
+      "title": "John MacKinnon · zabójstwo",
+      "source": [
+        "Judiciary of Scotland",
+        "https://www.judiciary.scot/home/sentences-judgments/sentences-and-opinions/2024/11/29/hma-v-finlay-macdonald"
       ]
     },
     {
