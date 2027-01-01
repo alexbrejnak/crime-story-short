@@ -1,5 +1,5 @@
 {
-  "count": 2315,
+  "count": 2320,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7319,6 +7319,20 @@
       ]
     },
     {
+      "id": "gb-anita-rose-2024",
+      "place": "gb-anita-rose-2024-city",
+      "country": "GB",
+      "years": [
+        2024,
+        2025
+      ],
+      "title": "Anita Rose · zabójstwo",
+      "source": [
+        "Suffolk Constabulary",
+        "https://www.suffolk.police.uk/news/suffolk/news/news/2024/july/brantham---man-convicted-of-the-murder-of-anita-rose/"
+      ]
+    },
+    {
       "id": "gb-april-jones-2012",
       "place": "gb-april-jones-2012-city",
       "country": "GB",
@@ -7900,6 +7914,20 @@
       "source": [
         "Sky News",
         "https://news.sky.com/story/hair-salon-killer-jailed-for-at-least-24-years-10396564"
+      ]
+    },
+    {
+      "id": "gb-holly-bramley-2023",
+      "place": "gb-holly-bramley-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024
+      ],
+      "title": "Holly Bramley · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk-news/2024/apr/08/man-jailed-for-life-murdering-dismembering-wife-lincoln"
       ]
     },
     {
@@ -8687,6 +8715,33 @@
       ]
     },
     {
+      "id": "gb-sarah-henshaw-2023",
+      "place": "gb-sarah-henshaw-2023-city",
+      "country": "GB",
+      "years": [
+        2023
+      ],
+      "title": "Sarah Henshaw · zabójstwo",
+      "source": [
+        "Derbyshire Constabulary",
+        "https://www.derbyshire.police.uk/news/derbyshire/news/news/south/2023/december/sarah-henshaw-darren-hall-handed-life-sentence-for-murder/"
+      ]
+    },
+    {
+      "id": "gb-sarah-mayhew-2024",
+      "place": "gb-sarah-mayhew-2024-city",
+      "country": "GB",
+      "years": [
+        2024,
+        2025
+      ],
+      "title": "Sarah Mayhew · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2025/01/R-v-Sansom-and-Watt.pdf#page=10"
+      ]
+    },
+    {
       "id": "gb-sarah-payne-2000",
       "place": "gb-sarah-payne-2000-city",
       "country": "GB",
@@ -8697,6 +8752,20 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/society/2001/dec/12/childprotection.markoliver"
+      ]
+    },
+    {
+      "id": "gb-scarlett-vickers-2024",
+      "place": "gb-scarlett-vickers-2024-city",
+      "country": "GB",
+      "years": [
+        2024,
+        2025
+      ],
+      "title": "Scarlett Vickers · zabójstwo",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/north-east/news/father-jailed-murdering-his-daughter-play-fight"
       ]
     },
     {
