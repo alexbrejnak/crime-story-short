@@ -1,5 +1,5 @@
 {
-  "count": 2320,
+  "count": 2325,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -16655,6 +16655,42 @@
       ]
     },
     {
+      "id": "ng-amina-lawal-2002",
+      "place": "ng-amina-lawal-2002-city",
+      "country": "NG",
+      "years": [
+        2002
+      ],
+      "title": "Amina Lawal skazana na ukamienowanie i uniewinniona",
+      "keywords": [
+        "Amina Lawal",
+        "Katsina",
+        "Funtua"
+      ],
+      "source": [
+        "thenewhumanitarian.org",
+        "https://www.thenewhumanitarian.org/news/2003/09/25/appeal-court-saves-woman-stoning-death"
+      ]
+    },
+    {
+      "id": "ng-bola-ige-assassination-2001",
+      "place": "ng-bola-ige-assassination-2001-city",
+      "country": "NG",
+      "years": [
+        2001
+      ],
+      "title": "Zamach na Bolę Ige",
+      "keywords": [
+        "Bola Ige",
+        "Bodija Ibadan",
+        "attorney general Nigeria"
+      ],
+      "source": [
+        "thisday.com.ng",
+        "https://thisday.com.ng/bola-ige-25-years-zero-answers/"
+      ]
+    },
+    {
       "id": "ng-ikeja-dele-giwa-1986",
       "place": "ng-ikeja",
       "country": "NG",
@@ -16681,6 +16717,24 @@
       ]
     },
     {
+      "id": "ng-ken-saro-wiwa-ogoni-nine-1995",
+      "place": "ng-ken-saro-wiwa-ogoni-nine-1995-city",
+      "country": "NG",
+      "years": [
+        1995
+      ],
+      "title": "Egzekucja Kena Saro-Wiwy i Ogoni Nine",
+      "keywords": [
+        "Ken Saro-Wiwa",
+        "Ogoni Nine",
+        "Port Harcourt"
+      ],
+      "source": [
+        "amnesty.org.ng",
+        "https://www.amnesty.org.ng/2025/11/10/nigeria-government-must-clear-names-of-executed-activists-ogoni-nine/"
+      ]
+    },
+    {
       "id": "ng-lagos-kudirat-abiola-1996",
       "place": "ng-lagos",
       "country": "NG",
@@ -16691,6 +16745,42 @@
       "source": [
         "Amnesty International – relacja po zamachu (PDF)",
         "https://www.amnesty.org/es/wp-content/uploads/2021/06/afr440091996en.pdf#page=1"
+      ]
+    },
+    {
+      "id": "ng-murtala-mohammed-assassination-1976",
+      "place": "ng-murtala-mohammed-assassination-1976-city",
+      "country": "NG",
+      "years": [
+        1976
+      ],
+      "title": "Zamach na Murtalę Mohammeda",
+      "keywords": [
+        "Murtala Mohammed",
+        "Bukar Suka Dimka",
+        "Lagos"
+      ],
+      "source": [
+        "businessday.ng",
+        "https://businessday.ng/uncategorized/article/murtala-muhammed-the-man-who-ruled-for-200-days-and-never-left-nigerias-memory/"
+      ]
+    },
+    {
+      "id": "ng-otokoto-ikechukwu-okoronkwo-1996",
+      "place": "ng-otokoto-ikechukwu-okoronkwo-1996-city",
+      "country": "NG",
+      "years": [
+        1996
+      ],
+      "title": "Rytualne zabójstwo w hotelu Otokoto",
+      "keywords": [
+        "Ikechukwu Okoronkwo",
+        "Vincent Duru Otokoto",
+        "Owerri"
+      ],
+      "source": [
+        "nicnadr.gov.ng",
+        "https://nicnadr.gov.ng/judgement/details.php?id=2291"
       ]
     },
     {
