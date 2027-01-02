@@ -1,5 +1,5 @@
 {
-  "count": 2364,
+  "count": 2369,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -31813,6 +31813,64 @@
       ]
     },
     {
+      "id": "zw-gukurahundi-matabeleland-1983",
+      "place": "zw-gukurahundi-matabeleland-1983-city",
+      "country": "ZW",
+      "years": [
+        1983,
+        1987
+      ],
+      "title": "Masakry Gukurahundi w Matabelelandzie",
+      "keywords": [
+        "Gukurahundi",
+        "Matabeleland",
+        "Fifth Brigade",
+        "ZAPU",
+        "Bulawayo"
+      ],
+      "source": [
+        "zimgazette.com",
+        "https://zimgazette.com/feature-i-cannot-forgive-mugabes-soldiers-massacre-survivor/"
+      ]
+    },
+    {
+      "id": "zw-harare-henrietta-rushwaya-2020",
+      "place": "zw-harare-henrietta-rushwaya-2020-city",
+      "country": "ZW",
+      "years": [
+        2020
+      ],
+      "title": "Przemyt złota Henrietty Rushwayi",
+      "keywords": [
+        "Henrietta Rushwaya",
+        "Harare airport",
+        "gold smuggling"
+      ],
+      "source": [
+        "thestandard.co.zw",
+        "https://staging.thestandard.co.zw/theindependent/local-news/article/200019585/rushwaya-escapes-custodial-sentence"
+      ]
+    },
+    {
+      "id": "zw-harare-itai-dzamara-2015",
+      "place": "zw-harare-itai-dzamara-2015-city",
+      "country": "ZW",
+      "years": [
+        2015
+      ],
+      "title": "Zaginięcie Itaia Dzamary",
+      "keywords": [
+        "Itai Dzamara",
+        "Harare",
+        "Glen View",
+        "Occupy Africa Unity Square"
+      ],
+      "source": [
+        "amnestyusa.org",
+        "https://www.amnestyusa.org/press-releases/zimbabwe-ten-years-without-answers-since-journalist-and-activist-itai-dzamaras-enforced-disappearance/"
+      ]
+    },
+    {
       "id": "zw-murehwa-tapiwa-makore-2020",
       "place": "zw-murehwa",
       "country": "ZW",
@@ -31823,6 +31881,43 @@
       "source": [
         "The Herald – ustalenia sądu",
         "https://www.heraldonline.co.zw/justice-at-last-as-makore-killer-is-convicted/"
+      ]
+    },
+    {
+      "id": "zw-norton-jestina-mukoko-2008",
+      "place": "zw-norton-jestina-mukoko-2008-city",
+      "country": "ZW",
+      "years": [
+        2008
+      ],
+      "title": "Uprowadzenie Jestiny Mukoko",
+      "keywords": [
+        "Jestina Mukoko",
+        "Norton",
+        "Zimbabwe Peace Project"
+      ],
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/en/latest/news/2009/01/jestina-mukoko-still-custody-african-leaders-silent-20090114/"
+      ]
+    },
+    {
+      "id": "zw-nyatsime-moreblessing-ali-2022",
+      "place": "zw-nyatsime-moreblessing-ali-2022-city",
+      "country": "ZW",
+      "years": [
+        2022
+      ],
+      "title": "Zabójstwo Moreblessing Ali",
+      "keywords": [
+        "Moreblessing Ali",
+        "Pius Jamba",
+        "Nyatsime",
+        "Chitungwiza"
+      ],
+      "source": [
+        "theobserverzim.co.zw",
+        "https://theobserverzim.co.zw/2023/12/05/court-convicts-pius-jamba-of-killing-ccc-activist-moreblessing-ali/"
       ]
     },
     {
