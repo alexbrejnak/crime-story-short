@@ -1,5 +1,5 @@
 {
-  "count": 2354,
+  "count": 2359,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7276,6 +7276,20 @@
       ]
     },
     {
+      "id": "gb-alyson-nelson-2022",
+      "place": "gb-alyson-nelson-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Alyson Nelson · zabójstwo",
+      "source": [
+        "Judiciary NI",
+        "https://www.judiciaryni.uk/files/judiciaryni/2024-05/The%20King%20v%20William%20Finlay.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-amber-gibson-2021",
       "place": "gb-amber-gibson-2021-city",
       "country": "GB",
@@ -7524,6 +7538,20 @@
       ]
     },
     {
+      "id": "gb-caoimhe-morgan-2021",
+      "place": "gb-caoimhe-morgan-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2024
+      ],
+      "title": "Caoimhe Morgan · zabójstwo",
+      "source": [
+        "Public Prosecution Service NI",
+        "https://www.ppsni.gov.uk/news/taylor-mcilvenna-sentenced-life-imprisonment-after-admitting-murder"
+      ]
+    },
+    {
       "id": "gb-caroline-glachan-1996",
       "place": "gb-caroline-glachan-1996-city",
       "country": "GB",
@@ -7564,6 +7592,20 @@
       "source": [
         "ITV News",
         "https://www.itv.com/news/meridian/2024-06-19/teenage-murderer-of-17-year-old-stabbed-at-party-named-for-first-time"
+      ]
+    },
+    {
+      "id": "gb-chloe-mitchell-2023",
+      "place": "gb-chloe-mitchell-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2026
+      ],
+      "title": "Chloe Mitchell · zabójstwo",
+      "source": [
+        "The Irish News",
+        "https://ie.irishnews.com/news/northern-ireland/brandon-rainey-found-guilty-of-murder-of-chloe-mitchell-ZX7O6ZI4LZEVXBLSIP5TZQPUY4/"
       ]
     },
     {
@@ -8026,6 +8068,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk-news/2019/sep/24/portland-spy-ring-could-have-been-stopped-four-years-earlier-files-say"
+      ]
+    },
+    {
+      "id": "gb-ian-ogle-2019",
+      "place": "gb-ian-ogle-2019-city",
+      "country": "GB",
+      "years": [
+        2019,
+        2025
+      ],
+      "title": "Ian Ogle · zabójstwo",
+      "source": [
+        "Public Prosecution Service NI",
+        "https://www.ppsni.gov.uk/news/pps-statement-following-sentencing-ian-ogle-case"
       ]
     },
     {
@@ -8636,6 +8692,20 @@
       "source": [
         "Sky News",
         "https://news.sky.com/story/man-jailed-for-vicious-murder-of-ex-girlfriend-in-shopping-centre-car-park-11238943"
+      ]
+    },
+    {
+      "id": "gb-natalie-mcnally-2022",
+      "place": "gb-natalie-mcnally-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2026
+      ],
+      "title": "Natalie McNally · zabójstwo",
+      "source": [
+        "Public Prosecution Service NI",
+        "https://www.ppsni.gov.uk/news/stephen-mccullagh-sentenced-life-imprisonment-murder-natalie-mcnally"
       ]
     },
     {
