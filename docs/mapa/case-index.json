@@ -1,5 +1,5 @@
 {
-  "count": 2381,
+  "count": 2386,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7663,6 +7663,20 @@
       ]
     },
     {
+      "id": "gb-cody-fisher-2022",
+      "place": "gb-cody-fisher-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2024
+      ],
+      "title": "Cody Fisher · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/2024/04/Gordon-and-others-Sentencing-remarks.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-colette-aram-paul-hutchinson-1983",
       "place": "gb-colette-aram-paul-hutchinson-1983-city",
       "country": "GB",
@@ -8166,6 +8180,20 @@
       ]
     },
     {
+      "id": "gb-james-brindley-2017",
+      "place": "gb-james-brindley-2017-city",
+      "country": "GB",
+      "years": [
+        2017,
+        2018
+      ],
+      "title": "James Brindley · zabójstwo",
+      "source": [
+        "West Midlands Police",
+        "https://lifeorknife.west-midlands.police.uk/advice-for-you/james-brindleys-parents-message-to-you/"
+      ]
+    },
+    {
       "id": "gb-james-bulger-1993",
       "place": "gb-james-bulger-1993-city",
       "country": "GB",
@@ -8433,6 +8461,20 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2022/07/R-v-Brown-and-Shirley-sentencing-250322.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-leanne-tiernan-2000",
+      "place": "gb-leanne-tiernan-2000-city",
+      "country": "GB",
+      "years": [
+        2000,
+        2002
+      ],
+      "title": "Leanne Tiernan · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2002/jul/08/1"
       ]
     },
     {
@@ -8807,6 +8849,20 @@
       ]
     },
     {
+      "id": "gb-natalie-harker-2019",
+      "place": "gb-natalie-harker-2019-city",
+      "country": "GB",
+      "years": [
+        2019,
+        2020
+      ],
+      "title": "Natalie Harker · zabójstwo",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/tyne-tees/2020-11-20/man-jailed-for-25-years-for-kidnap-and-murder-of-his-former-girlfriend-natalie-harker-in-catterick-last-year"
+      ]
+    },
+    {
       "id": "gb-natalie-mcnally-2022",
       "place": "gb-natalie-mcnally-2022-city",
       "country": "GB",
@@ -9089,6 +9145,19 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/society/2001/dec/12/childprotection.markoliver"
+      ]
+    },
+    {
+      "id": "gb-sasha-marsden-2013",
+      "place": "gb-sasha-marsden-2013-city",
+      "country": "GB",
+      "years": [
+        2013
+      ],
+      "title": "Sasha Marsden · zabójstwo",
+      "source": [
+        "Courts and Tribunals Judiciary",
+        "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/r-v-minto-sentencing.pdf#page=1"
       ]
     },
     {

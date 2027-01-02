@@ -38192,3 +38192,303 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-cody-fisher-2022-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Birmingham (orientacyjnie)",
+      "en": "Birmingham (approximate)"
+    },
+    "center": [
+      52.48,
+      -1.9
+    ]
+  },
+  "gb-natalie-harker-2019-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Colburn (orientacyjnie)",
+      "en": "Colburn (approximate)"
+    },
+    "center": [
+      54.38,
+      -1.69
+    ]
+  },
+  "gb-sasha-marsden-2013-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Blackpool (orientacyjnie)",
+      "en": "Blackpool (approximate)"
+    },
+    "center": [
+      53.82,
+      -3.05
+    ]
+  },
+  "gb-james-brindley-2017-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Aldridge (orientacyjnie)",
+      "en": "Aldridge (approximate)"
+    },
+    "center": [
+      52.6,
+      -1.92
+    ]
+  },
+  "gb-leanne-tiernan-2000-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Leeds (orientacyjnie)",
+      "en": "Leeds (approximate)"
+    },
+    "center": [
+      53.8,
+      -1.55
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-cody-fisher-2022",
+    "place": "gb-cody-fisher-2022-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2022,
+      2024
+    ],
+    "text": {
+      "pl": {
+        "title": "Cody Fisher · zabójstwo",
+        "summary": "26 grudnia 2022 r. na parkiecie klubu Crane w Birmingham śmiertelnie raniono nożem 23-letniego Cody’ego Fishera. W 2024 r. Remy Gordon i Kami Carpenter zostali skazani za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Cody Fisher · murder",
+        "summary": "Cody Fisher, 23, was fatally stabbed on the dance floor of Birmingham’s Crane nightclub on 26 December 2022. Remy Gordon and Kami Carpenter were sentenced to life for his murder in 2024."
+      },
+      "de": {
+        "title": "Cody Fisher · Mord",
+        "summary": "Am 26. Dezember 2022 wurde der 23-jährige Cody Fisher auf der Tanzfläche des Clubs Crane in Birmingham erstochen. Remy Gordon und Kami Carpenter erhielten 2024 wegen Mordes lebenslange Haft."
+      },
+      "es": {
+        "title": "Cody Fisher · asesinato",
+        "summary": "Cody Fisher, de 23 años, murió apuñalado en la pista de la discoteca Crane de Birmingham el 26 de diciembre de 2022. En 2024 Remy Gordon y Kami Carpenter fueron condenados a cadena perpetua por su asesinato."
+      },
+      "it": {
+        "title": "Cody Fisher · omicidio",
+        "summary": "Il 26 dicembre 2022 Cody Fisher, 23 anni, fu accoltellato a morte sulla pista del locale Crane di Birmingham. Nel 2024 Remy Gordon e Kami Carpenter furono condannati all’ergastolo per l’omicidio."
+      },
+      "ja": {
+        "title": "Cody Fisher · 殺人事件",
+        "summary": "2022年12月26日、バーミンガムのクラブ「クレーン」のダンスフロアでコディ・フィッシャーさん（23）が刺殺された。2024年、レミー・ゴードンとカミ・カーペンターに殺人罪で終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Cody Fisher · убийство",
+        "summary": "26 декабря 2022 года на танцполе клуба Crane в Бирмингеме смертельно ранили ножом 23-летнего Коди Фишера. В 2024 году Реми Гордон и Ками Карпентер получили пожизненные сроки за его убийство."
+      },
+      "uk": {
+        "title": "Cody Fisher · вбивство",
+        "summary": "26 грудня 2022 року на танцмайданчику клубу Crane у Бірмінгемі смертельно поранили ножем 23-річного Коді Фішера. У 2024 році Ремі Гордон і Камі Карпентер отримали довічні строки за його вбивство."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/2024/04/Gordon-and-others-Sentencing-remarks.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-natalie-harker-2019",
+    "place": "gb-natalie-harker-2019-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2019,
+      2020
+    ],
+    "text": {
+      "pl": {
+        "title": "Natalie Harker · zabójstwo",
+        "summary": "9 października 2019 r. Natalie Harker wyjechała rowerem z domu w Colburn. Do pracy nie dotarła. Za jej porwanie i zabójstwo były partner Andrew Pearson dostał dożywocie z minimum 25 lat."
+      },
+      "en": {
+        "title": "Natalie Harker · murder",
+        "summary": "Natalie Harker left home in Colburn by bicycle on 9 October 2019. She never reached work. Her former partner Andrew Pearson received life with a 25-year minimum for kidnapping and murdering her."
+      },
+      "de": {
+        "title": "Natalie Harker · Mord",
+        "summary": "Am 9. Oktober 2019 fuhr Natalie Harker in Colburn mit dem Rad los. Bei der Arbeit kam sie nie an. Ihr Ex-Partner Andrew Pearson erhielt wegen Entführung und Mordes lebenslang, mindestens 25 Jahre."
+      },
+      "es": {
+        "title": "Natalie Harker · asesinato",
+        "summary": "Natalie Harker salió de su casa en Colburn en bicicleta el 9 de octubre de 2019. Nunca llegó al trabajo. Su expareja Andrew Pearson recibió cadena perpetua con un mínimo de 25 años por secuestro y asesinato."
+      },
+      "it": {
+        "title": "Natalie Harker · omicidio",
+        "summary": "Il 9 ottobre 2019 Natalie Harker uscì di casa a Colburn in bicicletta. Non arrivò mai al lavoro. L’ex compagno Andrew Pearson fu condannato all’ergastolo con un minimo di 25 anni per sequestro e omicidio."
+      },
+      "ja": {
+        "title": "Natalie Harker · 殺人事件",
+        "summary": "2019年10月9日、ナタリー・ハーカーさんは自転車でコルバーンの自宅を出たが、職場に着かなかった。元交際相手アンドルー・ピアソンに誘拐と殺人で最低服役期間25年の終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Natalie Harker · убийство",
+        "summary": "9 октября 2019 года Натали Харкер выехала из дома в Колберне на велосипеде. До работы она не добралась. За её похищение и убийство бывший партнёр Эндрю Пирсон получил пожизненный срок с минимумом в 25 лет."
+      },
+      "uk": {
+        "title": "Natalie Harker · вбивство",
+        "summary": "9 жовтня 2019 року Наталі Гаркер виїхала з дому в Колберні велосипедом. До роботи вона не дісталася. За її викрадення та вбивство колишній партнер Ендрю Пірсон отримав довічний строк із мінімумом у 25 років."
+      }
+    },
+    "source": [
+      "ITV News",
+      "https://www.itv.com/news/tyne-tees/2020-11-20/man-jailed-for-25-years-for-kidnap-and-murder-of-his-former-girlfriend-natalie-harker-in-catterick-last-year"
+    ]
+  },
+  {
+    "id": "gb-sasha-marsden-2013",
+    "place": "gb-sasha-marsden-2013-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Sasha Marsden · zabójstwo",
+        "summary": "David Minto zwabił 16-letnią Sashę Marsden do hotelu w Blackpool obietnicą pracy przy sprzątaniu. W 2013 r. sąd skazał go za jej zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Sasha Marsden · murder",
+        "summary": "David Minto lured 16-year-old Sasha Marsden to a Blackpool hotel with the promise of a cleaning job. In 2013 he was sentenced to life for her murder."
+      },
+      "de": {
+        "title": "Sasha Marsden · Mord",
+        "summary": "David Minto lockte die 16-jährige Sasha Marsden mit dem Versprechen einer Stelle als Reinigungskraft in ein Hotel in Blackpool. 2013 wurde er wegen Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Sasha Marsden · asesinato",
+        "summary": "David Minto atrajo a Sasha Marsden, de 16 años, a un hotel de Blackpool con la promesa de un trabajo de limpieza. En 2013 fue condenado a cadena perpetua por su asesinato."
+      },
+      "it": {
+        "title": "Sasha Marsden · omicidio",
+        "summary": "David Minto attirò la sedicenne Sasha Marsden in un hotel di Blackpool promettendole un lavoro nelle pulizie. Nel 2013 fu condannato all’ergastolo per il suo omicidio."
+      },
+      "ja": {
+        "title": "Sasha Marsden · 殺人事件",
+        "summary": "デービッド・ミントは清掃の仕事を紹介すると偽り、サーシャ・マースデンさん（16）をブラックプールのホテルに誘い出した。2013年、ミントに殺人罪で終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Sasha Marsden · убийство",
+        "summary": "Дэвид Минто заманил 16-летнюю Сашу Марсден в отель в Блэкпуле, пообещав работу уборщицы. В 2013 году за её убийство его приговорили к пожизненному заключению."
+      },
+      "uk": {
+        "title": "Sasha Marsden · вбивство",
+        "summary": "Девід Мінто заманив 16-річну Сашу Марсден до готелю в Блекпулі, пообіцявши роботу прибиральниці. У 2013 році його засудили за її вбивство до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "Courts and Tribunals Judiciary",
+      "https://www.judiciary.uk/wp-content/uploads/JCO/Documents/Judgments/r-v-minto-sentencing.pdf#page=1"
+    ]
+  },
+  {
+    "id": "gb-james-brindley-2017",
+    "place": "gb-james-brindley-2017-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2017,
+      2018
+    ],
+    "text": {
+      "pl": {
+        "title": "James Brindley · zabójstwo",
+        "summary": "Wieczorem 23 czerwca 2017 r. w Aldridge 26-letni James Brindley wracał pieszo do domu, gdy śmiertelnie raniono go nożem. Ammar Kahrod został skazany na dożywocie z minimum 17 lat."
+      },
+      "en": {
+        "title": "James Brindley · murder",
+        "summary": "James Brindley, 26, was walking home in Aldridge on the evening of 23 June 2017 when he was fatally stabbed. Ammar Kahrod received life with a minimum term of 17 years."
+      },
+      "de": {
+        "title": "James Brindley · Mord",
+        "summary": "Am Abend des 23. Juni 2017 wurde der 26-jährige James Brindley in Aldridge auf dem Heimweg erstochen. Ammar Kahrod erhielt lebenslang, mindestens 17 Jahre."
+      },
+      "es": {
+        "title": "James Brindley · asesinato",
+        "summary": "La noche del 23 de junio de 2017 James Brindley, de 26 años, murió apuñalado cuando volvía a casa a pie en Aldridge. Ammar Kahrod recibió cadena perpetua con un mínimo de 17 años."
+      },
+      "it": {
+        "title": "James Brindley · omicidio",
+        "summary": "La sera del 23 giugno 2017 James Brindley, 26 anni, fu accoltellato a morte mentre tornava a casa a piedi ad Aldridge. Ammar Kahrod fu condannato all’ergastolo con un minimo di 17 anni."
+      },
+      "ja": {
+        "title": "James Brindley · 殺人事件",
+        "summary": "2017年6月23日夜、オルドリッジで歩いて帰宅中のジェームズ・ブリンドリーさん（26）が刺殺された。アマール・カーロッドに最低服役期間17年の終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "James Brindley · убийство",
+        "summary": "Вечером 23 июня 2017 года в Олдридже по пути домой смертельно ранили ножом 26-летнего Джеймса Бриндли. Аммар Кахрод получил пожизненное заключение с минимальным сроком 17 лет."
+      },
+      "uk": {
+        "title": "James Brindley · вбивство",
+        "summary": "Увечері 23 червня 2017 року в Олдріджі дорогою додому смертельно поранили ножем 26-річного Джеймса Бріндлі. Аммар Кагрод отримав довічне ув’язнення з мінімальним строком 17 років."
+      }
+    },
+    "source": [
+      "West Midlands Police",
+      "https://lifeorknife.west-midlands.police.uk/advice-for-you/james-brindleys-parents-message-to-you/"
+    ]
+  },
+  {
+    "id": "gb-leanne-tiernan-2000",
+    "place": "gb-leanne-tiernan-2000-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2000,
+      2002
+    ],
+    "text": {
+      "pl": {
+        "title": "Leanne Tiernan · zabójstwo",
+        "summary": "W listopadzie 2000 r. w Leeds porwano wracającą z zakupów 16-letnią Leanne Tiernan. John Taylor przyznał się do porwania i zabójstwa. W 2002 r. sąd wymierzył mu dwie kary dożywocia."
+      },
+      "en": {
+        "title": "Leanne Tiernan · murder",
+        "summary": "Leanne Tiernan, 16, was abducted on her way home from shopping in Leeds in November 2000. John Taylor admitted kidnapping and murdering her. He received two life sentences in 2002."
+      },
+      "de": {
+        "title": "Leanne Tiernan · Mord",
+        "summary": "Im November 2000 wurde die 16-jährige Leanne Tiernan in Leeds auf dem Heimweg vom Einkaufen entführt. John Taylor gestand Entführung und Mord. 2002 erhielt er zweimal lebenslang."
+      },
+      "es": {
+        "title": "Leanne Tiernan · asesinato",
+        "summary": "Leanne Tiernan, de 16 años, fue secuestrada en Leeds en noviembre de 2000 al volver de compras. John Taylor admitió el secuestro y el asesinato. En 2002 recibió dos condenas a cadena perpetua."
+      },
+      "it": {
+        "title": "Leanne Tiernan · omicidio",
+        "summary": "Nel novembre 2000 la sedicenne Leanne Tiernan fu rapita a Leeds mentre tornava a casa dopo aver fatto acquisti. John Taylor ammise il sequestro e l’omicidio. Nel 2002 fu condannato a due ergastoli."
+      },
+      "ja": {
+        "title": "Leanne Tiernan · 殺人事件",
+        "summary": "2000年11月、リーズで買い物帰りのリアン・ティアナンさん（16）が誘拐された。ジョン・テイラーは誘拐と殺人を認め、2002年に両罪でそれぞれ終身刑を言い渡された。"
+      },
+      "ru": {
+        "title": "Leanne Tiernan · убийство",
+        "summary": "В ноябре 2000 года в Лидсе 16-летнюю Лиэнн Тирнан похитили по дороге домой из магазинов. Джон Тейлор признал вину в похищении и убийстве. В 2002 году он получил два пожизненных срока."
+      },
+      "uk": {
+        "title": "Leanne Tiernan · вбивство",
+        "summary": "У листопаді 2000 року в Лідсі 16-річну Ліенн Тірнан викрали дорогою додому з крамниць. Джон Тейлор визнав провину у викраденні та вбивстві. У 2002 році він отримав два довічні строки."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2002/jul/08/1"
+    ]
+  }
+]);
