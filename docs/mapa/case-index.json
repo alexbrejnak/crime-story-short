@@ -1,5 +1,5 @@
 {
-  "count": 2359,
+  "count": 2364,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7221,6 +7221,20 @@
       ]
     },
     {
+      "id": "gb-aidan-mann-2022",
+      "place": "gb-aidan-mann-2022-city",
+      "country": "GB",
+      "years": [
+        2022,
+        2023
+      ],
+      "title": "Aidan Mann · atak nożem",
+      "source": [
+        "Judiciary NI",
+        "https://www.judiciaryni.uk/files/judiciaryni/decisions/Summary%20of%20judgment%20-%20R%20v%20Barry%20Donnelly%20%28Manslaughter%20of%20Aidan%20Mann%29%20-%20040723.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-ajay-kaushal-burnley-2005",
       "place": "gb-ajay-kaushal-burnley-2005-city",
       "country": "GB",
@@ -8314,6 +8328,20 @@
       ]
     },
     {
+      "id": "gb-katrina-rainey-2021",
+      "place": "gb-katrina-rainey-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2023
+      ],
+      "title": "Katrina Rainey · zabójstwo",
+      "source": [
+        "Judiciary NI",
+        "https://www.judiciaryni.uk/files/judiciaryni/decisions/Summary%20of%20judgment%20-%20R%20v%20Thomas%20Rainey%20-%20050723.pdf#page=1"
+      ]
+    },
+    {
       "id": "gb-kelyan-bokassa-2025",
       "place": "gb-kelyan-bokassa-2025-city",
       "country": "GB",
@@ -8518,6 +8546,21 @@
       ]
     },
     {
+      "id": "gb-ludmila-poletelova-2021",
+      "place": "gb-ludmila-poletelova-2021-city",
+      "country": "GB",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "title": "Ludmila Poletelova · zabójstwo",
+      "source": [
+        "Public Prosecution Service NI",
+        "https://www.ppsni.gov.uk/news/pps-statement-following-sentencing-ludmila-poletelova-murder-case"
+      ]
+    },
+    {
       "id": "gb-luke-durbin-2006",
       "place": "gb-luke-durbin-2006-city",
       "country": "GB",
@@ -8556,6 +8599,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk/2003/jul/04/ukcrime1"
+      ]
+    },
+    {
+      "id": "gb-malcolm-mckeown-2019",
+      "place": "gb-malcolm-mckeown-2019-city",
+      "country": "GB",
+      "years": [
+        2019,
+        2025
+      ],
+      "title": "Malcolm McKeown · zabójstwo",
+      "source": [
+        "Police Service of Northern Ireland",
+        "https://www.psni.police.uk/latest-news/sentencing-tariff-two-convicted-calculated-and-cold-blooded-execution"
       ]
     },
     {
@@ -8745,6 +8802,21 @@
       "source": [
         "theguardian.com",
         "https://www.theguardian.com/uk-news/2016/oct/12/man-killed-teenager-paige-doherty-jailed--at-least-27-years-john-leathem"
+      ]
+    },
+    {
+      "id": "gb-paul-mccauley-2006",
+      "place": "gb-paul-mccauley-2006-city",
+      "country": "GB",
+      "years": [
+        2006,
+        2015,
+        2018
+      ],
+      "title": "Paul McCauley · zabójstwo",
+      "source": [
+        "Judiciary NI",
+        "https://www.judiciaryni.uk/files/judiciaryni/decisions/Summary%20of%20judgment%20-%20R%20v%20McClements%20and%20Gillon.pdf#page=1"
       ]
     },
     {
