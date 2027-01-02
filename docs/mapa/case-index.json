@@ -1,5 +1,5 @@
 {
-  "count": 2369,
+  "count": 2374,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -31813,6 +31813,44 @@
       ]
     },
     {
+      "id": "zw-buhera-chiminya-mabika-2000",
+      "place": "zw-buhera-chiminya-mabika-2000-city",
+      "country": "ZW",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo Tichaony Chiminyi i Talent Mabiki",
+      "keywords": [
+        "Tichaona Chiminya",
+        "Talent Mabika",
+        "Joseph Mwale",
+        "Buhera"
+      ],
+      "source": [
+        "thenewhumanitarian.org",
+        "https://www.thenewhumanitarian.org/news/2006/10/16/govt-orders-hitmans-arrest-killing-political-opponents"
+      ]
+    },
+    {
+      "id": "zw-bulawayo-cain-nkala-2001",
+      "place": "zw-bulawayo-cain-nkala-2001-city",
+      "country": "ZW",
+      "years": [
+        2001
+      ],
+      "title": "Zabójstwo Caina Nkali",
+      "keywords": [
+        "Cain Nkala",
+        "Bulawayo",
+        "MDC",
+        "Fletcher Dulini-Ncube"
+      ],
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/zh-hant/wp-content/uploads/2021/06/afr460052002en.pdf"
+      ]
+    },
+    {
       "id": "zw-gukurahundi-matabeleland-1983",
       "place": "zw-gukurahundi-matabeleland-1983-city",
       "country": "ZW",
@@ -31831,6 +31869,43 @@
       "source": [
         "zimgazette.com",
         "https://zimgazette.com/feature-i-cannot-forgive-mugabes-soldiers-massacre-survivor/"
+      ]
+    },
+    {
+      "id": "zw-gweru-peter-dube-2021",
+      "place": "zw-gweru-peter-dube-2021-city",
+      "country": "ZW",
+      "years": [
+        2021
+      ],
+      "title": "Zabójstwa Petera Dubego w Gweru",
+      "keywords": [
+        "Peter Dube",
+        "Gweru",
+        "Shelton Chiduku",
+        "Gamuchirai Madungwe"
+      ],
+      "source": [
+        "thezimbabwean.co",
+        "https://www.thezimbabwean.co/2025/11/peter-dube-convicted-of-brutal-gweru-double-murder-awaits-sentencing/"
+      ]
+    },
+    {
+      "id": "zw-harare-august-shootings-2018",
+      "place": "zw-harare-august-shootings-2018-city",
+      "country": "ZW",
+      "years": [
+        2018
+      ],
+      "title": "Strzelanina w Harare 1 sierpnia 2018 roku",
+      "keywords": [
+        "Harare",
+        "1 August 2018",
+        "Motlanthe Commission"
+      ],
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/node/394079/printable/print"
       ]
     },
     {
@@ -31868,6 +31943,24 @@
       "source": [
         "amnestyusa.org",
         "https://www.amnestyusa.org/press-releases/zimbabwe-ten-years-without-answers-since-journalist-and-activist-itai-dzamaras-enforced-disappearance/"
+      ]
+    },
+    {
+      "id": "zw-harare-rutendo-jongwe-2002",
+      "place": "zw-harare-rutendo-jongwe-2002-city",
+      "country": "ZW",
+      "years": [
+        2002
+      ],
+      "title": "Śmierć Rutendo Jongwe",
+      "keywords": [
+        "Rutendo Jongwe",
+        "Learnmore Jongwe",
+        "Harare"
+      ],
+      "source": [
+        "irishtimes.com",
+        "https://irishtimes-irishtimes.cdn.zephr.com/news/senior-zimbabwe-opposition-mp-found-dead-in-cell-1.442823"
       ]
     },
     {

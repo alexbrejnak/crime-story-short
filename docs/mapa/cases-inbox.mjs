@@ -37436,3 +37436,327 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "zw-harare-august-shootings-2018-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Harare",
+      "en": "Harare"
+    },
+    "center": [
+      -17.83,
+      31.05
+    ]
+  },
+  "zw-bulawayo-cain-nkala-2001-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Bulawayo",
+      "en": "Bulawayo"
+    },
+    "center": [
+      -20.15,
+      28.58
+    ]
+  },
+  "zw-harare-rutendo-jongwe-2002-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Harare",
+      "en": "Harare"
+    },
+    "center": [
+      -17.83,
+      31.05
+    ]
+  },
+  "zw-buhera-chiminya-mabika-2000-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Buhera (Murambinda)",
+      "en": "Buhera (Murambinda)"
+    },
+    "center": [
+      -19.37,
+      31.93
+    ]
+  },
+  "zw-gweru-peter-dube-2021-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Gweru",
+      "en": "Gweru"
+    },
+    "center": [
+      -19.45,
+      29.82
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "zw-harare-august-shootings-2018",
+    "place": "zw-harare-august-shootings-2018-city",
+    "category": "violence",
+    "status": "unresolved",
+    "years": [
+      2018
+    ],
+    "text": {
+      "pl": {
+        "title": "Strzelanina w Harare 1 sierpnia 2018 roku",
+        "summary": "1 sierpnia 2018 roku, podczas protestów po wyborach w centrum Harare, żołnierze i policja użyli ostrej amunicji oraz pałek. Zginęło sześć osób, a 35 zostało rannych. Komisja Motlanthego uznała strzelanie do ludzi, zwłaszcza uciekających, za nieuzasadnione i nieproporcjonalne oraz zaleciła ściganie odpowiedzialnych i odszkodowania. Do końca 2026 roku nikogo nie postawiono przed sądem za te zabójstwa."
+      },
+      "en": {
+        "title": "Harare shootings of 1 August 2018",
+        "summary": "On 1 August 2018, during post-election protests in central Harare, soldiers and police used live ammunition and batons. Six people were killed and 35 injured. The Motlanthe Commission found shooting at people, especially as they fled, unjustified and disproportionate, and recommended prosecutions and compensation. By late 2026 no one had been prosecuted for the six killings."
+      },
+      "de": {
+        "title": "Schüsse in Harare am 1. August 2018",
+        "summary": "Am 1. August 2018 setzten Soldaten und Polizei bei Protesten nach der Wahl im Zentrum von Harare scharfe Munition und Schlagstöcke ein. Sechs Menschen starben, 35 wurden verletzt. Die Motlanthe-Kommission nannte das Schießen auf Menschen, besonders Fliehende, ungerechtfertigt und unverhältnismäßig und empfahl Strafverfolgung und Entschädigung. Bis Ende 2026 wurde niemand für die sechs Tötungen angeklagt."
+      },
+      "es": {
+        "title": "Tiroteo en Harare el 1 de agosto de 2018",
+        "summary": "El 1 de agosto de 2018, durante protestas poselectorales en el centro de Harare, soldados y policías usaron munición real y porras. Murieron seis personas y 35 resultaron heridas. La Comisión Motlanthe consideró disparar contra la gente, sobre todo al huir, injustificado y desproporcionado, y recomendó procesamientos y compensaciones. A finales de 2026 nadie había sido procesado por las seis muertes."
+      },
+      "it": {
+        "title": "Sparatoria ad Harare il 1° agosto 2018",
+        "summary": "Il 1° agosto 2018, durante proteste post-elettorali nel centro di Harare, soldati e polizia usarono munizioni vere e manganelli. Sei persone morirono e 35 furono ferite. La Commissione Motlanthe definì ingiustificato e sproporzionato sparare sulla gente, soprattutto in fuga, e raccomandò processi e risarcimenti. A fine 2026 nessuno era stato processato per le sei uccisioni."
+      },
+      "ja": {
+        "title": "2018年8月1日のハラレ銃撃",
+        "summary": "2018年8月1日、選挙後の抗議活動の最中、ハラレ中心部で兵士と警察が実弾と警棒を使用した。6人が死亡し、35人が負傷した。モトランテ委員会は、特に逃げる人々への発砲を不当で不釣り合いだとし、訴追と補償を勧告した。2026年末までに、6人の殺害で訴追された者はいなかった。"
+      },
+      "ru": {
+        "title": "Расстрел в Хараре 1 августа 2018 года",
+        "summary": "1 августа 2018 года во время послевыборных протестов в центре Хараре солдаты и полиция применили боевые патроны и дубинки. Шесть человек погибли, 35 были ранены. Комиссия Мотланте назвала стрельбу по людям, особенно убегавшим, неоправданной и несоразмерной и рекомендовала преследование и компенсации. К концу 2026 года никого не привлекли к суду за шесть убийств."
+      },
+      "uk": {
+        "title": "Стрілянина в Хараре 1 серпня 2018 року",
+        "summary": "1 серпня 2018 року під час післявиборчих протестів у центрі Хараре солдати й поліція застосували бойові набої та кийки. Шестеро людей загинули, 35 було поранено. Комісія Мотланте назвала стрілянину по людях, особливо тих, що тікали, невиправданою й непропорційною та рекомендувала переслідування й компенсації. До кінця 2026 року нікого не притягнули до суду за шість вбивств."
+      }
+    },
+    "source": [
+      "hrw.org",
+      "https://www.hrw.org/node/394079/printable/print"
+    ],
+    "keywords": [
+      "Harare",
+      "1 August 2018",
+      "Motlanthe Commission"
+    ]
+  },
+  {
+    "id": "zw-bulawayo-cain-nkala-2001",
+    "place": "zw-bulawayo-cain-nkala-2001-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2001
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Caina Nkali",
+        "summary": "Cain Nkala, przywódca weteranów wojennych w Bulawayo związany z rządzącą ZANU-PF, został uprowadzony z domu w listopadzie 2001 roku, a jego ciało znaleziono kilka dni później. Władze oskarżyły opozycyjny MDC i postawiły przed sądem sześciu jego działaczy. W 2004 roku sędzia odrzuciła zeznania wymuszone torturami i oddaliła wszystkie zarzuty. Nikt nie został skazany za zabójstwo Nkali."
+      },
+      "en": {
+        "title": "Murder of Cain Nkala",
+        "summary": "Cain Nkala, a Bulawayo war veterans' leader associated with the ruling ZANU-PF, was abducted from his home in November 2001 and his body was found days later. Authorities blamed the opposition MDC and tried six of its officials and supporters. In 2004 a judge ruled confessions obtained under torture inadmissible and dismissed all charges. No one was convicted of Nkala's murder."
+      },
+      "de": {
+        "title": "Mord an Cain Nkala",
+        "summary": "Cain Nkala, Anführer der Kriegsveteranen in Bulawayo mit Verbindung zur regierenden ZANU-PF, wurde im November 2001 aus seinem Haus entführt; seine Leiche wurde Tage später gefunden. Die Behörden beschuldigten die oppositionelle MDC und stellten sechs ihrer Funktionäre und Anhänger vor Gericht. 2004 erklärte eine Richterin unter Folter erpresste Geständnisse für unzulässig und ließ alle Anklagen fallen. Niemand wurde verurteilt."
+      },
+      "es": {
+        "title": "Asesinato de Cain Nkala",
+        "summary": "Cain Nkala, líder de veteranos de guerra en Bulawayo vinculado al gobernante ZANU-PF, fue secuestrado en su casa en noviembre de 2001 y su cuerpo apareció días después. Las autoridades culparon al opositor MDC y juzgaron a seis de sus dirigentes y simpatizantes. En 2004 una jueza declaró inadmisibles las confesiones obtenidas bajo tortura y desestimó todos los cargos. Nadie fue condenado."
+      },
+      "it": {
+        "title": "Omicidio di Cain Nkala",
+        "summary": "Cain Nkala, leader dei veterani di guerra a Bulawayo legato al partito di governo ZANU-PF, fu rapito da casa nel novembre 2001 e il suo corpo fu trovato giorni dopo. Le autorità accusarono l'opposizione MDC e processarono sei suoi dirigenti e sostenitori. Nel 2004 una giudice dichiarò inammissibili le confessioni ottenute con la tortura e respinse tutte le accuse. Nessuno fu condannato."
+      },
+      "ja": {
+        "title": "ケイン・ンカラ殺害",
+        "summary": "与党ZANU-PFと関係の深いブラワヨの退役軍人指導者ケイン・ンカラは、2001年11月に自宅から拉致され、数日後に遺体で発見された。当局は野党MDCを非難し、その幹部ら6人を裁判にかけた。2004年、判事は拷問で得られた自白を証拠として認めず、全ての訴追を棄却した。ンカラ殺害で有罪となった者はいない。"
+      },
+      "ru": {
+        "title": "Убийство Каина Нкалы",
+        "summary": "Каин Нкала, лидер ветеранов войны в Булавайо, связанный с правящей ZANU-PF, был похищен из дома в ноябре 2001 года, а его тело нашли несколько дней спустя. Власти обвинили оппозиционную MDC и судили шестерых её деятелей и сторонников. В 2004 году судья признала признания, полученные под пытками, недопустимыми и сняла все обвинения. Никто не был осуждён за убийство Нкалы."
+      },
+      "uk": {
+        "title": "Вбивство Каїна Нкали",
+        "summary": "Каїна Нкалу, лідера ветеранів війни в Булавайо, пов'язаного з правлячою ZANU-PF, викрали з дому в листопаді 2001 року, а його тіло знайшли за кілька днів. Влада звинуватила опозиційну MDC і судила шістьох її діячів і прихильників. У 2004 році суддя визнала зізнання, отримані під тортурами, неприпустимими й зняла всі обвинувачення. Нікого не засудили за вбивство Нкали."
+      }
+    },
+    "source": [
+      "amnesty.org",
+      "https://www.amnesty.org/zh-hant/wp-content/uploads/2021/06/afr460052002en.pdf"
+    ],
+    "keywords": [
+      "Cain Nkala",
+      "Bulawayo",
+      "MDC",
+      "Fletcher Dulini-Ncube"
+    ]
+  },
+  {
+    "id": "zw-harare-rutendo-jongwe-2002",
+    "place": "zw-harare-rutendo-jongwe-2002-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2002
+    ],
+    "text": {
+      "pl": {
+        "title": "Śmierć Rutendo Jongwe",
+        "summary": "23-letnia Rutendo Jongwe, studentka prawa i żona opozycyjnego posła Learnmore'a Jongwego, zmarła w lipcu 2002 roku od ran kłutych zadanych w domu w Harare. Mąż przyznał się do ugodzenia jej nożem podczas kłótni, lecz zaprzeczył zamiarowi zabójstwa, i został oskarżony o morderstwo. Zmarł w areszcie śledczym w październiku 2002 roku, przed procesem, więc nigdy nie zapadł wyrok."
+      },
+      "en": {
+        "title": "Death of Rutendo Jongwe",
+        "summary": "Rutendo Jongwe, a 23-year-old law student and wife of opposition MP Learnmore Jongwe, died in July 2002 from stab wounds inflicted at their Harare home. Her husband admitted stabbing her during a domestic row but denied intending to kill her, and was charged with murder. He died in remand prison in October 2002, before trial, so no verdict was ever reached."
+      },
+      "de": {
+        "title": "Tod von Rutendo Jongwe",
+        "summary": "Rutendo Jongwe, 23-jährige Jurastudentin und Frau des Oppositionsabgeordneten Learnmore Jongwe, starb im Juli 2002 an Stichverletzungen, die ihr im Haus in Harare zugefügt wurden. Ihr Mann gab zu, sie bei einem Streit gestochen zu haben, bestritt aber Tötungsabsicht, und wurde wegen Mordes angeklagt. Er starb im Oktober 2002 in Untersuchungshaft, vor dem Prozess, sodass es nie ein Urteil gab."
+      },
+      "es": {
+        "title": "Muerte de Rutendo Jongwe",
+        "summary": "Rutendo Jongwe, estudiante de Derecho de 23 años y esposa del diputado opositor Learnmore Jongwe, murió en julio de 2002 por heridas de arma blanca sufridas en su casa de Harare. Su marido admitió haberla apuñalado en una discusión, negó intención de matarla y fue acusado de asesinato. Murió en prisión preventiva en octubre de 2002, antes del juicio, y nunca hubo veredicto."
+      },
+      "it": {
+        "title": "Morte di Rutendo Jongwe",
+        "summary": "Rutendo Jongwe, studentessa di legge di 23 anni e moglie del deputato di opposizione Learnmore Jongwe, morì nel luglio 2002 per ferite da coltello subite nella casa di Harare. Il marito ammise di averla accoltellata durante una lite, negò l'intenzione di ucciderla e fu accusato di omicidio. Morì in carcere preventivo nell'ottobre 2002, prima del processo, e non ci fu mai un verdetto."
+      },
+      "ja": {
+        "title": "ルテンド・ジョングウェの死",
+        "summary": "野党議員ランモア・ジョングウェの妻で法学部の学生だった23歳のルテンド・ジョングウェは、2002年7月にハラレの自宅で刺され、その傷が原因で死亡した。夫は口論の際に刺したことは認めたが、殺意は否定し、殺人罪で起訴された。彼は裁判前の2002年10月に未決拘禁中に死亡し、判決は出なかった。"
+      },
+      "ru": {
+        "title": "Смерть Рутендо Джонгве",
+        "summary": "Рутендо Джонгве, 23-летняя студентка-юрист и жена оппозиционного депутата Лернмора Джонгве, умерла в июле 2002 года от ножевых ранений, полученных дома в Хараре. Муж признал, что ударил её ножом во время ссоры, но отрицал намерение убить, и был обвинён в убийстве. Он умер в следственной тюрьме в октябре 2002 года, до суда, поэтому приговора не было."
+      },
+      "uk": {
+        "title": "Смерть Рутендо Джонґве",
+        "summary": "Рутендо Джонґве, 23-річна студентка-юристка й дружина опозиційного депутата Лернмора Джонґве, померла в липні 2002 року від ножових поранень, отриманих удома в Хараре. Чоловік визнав, що вдарив її ножем під час сварки, але заперечував намір убити, і був обвинувачений у вбивстві. Він помер у слідчій в'язниці в жовтні 2002 року, до суду, тож вироку не було."
+      }
+    },
+    "source": [
+      "irishtimes.com",
+      "https://irishtimes-irishtimes.cdn.zephr.com/news/senior-zimbabwe-opposition-mp-found-dead-in-cell-1.442823"
+    ],
+    "keywords": [
+      "Rutendo Jongwe",
+      "Learnmore Jongwe",
+      "Harare"
+    ]
+  },
+  {
+    "id": "zw-buhera-chiminya-mabika-2000",
+    "place": "zw-buhera-chiminya-mabika-2000-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2000
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Tichaony Chiminyi i Talent Mabiki",
+        "summary": "15 kwietnia 2000 roku, przed wyborami parlamentarnymi, działacze opozycyjnego MDC Tichaona Chiminya i Talent Mabika zginęli w pobliżu Murambindy w Buherze, gdy ich samochód oblano benzyną i podpalono. Świadkowie wskazywali funkcjonariusza wywiadu Josepha Mwalego. Sąd zalecił jego proces, a prokuratura nakazała aresztowanie, lecz policja nie wykonała nakazu. Mwale nigdy nie stanął przed sądem za te zabójstwa."
+      },
+      "en": {
+        "title": "Murder of Tichaona Chiminya and Talent Mabika",
+        "summary": "On 15 April 2000, before parliamentary elections, opposition MDC aides Tichaona Chiminya and Talent Mabika died near Murambinda in Buhera when their vehicle was doused with petrol and set alight. Witnesses identified intelligence operative Joseph Mwale. A judge recommended his trial and prosecutors ordered his arrest, but police never enforced it. Mwale was never tried for the murders."
+      },
+      "de": {
+        "title": "Mord an Tichaona Chiminya und Talent Mabika",
+        "summary": "Am 15. April 2000, vor den Parlamentswahlen, starben die MDC-Mitarbeiter Tichaona Chiminya und Talent Mabika nahe Murambinda in Buhera, als ihr Fahrzeug mit Benzin übergossen und angezündet wurde. Zeugen benannten den Geheimdienstmann Joseph Mwale. Ein Richter empfahl seinen Prozess und die Staatsanwaltschaft ordnete seine Festnahme an, doch die Polizei führte sie nie aus. Mwale wurde nie angeklagt."
+      },
+      "es": {
+        "title": "Asesinato de Tichaona Chiminya y Talent Mabika",
+        "summary": "El 15 de abril de 2000, antes de las elecciones parlamentarias, los ayudantes del opositor MDC Tichaona Chiminya y Talent Mabika murieron cerca de Murambinda, en Buhera, cuando su vehículo fue rociado con gasolina e incendiado. Testigos señalaron al agente de inteligencia Joseph Mwale. Un juez recomendó juzgarlo y la fiscalía ordenó su arresto, pero la policía nunca lo ejecutó. Mwale nunca fue juzgado."
+      },
+      "it": {
+        "title": "Omicidio di Tichaona Chiminya e Talent Mabika",
+        "summary": "Il 15 aprile 2000, prima delle elezioni parlamentari, gli assistenti dell'opposizione MDC Tichaona Chiminya e Talent Mabika morirono vicino a Murambinda, a Buhera, quando il loro veicolo fu cosparso di benzina e incendiato. I testimoni indicarono l'agente dei servizi Joseph Mwale. Un giudice ne raccomandò il processo e la procura ne ordinò l'arresto, mai eseguito dalla polizia. Mwale non fu mai processato."
+      },
+      "ja": {
+        "title": "ティチャオナ・チミンヤとタレント・マビカの殺害",
+        "summary": "2000年4月15日、議会選挙を前に、野党MDCのスタッフ、ティチャオナ・チミンヤとタレント・マビカはブヘラのムランビンダ近郊で、車にガソリンをかけられ火をつけられて死亡した。目撃者は情報機関員ジョセフ・ムワレを名指しした。判事は裁判を勧告し検察は逮捕を命じたが、警察は執行しなかった。ムワレは裁かれなかった。"
+      },
+      "ru": {
+        "title": "Убийство Тичаоны Чиминьи и Талент Мабики",
+        "summary": "15 апреля 2000 года, перед парламентскими выборами, помощники оппозиционной MDC Тичаона Чиминья и Талент Мабика погибли близ Мурамбинды в Бухере, когда их машину облили бензином и подожгли. Свидетели указали на сотрудника разведки Джозефа Мвале. Судья рекомендовал его суд, прокуратура приказала арестовать его, но полиция приказ не выполнила. Мвале так и не предстал перед судом."
+      },
+      "uk": {
+        "title": "Вбивство Тічаони Чиміньї й Талент Мабіки",
+        "summary": "15 квітня 2000 року, перед парламентськими виборами, помічники опозиційної MDC Тічаона Чимінья й Талент Мабіка загинули біля Мурамбінди в Бухері, коли їхню машину облили бензином і підпалили. Свідки вказали на співробітника розвідки Джозефа Мвале. Суддя рекомендував суд над ним, прокуратура наказала його заарештувати, але поліція наказ не виконала. Мвале так і не постав перед судом."
+      }
+    },
+    "source": [
+      "thenewhumanitarian.org",
+      "https://www.thenewhumanitarian.org/news/2006/10/16/govt-orders-hitmans-arrest-killing-political-opponents"
+    ],
+    "keywords": [
+      "Tichaona Chiminya",
+      "Talent Mabika",
+      "Joseph Mwale",
+      "Buhera"
+    ]
+  },
+  {
+    "id": "zw-gweru-peter-dube-2021",
+    "place": "zw-gweru-peter-dube-2021-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2021
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwa Petera Dubego w Gweru",
+        "summary": "W nocy 22 kwietnia 2021 roku przedsiębiorca Peter Dube zastrzelił w Gweru Sheltona Chiduku i Gamuchirai Madungwe, a następnie ciężko ranił żonę Nyashę Nharingo i jej siostrę Nyaradzo, która później zmarła od powikłań. Dube uciekł za granicę, lecz ostatecznie stanął przed sądem. W listopadzie 2025 roku skazano go za dwa morderstwa i dwa usiłowania na dwa dożywocia oraz 20 lat."
+      },
+      "en": {
+        "title": "Peter Dube murders in Gweru",
+        "summary": "On the night of 22 April 2021 businessman Peter Dube shot dead Shelton Chiduku and Gamuchirai Madungwe in Gweru, then seriously wounded his wife Nyasha Nharingo and her sister Nyaradzo, who later died from complications. Dube fled abroad but was eventually returned for trial. In November 2025 he was convicted of two murders and two attempted murders and sentenced to two life terms plus 20 years."
+      },
+      "de": {
+        "title": "Morde von Peter Dube in Gweru",
+        "summary": "In der Nacht zum 22. April 2021 erschoss der Geschäftsmann Peter Dube in Gweru Shelton Chiduku und Gamuchirai Madungwe und verletzte dann seine Frau Nyasha Nharingo und deren Schwester Nyaradzo schwer; Nyaradzo starb später an Komplikationen. Dube floh ins Ausland, wurde aber zum Prozess zurückgebracht. Im November 2025 erhielt er für zwei Morde und zwei Mordversuche zweimal lebenslang plus 20 Jahre."
+      },
+      "es": {
+        "title": "Asesinatos de Peter Dube en Gweru",
+        "summary": "La noche del 22 de abril de 2021, el empresario Peter Dube mató a tiros en Gweru a Shelton Chiduku y Gamuchirai Madungwe, e hirió gravemente a su esposa Nyasha Nharingo y a su hermana Nyaradzo, que luego murió por complicaciones. Dube huyó al extranjero, pero fue devuelto para el juicio. En noviembre de 2025 fue condenado por dos asesinatos y dos intentos a dos cadenas perpetuas más 20 años."
+      },
+      "it": {
+        "title": "Omicidi di Peter Dube a Gweru",
+        "summary": "La notte del 22 aprile 2021 l'imprenditore Peter Dube uccise a colpi di pistola a Gweru Shelton Chiduku e Gamuchirai Madungwe, poi ferì gravemente la moglie Nyasha Nharingo e sua sorella Nyaradzo, morta in seguito per complicazioni. Dube fuggì all'estero ma fu riportato per il processo. Nel novembre 2025 fu condannato per due omicidi e due tentati omicidi a due ergastoli più 20 anni."
+      },
+      "ja": {
+        "title": "グウェルでのピーター・ドゥベの殺害",
+        "summary": "2021年4月22日夜、実業家ピーター・ドゥベはグウェルでシェルトン・チドゥクとガムチライ・マドゥングウェを射殺し、妻ニャシャ・ンハリンゴとその妹ニャラッゾに重傷を負わせた。ニャラッゾは後に合併症で死亡した。ドゥベは国外へ逃げたが裁判のために戻された。2025年11月、殺人2件と殺人未遂2件で終身刑2つと懲役20年が言い渡された。"
+      },
+      "ru": {
+        "title": "Убийства Питера Дубе в Гверу",
+        "summary": "Ночью 22 апреля 2021 года бизнесмен Питер Дубе застрелил в Гверу Шелтона Чидуку и Гамухираи Мадунгве, а затем тяжело ранил жену Ньяшу Нхаринго и её сестру Ньярадзо, которая позже умерла от осложнений. Дубе бежал за границу, но был возвращён для суда. В ноябре 2025 года его осудили за два убийства и два покушения на убийство к двум пожизненным срокам и 20 годам."
+      },
+      "uk": {
+        "title": "Вбивства Пітера Дубе в Ґверу",
+        "summary": "Уночі 22 квітня 2021 року бізнесмен Пітер Дубе застрелив у Ґверу Шелтона Чидуку й Ґамухіраї Мадунґве, а потім тяжко поранив дружину Ньяшу Нхарінґо та її сестру Ньярадзо, яка згодом померла від ускладнень. Дубе втік за кордон, але його повернули для суду. У листопаді 2025 року його засудили за два вбивства й два замахи на вбивство до двох довічних строків і 20 років."
+      }
+    },
+    "source": [
+      "thezimbabwean.co",
+      "https://www.thezimbabwean.co/2025/11/peter-dube-convicted-of-brutal-gweru-double-murder-awaits-sentencing/"
+    ],
+    "keywords": [
+      "Peter Dube",
+      "Gweru",
+      "Shelton Chiduku",
+      "Gamuchirai Madungwe"
+    ]
+  }
+]);
