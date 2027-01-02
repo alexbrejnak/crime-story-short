@@ -37892,3 +37892,303 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "gb-anthony-walker-2005-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Huyton (orientacyjnie)",
+      "en": "Huyton (approximate)"
+    },
+    "center": [
+      53.41,
+      -2.84
+    ]
+  },
+  "gb-harvey-willgoose-2025-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Sheffield (orientacyjnie)",
+      "en": "Sheffield (approximate)"
+    },
+    "center": [
+      53.38,
+      -1.47
+    ]
+  },
+  "gb-mikey-roynon-2023-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Bath (orientacyjnie)",
+      "en": "Bath (approximate)"
+    },
+    "center": [
+      51.38,
+      -2.36
+    ]
+  },
+  "gb-daniel-pelka-2012-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Coventry (orientacyjnie)",
+      "en": "Coventry (approximate)"
+    },
+    "center": [
+      52.41,
+      -1.51
+    ]
+  },
+  "gb-sally-anne-bowman-2005-city": {
+    "country": "GB",
+    "name": {
+      "pl": "Croydon (orientacyjnie)",
+      "en": "Croydon (approximate)"
+    },
+    "center": [
+      51.37,
+      -0.1
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "gb-anthony-walker-2005",
+    "place": "gb-anthony-walker-2005-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2005
+    ],
+    "text": {
+      "pl": {
+        "title": "Anthony Walker · zabójstwo",
+        "summary": "W lipcu 2005 r. 18-letni Anthony Walker padł ofiarą rasistowskiego ataku w parku w Huyton. Za jego zabójstwo Michael Barton i Paul Taylor zostali skazani na dożywocie."
+      },
+      "en": {
+        "title": "Anthony Walker · murder",
+        "summary": "In July 2005, 18-year-old Anthony Walker was fatally attacked in a racist assault in a Huyton park. Michael Barton and Paul Taylor received life sentences for his murder."
+      },
+      "de": {
+        "title": "Anthony Walker · Mord",
+        "summary": "Im Juli 2005 wurde der 18-jährige Anthony Walker in einem Park in Huyton Opfer eines tödlichen rassistischen Angriffs. Michael Barton und Paul Taylor erhielten wegen Mordes lebenslange Haft."
+      },
+      "es": {
+        "title": "Anthony Walker · asesinato",
+        "summary": "En julio de 2005 Anthony Walker, de 18 años, sufrió una agresión racista mortal en un parque de Huyton. Michael Barton y Paul Taylor fueron condenados a cadena perpetua por su asesinato."
+      },
+      "it": {
+        "title": "Anthony Walker · omicidio",
+        "summary": "Nel luglio 2005 Anthony Walker, 18 anni, subì un’aggressione razzista mortale in un parco di Huyton. Michael Barton e Paul Taylor furono condannati all’ergastolo per il suo omicidio."
+      },
+      "ja": {
+        "title": "Anthony Walker · 殺人事件",
+        "summary": "2005年7月、ハイトンの公園でアンソニー・ウォーカーさん（18）が人種差別に基づく襲撃を受けて死亡した。マイケル・バートンとポール・テイラーに殺人罪で終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Anthony Walker · убийство",
+        "summary": "В июле 2005 года 18-летний Энтони Уокер погиб в результате расистского нападения в парке в Хайтоне. Майкл Бартон и Пол Тейлор получили пожизненные сроки за его убийство."
+      },
+      "uk": {
+        "title": "Anthony Walker · вбивство",
+        "summary": "У липні 2005 року 18-річний Ентоні Вокер загинув унаслідок расистського нападу в парку в Гайтоні. Майкл Бартон і Пол Тейлор отримали довічні строки за його вбивство."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2009/jan/20/anthony-walker"
+    ]
+  },
+  {
+    "id": "gb-harvey-willgoose-2025",
+    "place": "gb-harvey-willgoose-2025-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2025
+    ],
+    "text": {
+      "pl": {
+        "title": "Harvey Willgoose · zabójstwo",
+        "summary": "W lutym 2025 r. podczas przerwy obiadowej na dziedzińcu szkoły w Sheffield śmiertelnie raniono nożem 15-letniego Harveya Willgoose’a. W październiku sąd skazał jego rówieśnika na dożywocie."
+      },
+      "en": {
+        "title": "Harvey Willgoose · murder",
+        "summary": "In February 2025, Harvey Willgoose, 15, was fatally stabbed during lunch break in a Sheffield school courtyard. In October a boy of the same age received a life sentence for his murder."
+      },
+      "de": {
+        "title": "Harvey Willgoose · Mord",
+        "summary": "Im Februar 2025 wurde der 15-jährige Harvey Willgoose in der Mittagspause auf einem Schulhof in Sheffield erstochen. Im Oktober wurde ein gleichaltriger Schüler wegen Mordes zu lebenslanger Haft verurteilt."
+      },
+      "es": {
+        "title": "Harvey Willgoose · asesinato",
+        "summary": "En febrero de 2025 Harvey Willgoose, de 15 años, murió apuñalado durante el descanso para comer en el patio de un colegio de Sheffield. En octubre un chico de su edad fue condenado a cadena perpetua por el asesinato."
+      },
+      "it": {
+        "title": "Harvey Willgoose · omicidio",
+        "summary": "Nel febbraio 2025 Harvey Willgoose, 15 anni, fu accoltellato a morte durante la pausa pranzo nel cortile di una scuola di Sheffield. In ottobre un coetaneo fu condannato all’ergastolo per l’omicidio."
+      },
+      "ja": {
+        "title": "Harvey Willgoose · 殺人事件",
+        "summary": "2025年2月、シェフィールドの校庭で昼休みにハービー・ウィルグースさん（15）が刺殺された。10月、同い年の少年に殺人罪で終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Harvey Willgoose · убийство",
+        "summary": "В феврале 2025 года во время обеденного перерыва в школьном дворе Шеффилда смертельно ранили ножом 15-летнего Харви Уиллгуса. В октябре его ровесника приговорили к пожизненному заключению за убийство."
+      },
+      "uk": {
+        "title": "Harvey Willgoose · вбивство",
+        "summary": "У лютому 2025 року під час обідньої перерви на шкільному подвір’ї в Шеффілді смертельно поранили ножем 15-річного Гарві Віллґуса. У жовтні його однолітка засудили до довічного ув’язнення за вбивство."
+      }
+    },
+    "source": [
+      "Crown Prosecution Service",
+      "https://www.cps.gov.uk/cps/news/youth-sentenced-murdering-15-year-old-harvey-willgoose-sheffield-school"
+    ]
+  },
+  {
+    "id": "gb-mikey-roynon-2023",
+    "place": "gb-mikey-roynon-2023-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "text": {
+      "pl": {
+        "title": "Mikey Roynon · zabójstwo",
+        "summary": "10 czerwca 2023 r. na urodzinach w Bath zginął 16-letni Mikey Roynon. W 2025 r. sąd odmówił Shane’owi Cunninghamowi zgody na apelację od skazania za zabójstwo. Uchylił skazania dwóch pozostałych nastolatków."
+      },
+      "en": {
+        "title": "Mikey Roynon · murder",
+        "summary": "Mikey Roynon, 16, was killed at a birthday party in Bath on 10 June 2023. In 2025 the court refused Shane Cunningham leave to appeal his murder conviction and quashed the other two teenagers’ manslaughter convictions."
+      },
+      "de": {
+        "title": "Mikey Roynon · Mord",
+        "summary": "Am 10. Juni 2023 wurde der 16-jährige Mikey Roynon auf einer Geburtstagsfeier in Bath getötet. 2025 ließ das Gericht Shane Cunninghams Berufung gegen den Mordschuldspruch nicht zu und hob die Schuldsprüche gegen die beiden anderen Jugendlichen auf."
+      },
+      "es": {
+        "title": "Mikey Roynon · asesinato",
+        "summary": "Mikey Roynon, de 16 años, murió en una fiesta de cumpleaños en Bath el 10 de junio de 2023. En 2025 el tribunal denegó a Shane Cunningham el permiso para recurrir su condena por asesinato y anuló las condenas de los otros dos adolescentes."
+      },
+      "it": {
+        "title": "Mikey Roynon · omicidio",
+        "summary": "Mikey Roynon, 16 anni, fu ucciso a una festa di compleanno a Bath il 10 giugno 2023. Nel 2025 la corte negò a Shane Cunningham il permesso di impugnare la condanna per omicidio e annullò le condanne degli altri due ragazzi."
+      },
+      "ja": {
+        "title": "Mikey Roynon · 殺人事件",
+        "summary": "2023年6月10日、バースの誕生会でマイキー・ロイノンさん（16）が殺害された。2025年、裁判所はシェーン・カニンガムの殺人罪の有罪判決に対する控訴を許可せず、他の少年2人の有罪判決を破棄した。"
+      },
+      "ru": {
+        "title": "Mikey Roynon · убийство",
+        "summary": "10 июня 2023 года на праздновании дня рождения в Бате убили 16-летнего Майки Ройнона. В 2025 году суд отказал Шейну Каннингему в разрешении обжаловать приговор за убийство и отменил приговоры двум другим подросткам."
+      },
+      "uk": {
+        "title": "Mikey Roynon · вбивство",
+        "summary": "10 червня 2023 року на святкуванні дня народження в Баті вбили 16-річного Майкі Ройнона. У 2025 році суд не дозволив Шейну Каннінгему оскаржити вирок за вбивство та скасував вироки двом іншим підліткам."
+      }
+    },
+    "source": [
+      "Court of Appeal",
+      "https://www.judiciary.uk/wp-content/uploads/2025/10/Cunningham-Bushnell-and-Knight-v-Rex-1.pdf#page=3"
+    ]
+  },
+  {
+    "id": "gb-daniel-pelka-2012",
+    "place": "gb-daniel-pelka-2012-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2012,
+      2013
+    ],
+    "text": {
+      "pl": {
+        "title": "Daniel Pełka · zabójstwo",
+        "summary": "W marcu 2012 r. w Coventry czteroletni Daniel Pełka zmarł wskutek urazu głowy po miesiącach głodzenia. W 2013 r. jego matka i jej partner zostali skazani za zabójstwo na dożywocie."
+      },
+      "en": {
+        "title": "Daniel Pelka · murder",
+        "summary": "Four-year-old Daniel Pelka died of a head injury in Coventry in March 2012 after months of starvation. His mother and her partner received life sentences for murder in 2013."
+      },
+      "de": {
+        "title": "Daniel Pelka · Mord",
+        "summary": "Der vierjährige Daniel Pelka starb im März 2012 in Coventry nach monatelangem Hungern an einer Kopfverletzung. Seine Mutter und ihr Partner erhielten 2013 wegen Mordes lebenslange Haft."
+      },
+      "es": {
+        "title": "Daniel Pelka · asesinato",
+        "summary": "Daniel Pelka, de cuatro años, murió en Coventry en marzo de 2012 por una lesión en la cabeza tras meses de privación de alimentos. En 2013 su madre y la pareja de esta fueron condenados a cadena perpetua por asesinato."
+      },
+      "it": {
+        "title": "Daniel Pelka · omicidio",
+        "summary": "Nel marzo 2012 a Coventry Daniel Pelka, quattro anni, morì per un trauma cranico dopo mesi di privazioni alimentari. Nel 2013 la madre e il compagno furono condannati all’ergastolo per omicidio."
+      },
+      "ja": {
+        "title": "Daniel Pelka · 殺人事件",
+        "summary": "2012年3月、コベントリーで数か月にわたり食事を十分に与えられなかったダニエル・ペルカちゃん（4）が頭部の負傷で死亡した。2013年、母親と交際相手に殺人罪で終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Daniel Pelka · убийство",
+        "summary": "В марте 2012 года в Ковентри четырёхлетний Даниэль Пелка умер от травмы головы. Его месяцами морили голодом. В 2013 году мать и её партнёра осудили за убийство пожизненно."
+      },
+      "uk": {
+        "title": "Daniel Pelka · вбивство",
+        "summary": "У березні 2012 року в Ковентрі чотирирічний Даніель Пелка помер від травми голови. Його місяцями морили голодом. У 2013 році матір та її партнера засудили за вбивство до довічного ув’язнення."
+      }
+    },
+    "source": [
+      "ITV News",
+      "https://www.itv.com/news/update/2013-08-02/pair-sentenced-to-minimum-30-years-for-daniels-murder/"
+    ]
+  },
+  {
+    "id": "gb-sally-anne-bowman-2005",
+    "place": "gb-sally-anne-bowman-2005-city",
+    "category": "homicide",
+    "status": "resolved",
+    "years": [
+      2005,
+      2008
+    ],
+    "text": {
+      "pl": {
+        "title": "Sally Anne Bowman · zabójstwo",
+        "summary": "25 września 2005 r. na podjeździe przed domem w Croydon znaleziono 18-letnią Sally Anne Bowman. W 2008 r. za jej zabójstwo Mark Dixie został skazany na dożywocie z minimum 34 lat."
+      },
+      "en": {
+        "title": "Sally Anne Bowman · murder",
+        "summary": "On 25 September 2005, Sally Anne Bowman, 18, was found on the driveway of her home in Croydon. In 2008 Mark Dixie received life with a 34-year minimum for her murder."
+      },
+      "de": {
+        "title": "Sally Anne Bowman · Mord",
+        "summary": "Am 25. September 2005 wurde die 18-jährige Sally Anne Bowman in ihrer Hauseinfahrt in Croydon gefunden. 2008 erhielt Mark Dixie wegen Mordes lebenslang, mindestens 34 Jahre."
+      },
+      "es": {
+        "title": "Sally Anne Bowman · asesinato",
+        "summary": "El 25 de septiembre de 2005 encontraron a Sally Anne Bowman, de 18 años, en la entrada de su casa en Croydon. En 2008 Mark Dixie recibió cadena perpetua con un mínimo de 34 años por su asesinato."
+      },
+      "it": {
+        "title": "Sally Anne Bowman · omicidio",
+        "summary": "Il 25 settembre 2005 Sally Anne Bowman, 18 anni, fu trovata sul vialetto di casa a Croydon. Nel 2008 Mark Dixie fu condannato all’ergastolo con un minimo di 34 anni per il suo omicidio."
+      },
+      "ja": {
+        "title": "Sally Anne Bowman · 殺人事件",
+        "summary": "2005年9月25日、クロイドンの自宅前の車道でサリー・アン・ボウマンさん（18）が発見された。2008年、マーク・ディクシーに殺人罪で最低服役期間34年の終身刑が言い渡された。"
+      },
+      "ru": {
+        "title": "Sally Anne Bowman · убийство",
+        "summary": "25 сентября 2005 года 18-летнюю Салли Энн Боумен нашли на подъездной дорожке у её дома в Кройдоне. В 2008 году Марк Дикси получил за её убийство пожизненное заключение с минимальным сроком 34 года."
+      },
+      "uk": {
+        "title": "Sally Anne Bowman · вбивство",
+        "summary": "25 вересня 2005 року 18-річну Саллі Енн Боумен знайшли на під’їзді до її будинку в Кройдоні. У 2008 році Марк Діксі отримав за її вбивство довічне ув’язнення з мінімальним строком 34 роки."
+      }
+    },
+    "source": [
+      "The Guardian",
+      "https://www.theguardian.com/uk/2008/feb/22/ukcrime3"
+    ]
+  }
+]);

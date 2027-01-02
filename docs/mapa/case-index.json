@@ -1,5 +1,5 @@
 {
-  "count": 2376,
+  "count": 2381,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -7375,6 +7375,19 @@
       ]
     },
     {
+      "id": "gb-anthony-walker-2005",
+      "place": "gb-anthony-walker-2005-city",
+      "country": "GB",
+      "years": [
+        2005
+      ],
+      "title": "Anthony Walker · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2009/jan/20/anthony-walker"
+      ]
+    },
+    {
       "id": "gb-april-jones-2012",
       "place": "gb-april-jones-2012-city",
       "country": "GB",
@@ -7704,6 +7717,20 @@
       ]
     },
     {
+      "id": "gb-daniel-pelka-2012",
+      "place": "gb-daniel-pelka-2012-city",
+      "country": "GB",
+      "years": [
+        2012,
+        2013
+      ],
+      "title": "Daniel Pełka · zabójstwo",
+      "source": [
+        "ITV News",
+        "https://www.itv.com/news/update/2013-08-02/pair-sentenced-to-minimum-30-years-for-daniels-murder/"
+      ]
+    },
+    {
       "id": "gb-daniel-pugh-devon-2026",
       "place": "gb-daniel-pugh-devon-2026-city",
       "country": "GB",
@@ -7960,6 +7987,19 @@
       "source": [
         "Courts and Tribunals Judiciary",
         "https://www.judiciary.uk/wp-content/uploads/2025/11/The-King-v-Areece-Lloyd-Hall.pdf#page=1"
+      ]
+    },
+    {
+      "id": "gb-harvey-willgoose-2025",
+      "place": "gb-harvey-willgoose-2025-city",
+      "country": "GB",
+      "years": [
+        2025
+      ],
+      "title": "Harvey Willgoose · zabójstwo",
+      "source": [
+        "Crown Prosecution Service",
+        "https://www.cps.gov.uk/cps/news/youth-sentenced-murdering-15-year-old-harvey-willgoose-sheffield-school"
       ]
     },
     {
@@ -8710,6 +8750,21 @@
       ]
     },
     {
+      "id": "gb-mikey-roynon-2023",
+      "place": "gb-mikey-roynon-2023-city",
+      "country": "GB",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "title": "Mikey Roynon · zabójstwo",
+      "source": [
+        "Court of Appeal",
+        "https://www.judiciary.uk/wp-content/uploads/2025/10/Cunningham-Bushnell-and-Knight-v-Rex-1.pdf#page=3"
+      ]
+    },
+    {
       "id": "gb-millennium-dome-betson-cockran-2000",
       "place": "gb-millennium-dome-betson-cockran-2000-city",
       "country": "GB",
@@ -8924,6 +8979,20 @@
       "source": [
         "The Guardian",
         "https://www.theguardian.com/uk-news/2022/apr/08/koci-selamaj-jailed-sabina-nessa-murder"
+      ]
+    },
+    {
+      "id": "gb-sally-anne-bowman-2005",
+      "place": "gb-sally-anne-bowman-2005-city",
+      "country": "GB",
+      "years": [
+        2005,
+        2008
+      ],
+      "title": "Sally Anne Bowman · zabójstwo",
+      "source": [
+        "The Guardian",
+        "https://www.theguardian.com/uk/2008/feb/22/ukcrime3"
       ]
     },
     {
