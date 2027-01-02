@@ -1,1 +1,946 @@
-[]
+[
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Bulawayo (Matabeleland, orientacyjnie)",
+        "en": "Bulawayo (Matabeleland, approximate)"
+      },
+      "center": [
+        -20.15,
+        28.58
+      ]
+    },
+    "case": {
+      "id": "zw-gukurahundi-matabeleland-1983",
+      "place": "zw-gukurahundi-matabeleland-1983-city",
+      "category": "violence",
+      "status": "unresolved",
+      "years": [
+        1983,
+        1987
+      ],
+      "text": {
+        "pl": {
+          "title": "Masakry Gukurahundi w Matabelelandzie",
+          "summary": "W latach 1983–1987 Piąta Brygada armii Zimbabwe prowadziła w Matabelelandzie operację przeciw rzekomym dysydentom związanym z partią ZAPU. Ofiarami masowych zabójstw, tortur i zaginięć byli głównie cywilni Ndebele, w tym kobiety i dzieci. Liczba zabitych jest sporna i często szacowana na około 20 tysięcy lub więcej. Przemoc zakończyło porozumienie jedności z 1987 roku, a sprawców nie osądzono."
+        },
+        "en": {
+          "title": "Gukurahundi massacres in Matabeleland",
+          "summary": "Between 1983 and 1987 Zimbabwe's Fifth Brigade operated in Matabeleland against alleged dissidents linked to ZAPU. Mass killings, torture and disappearances mainly targeted Ndebele civilians, including women and children. The death toll is disputed and often estimated at around 20,000 or more. The 1987 Unity Accord ended the violence, and no perpetrators were prosecuted."
+        },
+        "de": {
+          "title": "Gukurahundi-Massaker in Matabeleland",
+          "summary": "Zwischen 1983 und 1987 operierte Simbabwes Fünfte Brigade in Matabeleland gegen angebliche Dissidenten mit Verbindung zur ZAPU. Massentötungen, Folter und Verschwindenlassen trafen vor allem Ndebele-Zivilisten, darunter Frauen und Kinder. Die Zahl der Toten ist umstritten und wird oft auf etwa 20.000 oder mehr geschätzt. Das Einheitsabkommen von 1987 beendete die Gewalt; Täter wurden nicht angeklagt."
+        },
+        "es": {
+          "title": "Masacres Gukurahundi en Matabelelandia",
+          "summary": "Entre 1983 y 1987, la Quinta Brigada de Zimbabue operó en Matabelelandia contra supuestos disidentes vinculados a la ZAPU. Las matanzas, torturas y desapariciones afectaron sobre todo a civiles ndebele, incluidas mujeres y niños. La cifra de muertos es discutida y suele estimarse en unos 20.000 o más. El Acuerdo de Unidad de 1987 puso fin a la violencia y no hubo procesamientos."
+        },
+        "it": {
+          "title": "Massacri Gukurahundi nel Matabeleland",
+          "summary": "Tra il 1983 e il 1987 la Quinta Brigata dello Zimbabwe operò nel Matabeleland contro presunti dissidenti legati alla ZAPU. Uccisioni di massa, torture e sparizioni colpirono soprattutto civili ndebele, inclusi donne e bambini. Il bilancio delle vittime è controverso e spesso stimato intorno a 20.000 o più. L'Accordo di unità del 1987 pose fine alla violenza e nessun responsabile fu processato."
+        },
+        "ja": {
+          "title": "マタベレランドのグクラフンディ虐殺",
+          "summary": "1983年から1987年にかけて、ジンバブエの第5旅団はマタベレランドで、ZAPUと関係があるとされた反体制派を対象に作戦を行った。大量殺害、拷問、失踪の犠牲者は主にンデベレ人の民間人で、女性や子どもも含まれていた。死者数は議論があり、約2万人以上と推定されることが多い。1987年の統一協定で暴力は終わったが、加害者は訴追されなかった。"
+        },
+        "ru": {
+          "title": "Резня Гукурахунди в Матабелеленде",
+          "summary": "В 1983–1987 годах Пятая бригада армии Зимбабве действовала в Матабелеленде против предполагаемых диссидентов, связанных с ZAPU. Массовые убийства, пытки и исчезновения затронули главным образом мирных ндебеле, включая женщин и детей. Число погибших спорно и часто оценивается примерно в 20 000 и более. Соглашение о единстве 1987 года прекратило насилие, а виновные не были привлечены к суду."
+        },
+        "uk": {
+          "title": "Різанина Гукурахунді в Матабелеленді",
+          "summary": "У 1983–1987 роках П'ята бригада армії Зімбабве діяла в Матабелеленді проти нібито дисидентів, пов'язаних із ZAPU. Масові вбивства, тортури та зникнення зачепили насамперед мирних ндебеле, зокрема жінок і дітей. Кількість загиблих спірна й часто оцінюється приблизно у 20 000 і більше. Угода про єдність 1987 року припинила насильство, а винних не притягнули до суду."
+        }
+      },
+      "source": [
+        "zimgazette.com",
+        "https://zimgazette.com/feature-i-cannot-forgive-mugabes-soldiers-massacre-survivor/"
+      ],
+      "keywords": [
+        "Gukurahundi",
+        "Matabeleland",
+        "Fifth Brigade",
+        "ZAPU",
+        "Bulawayo"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "zimgazette.com",
+        "url": "https://zimgazette.com/feature-i-cannot-forgive-mugabes-soldiers-massacre-survivor/"
+      },
+      {
+        "label": "thezimbabwean.co",
+        "url": "https://www.thezimbabwean.co/2024/07/will-survivors-of-zimbabwes-gukurahundi-massacre-finally-get-justice-2/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Harare",
+        "en": "Harare"
+      },
+      "center": [
+        -17.83,
+        31.05
+      ]
+    },
+    "case": {
+      "id": "zw-harare-itai-dzamara-2015",
+      "place": "zw-harare-itai-dzamara-2015-city",
+      "category": "missing",
+      "status": "unresolved",
+      "years": [
+        2015
+      ],
+      "text": {
+        "pl": {
+          "title": "Zaginięcie Itaia Dzamary",
+          "summary": "Dziennikarz i działacz prodemokratyczny Itai Dzamara prowadził protesty Occupy Africa Unity Square i domagał się ustąpienia prezydenta Roberta Mugabego. 9 marca 2015 roku pięciu nieznanych mężczyzn uprowadziło go z zakładu fryzjerskiego w hararskiej dzielnicy Glen View. Sąd nakazał policji poszukiwania i regularne raporty, lecz dziesięć lat później los Dzamary nadal był nieznany, a sprawców nie ustalono."
+        },
+        "en": {
+          "title": "Disappearance of Itai Dzamara",
+          "summary": "Journalist and pro-democracy activist Itai Dzamara led the Occupy Africa Unity Square protests and petitioned President Robert Mugabe to resign. On 9 March 2015 five unidentified men seized him at a barber shop in Harare's Glen View suburb. A court ordered police to search and report regularly, but ten years later his fate remained unknown and the abductors unidentified."
+        },
+        "de": {
+          "title": "Verschwinden von Itai Dzamara",
+          "summary": "Der Journalist und Demokratieaktivist Itai Dzamara führte die Proteste Occupy Africa Unity Square an und forderte Präsident Robert Mugabe zum Rücktritt auf. Am 9. März 2015 entführten ihn fünf unbekannte Männer aus einem Friseursalon im Hararer Stadtteil Glen View. Ein Gericht ordnete Suche und regelmäßige Berichte an, doch zehn Jahre später war sein Schicksal weiter unbekannt."
+        },
+        "es": {
+          "title": "Desaparición de Itai Dzamara",
+          "summary": "El periodista y activista prodemocrático Itai Dzamara lideraba las protestas Occupy Africa Unity Square y pedía la dimisión del presidente Robert Mugabe. El 9 de marzo de 2015, cinco hombres no identificados lo secuestraron en una barbería del suburbio Glen View de Harare. Un tribunal ordenó buscarlo e informar periódicamente, pero diez años después su destino seguía desconocido."
+        },
+        "it": {
+          "title": "Scomparsa di Itai Dzamara",
+          "summary": "Il giornalista e attivista prodemocratico Itai Dzamara guidava le proteste Occupy Africa Unity Square e chiedeva le dimissioni del presidente Robert Mugabe. Il 9 marzo 2015 cinque uomini non identificati lo rapirono in un negozio di barbiere nel sobborgo Glen View di Harare. Un tribunale ordinò ricerche e rapporti regolari, ma dieci anni dopo la sua sorte restava sconosciuta."
+        },
+        "ja": {
+          "title": "イタイ・ザマラの失踪",
+          "summary": "ジャーナリストで民主化活動家のイタイ・ザマラは「アフリカ・ユニティ・スクエア占拠」運動を率い、ロバート・ムガベ大統領の辞任を求めていた。2015年3月9日、身元不明の男5人がハラレのグレンビュー地区の理髪店から彼を連れ去った。裁判所は警察に捜索と定期報告を命じたが、10年後も彼の行方は不明で、犯人も特定されていない。"
+        },
+        "ru": {
+          "title": "Исчезновение Итаи Дзамары",
+          "summary": "Журналист и продемократический активист Итаи Дзамара возглавлял протесты Occupy Africa Unity Square и требовал отставки президента Роберта Мугабе. 9 марта 2015 года пятеро неизвестных мужчин похитили его из парикмахерской в харарском пригороде Глен-Вью. Суд обязал полицию вести поиски и регулярно отчитываться, но десять лет спустя его судьба оставалась неизвестной, а похитители не установлены."
+        },
+        "uk": {
+          "title": "Зникнення Ітаї Дзамари",
+          "summary": "Журналіст і продемократичний активіст Ітаї Дзамара очолював протести Occupy Africa Unity Square і вимагав відставки президента Роберта Мугабе. 9 березня 2015 року п'ятеро невідомих чоловіків викрали його з перукарні в харарському передмісті Ґлен-В'ю. Суд зобов'язав поліцію шукати його й регулярно звітувати, але десять років потому його доля лишалася невідомою."
+        }
+      },
+      "source": [
+        "amnestyusa.org",
+        "https://www.amnestyusa.org/press-releases/zimbabwe-ten-years-without-answers-since-journalist-and-activist-itai-dzamaras-enforced-disappearance/"
+      ],
+      "keywords": [
+        "Itai Dzamara",
+        "Harare",
+        "Glen View",
+        "Occupy Africa Unity Square"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnestyusa.org",
+        "url": "https://www.amnestyusa.org/press-releases/zimbabwe-ten-years-without-answers-since-journalist-and-activist-itai-dzamaras-enforced-disappearance/"
+      },
+      {
+        "label": "hrw.org",
+        "url": "https://www.hrw.org/news/2015/05/07/zimbabwe-silence-disappeared-activist"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Norton",
+        "en": "Norton"
+      },
+      "center": [
+        -17.88,
+        30.7
+      ]
+    },
+    "case": {
+      "id": "zw-norton-jestina-mukoko-2008",
+      "place": "zw-norton-jestina-mukoko-2008-city",
+      "category": "kidnapping",
+      "status": "unresolved",
+      "years": [
+        2008
+      ],
+      "text": {
+        "pl": {
+          "title": "Uprowadzenie Jestiny Mukoko",
+          "summary": "3 grudnia 2008 roku Jestina Mukoko, dyrektorka Zimbabwe Peace Project, została uprowadzona z domu w Norton pod Harare. Przez trzy tygodnie nie znano miejsca jej pobytu; według Amnesty International była przetrzymywana w izolacji, bita i przesłuchiwana pod zarzutem werbowania ludzi do szkolenia wojskowego. W 2009 roku Sąd Najwyższy trwale wstrzymał jej ściganie z powodu tortur, a porywaczy nie osądzono."
+        },
+        "en": {
+          "title": "Abduction of Jestina Mukoko",
+          "summary": "On 3 December 2008 Jestina Mukoko, director of the Zimbabwe Peace Project, was abducted from her home in Norton outside Harare. Her whereabouts were unknown for three weeks; Amnesty International reported she was held in isolation, beaten and interrogated over alleged military recruitment. In 2009 the Supreme Court permanently stayed her prosecution because of torture, and her abductors were not tried."
+        },
+        "de": {
+          "title": "Entführung von Jestina Mukoko",
+          "summary": "Am 3. Dezember 2008 wurde Jestina Mukoko, Direktorin des Zimbabwe Peace Project, aus ihrem Haus in Norton bei Harare entführt. Drei Wochen war ihr Aufenthaltsort unbekannt; Amnesty International berichtete von Isolation, Schlägen und Verhören wegen angeblicher militärischer Rekrutierung. 2009 stoppte der Oberste Gerichtshof ihre Strafverfolgung dauerhaft wegen Folter; ihre Entführer wurden nicht angeklagt."
+        },
+        "es": {
+          "title": "Secuestro de Jestina Mukoko",
+          "summary": "El 3 de diciembre de 2008, Jestina Mukoko, directora del Zimbabwe Peace Project, fue secuestrada en su casa de Norton, cerca de Harare. Su paradero fue desconocido durante tres semanas; Amnistía Internacional informó de aislamiento, golpes e interrogatorios por supuesta captación militar. En 2009 el Tribunal Supremo suspendió permanentemente su procesamiento por tortura, y sus secuestradores no fueron juzgados."
+        },
+        "it": {
+          "title": "Rapimento di Jestina Mukoko",
+          "summary": "Il 3 dicembre 2008 Jestina Mukoko, direttrice dello Zimbabwe Peace Project, fu rapita dalla sua casa a Norton, vicino a Harare. Per tre settimane non si seppe dove fosse; Amnesty International riferì isolamento, percosse e interrogatori su un presunto reclutamento militare. Nel 2009 la Corte suprema sospese definitivamente il procedimento contro di lei per le torture, e i rapitori non furono processati."
+        },
+        "ja": {
+          "title": "ジェスティナ・ムココの拉致",
+          "summary": "2008年12月3日、ジンバブエ平和プロジェクト代表ジェスティナ・ムココはハラレ近郊ノートンの自宅から拉致された。3週間所在不明で、アムネスティによれば隔離され、殴打され、軍事訓練への勧誘容疑で尋問された。2009年、最高裁判所は拷問を理由に彼女への訴追を永久に停止したが、拉致犯は裁かれなかった。"
+        },
+        "ru": {
+          "title": "Похищение Джестины Муко́ко",
+          "summary": "3 декабря 2008 года Джестина Муко́ко, директор Zimbabwe Peace Project, была похищена из дома в Нортоне под Хараре. Три недели её местонахождение было неизвестно; по данным Amnesty International, её держали в изоляции, били и допрашивали о якобы военной вербовке. В 2009 году Верховный суд навсегда прекратил её преследование из-за пыток, а похитителей не судили."
+        },
+        "uk": {
+          "title": "Викрадення Джестіни Муко́ко",
+          "summary": "3 грудня 2008 року Джестіну Муко́ко, директорку Zimbabwe Peace Project, викрали з дому в Нортоні під Хараре. Три тижні її місцеперебування було невідоме; за даними Amnesty International, її тримали в ізоляції, били й допитували щодо нібито військового вербування. У 2009 році Верховний суд назавжди зупинив її переслідування через тортури, а викрадачів не судили."
+        }
+      },
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/en/latest/news/2009/01/jestina-mukoko-still-custody-african-leaders-silent-20090114/"
+      ],
+      "keywords": [
+        "Jestina Mukoko",
+        "Norton",
+        "Zimbabwe Peace Project"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/news/2009/01/jestina-mukoko-still-custody-african-leaders-silent-20090114/"
+      },
+      {
+        "label": "fidh.org",
+        "url": "https://www.fidh.org/en/region/Africa/zimbabwe/Stay-of-prosecution-in-favour-of"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Nyatsime (Chitungwiza)",
+        "en": "Nyatsime (Chitungwiza)"
+      },
+      "center": [
+        -18.03,
+        31.08
+      ]
+    },
+    "case": {
+      "id": "zw-nyatsime-moreblessing-ali-2022",
+      "place": "zw-nyatsime-moreblessing-ali-2022-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2022
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Moreblessing Ali",
+          "summary": "Działaczka opozycyjnej Citizens Coalition for Change Moreblessing Ali była ostatnio widziana żywa 24 maja 2022 roku po spotkaniu z Piusem Mukandim, znanym jako Pius Jamba, w Nyatsime. 11 czerwca jej ciało znaleziono w nieczynnej studni na posesji matki Jamby. Sąd uznał zabójstwo za niemotywowane politycznie, skazał Jambę w grudniu 2023 roku i wymierzył mu 30 lat więzienia."
+        },
+        "en": {
+          "title": "Murder of Moreblessing Ali",
+          "summary": "Citizens Coalition for Change activist Moreblessing Ali was last seen alive on 24 May 2022 after an encounter with Pius Mukandi, known as Pius Jamba, in Nyatsime. On 11 June her body was found in a disused well at Jamba's mother's homestead. The court found the murder was not politically motivated, convicted Jamba in December 2023 and sentenced him to 30 years."
+        },
+        "de": {
+          "title": "Mord an Moreblessing Ali",
+          "summary": "Die Aktivistin der Citizens Coalition for Change Moreblessing Ali wurde am 24. Mai 2022 nach einer Begegnung mit Pius Mukandi, bekannt als Pius Jamba, in Nyatsime zuletzt lebend gesehen. Am 11. Juni wurde ihre Leiche in einem stillgelegten Brunnen auf dem Grundstück von Jambas Mutter gefunden. Das Gericht sah kein politisches Motiv, verurteilte Jamba im Dezember 2023 und verhängte 30 Jahre Haft."
+        },
+        "es": {
+          "title": "Asesinato de Moreblessing Ali",
+          "summary": "La activista de Citizens Coalition for Change Moreblessing Ali fue vista viva por última vez el 24 de mayo de 2022 tras un encuentro con Pius Mukandi, conocido como Pius Jamba, en Nyatsime. El 11 de junio su cuerpo apareció en un pozo en desuso en la casa de la madre de Jamba. El tribunal descartó el móvil político, condenó a Jamba en diciembre de 2023 y le impuso 30 años."
+        },
+        "it": {
+          "title": "Omicidio di Moreblessing Ali",
+          "summary": "L'attivista della Citizens Coalition for Change Moreblessing Ali fu vista viva l'ultima volta il 24 maggio 2022 dopo un incontro con Pius Mukandi, noto come Pius Jamba, a Nyatsime. L'11 giugno il suo corpo fu trovato in un pozzo in disuso nella proprietà della madre di Jamba. Il tribunale escluse il movente politico, condannò Jamba nel dicembre 2023 e gli inflisse 30 anni."
+        },
+        "ja": {
+          "title": "モアブレッシング・アリ殺害",
+          "summary": "野党「変革のための市民連合」の活動家モアブレッシング・アリは、2022年5月24日にニャツィメでピウス・ムカンディ（ピウス・ジャンバ）と会ったのを最後に姿を消した。6月11日、遺体はジャンバの母親の敷地にある使われていない井戸で発見された。裁判所は政治的動機を否定し、2023年12月にジャンバに有罪判決と懲役30年を言い渡した。"
+        },
+        "ru": {
+          "title": "Убийство Морблессинг Али",
+          "summary": "Активистку Citizens Coalition for Change Морблессинг Али в последний раз видели живой 24 мая 2022 года после встречи с Пиусом Муканди, известным как Пиус Джамба, в Ньяциме. 11 июня её тело нашли в заброшенном колодце на участке матери Джамбы. Суд признал убийство не политически мотивированным, в декабре 2023 года осудил Джамбу и приговорил его к 30 годам тюрьмы."
+        },
+        "uk": {
+          "title": "Вбивство Морблессінґ Алі",
+          "summary": "Активістку Citizens Coalition for Change Морблессінґ Алі востаннє бачили живою 24 травня 2022 року після зустрічі з Піусом Муканді, відомим як Піус Джамба, у Ньяціме. 11 червня її тіло знайшли в занедбаній криниці на ділянці матері Джамби. Суд визнав вбивство не політично вмотивованим, у грудні 2023 року засудив Джамбу до 30 років ув'язнення."
+        }
+      },
+      "source": [
+        "theobserverzim.co.zw",
+        "https://theobserverzim.co.zw/2023/12/05/court-convicts-pius-jamba-of-killing-ccc-activist-moreblessing-ali/"
+      ],
+      "keywords": [
+        "Moreblessing Ali",
+        "Pius Jamba",
+        "Nyatsime",
+        "Chitungwiza"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "theobserverzim.co.zw",
+        "url": "https://theobserverzim.co.zw/2023/12/05/court-convicts-pius-jamba-of-killing-ccc-activist-moreblessing-ali/"
+      },
+      {
+        "label": "zimbabwesituation.com",
+        "url": "https://www.zimbabwesituation.com/news/moreblessing-alis-killer-jailed-30-years/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Harare",
+        "en": "Harare"
+      },
+      "center": [
+        -17.83,
+        31.05
+      ]
+    },
+    "case": {
+      "id": "zw-harare-henrietta-rushwaya-2020",
+      "place": "zw-harare-henrietta-rushwaya-2020-city",
+      "category": "fraud",
+      "status": "resolved",
+      "years": [
+        2020
+      ],
+      "text": {
+        "pl": {
+          "title": "Przemyt złota Henrietty Rushwayi",
+          "summary": "26 października 2020 roku Henrietta Rushwaya, prezes Zimbabwe Miners Federation, została zatrzymana na lotnisku w Harare przed lotem do Dubaju. W jej bagażu podręcznym znaleziono cztery sztabki złota o łącznej wadze 6 kilogramów, bez ważnego pozwolenia na eksport. Obrona twierdziła, że pomyliła torby. W listopadzie 2023 roku sąd skazał ją na grzywnę i karę więzienia w zawieszeniu, a złoto przepadło."
+        },
+        "en": {
+          "title": "Henrietta Rushwaya gold smuggling case",
+          "summary": "On 26 October 2020 Henrietta Rushwaya, president of the Zimbabwe Miners Federation, was arrested at Harare airport before a flight to Dubai. Four gold bars totalling 6 kilograms were found in her hand luggage without a valid export permit. She claimed she had picked up the wrong bag. In November 2023 she was convicted, fined, given a wholly suspended prison term, and the gold was forfeited."
+        },
+        "de": {
+          "title": "Goldschmuggel von Henrietta Rushwaya",
+          "summary": "Am 26. Oktober 2020 wurde Henrietta Rushwaya, Präsidentin der Zimbabwe Miners Federation, am Flughafen Harare vor einem Flug nach Dubai festgenommen. In ihrem Handgepäck lagen vier Goldbarren mit insgesamt 6 Kilogramm ohne gültige Ausfuhrgenehmigung. Sie sagte, sie habe die falsche Tasche genommen. Im November 2023 wurde sie verurteilt, zu einer Geldstrafe und Bewährungsstrafe; das Gold wurde eingezogen."
+        },
+        "es": {
+          "title": "Contrabando de oro de Henrietta Rushwaya",
+          "summary": "El 26 de octubre de 2020, Henrietta Rushwaya, presidenta de la Zimbabwe Miners Federation, fue detenida en el aeropuerto de Harare antes de un vuelo a Dubái. En su equipaje de mano había cuatro lingotes de oro de 6 kilogramos en total, sin permiso válido de exportación. Alegó haber cogido la bolsa equivocada. En noviembre de 2023 fue condenada a multa y prisión suspendida, y el oro fue decomisado."
+        },
+        "it": {
+          "title": "Contrabbando d'oro di Henrietta Rushwaya",
+          "summary": "Il 26 ottobre 2020 Henrietta Rushwaya, presidente della Zimbabwe Miners Federation, fu arrestata all'aeroporto di Harare prima di un volo per Dubai. Nel bagaglio a mano aveva quattro lingotti d'oro per 6 chilogrammi totali, senza valido permesso di esportazione. Sostenne di aver preso la borsa sbagliata. Nel novembre 2023 fu condannata a multa e pena sospesa, e l'oro fu confiscato."
+        },
+        "ja": {
+          "title": "ヘンリエッタ・ラッシュワヤの金密輸事件",
+          "summary": "2020年10月26日、ジンバブエ鉱山業者連盟会長ヘンリエッタ・ラッシュワヤはドバイ行きの便に乗る前、ハラレ空港で逮捕された。手荷物からは有効な輸出許可のない合計6キロの金塊4本が見つかった。彼女はバッグを取り違えたと主張した。2023年11月に有罪となり、罰金と執行猶予付き懲役が言い渡され、金は没収された。"
+        },
+        "ru": {
+          "title": "Контрабанда золота Хенриетты Рашваи",
+          "summary": "26 октября 2020 года Хенриетта Рашвая, президент Zimbabwe Miners Federation, была задержана в аэропорту Хараре перед рейсом в Дубай. В её ручной клади нашли четыре золотых слитка общим весом 6 килограммов без действующего разрешения на экспорт. Она заявила, что перепутала сумку. В ноябре 2023 года её осудили к штрафу и условному сроку, а золото конфисковали."
+        },
+        "uk": {
+          "title": "Контрабанда золота Генрієтти Рашваї",
+          "summary": "26 жовтня 2020 року Генрієтту Рашваю, президентку Zimbabwe Miners Federation, затримали в аеропорту Хараре перед рейсом до Дубая. У її ручній поклажі знайшли чотири золоті зливки загальною вагою 6 кілограмів без чинного дозволу на експорт. Вона заявила, що переплутала сумку. У листопаді 2023 року її засудили до штрафу й умовного строку, а золото конфіскували."
+        }
+      },
+      "source": [
+        "thestandard.co.zw",
+        "https://staging.thestandard.co.zw/theindependent/local-news/article/200019585/rushwaya-escapes-custodial-sentence"
+      ],
+      "keywords": [
+        "Henrietta Rushwaya",
+        "Harare airport",
+        "gold smuggling"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thestandard.co.zw",
+        "url": "https://staging.thestandard.co.zw/theindependent/local-news/article/200019585/rushwaya-escapes-custodial-sentence"
+      },
+      {
+        "label": "businesstimes.co.zw",
+        "url": "https://businesstimes.co.zw/rushwaya-escapes-jail/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Harare",
+        "en": "Harare"
+      },
+      "center": [
+        -17.83,
+        31.05
+      ]
+    },
+    "case": {
+      "id": "zw-harare-august-shootings-2018",
+      "place": "zw-harare-august-shootings-2018-city",
+      "category": "violence",
+      "status": "unresolved",
+      "years": [
+        2018
+      ],
+      "text": {
+        "pl": {
+          "title": "Strzelanina w Harare 1 sierpnia 2018 roku",
+          "summary": "1 sierpnia 2018 roku, podczas protestów po wyborach w centrum Harare, żołnierze i policja użyli ostrej amunicji oraz pałek. Zginęło sześć osób, a 35 zostało rannych. Komisja Motlanthego uznała strzelanie do ludzi, zwłaszcza uciekających, za nieuzasadnione i nieproporcjonalne oraz zaleciła ściganie odpowiedzialnych i odszkodowania. Do końca 2026 roku nikogo nie postawiono przed sądem za te zabójstwa."
+        },
+        "en": {
+          "title": "Harare shootings of 1 August 2018",
+          "summary": "On 1 August 2018, during post-election protests in central Harare, soldiers and police used live ammunition and batons. Six people were killed and 35 injured. The Motlanthe Commission found shooting at people, especially as they fled, unjustified and disproportionate, and recommended prosecutions and compensation. By late 2026 no one had been prosecuted for the six killings."
+        },
+        "de": {
+          "title": "Schüsse in Harare am 1. August 2018",
+          "summary": "Am 1. August 2018 setzten Soldaten und Polizei bei Protesten nach der Wahl im Zentrum von Harare scharfe Munition und Schlagstöcke ein. Sechs Menschen starben, 35 wurden verletzt. Die Motlanthe-Kommission nannte das Schießen auf Menschen, besonders Fliehende, ungerechtfertigt und unverhältnismäßig und empfahl Strafverfolgung und Entschädigung. Bis Ende 2026 wurde niemand für die sechs Tötungen angeklagt."
+        },
+        "es": {
+          "title": "Tiroteo en Harare el 1 de agosto de 2018",
+          "summary": "El 1 de agosto de 2018, durante protestas poselectorales en el centro de Harare, soldados y policías usaron munición real y porras. Murieron seis personas y 35 resultaron heridas. La Comisión Motlanthe consideró disparar contra la gente, sobre todo al huir, injustificado y desproporcionado, y recomendó procesamientos y compensaciones. A finales de 2026 nadie había sido procesado por las seis muertes."
+        },
+        "it": {
+          "title": "Sparatoria ad Harare il 1° agosto 2018",
+          "summary": "Il 1° agosto 2018, durante proteste post-elettorali nel centro di Harare, soldati e polizia usarono munizioni vere e manganelli. Sei persone morirono e 35 furono ferite. La Commissione Motlanthe definì ingiustificato e sproporzionato sparare sulla gente, soprattutto in fuga, e raccomandò processi e risarcimenti. A fine 2026 nessuno era stato processato per le sei uccisioni."
+        },
+        "ja": {
+          "title": "2018年8月1日のハラレ銃撃",
+          "summary": "2018年8月1日、選挙後の抗議活動の最中、ハラレ中心部で兵士と警察が実弾と警棒を使用した。6人が死亡し、35人が負傷した。モトランテ委員会は、特に逃げる人々への発砲を不当で不釣り合いだとし、訴追と補償を勧告した。2026年末までに、6人の殺害で訴追された者はいなかった。"
+        },
+        "ru": {
+          "title": "Расстрел в Хараре 1 августа 2018 года",
+          "summary": "1 августа 2018 года во время послевыборных протестов в центре Хараре солдаты и полиция применили боевые патроны и дубинки. Шесть человек погибли, 35 были ранены. Комиссия Мотланте назвала стрельбу по людям, особенно убегавшим, неоправданной и несоразмерной и рекомендовала преследование и компенсации. К концу 2026 года никого не привлекли к суду за шесть убийств."
+        },
+        "uk": {
+          "title": "Стрілянина в Хараре 1 серпня 2018 року",
+          "summary": "1 серпня 2018 року під час післявиборчих протестів у центрі Хараре солдати й поліція застосували бойові набої та кийки. Шестеро людей загинули, 35 було поранено. Комісія Мотланте назвала стрілянину по людях, особливо тих, що тікали, невиправданою й непропорційною та рекомендувала переслідування й компенсації. До кінця 2026 року нікого не притягнули до суду за шість вбивств."
+        }
+      },
+      "source": [
+        "hrw.org",
+        "https://www.hrw.org/node/394079/printable/print"
+      ],
+      "keywords": [
+        "Harare",
+        "1 August 2018",
+        "Motlanthe Commission"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "hrw.org",
+        "url": "https://www.hrw.org/node/394079/printable/print"
+      },
+      {
+        "label": "ohrh.law.ox.ac.uk",
+        "url": "https://ohrh.law.ox.ac.uk/coup-constitution-and-commission-commission-of-inquiry-into-zimbabwean-electoral-violence-confirms-military-killings-of-civilians/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Bulawayo",
+        "en": "Bulawayo"
+      },
+      "center": [
+        -20.15,
+        28.58
+      ]
+    },
+    "case": {
+      "id": "zw-bulawayo-cain-nkala-2001",
+      "place": "zw-bulawayo-cain-nkala-2001-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2001
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Caina Nkali",
+          "summary": "Cain Nkala, przywódca weteranów wojennych w Bulawayo związany z rządzącą ZANU-PF, został uprowadzony z domu w listopadzie 2001 roku, a jego ciało znaleziono kilka dni później. Władze oskarżyły opozycyjny MDC i postawiły przed sądem sześciu jego działaczy. W 2004 roku sędzia odrzuciła zeznania wymuszone torturami i oddaliła wszystkie zarzuty. Nikt nie został skazany za zabójstwo Nkali."
+        },
+        "en": {
+          "title": "Murder of Cain Nkala",
+          "summary": "Cain Nkala, a Bulawayo war veterans' leader associated with the ruling ZANU-PF, was abducted from his home in November 2001 and his body was found days later. Authorities blamed the opposition MDC and tried six of its officials and supporters. In 2004 a judge ruled confessions obtained under torture inadmissible and dismissed all charges. No one was convicted of Nkala's murder."
+        },
+        "de": {
+          "title": "Mord an Cain Nkala",
+          "summary": "Cain Nkala, Anführer der Kriegsveteranen in Bulawayo mit Verbindung zur regierenden ZANU-PF, wurde im November 2001 aus seinem Haus entführt; seine Leiche wurde Tage später gefunden. Die Behörden beschuldigten die oppositionelle MDC und stellten sechs ihrer Funktionäre und Anhänger vor Gericht. 2004 erklärte eine Richterin unter Folter erpresste Geständnisse für unzulässig und ließ alle Anklagen fallen. Niemand wurde verurteilt."
+        },
+        "es": {
+          "title": "Asesinato de Cain Nkala",
+          "summary": "Cain Nkala, líder de veteranos de guerra en Bulawayo vinculado al gobernante ZANU-PF, fue secuestrado en su casa en noviembre de 2001 y su cuerpo apareció días después. Las autoridades culparon al opositor MDC y juzgaron a seis de sus dirigentes y simpatizantes. En 2004 una jueza declaró inadmisibles las confesiones obtenidas bajo tortura y desestimó todos los cargos. Nadie fue condenado."
+        },
+        "it": {
+          "title": "Omicidio di Cain Nkala",
+          "summary": "Cain Nkala, leader dei veterani di guerra a Bulawayo legato al partito di governo ZANU-PF, fu rapito da casa nel novembre 2001 e il suo corpo fu trovato giorni dopo. Le autorità accusarono l'opposizione MDC e processarono sei suoi dirigenti e sostenitori. Nel 2004 una giudice dichiarò inammissibili le confessioni ottenute con la tortura e respinse tutte le accuse. Nessuno fu condannato."
+        },
+        "ja": {
+          "title": "ケイン・ンカラ殺害",
+          "summary": "与党ZANU-PFと関係の深いブラワヨの退役軍人指導者ケイン・ンカラは、2001年11月に自宅から拉致され、数日後に遺体で発見された。当局は野党MDCを非難し、その幹部ら6人を裁判にかけた。2004年、判事は拷問で得られた自白を証拠として認めず、全ての訴追を棄却した。ンカラ殺害で有罪となった者はいない。"
+        },
+        "ru": {
+          "title": "Убийство Каина Нкалы",
+          "summary": "Каин Нкала, лидер ветеранов войны в Булавайо, связанный с правящей ZANU-PF, был похищен из дома в ноябре 2001 года, а его тело нашли несколько дней спустя. Власти обвинили оппозиционную MDC и судили шестерых её деятелей и сторонников. В 2004 году судья признала признания, полученные под пытками, недопустимыми и сняла все обвинения. Никто не был осуждён за убийство Нкалы."
+        },
+        "uk": {
+          "title": "Вбивство Каїна Нкали",
+          "summary": "Каїна Нкалу, лідера ветеранів війни в Булавайо, пов'язаного з правлячою ZANU-PF, викрали з дому в листопаді 2001 року, а його тіло знайшли за кілька днів. Влада звинуватила опозиційну MDC і судила шістьох її діячів і прихильників. У 2004 році суддя визнала зізнання, отримані під тортурами, неприпустимими й зняла всі обвинувачення. Нікого не засудили за вбивство Нкали."
+        }
+      },
+      "source": [
+        "amnesty.org",
+        "https://www.amnesty.org/zh-hant/wp-content/uploads/2021/06/afr460052002en.pdf"
+      ],
+      "keywords": [
+        "Cain Nkala",
+        "Bulawayo",
+        "MDC",
+        "Fletcher Dulini-Ncube"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "amnesty.org",
+        "url": "https://www.amnesty.org/zh-hant/wp-content/uploads/2021/06/afr460052002en.pdf"
+      },
+      {
+        "label": "archive.kubatana.net",
+        "url": "https://archive.kubatana.net/html/archive/media/040814mmpz2.asp?sector=elec&year=2004&range_start=61"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Harare",
+        "en": "Harare"
+      },
+      "center": [
+        -17.83,
+        31.05
+      ]
+    },
+    "case": {
+      "id": "zw-harare-rutendo-jongwe-2002",
+      "place": "zw-harare-rutendo-jongwe-2002-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2002
+      ],
+      "text": {
+        "pl": {
+          "title": "Śmierć Rutendo Jongwe",
+          "summary": "23-letnia Rutendo Jongwe, studentka prawa i żona opozycyjnego posła Learnmore'a Jongwego, zmarła w lipcu 2002 roku od ran kłutych zadanych w domu w Harare. Mąż przyznał się do ugodzenia jej nożem podczas kłótni, lecz zaprzeczył zamiarowi zabójstwa, i został oskarżony o morderstwo. Zmarł w areszcie śledczym w październiku 2002 roku, przed procesem, więc nigdy nie zapadł wyrok."
+        },
+        "en": {
+          "title": "Death of Rutendo Jongwe",
+          "summary": "Rutendo Jongwe, a 23-year-old law student and wife of opposition MP Learnmore Jongwe, died in July 2002 from stab wounds inflicted at their Harare home. Her husband admitted stabbing her during a domestic row but denied intending to kill her, and was charged with murder. He died in remand prison in October 2002, before trial, so no verdict was ever reached."
+        },
+        "de": {
+          "title": "Tod von Rutendo Jongwe",
+          "summary": "Rutendo Jongwe, 23-jährige Jurastudentin und Frau des Oppositionsabgeordneten Learnmore Jongwe, starb im Juli 2002 an Stichverletzungen, die ihr im Haus in Harare zugefügt wurden. Ihr Mann gab zu, sie bei einem Streit gestochen zu haben, bestritt aber Tötungsabsicht, und wurde wegen Mordes angeklagt. Er starb im Oktober 2002 in Untersuchungshaft, vor dem Prozess, sodass es nie ein Urteil gab."
+        },
+        "es": {
+          "title": "Muerte de Rutendo Jongwe",
+          "summary": "Rutendo Jongwe, estudiante de Derecho de 23 años y esposa del diputado opositor Learnmore Jongwe, murió en julio de 2002 por heridas de arma blanca sufridas en su casa de Harare. Su marido admitió haberla apuñalado en una discusión, negó intención de matarla y fue acusado de asesinato. Murió en prisión preventiva en octubre de 2002, antes del juicio, y nunca hubo veredicto."
+        },
+        "it": {
+          "title": "Morte di Rutendo Jongwe",
+          "summary": "Rutendo Jongwe, studentessa di legge di 23 anni e moglie del deputato di opposizione Learnmore Jongwe, morì nel luglio 2002 per ferite da coltello subite nella casa di Harare. Il marito ammise di averla accoltellata durante una lite, negò l'intenzione di ucciderla e fu accusato di omicidio. Morì in carcere preventivo nell'ottobre 2002, prima del processo, e non ci fu mai un verdetto."
+        },
+        "ja": {
+          "title": "ルテンド・ジョングウェの死",
+          "summary": "野党議員ランモア・ジョングウェの妻で法学部の学生だった23歳のルテンド・ジョングウェは、2002年7月にハラレの自宅で刺され、その傷が原因で死亡した。夫は口論の際に刺したことは認めたが、殺意は否定し、殺人罪で起訴された。彼は裁判前の2002年10月に未決拘禁中に死亡し、判決は出なかった。"
+        },
+        "ru": {
+          "title": "Смерть Рутендо Джонгве",
+          "summary": "Рутендо Джонгве, 23-летняя студентка-юрист и жена оппозиционного депутата Лернмора Джонгве, умерла в июле 2002 года от ножевых ранений, полученных дома в Хараре. Муж признал, что ударил её ножом во время ссоры, но отрицал намерение убить, и был обвинён в убийстве. Он умер в следственной тюрьме в октябре 2002 года, до суда, поэтому приговора не было."
+        },
+        "uk": {
+          "title": "Смерть Рутендо Джонґве",
+          "summary": "Рутендо Джонґве, 23-річна студентка-юристка й дружина опозиційного депутата Лернмора Джонґве, померла в липні 2002 року від ножових поранень, отриманих удома в Хараре. Чоловік визнав, що вдарив її ножем під час сварки, але заперечував намір убити, і був обвинувачений у вбивстві. Він помер у слідчій в'язниці в жовтні 2002 року, до суду, тож вироку не було."
+        }
+      },
+      "source": [
+        "irishtimes.com",
+        "https://irishtimes-irishtimes.cdn.zephr.com/news/senior-zimbabwe-opposition-mp-found-dead-in-cell-1.442823"
+      ],
+      "keywords": [
+        "Rutendo Jongwe",
+        "Learnmore Jongwe",
+        "Harare"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "irishtimes.com",
+        "url": "https://irishtimes-irishtimes.cdn.zephr.com/news/senior-zimbabwe-opposition-mp-found-dead-in-cell-1.442823"
+      },
+      {
+        "label": "sheriahub.com",
+        "url": "https://sheriahub.com/cases/zw/caselaw/s-v-jongwe-251-2002-sc-62-of-2002-crim-appeal-251-of-2002-2002-zwsc-62-07-august-2002"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Buhera (Murambinda)",
+        "en": "Buhera (Murambinda)"
+      },
+      "center": [
+        -19.37,
+        31.93
+      ]
+    },
+    "case": {
+      "id": "zw-buhera-chiminya-mabika-2000",
+      "place": "zw-buhera-chiminya-mabika-2000-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2000
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Tichaony Chiminyi i Talent Mabiki",
+          "summary": "15 kwietnia 2000 roku, przed wyborami parlamentarnymi, działacze opozycyjnego MDC Tichaona Chiminya i Talent Mabika zginęli w pobliżu Murambindy w Buherze, gdy ich samochód oblano benzyną i podpalono. Świadkowie wskazywali funkcjonariusza wywiadu Josepha Mwalego. Sąd zalecił jego proces, a prokuratura nakazała aresztowanie, lecz policja nie wykonała nakazu. Mwale nigdy nie stanął przed sądem za te zabójstwa."
+        },
+        "en": {
+          "title": "Murder of Tichaona Chiminya and Talent Mabika",
+          "summary": "On 15 April 2000, before parliamentary elections, opposition MDC aides Tichaona Chiminya and Talent Mabika died near Murambinda in Buhera when their vehicle was doused with petrol and set alight. Witnesses identified intelligence operative Joseph Mwale. A judge recommended his trial and prosecutors ordered his arrest, but police never enforced it. Mwale was never tried for the murders."
+        },
+        "de": {
+          "title": "Mord an Tichaona Chiminya und Talent Mabika",
+          "summary": "Am 15. April 2000, vor den Parlamentswahlen, starben die MDC-Mitarbeiter Tichaona Chiminya und Talent Mabika nahe Murambinda in Buhera, als ihr Fahrzeug mit Benzin übergossen und angezündet wurde. Zeugen benannten den Geheimdienstmann Joseph Mwale. Ein Richter empfahl seinen Prozess und die Staatsanwaltschaft ordnete seine Festnahme an, doch die Polizei führte sie nie aus. Mwale wurde nie angeklagt."
+        },
+        "es": {
+          "title": "Asesinato de Tichaona Chiminya y Talent Mabika",
+          "summary": "El 15 de abril de 2000, antes de las elecciones parlamentarias, los ayudantes del opositor MDC Tichaona Chiminya y Talent Mabika murieron cerca de Murambinda, en Buhera, cuando su vehículo fue rociado con gasolina e incendiado. Testigos señalaron al agente de inteligencia Joseph Mwale. Un juez recomendó juzgarlo y la fiscalía ordenó su arresto, pero la policía nunca lo ejecutó. Mwale nunca fue juzgado."
+        },
+        "it": {
+          "title": "Omicidio di Tichaona Chiminya e Talent Mabika",
+          "summary": "Il 15 aprile 2000, prima delle elezioni parlamentari, gli assistenti dell'opposizione MDC Tichaona Chiminya e Talent Mabika morirono vicino a Murambinda, a Buhera, quando il loro veicolo fu cosparso di benzina e incendiato. I testimoni indicarono l'agente dei servizi Joseph Mwale. Un giudice ne raccomandò il processo e la procura ne ordinò l'arresto, mai eseguito dalla polizia. Mwale non fu mai processato."
+        },
+        "ja": {
+          "title": "ティチャオナ・チミンヤとタレント・マビカの殺害",
+          "summary": "2000年4月15日、議会選挙を前に、野党MDCのスタッフ、ティチャオナ・チミンヤとタレント・マビカはブヘラのムランビンダ近郊で、車にガソリンをかけられ火をつけられて死亡した。目撃者は情報機関員ジョセフ・ムワレを名指しした。判事は裁判を勧告し検察は逮捕を命じたが、警察は執行しなかった。ムワレは裁かれなかった。"
+        },
+        "ru": {
+          "title": "Убийство Тичаоны Чиминьи и Талент Мабики",
+          "summary": "15 апреля 2000 года, перед парламентскими выборами, помощники оппозиционной MDC Тичаона Чиминья и Талент Мабика погибли близ Мурамбинды в Бухере, когда их машину облили бензином и подожгли. Свидетели указали на сотрудника разведки Джозефа Мвале. Судья рекомендовал его суд, прокуратура приказала арестовать его, но полиция приказ не выполнила. Мвале так и не предстал перед судом."
+        },
+        "uk": {
+          "title": "Вбивство Тічаони Чиміньї й Талент Мабіки",
+          "summary": "15 квітня 2000 року, перед парламентськими виборами, помічники опозиційної MDC Тічаона Чимінья й Талент Мабіка загинули біля Мурамбінди в Бухері, коли їхню машину облили бензином і підпалили. Свідки вказали на співробітника розвідки Джозефа Мвале. Суддя рекомендував суд над ним, прокуратура наказала його заарештувати, але поліція наказ не виконала. Мвале так і не постав перед судом."
+        }
+      },
+      "source": [
+        "thenewhumanitarian.org",
+        "https://www.thenewhumanitarian.org/news/2006/10/16/govt-orders-hitmans-arrest-killing-political-opponents"
+      ],
+      "keywords": [
+        "Tichaona Chiminya",
+        "Talent Mabika",
+        "Joseph Mwale",
+        "Buhera"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thenewhumanitarian.org",
+        "url": "https://www.thenewhumanitarian.org/news/2006/10/16/govt-orders-hitmans-arrest-killing-political-opponents"
+      },
+      {
+        "label": "thezimbabwean.co",
+        "url": "https://www.thezimbabwean.co/2012/02/joseph-mwale-part-of-security/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Gweru",
+        "en": "Gweru"
+      },
+      "center": [
+        -19.45,
+        29.82
+      ]
+    },
+    "case": {
+      "id": "zw-gweru-peter-dube-2021",
+      "place": "zw-gweru-peter-dube-2021-city",
+      "category": "homicide",
+      "status": "resolved",
+      "years": [
+        2021
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwa Petera Dubego w Gweru",
+          "summary": "W nocy 22 kwietnia 2021 roku przedsiębiorca Peter Dube zastrzelił w Gweru Sheltona Chiduku i Gamuchirai Madungwe, a następnie ciężko ranił żonę Nyashę Nharingo i jej siostrę Nyaradzo, która później zmarła od powikłań. Dube uciekł za granicę, lecz ostatecznie stanął przed sądem. W listopadzie 2025 roku skazano go za dwa morderstwa i dwa usiłowania na dwa dożywocia oraz 20 lat."
+        },
+        "en": {
+          "title": "Peter Dube murders in Gweru",
+          "summary": "On the night of 22 April 2021 businessman Peter Dube shot dead Shelton Chiduku and Gamuchirai Madungwe in Gweru, then seriously wounded his wife Nyasha Nharingo and her sister Nyaradzo, who later died from complications. Dube fled abroad but was eventually returned for trial. In November 2025 he was convicted of two murders and two attempted murders and sentenced to two life terms plus 20 years."
+        },
+        "de": {
+          "title": "Morde von Peter Dube in Gweru",
+          "summary": "In der Nacht zum 22. April 2021 erschoss der Geschäftsmann Peter Dube in Gweru Shelton Chiduku und Gamuchirai Madungwe und verletzte dann seine Frau Nyasha Nharingo und deren Schwester Nyaradzo schwer; Nyaradzo starb später an Komplikationen. Dube floh ins Ausland, wurde aber zum Prozess zurückgebracht. Im November 2025 erhielt er für zwei Morde und zwei Mordversuche zweimal lebenslang plus 20 Jahre."
+        },
+        "es": {
+          "title": "Asesinatos de Peter Dube en Gweru",
+          "summary": "La noche del 22 de abril de 2021, el empresario Peter Dube mató a tiros en Gweru a Shelton Chiduku y Gamuchirai Madungwe, e hirió gravemente a su esposa Nyasha Nharingo y a su hermana Nyaradzo, que luego murió por complicaciones. Dube huyó al extranjero, pero fue devuelto para el juicio. En noviembre de 2025 fue condenado por dos asesinatos y dos intentos a dos cadenas perpetuas más 20 años."
+        },
+        "it": {
+          "title": "Omicidi di Peter Dube a Gweru",
+          "summary": "La notte del 22 aprile 2021 l'imprenditore Peter Dube uccise a colpi di pistola a Gweru Shelton Chiduku e Gamuchirai Madungwe, poi ferì gravemente la moglie Nyasha Nharingo e sua sorella Nyaradzo, morta in seguito per complicazioni. Dube fuggì all'estero ma fu riportato per il processo. Nel novembre 2025 fu condannato per due omicidi e due tentati omicidi a due ergastoli più 20 anni."
+        },
+        "ja": {
+          "title": "グウェルでのピーター・ドゥベの殺害",
+          "summary": "2021年4月22日夜、実業家ピーター・ドゥベはグウェルでシェルトン・チドゥクとガムチライ・マドゥングウェを射殺し、妻ニャシャ・ンハリンゴとその妹ニャラッゾに重傷を負わせた。ニャラッゾは後に合併症で死亡した。ドゥベは国外へ逃げたが裁判のために戻された。2025年11月、殺人2件と殺人未遂2件で終身刑2つと懲役20年が言い渡された。"
+        },
+        "ru": {
+          "title": "Убийства Питера Дубе в Гверу",
+          "summary": "Ночью 22 апреля 2021 года бизнесмен Питер Дубе застрелил в Гверу Шелтона Чидуку и Гамухираи Мадунгве, а затем тяжело ранил жену Ньяшу Нхаринго и её сестру Ньярадзо, которая позже умерла от осложнений. Дубе бежал за границу, но был возвращён для суда. В ноябре 2025 года его осудили за два убийства и два покушения на убийство к двум пожизненным срокам и 20 годам."
+        },
+        "uk": {
+          "title": "Вбивства Пітера Дубе в Ґверу",
+          "summary": "Уночі 22 квітня 2021 року бізнесмен Пітер Дубе застрелив у Ґверу Шелтона Чидуку й Ґамухіраї Мадунґве, а потім тяжко поранив дружину Ньяшу Нхарінґо та її сестру Ньярадзо, яка згодом померла від ускладнень. Дубе втік за кордон, але його повернули для суду. У листопаді 2025 року його засудили за два вбивства й два замахи на вбивство до двох довічних строків і 20 років."
+        }
+      },
+      "source": [
+        "thezimbabwean.co",
+        "https://www.thezimbabwean.co/2025/11/peter-dube-convicted-of-brutal-gweru-double-murder-awaits-sentencing/"
+      ],
+      "keywords": [
+        "Peter Dube",
+        "Gweru",
+        "Shelton Chiduku",
+        "Gamuchirai Madungwe"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thezimbabwean.co",
+        "url": "https://www.thezimbabwean.co/2025/11/peter-dube-convicted-of-brutal-gweru-double-murder-awaits-sentencing/"
+      },
+      {
+        "label": "ziyahnews.co.zw",
+        "url": "https://ziyahnews.co.zw/businessman-gets-two-life-sentences-for-murder/"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Macheke",
+        "en": "Macheke"
+      },
+      "center": [
+        -18.18,
+        32.05
+      ]
+    },
+    "case": {
+      "id": "zw-macheke-david-stevens-2000",
+      "place": "zw-macheke-david-stevens-2000-city",
+      "category": "homicide",
+      "status": "unresolved",
+      "years": [
+        2000
+      ],
+      "text": {
+        "pl": {
+          "title": "Zabójstwo Davida Stevensa",
+          "summary": "Farmer David Stevens, zwolennik opozycyjnego MDC z farmy Arizona pod Macheke, został zabity 15 kwietnia 2000 roku podczas fali zajmowania farm. Według Amnesty International uprowadzono go, pobito i zastrzelono z bliskiej odległości. Uchodził za pierwszego białego farmera komercyjnego zabitego w tej fali przemocy. Czterech mężczyzn sądzono w 2002 roku, lecz zostali zwolnieni i nikt nie został skazany."
+        },
+        "en": {
+          "title": "Murder of David Stevens",
+          "summary": "Farmer David Stevens, an opposition MDC supporter from Arizona Farm near Macheke, was killed on 15 April 2000 during the farm-occupation violence. Amnesty International reported he was abducted, beaten and shot at point-blank range. He was widely reported as the first white commercial farmer killed in that wave. Four men were tried in 2002 but freed, and no one was convicted."
+        },
+        "de": {
+          "title": "Mord an David Stevens",
+          "summary": "Der Farmer David Stevens, Anhänger der oppositionellen MDC von der Arizona Farm bei Macheke, wurde am 15. April 2000 während der Farmbesetzungen getötet. Amnesty International berichtete, er sei entführt, geschlagen und aus nächster Nähe erschossen worden. Er galt als erster weißer kommerzieller Farmer, der in dieser Gewaltwelle starb. Vier Männer standen 2002 vor Gericht, kamen aber frei; niemand wurde verurteilt."
+        },
+        "es": {
+          "title": "Asesinato de David Stevens",
+          "summary": "El agricultor David Stevens, partidario del opositor MDC de la granja Arizona, cerca de Macheke, fue asesinado el 15 de abril de 2000 durante las ocupaciones de granjas. Amnistía Internacional informó de que fue secuestrado, golpeado y tiroteado a quemarropa. Fue considerado el primer agricultor comercial blanco muerto en esa ola. Cuatro hombres fueron juzgados en 2002, pero quedaron libres y nadie fue condenado."
+        },
+        "it": {
+          "title": "Omicidio di David Stevens",
+          "summary": "L'agricoltore David Stevens, sostenitore dell'opposizione MDC della Arizona Farm vicino a Macheke, fu ucciso il 15 aprile 2000 durante le occupazioni delle fattorie. Amnesty International riferì che fu rapito, picchiato e ucciso a bruciapelo. Fu ritenuto il primo agricoltore commerciale bianco ucciso in quell'ondata. Quattro uomini furono processati nel 2002 ma liberati, e nessuno fu condannato."
+        },
+        "ja": {
+          "title": "デイビッド・スティーブンス殺害",
+          "summary": "マチェケ近郊アリゾナ農場の農場主で野党MDC支持者だったデイビッド・スティーブンスは、農場占拠の暴力の最中、2000年4月15日に殺害された。アムネスティによれば、彼は拉致され、殴打され、至近距離から撃たれた。この波で殺された最初の白人商業農場主とされた。2002年に4人が裁かれたが釈放され、有罪者はいない。"
+        },
+        "ru": {
+          "title": "Убийство Дэвида Стивенса",
+          "summary": "Фермер Дэвид Стивенс, сторонник оппозиционной MDC с фермы Аризона под Мачеке, был убит 15 апреля 2000 года во время захватов ферм. По данным Amnesty International, его похитили, избили и застрелили в упор. Его считали первым белым коммерческим фермером, убитым в той волне насилия. Четверых мужчин судили в 2002 году, но освободили, и никто не был осуждён."
+        },
+        "uk": {
+          "title": "Вбивство Девіда Стівенса",
+          "summary": "Фермера Девіда Стівенса, прихильника опозиційної MDC з ферми Аризона під Мачеке, вбили 15 квітня 2000 року під час захоплень ферм. За даними Amnesty International, його викрали, побили й застрелили впритул. Його вважали першим білим комерційним фермером, убитим у тій хвилі насильства. Чотирьох чоловіків судили 2002 року, але звільнили, і нікого не засудили."
+        }
+      },
+      "source": [
+        "refworld.org",
+        "https://www.refworld.org/sites/default/files/legacy-pdf/en/2000-6/3b83b70ce.pdf"
+      ],
+      "keywords": [
+        "David Stevens",
+        "Macheke",
+        "Arizona Farm"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "refworld.org",
+        "url": "https://www.refworld.org/sites/default/files/legacy-pdf/en/2000-6/3b83b70ce.pdf"
+      },
+      {
+        "label": "zimbabwesituation.com",
+        "url": "https://www.zimbabwesituation.com/old/jun30_2003.html"
+      }
+    ]
+  },
+  {
+    "approved": true,
+    "reviewedBy": "Skutek",
+    "verifiedOn": "2027-01-02",
+    "place": {
+      "country": "ZW",
+      "name": {
+        "pl": "Harare",
+        "en": "Harare"
+      },
+      "center": [
+        -17.83,
+        31.05
+      ]
+    },
+    "case": {
+      "id": "zw-harare-marry-mubaiwa-2019",
+      "place": "zw-harare-marry-mubaiwa-2019-city",
+      "category": "violence",
+      "status": "ongoing",
+      "years": [
+        2019
+      ],
+      "text": {
+        "pl": {
+          "title": "Sprawa Marry Mubaiwy",
+          "summary": "Marry Mubaiwa, ówczesna żona wiceprezydenta Constantina Chiwengi, została w grudniu 2019 roku oskarżona w Harare o usiłowanie zabójstwa męża. Prokuratura twierdziła, że w lipcu 2019 roku w szpitalu w Pretorii odłączyła aparaturę podtrzymującą jego życie; zaprzeczyła zarzutowi. Po niemal siedmiu latach, w październiku 2026 roku, sąd zdjął z niej areszt śledczy, co nie było uniewinnieniem, a państwo mogło wznowić sprawę."
+        },
+        "en": {
+          "title": "Marry Mubaiwa attempted murder case",
+          "summary": "Marry Mubaiwa, then wife of Vice-President Constantino Chiwenga, was charged in Harare in December 2019 with attempting to murder him. Prosecutors alleged she had interfered with his life-support equipment in a Pretoria hospital in July 2019; she denied the charge. After nearly seven years, in October 2026 a court removed her from remand, which was not an acquittal, and the State could still proceed by summons."
+        },
+        "de": {
+          "title": "Fall Marry Mubaiwa",
+          "summary": "Marry Mubaiwa, damals Frau von Vizepräsident Constantino Chiwenga, wurde im Dezember 2019 in Harare wegen versuchten Mordes an ihm angeklagt. Die Staatsanwaltschaft behauptete, sie habe im Juli 2019 in einem Krankenhaus in Pretoria seine lebenserhaltenden Geräte manipuliert; sie bestritt das. Nach fast sieben Jahren hob ein Gericht im Oktober 2026 ihre Untersuchungshaft auf, was kein Freispruch war; der Staat konnte weiter vorgehen."
+        },
+        "es": {
+          "title": "Caso Marry Mubaiwa",
+          "summary": "Marry Mubaiwa, entonces esposa del vicepresidente Constantino Chiwenga, fue acusada en Harare en diciembre de 2019 de intentar asesinarlo. La fiscalía sostuvo que en julio de 2019 manipuló su equipo de soporte vital en un hospital de Pretoria; ella lo negó. Tras casi siete años, en octubre de 2026 un tribunal la retiró de prisión preventiva, lo que no fue una absolución, y el Estado aún podía proceder."
+        },
+        "it": {
+          "title": "Caso Marry Mubaiwa",
+          "summary": "Marry Mubaiwa, allora moglie del vicepresidente Constantino Chiwenga, fu accusata ad Harare nel dicembre 2019 di tentato omicidio nei suoi confronti. L'accusa sostenne che nel luglio 2019 avesse manomesso le apparecchiature di supporto vitale in un ospedale di Pretoria; lei negò. Dopo quasi sette anni, nell'ottobre 2026 un tribunale la tolse dalla custodia cautelare, senza assoluzione, e lo Stato poteva ancora procedere."
+        },
+        "ja": {
+          "title": "マリー・ムバイワ事件",
+          "summary": "当時コンスタンティーノ・チウェンガ副大統領の妻だったマリー・ムバイワは、2019年12月にハラレで夫への殺人未遂で起訴された。検察は、2019年7月にプレトリアの病院で生命維持装置に干渉したと主張し、彼女は否認した。ほぼ7年後の2026年10月、裁判所は彼女を未決拘禁から外したが、無罪判決ではなく、国は召喚により手続きを再開できた。"
+        },
+        "ru": {
+          "title": "Дело Марри Мубаивы",
+          "summary": "Марри Мубаива, тогда жена вице-президента Константино Чивенги, в декабре 2019 года была обвинена в Хараре в покушении на его убийство. Прокуратура утверждала, что в июле 2019 года она вмешалась в работу аппаратуры жизнеобеспечения в больнице Претории; она отрицала обвинение. Почти через семь лет, в октябре 2026 года, суд снял её с содержания под стражей, что не было оправданием, и государство могло продолжить дело."
+        },
+        "uk": {
+          "title": "Справа Маррі Мубаїви",
+          "summary": "Маррі Мубаїву, тоді дружину віцепрезидента Константіно Чівенґи, у грудні 2019 року обвинуватили в Хараре у замаху на його вбивство. Прокуратура стверджувала, що в липні 2019 року вона втрутилася в роботу апаратури життєзабезпечення в лікарні Преторії; вона заперечувала. Майже за сім років, у жовтні 2026 року, суд зняв її з тримання під вартою, що не було виправданням, і держава могла продовжити справу."
+        }
+      },
+      "source": [
+        "thezimbabwean.co",
+        "https://www.thezimbabwean.co/2026/10/marry-mubaiwa-murder-case-collapses-after-seven-years-on-remand/"
+      ],
+      "keywords": [
+        "Marry Mubaiwa",
+        "Constantino Chiwenga",
+        "Harare"
+      ]
+    },
+    "evidence": [
+      {
+        "label": "thezimbabwean.co",
+        "url": "https://www.thezimbabwean.co/2026/10/marry-mubaiwa-murder-case-collapses-after-seven-years-on-remand/"
+      },
+      {
+        "label": "spectator.africa",
+        "url": "https://spectator.africa/2026/10/28/zimbabwe-frees-vice-presidents-ex-wife-after-seven-year-trial-delay/"
+      }
+    ]
+  }
+]
