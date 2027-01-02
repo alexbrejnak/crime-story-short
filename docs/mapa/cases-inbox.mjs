@@ -37760,3 +37760,135 @@ inboxCases.push(...[
     ]
   }
 ]);
+
+// Editorially approved queue batch
+Object.assign(inboxPlaces, {
+  "zw-macheke-david-stevens-2000-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Macheke",
+      "en": "Macheke"
+    },
+    "center": [
+      -18.18,
+      32.05
+    ]
+  },
+  "zw-harare-marry-mubaiwa-2019-city": {
+    "country": "ZW",
+    "name": {
+      "pl": "Harare",
+      "en": "Harare"
+    },
+    "center": [
+      -17.83,
+      31.05
+    ]
+  }
+});
+inboxCases.push(...[
+  {
+    "id": "zw-macheke-david-stevens-2000",
+    "place": "zw-macheke-david-stevens-2000-city",
+    "category": "homicide",
+    "status": "unresolved",
+    "years": [
+      2000
+    ],
+    "text": {
+      "pl": {
+        "title": "Zabójstwo Davida Stevensa",
+        "summary": "Farmer David Stevens, zwolennik opozycyjnego MDC z farmy Arizona pod Macheke, został zabity 15 kwietnia 2000 roku podczas fali zajmowania farm. Według Amnesty International uprowadzono go, pobito i zastrzelono z bliskiej odległości. Uchodził za pierwszego białego farmera komercyjnego zabitego w tej fali przemocy. Czterech mężczyzn sądzono w 2002 roku, lecz zostali zwolnieni i nikt nie został skazany."
+      },
+      "en": {
+        "title": "Murder of David Stevens",
+        "summary": "Farmer David Stevens, an opposition MDC supporter from Arizona Farm near Macheke, was killed on 15 April 2000 during the farm-occupation violence. Amnesty International reported he was abducted, beaten and shot at point-blank range. He was widely reported as the first white commercial farmer killed in that wave. Four men were tried in 2002 but freed, and no one was convicted."
+      },
+      "de": {
+        "title": "Mord an David Stevens",
+        "summary": "Der Farmer David Stevens, Anhänger der oppositionellen MDC von der Arizona Farm bei Macheke, wurde am 15. April 2000 während der Farmbesetzungen getötet. Amnesty International berichtete, er sei entführt, geschlagen und aus nächster Nähe erschossen worden. Er galt als erster weißer kommerzieller Farmer, der in dieser Gewaltwelle starb. Vier Männer standen 2002 vor Gericht, kamen aber frei; niemand wurde verurteilt."
+      },
+      "es": {
+        "title": "Asesinato de David Stevens",
+        "summary": "El agricultor David Stevens, partidario del opositor MDC de la granja Arizona, cerca de Macheke, fue asesinado el 15 de abril de 2000 durante las ocupaciones de granjas. Amnistía Internacional informó de que fue secuestrado, golpeado y tiroteado a quemarropa. Fue considerado el primer agricultor comercial blanco muerto en esa ola. Cuatro hombres fueron juzgados en 2002, pero quedaron libres y nadie fue condenado."
+      },
+      "it": {
+        "title": "Omicidio di David Stevens",
+        "summary": "L'agricoltore David Stevens, sostenitore dell'opposizione MDC della Arizona Farm vicino a Macheke, fu ucciso il 15 aprile 2000 durante le occupazioni delle fattorie. Amnesty International riferì che fu rapito, picchiato e ucciso a bruciapelo. Fu ritenuto il primo agricoltore commerciale bianco ucciso in quell'ondata. Quattro uomini furono processati nel 2002 ma liberati, e nessuno fu condannato."
+      },
+      "ja": {
+        "title": "デイビッド・スティーブンス殺害",
+        "summary": "マチェケ近郊アリゾナ農場の農場主で野党MDC支持者だったデイビッド・スティーブンスは、農場占拠の暴力の最中、2000年4月15日に殺害された。アムネスティによれば、彼は拉致され、殴打され、至近距離から撃たれた。この波で殺された最初の白人商業農場主とされた。2002年に4人が裁かれたが釈放され、有罪者はいない。"
+      },
+      "ru": {
+        "title": "Убийство Дэвида Стивенса",
+        "summary": "Фермер Дэвид Стивенс, сторонник оппозиционной MDC с фермы Аризона под Мачеке, был убит 15 апреля 2000 года во время захватов ферм. По данным Amnesty International, его похитили, избили и застрелили в упор. Его считали первым белым коммерческим фермером, убитым в той волне насилия. Четверых мужчин судили в 2002 году, но освободили, и никто не был осуждён."
+      },
+      "uk": {
+        "title": "Вбивство Девіда Стівенса",
+        "summary": "Фермера Девіда Стівенса, прихильника опозиційної MDC з ферми Аризона під Мачеке, вбили 15 квітня 2000 року під час захоплень ферм. За даними Amnesty International, його викрали, побили й застрелили впритул. Його вважали першим білим комерційним фермером, убитим у тій хвилі насильства. Чотирьох чоловіків судили 2002 року, але звільнили, і нікого не засудили."
+      }
+    },
+    "source": [
+      "refworld.org",
+      "https://www.refworld.org/sites/default/files/legacy-pdf/en/2000-6/3b83b70ce.pdf"
+    ],
+    "keywords": [
+      "David Stevens",
+      "Macheke",
+      "Arizona Farm"
+    ]
+  },
+  {
+    "id": "zw-harare-marry-mubaiwa-2019",
+    "place": "zw-harare-marry-mubaiwa-2019-city",
+    "category": "violence",
+    "status": "ongoing",
+    "years": [
+      2019
+    ],
+    "text": {
+      "pl": {
+        "title": "Sprawa Marry Mubaiwy",
+        "summary": "Marry Mubaiwa, ówczesna żona wiceprezydenta Constantina Chiwengi, została w grudniu 2019 roku oskarżona w Harare o usiłowanie zabójstwa męża. Prokuratura twierdziła, że w lipcu 2019 roku w szpitalu w Pretorii odłączyła aparaturę podtrzymującą jego życie; zaprzeczyła zarzutowi. Po niemal siedmiu latach, w październiku 2026 roku, sąd zdjął z niej areszt śledczy, co nie było uniewinnieniem, a państwo mogło wznowić sprawę."
+      },
+      "en": {
+        "title": "Marry Mubaiwa attempted murder case",
+        "summary": "Marry Mubaiwa, then wife of Vice-President Constantino Chiwenga, was charged in Harare in December 2019 with attempting to murder him. Prosecutors alleged she had interfered with his life-support equipment in a Pretoria hospital in July 2019; she denied the charge. After nearly seven years, in October 2026 a court removed her from remand, which was not an acquittal, and the State could still proceed by summons."
+      },
+      "de": {
+        "title": "Fall Marry Mubaiwa",
+        "summary": "Marry Mubaiwa, damals Frau von Vizepräsident Constantino Chiwenga, wurde im Dezember 2019 in Harare wegen versuchten Mordes an ihm angeklagt. Die Staatsanwaltschaft behauptete, sie habe im Juli 2019 in einem Krankenhaus in Pretoria seine lebenserhaltenden Geräte manipuliert; sie bestritt das. Nach fast sieben Jahren hob ein Gericht im Oktober 2026 ihre Untersuchungshaft auf, was kein Freispruch war; der Staat konnte weiter vorgehen."
+      },
+      "es": {
+        "title": "Caso Marry Mubaiwa",
+        "summary": "Marry Mubaiwa, entonces esposa del vicepresidente Constantino Chiwenga, fue acusada en Harare en diciembre de 2019 de intentar asesinarlo. La fiscalía sostuvo que en julio de 2019 manipuló su equipo de soporte vital en un hospital de Pretoria; ella lo negó. Tras casi siete años, en octubre de 2026 un tribunal la retiró de prisión preventiva, lo que no fue una absolución, y el Estado aún podía proceder."
+      },
+      "it": {
+        "title": "Caso Marry Mubaiwa",
+        "summary": "Marry Mubaiwa, allora moglie del vicepresidente Constantino Chiwenga, fu accusata ad Harare nel dicembre 2019 di tentato omicidio nei suoi confronti. L'accusa sostenne che nel luglio 2019 avesse manomesso le apparecchiature di supporto vitale in un ospedale di Pretoria; lei negò. Dopo quasi sette anni, nell'ottobre 2026 un tribunale la tolse dalla custodia cautelare, senza assoluzione, e lo Stato poteva ancora procedere."
+      },
+      "ja": {
+        "title": "マリー・ムバイワ事件",
+        "summary": "当時コンスタンティーノ・チウェンガ副大統領の妻だったマリー・ムバイワは、2019年12月にハラレで夫への殺人未遂で起訴された。検察は、2019年7月にプレトリアの病院で生命維持装置に干渉したと主張し、彼女は否認した。ほぼ7年後の2026年10月、裁判所は彼女を未決拘禁から外したが、無罪判決ではなく、国は召喚により手続きを再開できた。"
+      },
+      "ru": {
+        "title": "Дело Марри Мубаивы",
+        "summary": "Марри Мубаива, тогда жена вице-президента Константино Чивенги, в декабре 2019 года была обвинена в Хараре в покушении на его убийство. Прокуратура утверждала, что в июле 2019 года она вмешалась в работу аппаратуры жизнеобеспечения в больнице Претории; она отрицала обвинение. Почти через семь лет, в октябре 2026 года, суд снял её с содержания под стражей, что не было оправданием, и государство могло продолжить дело."
+      },
+      "uk": {
+        "title": "Справа Маррі Мубаїви",
+        "summary": "Маррі Мубаїву, тоді дружину віцепрезидента Константіно Чівенґи, у грудні 2019 року обвинуватили в Хараре у замаху на його вбивство. Прокуратура стверджувала, що в липні 2019 року вона втрутилася в роботу апаратури життєзабезпечення в лікарні Преторії; вона заперечувала. Майже за сім років, у жовтні 2026 року, суд зняв її з тримання під вартою, що не було виправданням, і держава могла продовжити справу."
+      }
+    },
+    "source": [
+      "thezimbabwean.co",
+      "https://www.thezimbabwean.co/2026/10/marry-mubaiwa-murder-case-collapses-after-seven-years-on-remand/"
+    ],
+    "keywords": [
+      "Marry Mubaiwa",
+      "Constantino Chiwenga",
+      "Harare"
+    ]
+  }
+]);

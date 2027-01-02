@@ -1,5 +1,5 @@
 {
-  "count": 2374,
+  "count": 2376,
   "duplicates": [],
   "missing": [],
   "entries": [
@@ -31946,6 +31946,24 @@
       ]
     },
     {
+      "id": "zw-harare-marry-mubaiwa-2019",
+      "place": "zw-harare-marry-mubaiwa-2019-city",
+      "country": "ZW",
+      "years": [
+        2019
+      ],
+      "title": "Sprawa Marry Mubaiwy",
+      "keywords": [
+        "Marry Mubaiwa",
+        "Constantino Chiwenga",
+        "Harare"
+      ],
+      "source": [
+        "thezimbabwean.co",
+        "https://www.thezimbabwean.co/2026/10/marry-mubaiwa-murder-case-collapses-after-seven-years-on-remand/"
+      ]
+    },
+    {
       "id": "zw-harare-rutendo-jongwe-2002",
       "place": "zw-harare-rutendo-jongwe-2002-city",
       "country": "ZW",
@@ -31961,6 +31979,24 @@
       "source": [
         "irishtimes.com",
         "https://irishtimes-irishtimes.cdn.zephr.com/news/senior-zimbabwe-opposition-mp-found-dead-in-cell-1.442823"
+      ]
+    },
+    {
+      "id": "zw-macheke-david-stevens-2000",
+      "place": "zw-macheke-david-stevens-2000-city",
+      "country": "ZW",
+      "years": [
+        2000
+      ],
+      "title": "Zabójstwo Davida Stevensa",
+      "keywords": [
+        "David Stevens",
+        "Macheke",
+        "Arizona Farm"
+      ],
+      "source": [
+        "refworld.org",
+        "https://www.refworld.org/sites/default/files/legacy-pdf/en/2000-6/3b83b70ce.pdf"
       ]
     },
     {
