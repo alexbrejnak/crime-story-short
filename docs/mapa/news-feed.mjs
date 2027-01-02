@@ -1,5 +1,5 @@
-import {reports as polishReports} from './news-pl.mjs?v=20270101-am';
-import {worldReports as internationalReports} from './news-world.mjs?v=20270101-am';
+import {reports as polishReports} from './news-pl.mjs?v=20270102-am';
+import {worldReports as internationalReports} from './news-world.mjs?v=20270102-am';
 import {newsTranslation} from './news-i18n.mjs?v=20261223-news-map';
 import {translate,localize} from './ui-i18n.mjs?v=heading-accent-20261222';
 const uiLanguage = () => document.documentElement.lang || 'pl';
